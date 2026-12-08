@@ -1,0 +1,648 @@
+{
+  "pair_id": "P091",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 1060,
+    "baseline_y": 429,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1062,
+      413,
+      1074,
+      426
+    ],
+    [
+      1061,
+      413,
+      1074,
+      429
+    ]
+  ],
+  "allowed_target_bbox": [
+    1061,
+    413,
+    1074,
+    429
+  ],
+  "roi_bbox": [
+    1051,
+    403,
+    1084,
+    439
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐếm điểm phía trên phân vị mẫu\nPhân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó.\nĐọc dãy\nSo giá trị\nĐếm\nDãy đã được sắp tăng. Quy tắc ở dòng đề\ndùng mốc 7 trên số đo và áp dụng cho từng\nbản ghi. Nếu hai quan sát trùng giá trị và đều\nđạt, vẫn giữ cả hai vị trí trong phép đếm.\nLập bảng cờ bằng tay rồi cộng số cờ đúng.\nMuốn chuyển số đếm thành tỷ lệ, dùng đủ\nnăm quan sát làm mẫu số. Nếu một phần mềm\ntính phân vị theo nội suy, ghi thuật toán đó ở\nbước xác định mốc trước khi tái chạy bộ lọc.\nVị trí\nSố đo\nRà\n1\n5\nTự xét\n2, 3\n7\nHai lần bằng mốc\n4, 5\n8 và 9\nTự xét\nVới dãy 5, 7, 7, 8, 9, đếm số được chọn và ghi\ncách xử lý hai phần tử bằng mốc.\nDữ kiện cần phân tích\nGắn nhãn quan sát nếu giá trị x {target} 7.\nTrình bày thứ tự kiểm: Đọc dãy → So giá trị →\nĐếm.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        871,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        44,
+        157,
+        602,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        233,
+        602,
+        349
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        370,
+        620,
+        516
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        297,
+        1228,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        374,
+        1106,
+        434
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        454,
+        1220,
+        505
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đếm điểm phía trên phân vị mẫu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        39,
+        595,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        871,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc dãy",
+      "x": 44,
+      "baseline_y": 194,
+      "bbox": [
+        44,
+        180,
+        118,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So giá trị",
+      "x": 288,
+      "baseline_y": 194,
+      "bbox": [
+        289,
+        180,
+        367,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm",
+      "x": 554,
+      "baseline_y": 194,
+      "bbox": [
+        554,
+        179,
+        595,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dãy đã được sắp tăng. Quy tắc ở dòng đề",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        233,
+        552,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng mốc 7 trên số đo và áp dụng cho từng",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        264,
+        580,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bản ghi. Nếu hai quan sát trùng giá trị và đều",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        33,
+        294,
+        602,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đạt, vẫn giữ cả hai vị trí trong phép đếm.",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        32,
+        322,
+        544,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lập bảng cờ bằng tay rồi cộng số cờ đúng.",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        33,
+        370,
+        563,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Muốn chuyển số đếm thành tỷ lệ, dùng đủ",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        33,
+        400,
+        561,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "năm quan sát làm mẫu số. Nếu một phần mềm",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        429,
+        620,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tính phân vị theo nội suy, ghi thuật toán đó ở",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        31,
+        461,
+        600,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bước xác định mốc trước khi tái chạy bộ lọc.",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        33,
+        491,
+        583,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Vị trí",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        661,
+        134,
+        709,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Số đo",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        133,
+        903,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rà",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1076,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        663,
+        173,
+        672,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        858,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        172,
+        1114,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2, 3",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        698,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai lần bằng mốc",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        208,
+        1225,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4, 5",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        249,
+        697,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 và 9",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        248,
+        908,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        248,
+        1114,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Với dãy 5, 7, 7, 8, 9, đếm số được chọn và ghi",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        655,
+        297,
+        1228,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cách xử lý hai phần tử bằng mốc.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        326,
+        1072,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 393,
+      "bbox": [
+        657,
+        374,
+        895,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gắn nhãn quan sát nếu giá trị x ",
+      "x": 655,
+      "baseline_y": 429,
+      "bbox": [
+        656,
+        408,
+        1051,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 7.",
+      "x": 1076,
+      "baseline_y": 429,
+      "bbox": [
+        1086,
+        411,
+        1106,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc dãy → So giá trị →",
+      "x": 655,
+      "baseline_y": 475,
+      "bbox": [
+        654,
+        454,
+        1220,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đếm.",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        655,
+        485,
+        719,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4720627170138889,
+    "coverage_70_80": false,
+    "M_pixels": 96,
+    "R_pixels": 1188,
+    "visible_word_count": 207,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      399,
+      393
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc dãy",
+      "So giá trị",
+      "Đếm"
+    ],
+    "table": {
+      "headers": [
+        "Vị trí",
+        "Số đo",
+        "Rà"
+      ],
+      "rows": [
+        [
+          "1",
+          "5",
+          "Tự xét"
+        ],
+        [
+          "2, 3",
+          "7",
+          "Hai lần bằng mốc"
+        ],
+        [
+          "4, 5",
+          "8 và 9",
+          "Tự xét"
+        ]
+      ]
+    },
+    "analysis": "Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm.",
+    "detail": "Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc.",
+    "intro": "Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó.",
+    "figure": "sequence",
+    "concept": "Với dãy 5, 7, 7, 8, 9, đếm số được chọn và ghi cách xử lý hai phần tử bằng mốc.",
+    "task": "Gắn nhãn quan sát nếu giá trị x {target} 7.",
+    "practice": "Trình bày thứ tự kiểm: Đọc dãy → So giá trị → Đếm."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "605c85505ec87863074b28221864971bfbdd68fa4474501aa1abd2a980911eff",
+    "v1.png": "6d2b32c63da34fe9c0397e1579ffacbe6c235c44f75b3ec58f886a3875843d09",
+    "R.png": "250331fed87653cf7c780f693ce098fb92e1ba62f86c1658a91c60512a717b2f",
+    "M.png": "af7b707b9bcda442fb9e9ab4d6e9c03931b34528f573ec0cc06b4a0289db6cec",
+    "common_canvas.png": "8d8b785c2e7059935626d1d31c1f6f99897a7248b8ff40d996a4275463f3f362",
+    "target_alpha_v0.png": "c921217bd3be6a4c67509e913c8a97f96e885f42ce93755bf87f03488b3de07e",
+    "target_alpha_v1.png": "b5a29786658aa96138c88bb4ba76e6a3a5352d6e92cca6378469cf8b2869ac34",
+    "transcript_v0.txt": "18867ad2be28fb439dcc8ad107268f17da8cf6787248cce31447358a7e932ff1",
+    "transcript_v1.txt": "a308d84182ce14f41f81b4a03682ddd1b69c74f977ec2e5e936b96b7339219b1"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F091",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    875,
+    229,
+    1259,
+    613
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

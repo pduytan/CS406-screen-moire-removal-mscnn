@@ -1,0 +1,38 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Quy tắc dọn bộ nhớ trang
+Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt.
+def elapsed_seconds(page, now):
+    return now - page['last_seen']
+Tính tuổi truy cập
+So ngưỡng
+Kiểm cờ khóa
+Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc
+tại biên. Ghi điều kiện riêng nếu trang đang
+được khóa.
+Đoạn mã lấy số giây đã trôi qua từ mốc truy
+cập gần nhất. Viết phép so tương ứng với điều
+kiện trong đề và nêu quyết định cho trang B.
+Khi trang được dùng lại, tính tuổi từ mốc mới.
+Nên xác nhận lại cờ khóa lúc thu hồi nếu có
+nhiều tiến trình cùng truy cập bộ nhớ.
+Trang
+Nhàn rỗi
+Đang khóa
+A
+19 s
+Không
+B
+20 s
+Không
+C
+21 s
+Có
+Chọn trang ứng viên khi thời gian nhàn rỗi t >
+20 s.
+Tuổi nhàn rỗi bắt đầu từ lần truy cập cuối của
+từng trang. Áp dụng biểu thức trong đề để lập
+danh sách ứng viên. Sau đó lọc tiếp cờ khóa để
+quyết định trang có thể thu hồi tại thời điểm
+kiểm hay không.
+Trình bày thứ tự kiểm: Tính tuổi truy cập → So
+ngưỡng → Kiểm cờ khóa.

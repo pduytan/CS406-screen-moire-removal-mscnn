@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Dòng kiểm là m_A {target} m_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 6,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "34e3fbf350ce9971830afa8e31ae70d73a4ed4dafd6e4a4b705c550b2032f223"
+    },
+    "content": {
+      "intro": "Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên.",
+      "task": "Dòng kiểm là m_A {target} m_B.",
+      "analysis": "Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau.",
+      "data": [
+        [
+          "A",
+          "9",
+          "8"
+        ],
+        [
+          "B",
+          "6",
+          "6"
+        ],
+        [
+          "C",
+          "4",
+          "7"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-077",
+    "reservation_id": "TEST-077",
+    "source_line": 77,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F077",
+    "source_content_id": "cs406-test100-v1:C077",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Dòng kiểm là m_A {target} m_B.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Kiểm hai số người đổi chỗ trong bàn tròn",
+      "Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên.",
+      "Dòng kiểm là m_A {target} m_B.",
+      "Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau.",
+      "A, 9, 8",
+      "B, 6, 6",
+      "C, 4, 7"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Kiểm hai số người đổi chỗ trong bàn tròn\nSổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên.\nDòng kiểm là m_A - m_B.\nTính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau.\nA, 9, 8\nB, 6, 6\nC, 4, 7",
+      "v1": "Kiểm hai số người đổi chỗ trong bàn tròn\nSổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên.\nDòng kiểm là m_A = m_B.\nTính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau.\nA, 9, 8\nB, 6, 6\nC, 4, 7"
+    },
+    "source_review": {
+      "pair_id": "TEST-077",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so số người đổi ghế theo sơ đồ bàn tròn. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-091 (Đối chiếu hai số nghịch thế trong trò xếp thẻ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P153",
+          "score": 0.051134,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+        },
+        "val": {
+          "pair_id": "VAL-032",
+          "score": 0.063308,
+          "title": "Ô đối chiếu hai tổng số vé vào cửa",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+        },
+        "test": {
+          "pair_id": "TEST-091",
+          "score": 0.070772,
+          "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+          "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "score": 0.051134,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P113",
+            "score": 0.047503,
+            "title": "Đối chiếu số dấu mất và dấu thêm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số dấu mất và dấu thêm Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn. Căn văn bản Đếm dấu So loại lỗi Tạo ví dụ một dấu bị mất và một dấu bị thêm. Lập bảng cho cùng số lỗi và không có lỗi. Trình bày thứ tự kiểm: Căn văn bản → Đếm dấu → So loại lỗi. Với mỗi hàng, lưu cả hai đếm và kết quả biểu thức. Thử một ví dụ xóa dấu sắc ở một từ rồi thêm vào "
+          },
+          {
+            "pair_id": "P065",
+            "score": 0.041647,
+            "title": "Đối chiếu hai mô men xoắn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai mô men xoắn Hai mô men lấy cùng chiều dương. Mô men bằng nhau có thể cùng khác không. Chọn trục Ghi dấu So mô men Tạo hai ví dụ mô men bằng nhau, một khác không và một bằng không, rồi giải thích trạng thái khác nhau. Mỗi mô men được tính theo cùng trục và quy ước chiều. Phép trừ hai số có dấu khác với việc tổng hợp mô men tác dụng đồng thời. Dùng đúng biểu thức đã nêu để k"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "score": 0.063308,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.050016,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.035396,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "score": 0.070772,
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+          },
+          {
+            "pair_id": "TEST-090",
+            "score": 0.048563,
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+          },
+          {
+            "pair_id": "TEST-093",
+            "score": 0.047999,
+            "title": "Đọc hai số vùng tối trong thước phim ghép",
+            "text_preview": "Đọc hai số vùng tối trong thước phim ghép Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng. Xét số vùng d_A {target} d_B. Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp. Khung 10, 13, 11 Khung 20, 18, 18 Khung 30, 24, 27"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 6,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "34e3fbf350ce9971830afa8e31ae70d73a4ed4dafd6e4a4b705c550b2032f223"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      97,
+      32,
+      481,
+      416
+    ],
+    "roi_bbox": [
+      270,
+      211,
+      309,
+      238
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.33669596354166664,
+    "target_anchor": {
+      "x": 279,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "inputs_sha256": "34e3fbf350ce9971830afa8e31ae70d73a4ed4dafd6e4a4b705c550b2032f223"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nKiểm hai số người đổi chỗ trong bàn tròn\nSổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n9\n8\nB\n6\n6\nC\n4\n7\nÔ cần đọc\nDòng kiểm là m_A {target} m_B.\nViệc cần làm\nTính hoặc đối chiếu hai tổng rồi thử lập\ndanh sách vị trí thay đổi. Tổng bằng nhau\nvẫn có thể do những người khác nhau.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      97,
+      32,
+      481,
+      416
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm hai số người đổi chỗ trong bàn tròn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        696,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        109,
+        1082,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        637,
+        249,
+        651,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        249,
+        835,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        249,
+        1039,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        650,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        287,
+        835,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        287,
+        1039,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        650,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        823,
+        325,
+        835,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        325,
+        1039,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        46,
+        176,
+        153,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dòng kiểm là m_A ",
+      "x": 45,
+      "baseline_y": 233,
+      "bbox": [
+        47,
+        212,
+        271,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " m_B.",
+      "x": 301,
+      "baseline_y": 233,
+      "bbox": [
+        311,
+        215,
+        369,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc đối chiếu hai tổng rồi thử lập",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        44,
+        308,
+        548,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "danh sách vị trí thay đổi. Tổng bằng nhau",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        46,
+        342,
+        583,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "vẫn có thể do những người khác nhau.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        45,
+        378,
+        537,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

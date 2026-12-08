@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Đọc h_đầu {target} h_cuối.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 22,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "1d92b17afb62a71c372db93c8be0cde86398970f49675f02e208535af72ebcdf"
+    },
+    "content": {
+      "intro": "Các vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối.",
+      "task": "Đọc h_đầu {target} h_cuối.",
+      "analysis": "Tính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên.",
+      "data": [
+        [
+          "Khung 1",
+          "53 px",
+          "59 px"
+        ],
+        [
+          "Khung 2",
+          "64 px",
+          "64 px"
+        ],
+        [
+          "Khung 3",
+          "72 px",
+          "70 px"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-094",
+    "reservation_id": "TEST-094",
+    "source_line": 94,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F094",
+    "source_content_id": "cs406-test100-v1:C094",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Đọc h_đầu {target} h_cuối.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "prose_slide_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+      "Các vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối.",
+      "Đọc h_đầu {target} h_cuối.",
+      "Tính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên.",
+      "Khung 1, 53 px, 59 px",
+      "Khung 2, 64 px, 64 px",
+      "Khung 3, 72 px, 70 px"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đối chiếu độ cao vệt strobe hai nửa ảnh\nCác vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối.\nĐọc h_đầu - h_cuối.\nTính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên.\nKhung 1, 53 px, 59 px\nKhung 2, 64 px, 64 px\nKhung 3, 72 px, 70 px",
+      "v1": "Đối chiếu độ cao vệt strobe hai nửa ảnh\nCác vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối.\nĐọc h_đầu = h_cuối.\nTính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên.\nKhung 1, 53 px, 59 px\nKhung 2, 64 px, 64 px\nKhung 3, 72 px, 70 px"
+    },
+    "source_review": {
+      "pair_id": "TEST-094",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so độ cao vệt strobe trên hai nửa ảnh. Đã đối chiếu với P073 (So độ lệch hai mốc baseline), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-095 (Đối chiếu độ dài hai đường đi trong lược đồ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P073",
+          "score": 0.04047,
+          "title": "So độ lệch hai mốc baseline",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của tr"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.039126,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-095",
+          "score": 0.038845,
+          "title": "Đối chiếu độ dài hai đường đi trong lược đồ",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Đối chiếu độ dài hai đường đi trong lược đồ Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 13 ô 14 ô B 16 ô 16 ô C 21 ô 18 ô Việc cần làm Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P073",
+            "score": 0.04047,
+            "title": "So độ lệch hai mốc baseline",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của tr"
+          },
+          {
+            "pair_id": "P093",
+            "score": 0.036759,
+            "title": "Đối chiếu tổng hai cấp số",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu tổng hai cấp số Tổng có thể triệt tiêu do hạng tử trái dấu. Đây là điều kiện trên tổng, không áp dụng cho từng hạng tử. Ghi dãy Tính tổng So hai số Tạo hai dãy khác nhau có cùng tổng 3, rồi hai dãy khác nhau có tổng 0. Đánh giá từng trường hợp. Dữ kiện cần phân tích Xét tổng hữu hạn A {target} B = 0. Hãy dùng số hạng thực của từng dãy để kiểm tổng. Hai dãy có cùng tổng vẫn có "
+          },
+          {
+            "pair_id": "P111",
+            "score": 0.036737,
+            "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng chiều rộng dấu khi căn bbox BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel. from math import floor, ceil def cover_pixels(x, width): return floor(x), ceil(x + width) Đọc tọa độ thực Bao ngoài Đếm pixel Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi. Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải tr"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.039126,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.036474,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-030",
+            "score": 0.033139,
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Đưa dòng log đủ thời lượng vào nhật ký kiểm Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 249 ms Tác vụ đọc L2 250 ms Tác vụ ghi L3 251 ms Tác vụ sao Việc cần làm Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại. Đoạn cấu hình rule = \"duration_ms {target} 250\" Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-095",
+            "score": 0.038845,
+            "title": "Đối chiếu độ dài hai đường đi trong lược đồ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Đối chiếu độ dài hai đường đi trong lược đồ Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 13 ô 14 ô B 16 ô 16 ô C 21 ô 18 ô Việc cần làm Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên "
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.038495,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          },
+          {
+            "pair_id": "TEST-087",
+            "score": 0.038132,
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 22,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "1d92b17afb62a71c372db93c8be0cde86398970f49675f02e208535af72ebcdf"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      635,
+      222,
+      1019,
+      606
+    ],
+    "roi_bbox": [
+      808,
+      401,
+      847,
+      428
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.375732421875,
+    "target_anchor": {
+      "x": 817,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "inputs_sha256": "1d92b17afb62a71c372db93c8be0cde86398970f49675f02e208535af72ebcdf"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nĐối chiếu độ cao vệt strobe hai nửa ảnh\nCác vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu\nvà cuối.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nKhung 1\n53 px\n59 px\nKhung 2\n64 px\n64 px\nKhung 3\n72 px\n70 px\nViệc cần làm\nTính hoặc xét quan hệ cho ba cặp. Kiểm\nsơ đồ chiều y nếu đọc lại trên phần mềm\nđặt gốc ở trên.\nDữ kiện của bài\nĐọc h_đầu {target} h_cuối.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      635,
+      222,
+      1019,
+      606
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        684,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Các vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        109,
+        1198,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "và cuối.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        136,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 1",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        133,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "53 px",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        294,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "59 px",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        281,
+        498,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 2",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        133,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "64 px",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        294,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "64 px",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        319,
+        498,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 3",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        134,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "72 px",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        294,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "70 px",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        357,
+        498,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc xét quan hệ cho ba cặp. Kiểm",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        235,
+        1194,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "sơ đồ chiều y nếu đọc lại trên phần mềm",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        678,
+        271,
+        1204,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đặt gốc ở trên.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        678,
+        306,
+        866,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        679,
+        369,
+        847,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc h_đầu ",
+      "x": 677,
+      "baseline_y": 423,
+      "bbox": [
+        677,
+        403,
+        807,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " h_cuối.",
+      "x": 839,
+      "baseline_y": 423,
+      "bbox": [
+        849,
+        403,
+        934,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Kiểm hệ số bệt màu của hai miếng thử in",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Kiểm hai chỉ số B_mờ {target} B_bóng.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 21,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "69a4faba859d4c01977de72ca596fedc9bae30cd75eff736cbdd1297c2a1d129"
+    },
+    "content": {
+      "intro": "Máy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy tắc.",
+      "task": "Kiểm hai chỉ số B_mờ {target} B_bóng.",
+      "analysis": "Tính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy.",
+      "data": [
+        [
+          "Lô 1",
+          "84",
+          "81"
+        ],
+        [
+          "Lô 2",
+          "90",
+          "90"
+        ],
+        [
+          "Lô 3",
+          "92",
+          "96"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-078",
+    "reservation_id": "TEST-078",
+    "source_line": 78,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F078",
+    "source_content_id": "cs406-test100-v1:C078",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Kiểm hai chỉ số B_mờ {target} B_bóng.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "prose_slide_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Kiểm hệ số bệt màu của hai miếng thử in",
+      "Máy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy tắc.",
+      "Kiểm hai chỉ số B_mờ {target} B_bóng.",
+      "Tính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy.",
+      "Lô 1, 84, 81",
+      "Lô 2, 90, 90",
+      "Lô 3, 92, 96"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Kiểm hệ số bệt màu của hai miếng thử in\nMáy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy tắc.\nKiểm hai chỉ số B_mờ - B_bóng.\nTính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy.\nLô 1, 84, 81\nLô 2, 90, 90\nLô 3, 92, 96",
+      "v1": "Kiểm hệ số bệt màu của hai miếng thử in\nMáy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy tắc.\nKiểm hai chỉ số B_mờ = B_bóng.\nTính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy.\nLô 1, 84, 81\nLô 2, 90, 90\nLô 3, 92, 96"
+    },
+    "source_review": {
+      "pair_id": "TEST-078",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đối chiếu hệ số bệt màu giữa hai miếng in thử. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-087 (Đối chiếu chu kỳ con lắc ở các đầu treo).",
+      "nearest": {
+        "train": {
+          "pair_id": "P046",
+          "score": 0.042925,
+          "title": "Khớp hai hệ số phổ thực",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.036838,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-087",
+          "score": 0.061018,
+          "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+          "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "score": 0.042925,
+            "title": "Khớp hai hệ số phổ thực",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+          },
+          {
+            "pair_id": "P154",
+            "score": 0.03569,
+            "title": "Độ dài còn lại hai dòng OCR",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+          },
+          {
+            "pair_id": "P124",
+            "score": 0.033371,
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.036838,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.03154,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-034",
+            "score": 0.030187,
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mẫu xuất dòng so hai độ dài bản in Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 67 mm 63 mm B 72 mm 72 mm C 65 mm 69 mm Việc cần làm Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu. Đoạn cấu hình display = \"left {target} right\" Đối "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-087",
+            "score": 0.061018,
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+          },
+          {
+            "pair_id": "TEST-084",
+            "score": 0.030436,
+            "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+            "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+          },
+          {
+            "pair_id": "TEST-086",
+            "score": 0.030174,
+            "title": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn",
+            "text_preview": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn Một sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng khu vực, kể cả mục dùng cùng một ảnh. Đọc biểu thức H_trước {target} H_sau. Tính số sơ đồ chênh lệch hoặc kiểm số lượng bằng nhau. Đối chiếu mã khu vực để phân biệt ảnh được thay với mục mới có sơ đồ. Tiền sảnh, 8 mục, 10 mục Thang máy, 11 mục, 11 mục Lối sau, 14 mục, 13 mục"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 21,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "69a4faba859d4c01977de72ca596fedc9bae30cd75eff736cbdd1297c2a1d129"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      766,
+      224,
+      1150,
+      608
+    ],
+    "roi_bbox": [
+      941,
+      403,
+      976,
+      429
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.38707465277777775,
+    "target_anchor": {
+      "x": 951,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "69a4faba859d4c01977de72ca596fedc9bae30cd75eff736cbdd1297c2a1d129"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nKiểm hệ số bệt màu của hai miếng thử in\nMáy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy\ntắc.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nLô 1\n84\n81\nLô 2\n90\n90\nLô 3\n92\n96\nViệc cần làm\nTính hiệu có dấu hoặc kiểm bằng nhau.\nLưu mật độ chuẩn in cạnh kết quả để giải\nthích chênh lệch giấy.\nDữ kiện của bài\nKiểm hai chỉ số B_mờ {target} B_bóng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      766,
+      224,
+      1150,
+      608
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm hệ số bệt màu của hai miếng thử in",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        702,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Máy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1211,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "tắc.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        86,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lô 1",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        280,
+        91,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "84",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        262,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "81",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        281,
+        465,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lô 2",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        318,
+        91,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "90",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        262,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "90",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        319,
+        466,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lô 3",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        356,
+        92,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "92",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        261,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "96",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        357,
+        466,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hiệu có dấu hoặc kiểm bằng nhau.",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        234,
+        1183,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Lưu mật độ chuẩn in cạnh kết quả để giải",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        270,
+        1210,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thích chênh lệch giấy.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        677,
+        306,
+        956,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        679,
+        369,
+        847,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm hai chỉ số B_mờ ",
+      "x": 677,
+      "baseline_y": 422,
+      "bbox": [
+        679,
+        401,
+        944,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " B_bóng.",
+      "x": 968,
+      "baseline_y": 422,
+      "bbox": [
+        978,
+        402,
+        1075,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

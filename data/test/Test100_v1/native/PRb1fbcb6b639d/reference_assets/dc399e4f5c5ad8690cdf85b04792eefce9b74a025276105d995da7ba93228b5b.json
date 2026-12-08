@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Mật độ điểm in thử cho sơ đồ tường",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Mật độ in thiết lập là {target} điểm/mm.",
+    "target_values": [
+      "3.45",
+      "345"
+    ],
+    "learning_goal": "Tính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 17,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "6f90bc397972068c37e75c36572dd3fc2d8f88119864a8b1433360cdd1750a45"
+    },
+    "content": {
+      "intro": "Một dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều dài rồi làm tròn.",
+      "task": "Mật độ in thiết lập là {target} điểm/mm.",
+      "analysis": "Tính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn.",
+      "data": [
+        [
+          "Dải đủ",
+          "70 mm",
+          "Chuẩn"
+        ],
+        [
+          "Dải con",
+          "35 mm",
+          "Cắt đôi"
+        ],
+        [
+          "Mốc lề",
+          "10 mm",
+          "Khoảng trắng"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-047",
+    "reservation_id": "TEST-047",
+    "source_line": 47,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F047",
+    "source_content_id": "cs406-test100-v1:C047",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Mật độ in thiết lập là {target} điểm/mm.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "table_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Mật độ điểm in thử cho sơ đồ tường",
+      "Một dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều dài rồi làm tròn.",
+      "Mật độ in thiết lập là {target} điểm/mm.",
+      "Tính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn.",
+      "Dải đủ, 70 mm, Chuẩn",
+      "Dải con, 35 mm, Cắt đôi",
+      "Mốc lề, 10 mm, Khoảng trắng"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Mật độ điểm in thử cho sơ đồ tường\nMột dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều dài rồi làm tròn.\nMật độ in thiết lập là 3.45 điểm/mm.\nTính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn.\nDải đủ, 70 mm, Chuẩn\nDải con, 35 mm, Cắt đôi\nMốc lề, 10 mm, Khoảng trắng",
+      "v1": "Mật độ điểm in thử cho sơ đồ tường\nMột dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều dài rồi làm tròn.\nMật độ in thiết lập là 345 điểm/mm.\nTính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn.\nDải đủ, 70 mm, Chuẩn\nDải con, 35 mm, Cắt đôi\nMốc lề, 10 mm, Khoảng trắng"
+    },
+    "source_review": {
+      "pair_id": "TEST-047",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đổi mật độ chấm sang số điểm in theo khổ tường. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-018 (Số điểm tích lũy trong khảo sát lối đi), TEST-031 (Chiều rộng vùng nối của dải bìa in).",
+      "nearest": {
+        "train": {
+          "pair_id": "P143",
+          "score": 0.032767,
+          "title": "Độ dày theo thước quang",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+        },
+        "val": {
+          "pair_id": "VAL-018",
+          "score": 0.027725,
+          "title": "Số điểm tích lũy trong khảo sát lối đi",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+        },
+        "test": {
+          "pair_id": "TEST-031",
+          "score": 0.03657,
+          "title": "Chiều rộng vùng nối của dải bìa in",
+          "text_preview": "Chiều rộng vùng nối của dải bìa in Khi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một lần. Bề rộng chồng mép là {target} mm. Tính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng. Ảnh trái, 270 mm, Đầu bìa Ảnh phải, 270 mm, Cuối bìa Chồng, Theo đề, Đếm một lần"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P143",
+            "score": 0.032767,
+            "title": "Độ dày theo thước quang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+          },
+          {
+            "pair_id": "P111",
+            "score": 0.031855,
+            "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng chiều rộng dấu khi căn bbox BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel. from math import floor, ceil def cover_pixels(x, width): return floor(x), ceil(x + width) Đọc tọa độ thực Bao ngoài Đếm pixel Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi. Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải tr"
+          },
+          {
+            "pair_id": "P117",
+            "score": 0.031589,
+            "title": "Thời gian sử dụng khoang đệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thời gian sử dụng khoang đệm Giá trị thập phân phút có phần lẻ tính theo 60 giây. Đọc nó thành giờ:phút thay đổi ý nghĩa. Đọc phút Đổi sang giây Tách hiển thị Đổi sang giây rồi trình bày lại dưới dạng phút và giây. Ghi rõ cột đầu vào đã dùng đơn vị nào. Dữ kiện cần phân tích Thời gian ghi trong bảng là {target} phút. Nhân toàn bộ số phút thập phân với 60 để lấy số giây. Khi cần trình bà"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "score": 0.027725,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          },
+          {
+            "pair_id": "VAL-034",
+            "score": 0.025633,
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mẫu xuất dòng so hai độ dài bản in Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 67 mm 63 mm B 72 mm 72 mm C 65 mm 69 mm Việc cần làm Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu. Đoạn cấu hình display = \"left {target} right\" Đối "
+          },
+          {
+            "pair_id": "VAL-031",
+            "score": 0.024824,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-031",
+            "score": 0.03657,
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "text_preview": "Chiều rộng vùng nối của dải bìa in Khi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một lần. Bề rộng chồng mép là {target} mm. Tính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng. Ảnh trái, 270 mm, Đầu bìa Ảnh phải, 270 mm, Cuối bìa Chồng, Theo đề, Đếm một lần"
+          },
+          {
+            "pair_id": "TEST-084",
+            "score": 0.029857,
+            "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+            "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+          },
+          {
+            "pair_id": "TEST-094",
+            "score": 0.029487,
+            "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+            "text_preview": "Đối chiếu độ cao vệt strobe hai nửa ảnh Các vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối. Đọc h_đầu {target} h_cuối. Tính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên. Khung 1, 53 px, 59 px Khung 2, 64 px, 64 px Khung 3, 72 px, 70 px"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 17,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "6f90bc397972068c37e75c36572dd3fc2d8f88119864a8b1433360cdd1750a45"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      155,
+      205,
+      539,
+      589
+    ],
+    "roi_bbox": [
+      304,
+      376,
+      390,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      149,
+      171,
+      235,
+      214
+    ],
+    "coverage": 0.36940104166666665,
+    "target_anchor": {
+      "x": 312,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "inputs_sha256": "6f90bc397972068c37e75c36572dd3fc2d8f88119864a8b1433360cdd1750a45"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nMật độ điểm in thử cho sơ đồ tường\nMột dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều\ndài rồi làm tròn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nDải đủ\n70 mm\nChuẩn\nDải con\n35 mm\nCắt đôi\nMốc lề\n10 mm\nKhoảng trắng\nViệc cần làm\nTính số điểm của dải và số điểm một nửa dải.\nSo hai cách dựa trên giá trị chưa làm tròn.\nÔ cần đọc\nMật độ in thiết lập là {target} điểm/mm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      155,
+      205,
+      539,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mật độ điểm in thử cho sơ đồ tường",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        612,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1193,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "dài rồi làm tròn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        236,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dải đủ",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        280,
+        746,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "70 mm",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        936,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuẩn",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1114,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dải con",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        318,
+        756,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "35 mm",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        319,
+        936,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cắt đôi",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        316,
+        1120,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc lề",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        355,
+        747,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 mm",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        869,
+        357,
+        936,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khoảng trắng",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        354,
+        1185,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính số điểm của dải và số điểm một nửa dải.",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        44,
+        235,
+        632,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "So hai cách dựa trên giá trị chưa làm tròn.",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        271,
+        588,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        46,
+        347,
+        153,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mật độ in thiết lập là ",
+      "x": 45,
+      "baseline_y": 409,
+      "bbox": [
+        47,
+        389,
+        303,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " điểm/mm.",
+      "x": 382,
+      "baseline_y": 409,
+      "bbox": [
+        391,
+        388,
+        514,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Điểm cân bằng hai kênh màu
+Giá trị hai kênh có thể cùng lớn hoặc cùng nhỏ. Đẳng thức liên hoàn buộc từng kênh bằng giá trị cuối.
+Đọc RGB
+Xét R và G
+Giữ B
+Cho các cặp (12,12), (0,0), (0,12), lập bảng
+đúng sai và giữ nguyên kênh xanh lam.
+Dữ kiện cần phân tích
+Xét R - G = 0 tại một điểm ảnh.
+Các số R và G đều ở thang 8 bit. Ghi kết
+quả biểu thức theo từng pixel. Lấy giá trị
+kênh B từ dữ liệu đầu vào và chuyển
+nguyên vào bản ghi để giữ đầy đủ thông tin
+màu của pixel đang xét.
+Ca
+R
+G
+A
+12
+12
+B
+0
+0
+C
+0
+12
+Trình bày thứ tự kiểm: Đọc RGB → Xét R và G →
+Giữ B.
+Bổ sung trường B bằng một giá trị cố định trong ví
+dụ. Xét cả pixel có R và G dương bằng nhau lẫn
+pixel có cả hai bằng không. Giải thích kết quả nào
+mô tả quan hệ hai kênh và vì sao còn phải xét B
+nếu muốn kết luận pixel đen.

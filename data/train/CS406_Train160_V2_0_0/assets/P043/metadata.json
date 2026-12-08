@@ -1,0 +1,661 @@
+{
+  "pair_id": "P043",
+  "target_values": [
+    "1.25",
+    "125"
+  ],
+  "target_anchor": {
+    "x": 240,
+    "baseline_y": 366,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      242,
+      351,
+      283,
+      366
+    ],
+    [
+      242,
+      351,
+      277,
+      366
+    ]
+  ],
+  "allowed_target_bbox": [
+    242,
+    351,
+    283,
+    366
+  ],
+  "roi_bbox": [
+    232,
+    341,
+    293,
+    376
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTần số cắt của bộ lọc thấp\nBộ lọc thông thấp làm suy giảm thành phần phổ cao. Giá trị cắt chỉ có nghĩa khi đặt cạnh tốc độ lấy mẫu.\nt\ns(t)\nDữ kiện cần phân tích\nTần số cắt đặt ở {target} Hz.\nSo vị trí của hai thành phần với tần số cắt.\nMức suy giảm cụ thể còn phụ thuộc bậc lọc\nvà đáp ứng chuyển tiếp. Thực hiện ở trạng\nthái ổn định và ghi riêng đoạn quá độ đầu\ntín hiệu. Sơ đồ sóng dùng để minh họa tín\nhiệu theo thời gian.\nĐại lượng\nDữ kiện\nĐơn vị\nTốc độ mẫu\n1000\nHz\nThành phần A\n1\nHz\nThành phần B\n200\nHz\nDùng tốc độ 1000 Hz để tính tần số chuẩn hóa,\nrồi mô tả tác động lên hai sin ở 1 Hz và 200 Hz.\nTần số Nyquist là một nửa tốc độ mẫu. Nếu quy\nước Nyquist là 1 thì tần số cắt chuẩn hóa bằng hai\nlần tần số cắt chia cho tốc độ mẫu. Dùng cùng\nquy ước khi ghi tham số và khi đọc đồ thị đáp\nứng.\nTrình bày thứ tự kiểm: Tín hiệu → Lọc thấp → So\nphổ.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1182,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        133,
+        565,
+        281
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        312,
+        331,
+        371
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        392,
+        576,
+        568
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        617,
+        296,
+        1208,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        372,
+        1245,
+        519
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        540,
+        1213,
+        596
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tần số cắt của bộ lọc thấp",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        483,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bộ lọc thông thấp làm suy giảm thành phần phổ cao. Giá trị cắt chỉ có nghĩa khi đặt cạnh tốc độ lấy mẫu.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1182,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "t",
+      "x": 553,
+      "baseline_y": 281,
+      "bbox": [
+        553,
+        268,
+        560,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "s(t)",
+      "x": 31,
+      "baseline_y": 152,
+      "bbox": [
+        31,
+        138,
+        60,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        312,
+        271,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tần số cắt đặt ở ",
+      "x": 31,
+      "baseline_y": 366,
+      "bbox": [
+        30,
+        345,
+        233,
+        371
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " Hz.",
+      "x": 285,
+      "baseline_y": 366,
+      "bbox": [
+        295,
+        348,
+        331,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "So vị trí của hai thành phần với tần số cắt.",
+      "x": 31,
+      "baseline_y": 413,
+      "bbox": [
+        32,
+        392,
+        561,
+        418
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mức suy giảm cụ thể còn phụ thuộc bậc lọc",
+      "x": 31,
+      "baseline_y": 443,
+      "bbox": [
+        33,
+        422,
+        576,
+        448
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và đáp ứng chuyển tiếp. Thực hiện ở trạng",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        31,
+        452,
+        563,
+        478
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thái ổn định và ghi riêng đoạn quá độ đầu",
+      "x": 31,
+      "baseline_y": 503,
+      "bbox": [
+        31,
+        482,
+        555,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tín hiệu. Sơ đồ sóng dùng để minh họa tín",
+      "x": 31,
+      "baseline_y": 533,
+      "bbox": [
+        31,
+        512,
+        555,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hiệu theo thời gian.",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        33,
+        543,
+        273,
+        568
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đại lượng",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        621,
+        135,
+        716,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        894,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1036,
+        135,
+        1099,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tốc độ mẫu",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        620,
+        171,
+        735,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1000",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        821,
+        173,
+        870,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hz",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1061,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thành phần A",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        620,
+        209,
+        761,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        821,
+        211,
+        830,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hz",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1061,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thành phần B",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        620,
+        247,
+        760,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "200",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        857,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hz",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        249,
+        1061,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng tốc độ 1000 Hz để tính tần số chuẩn hóa,",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        617,
+        296,
+        1206,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rồi mô tả tác động lên hai sin ở 1 Hz và 200 Hz.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        617,
+        327,
+        1208,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tần số Nyquist là một nửa tốc độ mẫu. Nếu quy",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        614,
+        372,
+        1212,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ước Nyquist là 1 thì tần số cắt chuẩn hóa bằng hai",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        617,
+        403,
+        1245,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lần tần số cắt chia cho tốc độ mẫu. Dùng cùng",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        617,
+        432,
+        1198,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quy ước khi ghi tham số và khi đọc đồ thị đáp",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        616,
+        464,
+        1186,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ứng.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        617,
+        494,
+        669,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tín hiệu → Lọc thấp → So",
+      "x": 615,
+      "baseline_y": 561,
+      "bbox": [
+        614,
+        540,
+        1213,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phổ.",
+      "x": 615,
+      "baseline_y": 591,
+      "bbox": [
+        617,
+        570,
+        668,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.6088671875,
+    "coverage_70_80": false,
+    "M_pixels": 277,
+    "R_pixels": 2135,
+    "visible_word_count": 215,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      451,
+      479
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tín hiệu",
+      "Lọc thấp",
+      "So phổ"
+    ],
+    "table": {
+      "headers": [
+        "Đại lượng",
+        "Dữ kiện",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Tốc độ mẫu",
+          "1000",
+          "Hz"
+        ],
+        [
+          "Thành phần A",
+          "1",
+          "Hz"
+        ],
+        [
+          "Thành phần B",
+          "200",
+          "Hz"
+        ]
+      ]
+    },
+    "analysis": "Tần số Nyquist là một nửa tốc độ mẫu. Nếu quy ước Nyquist là 1 thì tần số cắt chuẩn hóa bằng hai lần tần số cắt chia cho tốc độ mẫu. Dùng cùng quy ước khi ghi tham số và khi đọc đồ thị đáp ứng.",
+    "detail": "So vị trí của hai thành phần với tần số cắt. Mức suy giảm cụ thể còn phụ thuộc bậc lọc và đáp ứng chuyển tiếp. Thực hiện ở trạng thái ổn định và ghi riêng đoạn quá độ đầu tín hiệu. Sơ đồ sóng dùng để minh họa tín hiệu theo thời gian.",
+    "intro": "Bộ lọc thông thấp làm suy giảm thành phần phổ cao. Giá trị cắt chỉ có nghĩa khi đặt cạnh tốc độ lấy mẫu.",
+    "figure": "wave",
+    "concept": "Dùng tốc độ 1000 Hz để tính tần số chuẩn hóa, rồi mô tả tác động lên hai sin ở 1 Hz và 200 Hz.",
+    "task": "Tần số cắt đặt ở {target} Hz.",
+    "practice": "Trình bày thứ tự kiểm: Tín hiệu → Lọc thấp → So phổ."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "aea4fbaeb3bec5fbe313cc05c5ecedf3125474a9bb5a81ed3a7a57e2cedf5ab2",
+    "v1.png": "3dfa1422f95541a250ea2f5e1742ba45fa0dd3eb948971105ddec4b3d1bad069",
+    "R.png": "677beeb6ad067441c21cb4072ad2060ef7b9f5724b685b4e2098c182cec6e618",
+    "M.png": "1e6977614f94410c1aa3aa81fa37541ccf7d1d9c952fded5d924f52728be1c1e",
+    "common_canvas.png": "1c82459f18756234067cf483afc08f9a52699bab3490e4955ea2b8242f43863b",
+    "target_alpha_v0.png": "941127f60b8e3d4cfe40254a32c80d553ed678768dc896c5044a4e9155044fc0",
+    "target_alpha_v1.png": "4d255fdd5f2c8fba41487357e55e155edfbc6d0b98e4d468d927730582d676a4",
+    "transcript_v0.txt": "3b3dfe39e6200ba77a270a5a937e1b19c0cd0f9a563365c44e5e0f7fc93fed4e",
+    "transcript_v1.txt": "013bc135fe24091b6d7b4072eeb56bf1f87d5e1f6715a592487c2c794fd82b2b"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F043",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    70,
+    166,
+    454,
+    550
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

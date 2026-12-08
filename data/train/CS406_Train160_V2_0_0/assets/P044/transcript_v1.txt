@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Khoanh vùng sai số nội suy
+Mốc sai số là tiêu chí lập mặt nạ từ ảnh residual, không quyết định bằng mức xám ảnh tham chiếu.
+Cùng tọa độ
+Tính sai số
+Lập mask
+Dữ kiện cần phân tích
+Đánh dấu điểm khi sai số tuyệt đối e ≤ 2
+mức xám.
+Lấy hiệu giữa hai mức xám tại đúng cùng
+pixel rồi lấy trị tuyệt đối. Chuyển ảnh sang
+kiểu có dấu trước phép trừ để tránh cuộn
+vòng của số nguyên 8 bit. Mặt nạ giữ
+nguyên kích thước và thứ tự tọa độ.
+Trình bày thứ tự kiểm: Cùng tọa độ → Tính
+sai số → Lập mask.
+Pixel
+Ảnh A
+Ảnh B
+p₁
+91
+92
+p₂
+147
+145
+p₃
+110
+113
+Xét các điểm có sai số 1, 2, 3 cùng tọa độ để xác
+định mặt nạ và đếm số điểm được đánh dấu.
+Trước khi ngưỡng hóa, ghi ba sai số vào bảng và
+xem riêng giá trị ngay bằng 2. Nếu một ảnh đã
+tịnh tiến, căn về cùng lưới trước khi dùng phép so
+pixel. Hãy giải thích vì sao lỗi hình học có thể làm
+tăng số điểm đánh dấu.

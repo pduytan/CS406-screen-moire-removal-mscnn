@@ -1,0 +1,6067 @@
+{
+  "train_families": 160,
+  "val_families": 40,
+  "test_families": 100,
+  "train_comparisons": 16000,
+  "val_comparisons": 4000,
+  "internal_comparisons": 4950,
+  "exact_overlap": {
+    "ids": 0,
+    "full_crop_rgb": 0,
+    "normalized_transcript": 0
+  },
+  "fingerprints": {
+    "train": {
+      "root": "D:\\Documents\\Codex\\CS406\\moire_pilot\\Train160_stage1_2_v2_0\\stage6_v2_0\\ban_giai_nen_nghiem_thu",
+      "zip_sha256": "cda97ff09a34d275d55eccc52172a219782117d7d8130bc1a541fc2b1c92a7cf",
+      "split_sha256": "7ee6c293d4f221eca866477947918ddd05e8318723d82e3543f66906e6ff9cc1",
+      "roster_sha256": "342a00bfc11289cf316b0fd5cbbb5965a40fbf72fb1a4bfa54b523108e3491a9",
+      "manifest_sha256": "ffd0bbc70595a4df9e4351e2e265e49c6294070a28e6df71ffa1b025851bedf1",
+      "inventory_sha256": "cdcaef13b9fe886f13641e1006f8c7b9b41cc31889a26602f9b704daba4f5ee7",
+      "files_checked": 1123
+    },
+    "val": {
+      "root": "D:\\Documents\\Codex\\CS406\\data\\val\\Val40_v1",
+      "zip_sha256": "1753aa755df791bd2cdb55ed8ccc736b367e799874c18cd10e1b872080d76494",
+      "registry_sha256": "cdf71974b8ceb757a7a6042be1e170aa42e8f79c3f621d9ee49ea7079627a53d",
+      "manifest_sha256": "bb96c81a82e8fd1c4b3095206acce3245850282ab3228233f6a155c55783aeaf",
+      "inventory_sha256": "cfeab79ba4cbb2053780ac94c44ef6ed2bfaefd72998c13a89cecda24d28b86f",
+      "files_checked": 287
+    }
+  },
+  "review_requirements": "Rà ứng viên theo mục tiêu bài, dữ kiện, transcript sạch và thumbnail.",
+  "pairs": [
+    {
+      "pair_id": "TEST-001",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P113",
+            "title": "Đối chiếu số dấu mất và dấu thêm",
+            "score": 0.04533
+          },
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.044725
+          },
+          {
+            "pair_id": "P155",
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "score": 0.044504
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.076554
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.071862
+          },
+          {
+            "pair_id": "VAL-034",
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "score": 0.071201
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.116508
+          },
+          {
+            "pair_id": "TEST-006",
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "score": 0.113199
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.094137
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để phân đoạn đồng dao theo mốc dừng của vế đọc. Đã đối chiếu với P113 (Đối chiếu số dấu mất và dấu thêm), VAL-026 (Rà khoảng trống giữa tiêu đề và chú thích), TEST-034 (Kích cỡ mẫu hình dấu kiểm trong bản chú thích).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-002",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.029624
+          },
+          {
+            "pair_id": "P004",
+            "title": "Sổ tay đọc một dòng ký hiệu",
+            "score": 0.028324
+          },
+          {
+            "pair_id": "P099",
+            "title": "So hai mức khóa đệ quy",
+            "score": 0.026604
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.074155
+          },
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.070083
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.067349
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-021",
+            "title": "Tên động tác trong sổ từ điệu múa",
+            "score": 0.104514
+          },
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.101936
+          },
+          {
+            "pair_id": "TEST-024",
+            "title": "Tìm từ ở ô lưới bài đố chữ",
+            "score": 0.100393
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để truy nhãn biến thể theo mẫu hoa văn và bản số hóa. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-011 (Khóa chữ của vùng phiếu đồng thiết kế).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-003",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P073",
+            "title": "So độ lệch hai mốc baseline",
+            "score": 0.036642
+          },
+          {
+            "pair_id": "P123",
+            "title": "Giữ hệ số DCT có tần số thấp",
+            "score": 0.033806
+          },
+          {
+            "pair_id": "P041",
+            "title": "Bản ghi chú âm thanh phổ",
+            "score": 0.03293
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.062974
+          },
+          {
+            "pair_id": "VAL-004",
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "score": 0.062198
+          },
+          {
+            "pair_id": "VAL-013",
+            "title": "Lượng vật liệu phủ mái mô hình",
+            "score": 0.061894
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-078",
+            "title": "Kiểm hệ số bệt màu của hai miếng thử in",
+            "score": 0.119139
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.116325
+          },
+          {
+            "pair_id": "TEST-094",
+            "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+            "score": 0.115468
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tra màu chú giải theo lớp vệt ẩm. Đã đối chiếu với P041 (Bản ghi chú âm thanh phổ), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-052 (Chọn tỷ lệ bản đồ cho atlas).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-004",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P120",
+            "title": "So hai số dư trước khóa sổ",
+            "score": 0.042627
+          },
+          {
+            "pair_id": "P075",
+            "title": "Đồng bộ nhãn hai bảng theo dõi",
+            "score": 0.037094
+          },
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.035435
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.108174
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.101013
+          },
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.098071
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-068",
+            "title": "Chọn lớp học theo trung điểm đoạn điểm",
+            "score": 0.105344
+          },
+          {
+            "pair_id": "TEST-096",
+            "title": "Biểu thức so điểm từ hai phép quay lưới",
+            "score": 0.104424
+          },
+          {
+            "pair_id": "TEST-011",
+            "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+            "score": 0.103847
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để truy ô ghép từ tọa độ trong phép khảo sát nhiệt. Đã đối chiếu với P120 (So hai số dư trước khóa sổ), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-019 (Ghi từ chỉ hoạt động trong mục lục phỏng vấn).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-005",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P155",
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "score": 0.030991
+          },
+          {
+            "pair_id": "P135",
+            "title": "Sắp xếp khóa hiển thị tiếng Việt",
+            "score": 0.029341
+          },
+          {
+            "pair_id": "P067",
+            "title": "Chép tên mục trong bảng từ nguyên",
+            "score": 0.028612
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.08077
+          },
+          {
+            "pair_id": "VAL-001",
+            "title": "Mục từ trong sổ tay sân khấu",
+            "score": 0.075791
+          },
+          {
+            "pair_id": "VAL-024",
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "score": 0.069803
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-021",
+            "title": "Tên động tác trong sổ từ điệu múa",
+            "score": 0.121125
+          },
+          {
+            "pair_id": "TEST-007",
+            "title": "Từ gợi vần trong phiếu luyện vần",
+            "score": 0.107042
+          },
+          {
+            "pair_id": "TEST-006",
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "score": 0.098041
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tra tên bánh theo vị trí trong sổ danh mục. Đã đối chiếu với P155 (Danh mục nhãn cho bảng khảo sát), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-021 (Tên động tác trong sổ từ điệu múa).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-006",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P149",
+            "title": "Mã phát âm trong bảng chú thích",
+            "score": 0.037243
+          },
+          {
+            "pair_id": "P155",
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "score": 0.036104
+          },
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.033379
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.093964
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.083869
+          },
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.075549
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.12119
+          },
+          {
+            "pair_id": "TEST-010",
+            "title": "Từ khóa bài đọc trên thẻ trò chơi",
+            "score": 0.119483
+          },
+          {
+            "pair_id": "TEST-001",
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "score": 0.113199
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chép địa danh từ vân và nét còn lại của bản khắc gỗ. Đã đối chiếu với P155 (Danh mục nhãn cho bảng khảo sát), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-001 (Nhãn mốc trong bản phiên âm đồng dao).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-007",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P087",
+            "title": "Ký hiệu hạng mục của mẫu phân tầng",
+            "score": 0.028065
+          },
+          {
+            "pair_id": "P110",
+            "title": "Phân loại danh xưng trong chỉ mục",
+            "score": 0.025943
+          },
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.025354
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.076701
+          },
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.069152
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.068389
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-005",
+            "title": "Nhãn trang trong sổ danh mục món bánh",
+            "score": 0.107042
+          },
+          {
+            "pair_id": "TEST-006",
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "score": 0.103225
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.101794
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tìm từ đồng vần theo âm cuối, giữ dấu thanh trong bản chép. Đã đối chiếu với P151 (Phiếu từ điển cho dạng gần âm), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-005 (Nhãn trang trong sổ danh mục món bánh).  P151 ghi chuỗi Unicode và tra nghĩa/từ loại. Bài này tra các từ cùng âm cuối, kể cả khác thanh.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-008",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.039845
+          },
+          {
+            "pair_id": "P066",
+            "title": "Đối chiếu hai điện thế nút",
+            "score": 0.035439
+          },
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.033516
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "score": 0.077073
+          },
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.070435
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.069167
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-020",
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "score": 0.106107
+          },
+          {
+            "pair_id": "TEST-041",
+            "title": "Hệ số co giá trị trong bộ dự đoán lỗi truyền",
+            "score": 0.102807
+          },
+          {
+            "pair_id": "TEST-013",
+            "title": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard",
+            "score": 0.102248
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc tag phân trang để ghép lại trang đúng. Đã đối chiếu với P091 (Đếm điểm phía trên phân vị mẫu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-094 (Đối chiếu độ cao vệt strobe hai nửa ảnh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-009",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P118",
+            "title": "Lọc số phiếu chờ xử lý",
+            "score": 0.032007
+          },
+          {
+            "pair_id": "P054",
+            "title": "Mã hàng đợi công việc thủ công",
+            "score": 0.029504
+          },
+          {
+            "pair_id": "P073",
+            "title": "So độ lệch hai mốc baseline",
+            "score": 0.028982
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-004",
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "score": 0.069008
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.066354
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.062502
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-031",
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "score": 0.122571
+          },
+          {
+            "pair_id": "TEST-035",
+            "title": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+            "score": 0.120515
+          },
+          {
+            "pair_id": "TEST-015",
+            "title": "Tên tầng mép gạch trong ảnh vật liệu",
+            "score": 0.116775
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để định danh vùng đánh dấu trực tiếp trên phim âm bản. Đã đối chiếu với P047 (Đo chênh lệch hai nền tối), VAL-004 (Sơ đồ cọc mốc đường ven đầm), TEST-012 (Nhãn đọc trên biển một làn ảnh pano).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-010",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P075",
+            "title": "Đồng bộ nhãn hai bảng theo dõi",
+            "score": 0.036701
+          },
+          {
+            "pair_id": "P115",
+            "title": "Từ khóa lọc phản hồi kho tư liệu",
+            "score": 0.033819
+          },
+          {
+            "pair_id": "P002",
+            "title": "Đọc số liệu trong bảng đo minh họa",
+            "score": 0.032294
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.081238
+          },
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.081084
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.078216
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-006",
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "score": 0.119483
+          },
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.116439
+          },
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.109545
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để ghép từ khóa bài đọc với thẻ trong trò chơi. Đã đối chiếu với P075 (Đồng bộ nhãn hai bảng theo dõi), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-099 (Đọc hai áp suất khi test máy nén mô phỏng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-011",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.042941
+          },
+          {
+            "pair_id": "P155",
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "score": 0.039109
+          },
+          {
+            "pair_id": "P149",
+            "title": "Mã phát âm trong bảng chú thích",
+            "score": 0.038922
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.118494
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.114774
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.10579
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.117342
+          },
+          {
+            "pair_id": "TEST-033",
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "score": 0.112345
+          },
+          {
+            "pair_id": "TEST-096",
+            "title": "Biểu thức so điểm từ hai phép quay lưới",
+            "score": 0.111777
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để truy vùng trên phiếu đồng thiết kế theo khóa chép lại. Đã đối chiếu với P061 (Chú giải mẫu vật trong ảnh hiển vi), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-006 (Chép dòng địa danh trên bản khắc gỗ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-012",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.040626
+          },
+          {
+            "pair_id": "P109",
+            "title": "Dấu trong nhãn văn bản nhỏ",
+            "score": 0.039704
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.038799
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.066463
+          },
+          {
+            "pair_id": "VAL-009",
+            "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+            "score": 0.059436
+          },
+          {
+            "pair_id": "VAL-005",
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "score": 0.056394
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-031",
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "score": 0.105545
+          },
+          {
+            "pair_id": "TEST-009",
+            "title": "Nhãn vùng thủ công của bản ảnh phim",
+            "score": 0.105149
+          },
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.101329
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để theo dõi biển trong vùng hai ảnh panorama chồng nhau. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-029 (Mức bù nền đọc cột của cảm biến tuyến tính).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-013",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P108",
+            "title": "Bộ lọc từ khóa kho thơ",
+            "score": 0.047815
+          },
+          {
+            "pair_id": "P074",
+            "title": "Mã kệ mẫu trong dashboard",
+            "score": 0.043098
+          },
+          {
+            "pair_id": "P115",
+            "title": "Từ khóa lọc phản hồi kho tư liệu",
+            "score": 0.040699
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "score": 0.073142
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.071
+          },
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.069286
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-083",
+            "title": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa",
+            "score": 0.107741
+          },
+          {
+            "pair_id": "TEST-008",
+            "title": "Giá trị in trên tag tài liệu phân trang",
+            "score": 0.102248
+          },
+          {
+            "pair_id": "TEST-016",
+            "title": "Tên cờ trong bản ghi bàn phím trợ năng",
+            "score": 0.1019
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tìm lại đoạn đã lưu trong bộ nhớ clipboard. Đã đối chiếu với P108 (Bộ lọc từ khóa kho thơ), VAL-007 (Tem đựng linh kiện thử truyền nhiệt), TEST-005 (Nhãn trang trong sổ danh mục món bánh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-014",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.039248
+          },
+          {
+            "pair_id": "P073",
+            "title": "So độ lệch hai mốc baseline",
+            "score": 0.033523
+          },
+          {
+            "pair_id": "P125",
+            "title": "Lọc xung lỗi theo độ dài",
+            "score": 0.032909
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.087988
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.0833
+          },
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.080246
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-028",
+            "title": "Hệ số giảm của đèn qua tấm lọc",
+            "score": 0.119647
+          },
+          {
+            "pair_id": "TEST-071",
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "score": 0.109018
+          },
+          {
+            "pair_id": "TEST-023",
+            "title": "Tên mẫu lưới ở nhật ký phổ kế",
+            "score": 0.106511
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc dữ liệu tần số của một từ kích âm qua hai ống cộng hưởng. Đã đối chiếu với P124 (Chọn ô phổ có tín hiệu nổi), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-028 (Hệ số giảm của đèn qua tấm lọc). Đã thay bài tem ống đo cột khí sau khi đọc VAL-002. Bản hiện tại đo cộng hưởng âm theo hai chiều dài, với tín hiệu âm gốc làm đối chứng.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-015",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P061",
+            "title": "Chú giải mẫu vật trong ảnh hiển vi",
+            "score": 0.030235
+          },
+          {
+            "pair_id": "P152",
+            "title": "Sửa chú thích ở mép bản scan",
+            "score": 0.029576
+          },
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.02751
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.0632
+          },
+          {
+            "pair_id": "VAL-010",
+            "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+            "score": 0.061294
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.059494
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-032",
+            "title": "Bước dịch của đầu mài kiểm vết bề mặt",
+            "score": 0.118053
+          },
+          {
+            "pair_id": "TEST-009",
+            "title": "Nhãn vùng thủ công của bản ảnh phim",
+            "score": 0.116775
+          },
+          {
+            "pair_id": "TEST-047",
+            "title": "Mật độ điểm in thử cho sơ đồ tường",
+            "score": 0.114604
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để truy nhãn tầng ở mép gạch trong ảnh vật liệu. Đã đối chiếu với P061 (Chú giải mẫu vật trong ảnh hiển vi), VAL-016 (Chiều cao minh họa chữ nổi đánh vần), TEST-006 (Chép dòng địa danh trên bản khắc gỗ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-016",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P074",
+            "title": "Mã kệ mẫu trong dashboard",
+            "score": 0.047957
+          },
+          {
+            "pair_id": "P114",
+            "title": "Nhãn chú giải bảng ghi hoạt động",
+            "score": 0.035607
+          },
+          {
+            "pair_id": "P109",
+            "title": "Dấu trong nhãn văn bản nhỏ",
+            "score": 0.035301
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "score": 0.088154
+          },
+          {
+            "pair_id": "VAL-010",
+            "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+            "score": 0.073771
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.070199
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-013",
+            "title": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard",
+            "score": 0.1019
+          },
+          {
+            "pair_id": "TEST-020",
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "score": 0.100874
+          },
+          {
+            "pair_id": "TEST-085",
+            "title": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+            "score": 0.097936
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tìm cờ trợ năng theo sự kiện bàn phím đã ghi. Đã đối chiếu với P074 (Mã kệ mẫu trong dashboard), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-017 (Tên giọng đọc trong kịch bản lồng tiếng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-017",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P080",
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "score": 0.037149
+          },
+          {
+            "pair_id": "P128",
+            "title": "Đổi nhãn đỉnh của đồ thị vô hướng",
+            "score": 0.036758
+          },
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.03573
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.082437
+          },
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.078086
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.077447
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-006",
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "score": 0.12119
+          },
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.119136
+          },
+          {
+            "pair_id": "TEST-001",
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "score": 0.116508
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để ghép tên giọng với buổi lồng tiếng trong kịch bản. Đã đối chiếu với P155 (Danh mục nhãn cho bảng khảo sát), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-001 (Nhãn mốc trong bản phiên âm đồng dao).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-018",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P055",
+            "title": "Ngân sách thời gian một tác vụ",
+            "score": 0.037032
+          },
+          {
+            "pair_id": "P135",
+            "title": "Sắp xếp khóa hiển thị tiếng Việt",
+            "score": 0.032004
+          },
+          {
+            "pair_id": "P041",
+            "title": "Bản ghi chú âm thanh phổ",
+            "score": 0.030968
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.078308
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.069718
+          },
+          {
+            "pair_id": "VAL-001",
+            "title": "Mục từ trong sổ tay sân khấu",
+            "score": 0.067577
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-021",
+            "title": "Tên động tác trong sổ từ điệu múa",
+            "score": 0.098656
+          },
+          {
+            "pair_id": "TEST-005",
+            "title": "Nhãn trang trong sổ danh mục món bánh",
+            "score": 0.096697
+          },
+          {
+            "pair_id": "TEST-007",
+            "title": "Từ gợi vần trong phiếu luyện vần",
+            "score": 0.095981
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tra tiếng rao bằng mã tệp và mốc đoạn âm thanh. Đã đối chiếu với P055 (Ngân sách thời gian một tác vụ), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-019 (Ghi từ chỉ hoạt động trong mục lục phỏng vấn).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-019",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P004",
+            "title": "Sổ tay đọc một dòng ký hiệu",
+            "score": 0.04581
+          },
+          {
+            "pair_id": "P110",
+            "title": "Phân loại danh xưng trong chỉ mục",
+            "score": 0.045574
+          },
+          {
+            "pair_id": "P151",
+            "title": "Phiếu từ điển cho dạng gần âm",
+            "score": 0.040739
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.087318
+          },
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.068347
+          },
+          {
+            "pair_id": "VAL-001",
+            "title": "Mục từ trong sổ tay sân khấu",
+            "score": 0.065956
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-075",
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "score": 0.092147
+          },
+          {
+            "pair_id": "TEST-018",
+            "title": "Chỉ mục tiếng rao theo đoạn ghi âm",
+            "score": 0.089036
+          },
+          {
+            "pair_id": "TEST-056",
+            "title": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+            "score": 0.084843
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để gán từ chỉ hoạt động cho đoạn phỏng vấn còn giữ mốc phút. Đã đối chiếu với P004 (Sổ tay đọc một dòng ký hiệu), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-001 (Nhãn mốc trong bản phiên âm đồng dao).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-020",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P156",
+            "title": "Mã ca phản hồi trong cột TSV",
+            "score": 0.048148
+          },
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.038672
+          },
+          {
+            "pair_id": "P018",
+            "title": "Độ trễ và thông lượng mạng",
+            "score": 0.037634
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.076552
+          },
+          {
+            "pair_id": "VAL-030",
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "score": 0.073818
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.072851
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.113974
+          },
+          {
+            "pair_id": "TEST-048",
+            "title": "Bước kéo thanh chọn tần số mô phỏng",
+            "score": 0.107521
+          },
+          {
+            "pair_id": "TEST-008",
+            "title": "Giá trị in trên tag tài liệu phân trang",
+            "score": 0.106107
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc khóa tùy chọn để xuất phụ đề theo schema. Đã đối chiếu với P156 (Mã ca phản hồi trong cột TSV), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-092 (Dòng xuất giá trị hai số bản ghi cây nhật ký).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-021",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P004",
+            "title": "Sổ tay đọc một dòng ký hiệu",
+            "score": 0.033251
+          },
+          {
+            "pair_id": "P150",
+            "title": "Nhập nhãn mô tả hình vẽ",
+            "score": 0.029044
+          },
+          {
+            "pair_id": "P042",
+            "title": "Từ khóa ảnh siêu dữ liệu",
+            "score": 0.028855
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.075773
+          },
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.07436
+          },
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.07421
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-005",
+            "title": "Nhãn trang trong sổ danh mục món bánh",
+            "score": 0.121125
+          },
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.108556
+          },
+          {
+            "pair_id": "TEST-002",
+            "title": "Tên biến thể trong kho hoa văn",
+            "score": 0.104514
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc tên động tác bằng sổ chú giải điệu múa. Đã đối chiếu với P150 (Nhập nhãn mô tả hình vẽ), VAL-010 (Gắn nhãn nhánh hội thoại trợ giúp), TEST-005 (Nhãn trang trong sổ danh mục món bánh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-022",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P135",
+            "title": "Sắp xếp khóa hiển thị tiếng Việt",
+            "score": 0.032779
+          },
+          {
+            "pair_id": "P148",
+            "title": "Gõ nhãn có dấu sau khi quét",
+            "score": 0.028777
+          },
+          {
+            "pair_id": "P004",
+            "title": "Sổ tay đọc một dòng ký hiệu",
+            "score": 0.027798
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.082084
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.078173
+          },
+          {
+            "pair_id": "VAL-034",
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "score": 0.075988
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-075",
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "score": 0.104432
+          },
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.100387
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.100144
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so chữ thực tế trên các vùng in vé triển lãm. Đã đối chiếu với P135 (Sắp xếp khóa hiển thị tiếng Việt), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-075 (Chọn mục gửi rà khi nhiều cách đặt khoảng trắng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-023",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P099",
+            "title": "So hai mức khóa đệ quy",
+            "score": 0.031377
+          },
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.029407
+          },
+          {
+            "pair_id": "P066",
+            "title": "Đối chiếu hai điện thế nút",
+            "score": 0.029363
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-004",
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "score": 0.095999
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.092025
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.091809
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-055",
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "score": 0.114443
+          },
+          {
+            "pair_id": "TEST-027",
+            "title": "Mô men quán tính của bánh gỗ đối chứng",
+            "score": 0.11443
+          },
+          {
+            "pair_id": "TEST-028",
+            "title": "Hệ số giảm của đèn qua tấm lọc",
+            "score": 0.106934
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc tên mẫu lưới tại mốc đo của phổ kế. Đã đối chiếu với P099 (So hai mức khóa đệ quy), VAL-037 (So lần đọc khe siết của dụng cụ kẹp), TEST-002 (Tên biến thể trong kho hoa văn).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-024",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P149",
+            "title": "Mã phát âm trong bảng chú thích",
+            "score": 0.030029
+          },
+          {
+            "pair_id": "P004",
+            "title": "Sổ tay đọc một dòng ký hiệu",
+            "score": 0.028993
+          },
+          {
+            "pair_id": "P070",
+            "title": "Quy tắc nối dòng trong lời thoại",
+            "score": 0.028676
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.069267
+          },
+          {
+            "pair_id": "VAL-006",
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "score": 0.068393
+          },
+          {
+            "pair_id": "VAL-024",
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "score": 0.0664
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-002",
+            "title": "Tên biến thể trong kho hoa văn",
+            "score": 0.100393
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.093886
+          },
+          {
+            "pair_id": "TEST-010",
+            "title": "Từ khóa bài đọc trên thẻ trò chơi",
+            "score": 0.092601
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tìm từ trên đường đi trong lưới đố chữ. Đã đối chiếu với P149 (Mã phát âm trong bảng chú thích), VAL-037 (So lần đọc khe siết của dụng cụ kẹp), TEST-011 (Khóa chữ của vùng phiếu đồng thiết kế).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-025",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P080",
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "score": 0.032533
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.031409
+          },
+          {
+            "pair_id": "P090",
+            "title": "Điều kiện điểm hòa vốn mô hình",
+            "score": 0.031352
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-010",
+            "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+            "score": 0.077166
+          },
+          {
+            "pair_id": "VAL-005",
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "score": 0.069047
+          },
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.067364
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-013",
+            "title": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard",
+            "score": 0.101125
+          },
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.100578
+          },
+          {
+            "pair_id": "TEST-041",
+            "title": "Hệ số co giá trị trong bộ dự đoán lỗi truyền",
+            "score": 0.097723
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để truy bản ghi tham chiếu dựa vào khóa ngoại. Đã đối chiếu với P080 (Đối chiếu số phiếu treo hai ca), VAL-022 (Bảng tuổi của các thư được xử lý trong ngày), TEST-006 (Chép dòng địa danh trên bản khắc gỗ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-026",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.032071
+          },
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.031271
+          },
+          {
+            "pair_id": "P139",
+            "title": "Đối chiếu số lần thử mạng",
+            "score": 0.02923
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.102167
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.09732
+          },
+          {
+            "pair_id": "VAL-012",
+            "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+            "score": 0.096082
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-077",
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "score": 0.117931
+          },
+          {
+            "pair_id": "TEST-052",
+            "title": "Chọn tỷ lệ bản đồ cho atlas",
+            "score": 0.114351
+          },
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.111936
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính chu vi theo vạch đánh số của vòng cọc. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-042 (Độ giãn dòng trong bản chép cổ khổ lớn).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-027",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P142",
+            "title": "Lưu lượng qua ống đo",
+            "score": 0.035098
+          },
+          {
+            "pair_id": "P159",
+            "title": "Tiêu hao vật tư theo giờ",
+            "score": 0.032987
+          },
+          {
+            "pair_id": "P059",
+            "title": "Kiểm phần dư quota theo luồng",
+            "score": 0.031631
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.091003
+          },
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.090559
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.086669
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-055",
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "score": 0.140963
+          },
+          {
+            "pair_id": "TEST-071",
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "score": 0.122148
+          },
+          {
+            "pair_id": "TEST-023",
+            "title": "Tên mẫu lưới ở nhật ký phổ kế",
+            "score": 0.11443
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để dùng mô men quán tính của bánh gỗ trong bài so đối chứng. Đã đối chiếu với P142 (Lưu lượng qua ống đo), VAL-030 (Đưa dòng log đủ thời lượng vào nhật ký kiểm), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-028",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P103",
+            "title": "Li độ cực đại của lò xo",
+            "score": 0.047849
+          },
+          {
+            "pair_id": "P083",
+            "title": "Năng lượng nhiễu lượng tử",
+            "score": 0.033206
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.032821
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.093228
+          },
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.084651
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.08409
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-014",
+            "title": "Từ kích âm trong phép thử ống cộng hưởng",
+            "score": 0.119647
+          },
+          {
+            "pair_id": "TEST-027",
+            "title": "Mô men quán tính của bánh gỗ đối chứng",
+            "score": 0.113704
+          },
+          {
+            "pair_id": "TEST-023",
+            "title": "Tên mẫu lưới ở nhật ký phổ kế",
+            "score": 0.106934
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính mức ánh sáng sau khi đi qua tấm lọc. Đã đối chiếu với P103 (Li độ cực đại của lò xo), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-014 (Từ kích âm trong phép thử ống cộng hưởng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-029",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P047",
+            "title": "Đo chênh lệch hai nền tối",
+            "score": 0.043534
+          },
+          {
+            "pair_id": "P083",
+            "title": "Năng lượng nhiễu lượng tử",
+            "score": 0.043219
+          },
+          {
+            "pair_id": "P127",
+            "title": "Đối chiếu hai giá trị sau khử nền",
+            "score": 0.041012
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.061289
+          },
+          {
+            "pair_id": "VAL-019",
+            "title": "Lượng nước mẫu trong bể thu sương",
+            "score": 0.059181
+          },
+          {
+            "pair_id": "VAL-039",
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "score": 0.057219
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-032",
+            "title": "Bước dịch của đầu mài kiểm vết bề mặt",
+            "score": 0.101645
+          },
+          {
+            "pair_id": "TEST-035",
+            "title": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+            "score": 0.098836
+          },
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.098791
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để trừ mức bù ADU từ số đọc tối của ba cột, xét mẫu âm và bước chặn đầu ra. Đã đối chiếu với P047 (Đo chênh lệch hai nền tối), VAL-025 (Bảng giữ ô nhiễu ngoài vùng chói), TEST-012 (Nhãn đọc trên biển một làn ảnh pano). Đã thay bài tính vệt nhòe theo thời gian mở màn trập sau khi đọc P084. Bản hiện tại hiệu chỉnh mức nền với ba giá trị ADU và xét phép chặn.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-030",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.036483
+          },
+          {
+            "pair_id": "P145",
+            "title": "Phân loại rung theo biên độ",
+            "score": 0.033142
+          },
+          {
+            "pair_id": "P043",
+            "title": "Tần số cắt của bộ lọc thấp",
+            "score": 0.032202
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-011",
+            "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+            "score": 0.068219
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.066677
+          },
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.06503
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-035",
+            "title": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+            "score": 0.122522
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.11803
+          },
+          {
+            "pair_id": "TEST-031",
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "score": 0.115863
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đổi tốc độ quay của gương quét thành thông số lần quét. Đã đối chiếu với P076 (Tốc độ tải bàn giao số liệu), VAL-011 (Hiệu chỉnh tốc độ tua phim thí nghiệm), TEST-038 (Góc vặn vít trên gá đo biến dạng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-031",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.034764
+          },
+          {
+            "pair_id": "P119",
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "score": 0.032554
+          },
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.032144
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-021",
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "score": 0.060854
+          },
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.058985
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.058602
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-047",
+            "title": "Mật độ điểm in thử cho sơ đồ tường",
+            "score": 0.129759
+          },
+          {
+            "pair_id": "TEST-009",
+            "title": "Nhãn vùng thủ công của bản ảnh phim",
+            "score": 0.122571
+          },
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.120842
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để xác định mép ghép khi hai dải bìa in trùng nhau. Đã đối chiếu với P111 (Ngưỡng chiều rộng dấu khi căn bbox), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-047 (Mật độ điểm in thử cho sơ đồ tường).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-032",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P096",
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "score": 0.034209
+          },
+          {
+            "pair_id": "P138",
+            "title": "Quy tắc dọn bộ nhớ trang",
+            "score": 0.03419
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.032481
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-019",
+            "title": "Lượng nước mẫu trong bể thu sương",
+            "score": 0.061523
+          },
+          {
+            "pair_id": "VAL-029",
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "score": 0.060375
+          },
+          {
+            "pair_id": "VAL-009",
+            "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+            "score": 0.059894
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.120323
+          },
+          {
+            "pair_id": "TEST-015",
+            "title": "Tên tầng mép gạch trong ảnh vật liệu",
+            "score": 0.118053
+          },
+          {
+            "pair_id": "TEST-031",
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "score": 0.114497
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính các vị trí đầu mài khi khảo sát vết bề mặt. Đã đối chiếu với P035 (Miền tròn và điều kiện biên), VAL-029 (Giờ quạt thông gió hỗ trợ sau khi sấy), TEST-062 (Giữ màu mực trong ranh dải hiệu chỉnh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-033",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.034673
+          },
+          {
+            "pair_id": "P090",
+            "title": "Điều kiện điểm hòa vốn mô hình",
+            "score": 0.034164
+          },
+          {
+            "pair_id": "P136",
+            "title": "Thời gian thử lại dịch vụ",
+            "score": 0.033945
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.13605
+          },
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.102782
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.099622
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-043",
+            "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+            "score": 0.124792
+          },
+          {
+            "pair_id": "TEST-054",
+            "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+            "score": 0.122656
+          },
+          {
+            "pair_id": "TEST-068",
+            "title": "Chọn lớp học theo trung điểm đoạn điểm",
+            "score": 0.113394
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính suất thưởng theo các mục đã duyệt của bảng chấm. Đã đối chiếu với P131 (Xác định biến cố từ tổng hai thẻ), VAL-018 (Số điểm tích lũy trong khảo sát lối đi), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-034",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P087",
+            "title": "Ký hiệu hạng mục của mẫu phân tầng",
+            "score": 0.053576
+          },
+          {
+            "pair_id": "P143",
+            "title": "Độ dày theo thước quang",
+            "score": 0.049581
+          },
+          {
+            "pair_id": "P103",
+            "title": "Li độ cực đại của lò xo",
+            "score": 0.048403
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.099071
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.089173
+          },
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.085813
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-042",
+            "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+            "score": 0.099117
+          },
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.096334
+          },
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.088781
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so kích cỡ ký hiệu chú thích với trang và khung minh họa. Đã đối chiếu với P087 (Ký hiệu hạng mục của mẫu phân tầng), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-001 (Nhãn mốc trong bản phiên âm đồng dao).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-035",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P062",
+            "title": "Công suất trên tải điện trở",
+            "score": 0.057389
+          },
+          {
+            "pair_id": "P102",
+            "title": "Chênh nhiệt trên bề mặt tản",
+            "score": 0.042805
+          },
+          {
+            "pair_id": "P158",
+            "title": "Chỉ số sử dụng tài nguyên",
+            "score": 0.037773
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-019",
+            "title": "Lượng nước mẫu trong bể thu sương",
+            "score": 0.072604
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.066599
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.062599
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-030",
+            "title": "Tốc độ quay gương trên máy quét thử",
+            "score": 0.122522
+          },
+          {
+            "pair_id": "TEST-009",
+            "title": "Nhãn vùng thủ công của bản ảnh phim",
+            "score": 0.120515
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.116508
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính khoảng tích lũy trên phiếu nhận nhiệt tự ghi. Đã đối chiếu với P062 (Công suất trên tải điện trở), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-046 (Năng lượng cung cấp cho ca thử chống ẩm).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-036",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P111",
+            "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+            "score": 0.033765
+          },
+          {
+            "pair_id": "P052",
+            "title": "Kiểm cặp nghiệm trên hệ tọa độ",
+            "score": 0.0327
+          },
+          {
+            "pair_id": "P073",
+            "title": "So độ lệch hai mốc baseline",
+            "score": 0.030792
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.081732
+          },
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.068737
+          },
+          {
+            "pair_id": "VAL-024",
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "score": 0.067645
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-042",
+            "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+            "score": 0.097243
+          },
+          {
+            "pair_id": "TEST-007",
+            "title": "Từ gợi vần trong phiếu luyện vần",
+            "score": 0.090309
+          },
+          {
+            "pair_id": "TEST-075",
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "score": 0.086661
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đối chiếu khoảng lệch cột số bài so đường gióng. Đã đối chiếu với P111 (Ngưỡng chiều rộng dấu khi căn bbox), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-028 (Hệ số giảm của đèn qua tấm lọc).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-037",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P141",
+            "title": "Khối lượng riêng suy từ thể tích",
+            "score": 0.035073
+          },
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.032785
+          },
+          {
+            "pair_id": "P026",
+            "title": "Nồng độ khối lượng trong dung dịch",
+            "score": 0.030688
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.096717
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.086942
+          },
+          {
+            "pair_id": "VAL-011",
+            "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+            "score": 0.086329
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-038",
+            "title": "Góc vặn vít trên gá đo biến dạng",
+            "score": 0.106598
+          },
+          {
+            "pair_id": "TEST-039",
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "score": 0.103263
+          },
+          {
+            "pair_id": "TEST-057",
+            "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+            "score": 0.101448
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tách phần khối lượng tăng của mẫu hấp thụ ẩm. Đã đối chiếu với P141 (Khối lượng riêng suy từ thể tích), VAL-013 (Lượng vật liệu phủ mái mô hình), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-038",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.030287
+          },
+          {
+            "pair_id": "P099",
+            "title": "So hai mức khóa đệ quy",
+            "score": 0.030233
+          },
+          {
+            "pair_id": "P096",
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "score": 0.029184
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.091469
+          },
+          {
+            "pair_id": "VAL-021",
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "score": 0.087536
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.08515
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-039",
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "score": 0.111276
+          },
+          {
+            "pair_id": "TEST-037",
+            "title": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm",
+            "score": 0.106598
+          },
+          {
+            "pair_id": "TEST-040",
+            "title": "Độ nâng nắp chặn từ chỉ số micromet",
+            "score": 0.103302
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đổi góc vít trên gá để diễn giải số đo biến dạng. Đã đối chiếu với P099 (So hai mức khóa đệ quy), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-030 (Tốc độ quay gương trên máy quét thử).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-039",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P143",
+            "title": "Độ dày theo thước quang",
+            "score": 0.036033
+          },
+          {
+            "pair_id": "P158",
+            "title": "Chỉ số sử dụng tài nguyên",
+            "score": 0.032869
+          },
+          {
+            "pair_id": "P109",
+            "title": "Dấu trong nhãn văn bản nhỏ",
+            "score": 0.032623
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-021",
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "score": 0.093937
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.093226
+          },
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.090568
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.114818
+          },
+          {
+            "pair_id": "TEST-038",
+            "title": "Góc vặn vít trên gá đo biến dạng",
+            "score": 0.111276
+          },
+          {
+            "pair_id": "TEST-028",
+            "title": "Hệ số giảm của đèn qua tấm lọc",
+            "score": 0.105837
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính độ dịch tâm vệt huỳnh quang theo mốc tham chiếu. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-028 (Hệ số giảm của đèn qua tấm lọc).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-040",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P043",
+            "title": "Tần số cắt của bộ lọc thấp",
+            "score": 0.034201
+          },
+          {
+            "pair_id": "P077",
+            "title": "Tỷ lệ hoàn thành trên dashboard",
+            "score": 0.032616
+          },
+          {
+            "pair_id": "P143",
+            "title": "Độ dày theo thước quang",
+            "score": 0.031299
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.096672
+          },
+          {
+            "pair_id": "VAL-021",
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "score": 0.088404
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.087688
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.108741
+          },
+          {
+            "pair_id": "TEST-038",
+            "title": "Góc vặn vít trên gá đo biến dạng",
+            "score": 0.103302
+          },
+          {
+            "pair_id": "TEST-039",
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "score": 0.096689
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để diễn giải chỉ số micromet thành độ nâng của nắp chặn. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-037 (So lần đọc khe siết của dụng cụ kẹp), TEST-048 (Bước kéo thanh chọn tần số mô phỏng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-041",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.04041
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.037172
+          },
+          {
+            "pair_id": "P002",
+            "title": "Đọc số liệu trong bảng đo minh họa",
+            "score": 0.036392
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.085178
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.077386
+          },
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.074932
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.11654
+          },
+          {
+            "pair_id": "TEST-049",
+            "title": "Hệ số dịch con trỏ theo vòng núm mã hóa",
+            "score": 0.10632
+          },
+          {
+            "pair_id": "TEST-081",
+            "title": "So hai giá trị kết thúc của số bộ hẹn giờ",
+            "score": 0.103387
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để áp hệ số co cho đầu ra bộ dự đoán lỗi truyền. Đã đối chiếu với P117 (Thời gian sử dụng khoang đệm), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-092 (Dòng xuất giá trị hai số bản ghi cây nhật ký).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-042",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.033879
+          },
+          {
+            "pair_id": "P056",
+            "title": "Thông lượng ghi bộ đệm tuyến tính",
+            "score": 0.03326
+          },
+          {
+            "pair_id": "P060",
+            "title": "Đối chiếu số byte còn thừa",
+            "score": 0.030902
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.101093
+          },
+          {
+            "pair_id": "VAL-014",
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "score": 0.097124
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.094815
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.140069
+          },
+          {
+            "pair_id": "TEST-017",
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "score": 0.114015
+          },
+          {
+            "pair_id": "TEST-006",
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "score": 0.107367
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để phân tích độ giãn giữa dòng khi dựng lại bản chép cổ. Đã đối chiếu với P060 (Đối chiếu số byte còn thừa), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-026 (Chu vi mỗi vòng trong biểu đồ cọc đánh số).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-043",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.046694
+          },
+          {
+            "pair_id": "P118",
+            "title": "Lọc số phiếu chờ xử lý",
+            "score": 0.042618
+          },
+          {
+            "pair_id": "P134",
+            "title": "Đối chiếu phần dư của hai phép đo",
+            "score": 0.038222
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.113518
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.107017
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.106498
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-033",
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "score": 0.124792
+          },
+          {
+            "pair_id": "TEST-077",
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "score": 0.109487
+          },
+          {
+            "pair_id": "TEST-097",
+            "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+            "score": 0.104288
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính đóng góp của phiếu có trọng số hội viên. Đã đối chiếu với P118 (Lọc số phiếu chờ xử lý), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-033 (Suất thưởng theo số mục duyệt trong bảng chấm).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-044",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.043523
+          },
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.03186
+          },
+          {
+            "pair_id": "P100",
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "score": 0.031034
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.097476
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.09052
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.086181
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-077",
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "score": 0.098006
+          },
+          {
+            "pair_id": "TEST-050",
+            "title": "Độ rộng lề trong bài đóng khung tessellation",
+            "score": 0.097654
+          },
+          {
+            "pair_id": "TEST-068",
+            "title": "Chọn lớp học theo trung điểm đoạn điểm",
+            "score": 0.097164
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để dùng bán trục dọc trong mô hình vùng gửi thư khẩn. Đã đối chiếu với P129 (Tính diện tích cột histogram), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-034 (Kích cỡ mẫu hình dấu kiểm trong bản chú thích).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-045",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P137",
+            "title": "Đánh giá tuổi bản chụp dữ liệu",
+            "score": 0.032071
+          },
+          {
+            "pair_id": "P132",
+            "title": "Thời gian chờ trong phân phối thực nghiệm",
+            "score": 0.029436
+          },
+          {
+            "pair_id": "P102",
+            "title": "Chênh nhiệt trên bề mặt tản",
+            "score": 0.02887
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.100385
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.096676
+          },
+          {
+            "pair_id": "VAL-021",
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "score": 0.096146
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-057",
+            "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+            "score": 0.105798
+          },
+          {
+            "pair_id": "TEST-073",
+            "title": "Mức truyền công suất để thử tầng khuếch đại",
+            "score": 0.102992
+          },
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.102575
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn thời điểm lấy mẫu sau khi cân bằng buồng ẩm. Đã đối chiếu với P117 (Thời gian sử dụng khoang đệm), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-057 (Khoảng thời gian nghỉ để thủy ngân ổn định).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-046",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P062",
+            "title": "Công suất trên tải điện trở",
+            "score": 0.058886
+          },
+          {
+            "pair_id": "P159",
+            "title": "Tiêu hao vật tư theo giờ",
+            "score": 0.052705
+          },
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.04835
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.081874
+          },
+          {
+            "pair_id": "VAL-011",
+            "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+            "score": 0.080942
+          },
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.076522
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-087",
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "score": 0.099513
+          },
+          {
+            "pair_id": "TEST-023",
+            "title": "Tên mẫu lưới ở nhật ký phổ kế",
+            "score": 0.096922
+          },
+          {
+            "pair_id": "TEST-055",
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "score": 0.093602
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đổi số Wh của ca chống ẩm và tính công suất trung bình. Đã đối chiếu với P062 (Công suất trên tải điện trở), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-082 (Hai thể tích bơm thử qua nhịp trễ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-047",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P043",
+            "title": "Tần số cắt của bộ lọc thấp",
+            "score": 0.039
+          },
+          {
+            "pair_id": "P092",
+            "title": "So hai độ lệch chuẩn mẫu",
+            "score": 0.034268
+          },
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.034193
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.059571
+          },
+          {
+            "pair_id": "VAL-034",
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "score": 0.05932
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.05928
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-031",
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "score": 0.129759
+          },
+          {
+            "pair_id": "TEST-078",
+            "title": "Kiểm hệ số bệt màu của hai miếng thử in",
+            "score": 0.120772
+          },
+          {
+            "pair_id": "TEST-094",
+            "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+            "score": 0.116556
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đổi mật độ chấm sang số điểm in theo khổ tường. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-018 (Số điểm tích lũy trong khảo sát lối đi), TEST-031 (Chiều rộng vùng nối của dải bìa in).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-048",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P058",
+            "title": "Hạn mức kích hoạt flush",
+            "score": 0.039291
+          },
+          {
+            "pair_id": "P046",
+            "title": "Khớp hai hệ số phổ thực",
+            "score": 0.036442
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.035036
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.085705
+          },
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.08072
+          },
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.076347
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.107919
+          },
+          {
+            "pair_id": "TEST-020",
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "score": 0.107521
+          },
+          {
+            "pair_id": "TEST-098",
+            "title": "Dòng so số khe PCI còn và cần trong máy giả lập",
+            "score": 0.103639
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính các tần số đi qua khi kéo thanh chọn mô phỏng. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-049",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.037307
+          },
+          {
+            "pair_id": "P052",
+            "title": "Kiểm cặp nghiệm trên hệ tọa độ",
+            "score": 0.036516
+          },
+          {
+            "pair_id": "P123",
+            "title": "Giữ hệ số DCT có tần số thấp",
+            "score": 0.035128
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.082132
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.072634
+          },
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.069346
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-041",
+            "title": "Hệ số co giá trị trong bộ dự đoán lỗi truyền",
+            "score": 0.10632
+          },
+          {
+            "pair_id": "TEST-048",
+            "title": "Bước kéo thanh chọn tần số mô phỏng",
+            "score": 0.096863
+          },
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.094987
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính độ dịch con trỏ theo số vòng núm mã hóa và sai số làm tròn. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-026 (Chu vi mỗi vòng trong biểu đồ cọc đánh số). Đã thay bài tính phí theo độ dài sau khi đọc VAL-020. Bản hiện tại mô phỏng vị trí con trỏ từ số vòng núm và theo dõi phần lẻ tích lũy.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-050",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P102",
+            "title": "Chênh nhiệt trên bề mặt tản",
+            "score": 0.029864
+          },
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.028544
+          },
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.028262
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.110533
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.099787
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.092931
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.116297
+          },
+          {
+            "pair_id": "TEST-067",
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "score": 0.116263
+          },
+          {
+            "pair_id": "TEST-097",
+            "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+            "score": 0.111639
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính kích thước vùng lát mẫu sau khi trừ lề. Đã đối chiếu với P130 (Độ dài bước trong tích phân số), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-097 (Biểu thức cho hai diện tích miền tô trên lưới).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-051",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P119",
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "score": 0.040927
+          },
+          {
+            "pair_id": "P126",
+            "title": "Hai mẫu của tín hiệu DC",
+            "score": 0.040717
+          },
+          {
+            "pair_id": "P133",
+            "title": "Kiểm hệ hai hàm khả năng",
+            "score": 0.040625
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.080129
+          },
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.066044
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.06402
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-058",
+            "title": "Kiểm kích cỡ nhóm bảng điều khiển plugin",
+            "score": 0.102723
+          },
+          {
+            "pair_id": "TEST-070",
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "score": 0.094481
+          },
+          {
+            "pair_id": "TEST-020",
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "score": 0.093546
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để quyết định đổi bàn làm việc bằng số cửa sổ đang mở. Đã đối chiếu với P119 (Phân ngưỡng số lỗi sau nhập), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-070 (Điều kiện dùng dạng đóng khung cho thông báo).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-052",
+      "revision": 2,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.044381
+          },
+          {
+            "pair_id": "P132",
+            "title": "Thời gian chờ trong phân phối thực nghiệm",
+            "score": 0.036558
+          },
+          {
+            "pair_id": "P050",
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "score": 0.036083
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.12711
+          },
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.099341
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.098958
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-053",
+            "title": "Giới hạn đường gấp đoạn đi qua ô vuông",
+            "score": 0.134082
+          },
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.133023
+          },
+          {
+            "pair_id": "TEST-067",
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "score": 0.132247
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn bản đồ đưa vào atlas theo số mức thu nhỏ. Đã đối chiếu với P113 (Đối chiếu số dấu mất và dấu thêm), VAL-013 (Lượng vật liệu phủ mái mô hình), TEST-026 (Chu vi mỗi vòng trong biểu đồ cọc đánh số).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-053",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.034813
+          },
+          {
+            "pair_id": "P050",
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "score": 0.032457
+          },
+          {
+            "pair_id": "P144",
+            "title": "Dung sai sai số đồng hồ áp",
+            "score": 0.030538
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.119864
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.096032
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.091522
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.1352
+          },
+          {
+            "pair_id": "TEST-052",
+            "title": "Chọn tỷ lệ bản đồ cho atlas",
+            "score": 0.134082
+          },
+          {
+            "pair_id": "TEST-067",
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "score": 0.129461
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để kiểm đường gấp đoạn bằng số ô vuông đi qua. Đã đối chiếu với P050 (Lấy mẫu trong khoảng cách rời rạc), VAL-024 (Giới hạn số dòng cho nhãn kệ sách), TEST-095 (Đối chiếu độ dài hai đường đi trong lược đồ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-054",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.042153
+          },
+          {
+            "pair_id": "P119",
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "score": 0.035
+          },
+          {
+            "pair_id": "P132",
+            "title": "Thời gian chờ trong phân phối thực nghiệm",
+            "score": 0.034006
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.113279
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.104238
+          },
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.100627
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-033",
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "score": 0.122656
+          },
+          {
+            "pair_id": "TEST-067",
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "score": 0.11635
+          },
+          {
+            "pair_id": "TEST-068",
+            "title": "Chọn lớp học theo trung điểm đoạn điểm",
+            "score": 0.114742
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để xử lý mức phạt trong bốc vé đổi màu theo ca tại ngưỡng. Đã đối chiếu với P131 (Xác định biến cố từ tổng hai thẻ), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-033 (Suất thưởng theo số mục duyệt trong bảng chấm).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-055",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P006",
+            "title": "Định luật Ôm và bảng khảo sát",
+            "score": 0.041448
+          },
+          {
+            "pair_id": "P059",
+            "title": "Kiểm phần dư quota theo luồng",
+            "score": 0.03852
+          },
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.037652
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.096422
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.095262
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.091043
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-071",
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "score": 0.165806
+          },
+          {
+            "pair_id": "TEST-027",
+            "title": "Mô men quán tính của bánh gỗ đối chứng",
+            "score": 0.140963
+          },
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.120575
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để kiểm điện lượng khi nạp bộ tụ mô hình. Đã đối chiếu với P006 (Định luật Ôm và bảng khảo sát), VAL-015 (Thiết lập tốc độ đọc bộ dữ liệu âm), TEST-071 (Giới hạn độ sâu cảm biến đo bước cánh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-056",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P119",
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "score": 0.043293
+          },
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.04097
+          },
+          {
+            "pair_id": "P100",
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "score": 0.038915
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.07356
+          },
+          {
+            "pair_id": "VAL-024",
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "score": 0.069734
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.069554
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-075",
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "score": 0.109277
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.095782
+          },
+          {
+            "pair_id": "TEST-024",
+            "title": "Tìm từ ở ô lưới bài đố chữ",
+            "score": 0.0911
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để phân biệt số vai với số lượt nói khi lựa đoạn gán vai. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-018 (Số điểm tích lũy trong khảo sát lối đi), TEST-080 (Dòng hiển thị so hai chiều dài đường dẫn giả). Đã thay bài duyệt số cụm chuyển dòng sau khi đọc VAL-024. Bản hiện tại chọn đoạn hội thoại theo số vai khác nhau.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-057",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P132",
+            "title": "Thời gian chờ trong phân phối thực nghiệm",
+            "score": 0.044117
+          },
+          {
+            "pair_id": "P063",
+            "title": "Mức tiêu hao điện tích",
+            "score": 0.043509
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.042185
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.102119
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.098904
+          },
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.0942
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.108486
+          },
+          {
+            "pair_id": "TEST-045",
+            "title": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+            "score": 0.105798
+          },
+          {
+            "pair_id": "TEST-071",
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "score": 0.101724
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn thời điểm đọc sau khoảng nghỉ của cột thủy ngân. Đã đối chiếu với P063 (Mức tiêu hao điện tích), VAL-029 (Giờ quạt thông gió hỗ trợ sau khi sấy), TEST-066 (Chọn khoảng nhịp trống để làm dấu hiệu cắt).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-058",
+      "revision": 2,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P087",
+            "title": "Ký hiệu hạng mục của mẫu phân tầng",
+            "score": 0.036443
+          },
+          {
+            "pair_id": "P046",
+            "title": "Khớp hai hệ số phổ thực",
+            "score": 0.034022
+          },
+          {
+            "pair_id": "P133",
+            "title": "Kiểm hệ hai hàm khả năng",
+            "score": 0.032548
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.073384
+          },
+          {
+            "pair_id": "VAL-030",
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "score": 0.067515
+          },
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.063447
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.110236
+          },
+          {
+            "pair_id": "TEST-070",
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "score": 0.108723
+          },
+          {
+            "pair_id": "TEST-065",
+            "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+            "score": 0.102971
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để kiểm kích cỡ nhóm bảng điều khiển của plugin. Đã đối chiếu với P087 (Ký hiệu hạng mục của mẫu phân tầng), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-051 (Rà số cửa sổ đang mở khi đổi bàn làm việc).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-059",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.036923
+          },
+          {
+            "pair_id": "P118",
+            "title": "Lọc số phiếu chờ xử lý",
+            "score": 0.036595
+          },
+          {
+            "pair_id": "P125",
+            "title": "Lọc xung lỗi theo độ dài",
+            "score": 0.032523
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.065289
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.062176
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.062051
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-088",
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "score": 0.123186
+          },
+          {
+            "pair_id": "TEST-066",
+            "title": "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+            "score": 0.120713
+          },
+          {
+            "pair_id": "TEST-031",
+            "title": "Chiều rộng vùng nối của dải bìa in",
+            "score": 0.118939
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn bề rộng cửa sổ theo nhịp mẫu trong tín hiệu. Đã đối chiếu với P124 (Chọn ô phổ có tín hiệu nổi), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-084 (Dòng so dấu thời gian của hai cạnh tín hiệu ngắt).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-060",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P085",
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "score": 0.04381
+          },
+          {
+            "pair_id": "P125",
+            "title": "Lọc xung lỗi theo độ dài",
+            "score": 0.037341
+          },
+          {
+            "pair_id": "P129",
+            "title": "Tính diện tích cột histogram",
+            "score": 0.036101
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.110079
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.099861
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.090526
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-088",
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "score": 0.157407
+          },
+          {
+            "pair_id": "TEST-061",
+            "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+            "score": 0.145452
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.130911
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để xét góc nối khi ghép hai ảnh của băng khảo sát. Đã đối chiếu với P085 (Giữ thành phần liên thông đủ lớn), VAL-026 (Rà khoảng trống giữa tiêu đề và chú thích), TEST-071 (Giới hạn độ sâu cảm biến đo bước cánh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-061",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P085",
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "score": 0.043054
+          },
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.035417
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.033824
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.096623
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.092964
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.077088
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-088",
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "score": 0.149583
+          },
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.145452
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.118814
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để quyết định có chèn lại khung tiêu bản bị rung sáng. Đã đối chiếu với P085 (Giữ thành phần liên thông đủ lớn), VAL-026 (Rà khoảng trống giữa tiêu đề và chú thích), TEST-062 (Giữ màu mực trong ranh dải hiệu chỉnh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-062",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P144",
+            "title": "Dung sai sai số đồng hồ áp",
+            "score": 0.06139
+          },
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.0516
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.043517
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.065327
+          },
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.060422
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.059745
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.114749
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.113935
+          },
+          {
+            "pair_id": "TEST-061",
+            "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+            "score": 0.113702
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để giữ hoặc bỏ màu thử theo độ lệch so giấy chuẩn. Đã đối chiếu với P144 (Dung sai sai số đồng hồ áp), VAL-025 (Bảng giữ ô nhiễu ngoài vùng chói), TEST-029 (Mức bù nền đọc cột của cảm biến tuyến tính).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-063",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P106",
+            "title": "So dịch chuyển hai đầu đo",
+            "score": 0.043539
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.041076
+          },
+          {
+            "pair_id": "P052",
+            "title": "Kiểm cặp nghiệm trên hệ tọa độ",
+            "score": 0.035135
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.104953
+          },
+          {
+            "pair_id": "VAL-002",
+            "title": "Nhãn mẫu ống mao dẫn",
+            "score": 0.096718
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.096635
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-071",
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "score": 0.107532
+          },
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.107149
+          },
+          {
+            "pair_id": "TEST-039",
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "score": 0.103113
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn bọt đủ đường kính để đo trong ống hẹp. Đã đối chiếu với P106 (So dịch chuyển hai đầu đo), VAL-025 (Bảng giữ ô nhiễu ngoài vùng chói), TEST-060 (Rà góc đường nối khi ghép hai ảnh băng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-064",
+      "revision": 2,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P137",
+            "title": "Đánh giá tuổi bản chụp dữ liệu",
+            "score": 0.03499
+          },
+          {
+            "pair_id": "P100",
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "score": 0.031132
+          },
+          {
+            "pair_id": "P082",
+            "title": "Khoảng cách lấy mẫu theo trục",
+            "score": 0.029014
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.079026
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.070989
+          },
+          {
+            "pair_id": "VAL-030",
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "score": 0.068804
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-065",
+            "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+            "score": 0.103989
+          },
+          {
+            "pair_id": "TEST-048",
+            "title": "Bước kéo thanh chọn tần số mô phỏng",
+            "score": 0.098492
+          },
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.097556
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để lấy ảnh trạng thái đồng hồ theo số chu kỳ đã chạy. Đã đối chiếu với P137 (Đánh giá tuổi bản chụp dữ liệu), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-065 (Quy tắc đánh dấu cột dữ liệu xóa trống).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-065",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P096",
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "score": 0.040816
+          },
+          {
+            "pair_id": "P154",
+            "title": "Độ dài còn lại hai dòng OCR",
+            "score": 0.03807
+          },
+          {
+            "pair_id": "P148",
+            "title": "Gõ nhãn có dấu sau khi quét",
+            "score": 0.037551
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.094863
+          },
+          {
+            "pair_id": "VAL-030",
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "score": 0.075767
+          },
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.071171
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-070",
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "score": 0.110109
+          },
+          {
+            "pair_id": "TEST-020",
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "score": 0.10421
+          },
+          {
+            "pair_id": "TEST-064",
+            "title": "Đếm cạnh đồng hồ khi lấy ảnh trạng thái",
+            "score": 0.103989
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để gán cờ trạng thái dữ liệu trống theo số trường bị xóa. Đã đối chiếu với P154 (Độ dài còn lại hai dòng OCR), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-070 (Điều kiện dùng dạng đóng khung cho thông báo).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-066",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.037549
+          },
+          {
+            "pair_id": "P145",
+            "title": "Phân loại rung theo biên độ",
+            "score": 0.03728
+          },
+          {
+            "pair_id": "P085",
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "score": 0.035846
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.064274
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.062389
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.062212
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.12273
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.122243
+          },
+          {
+            "pair_id": "TEST-059",
+            "title": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu",
+            "score": 0.120713
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để dò khoảng giữa hai nhịp trống để đặt mốc cắt. Đã đối chiếu với P145 (Phân loại rung theo biên độ), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-057 (Khoảng thời gian nghỉ để thủy ngân ổn định).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-067",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P118",
+            "title": "Lọc số phiếu chờ xử lý",
+            "score": 0.045087
+          },
+          {
+            "pair_id": "P059",
+            "title": "Kiểm phần dư quota theo luồng",
+            "score": 0.042742
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.039725
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.129049
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.10895
+          },
+          {
+            "pair_id": "VAL-038",
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "score": 0.101396
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.146302
+          },
+          {
+            "pair_id": "TEST-052",
+            "title": "Chọn tỷ lệ bản đồ cho atlas",
+            "score": 0.132247
+          },
+          {
+            "pair_id": "TEST-053",
+            "title": "Giới hạn đường gấp đoạn đi qua ô vuông",
+            "score": 0.129461
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để phân túi điểm sau khi bỏ hạng mục đã chỉ định. Đã đối chiếu với P059 (Kiểm phần dư quota theo luồng), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-054 (Xét mức phạt trong bài bốc thăm vé đổi màu).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-068",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P082",
+            "title": "Khoảng cách lấy mẫu theo trục",
+            "score": 0.039154
+          },
+          {
+            "pair_id": "P076",
+            "title": "Tốc độ tải bàn giao số liệu",
+            "score": 0.035448
+          },
+          {
+            "pair_id": "P090",
+            "title": "Điều kiện điểm hòa vốn mô hình",
+            "score": 0.034837
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.110605
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.106157
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.104759
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.118834
+          },
+          {
+            "pair_id": "TEST-054",
+            "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+            "score": 0.114742
+          },
+          {
+            "pair_id": "TEST-033",
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "score": 0.113394
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để dùng trung điểm khoảng điểm để chọn lớp. Đã đối chiếu với P106 (So dịch chuyển hai đầu đo), VAL-022 (Bảng tuổi của các thư được xử lý trong ngày), TEST-090 (Biểu thức so hai tổng đầu mục trong mục lục).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-069",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P047",
+            "title": "Đo chênh lệch hai nền tối",
+            "score": 0.036022
+          },
+          {
+            "pair_id": "P083",
+            "title": "Năng lượng nhiễu lượng tử",
+            "score": 0.033971
+          },
+          {
+            "pair_id": "P050",
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "score": 0.032366
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.078009
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.06848
+          },
+          {
+            "pair_id": "VAL-039",
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "score": 0.068112
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.130911
+          },
+          {
+            "pair_id": "TEST-088",
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "score": 0.126841
+          },
+          {
+            "pair_id": "TEST-066",
+            "title": "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+            "score": 0.122243
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn mẫu ép kính theo số gờ tương phản đọc được. Đã đối chiếu với P047 (Đo chênh lệch hai nền tối), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-017 (Tên giọng đọc trong kịch bản lồng tiếng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-070",
+      "revision": 3,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P154",
+            "title": "Độ dài còn lại hai dòng OCR",
+            "score": 0.051766
+          },
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.047799
+          },
+          {
+            "pair_id": "P127",
+            "title": "Đối chiếu hai giá trị sau khử nền",
+            "score": 0.045805
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "score": 0.086427
+          },
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.083927
+          },
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.076227
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.1162
+          },
+          {
+            "pair_id": "TEST-065",
+            "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+            "score": 0.110109
+          },
+          {
+            "pair_id": "TEST-058",
+            "title": "Kiểm kích cỡ nhóm bảng điều khiển plugin",
+            "score": 0.108723
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chuyển sang thông báo đóng khung theo số dòng sau ngắt. Đã đối chiếu với P154 (Độ dài còn lại hai dòng OCR), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-051 (Rà số cửa sổ đang mở khi đổi bàn làm việc).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-071",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.037701
+          },
+          {
+            "pair_id": "P100",
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "score": 0.036786
+          },
+          {
+            "pair_id": "P106",
+            "title": "So dịch chuyển hai đầu đo",
+            "score": 0.036487
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.101936
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.10103
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.094868
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-055",
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "score": 0.165806
+          },
+          {
+            "pair_id": "TEST-027",
+            "title": "Mô men quán tính của bánh gỗ đối chứng",
+            "score": 0.122148
+          },
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.111979
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để kiểm giới hạn độ sâu khi đặt cảm biến đo bước cánh. Đã đối chiếu với P100 (Đối chiếu độ sâu hai nhánh cây), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-055 (Giới hạn điện lượng khi nạp bộ tụ mô hình).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-072",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P118",
+            "title": "Lọc số phiếu chờ xử lý",
+            "score": 0.042362
+          },
+          {
+            "pair_id": "P091",
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "score": 0.040433
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.038889
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.135136
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.104626
+          },
+          {
+            "pair_id": "VAL-038",
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "score": 0.100054
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-074",
+            "title": "Điều kiện chọn lát cắt trong không gian bậc thang",
+            "score": 0.11252
+          },
+          {
+            "pair_id": "TEST-026",
+            "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+            "score": 0.108277
+          },
+          {
+            "pair_id": "TEST-054",
+            "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+            "score": 0.106177
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để xét nâng bảo hành theo số lần thiết bị đã dùng. Đã đối chiếu với P118 (Lọc số phiếu chờ xử lý), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-073 (Mức truyền công suất để thử tầng khuếch đại).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-073",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.036123
+          },
+          {
+            "pair_id": "P144",
+            "title": "Dung sai sai số đồng hồ áp",
+            "score": 0.033431
+          },
+          {
+            "pair_id": "P006",
+            "title": "Định luật Ôm và bảng khảo sát",
+            "score": 0.031467
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.091642
+          },
+          {
+            "pair_id": "VAL-021",
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "score": 0.08508
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.083618
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-045",
+            "title": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+            "score": 0.102992
+          },
+          {
+            "pair_id": "TEST-099",
+            "title": "Đọc hai áp suất khi test máy nén mô phỏng",
+            "score": 0.095158
+          },
+          {
+            "pair_id": "TEST-071",
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "score": 0.093311
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để kiểm mức truyền công suất của một tầng khuếch đại. Đã đối chiếu với P124 (Chọn ô phổ có tín hiệu nổi), VAL-020 (Cấu hình phí dung lượng lưu nhật ký), TEST-072 (Điều kiện nâng mức bảo hành theo số lần dùng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-074",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P105",
+            "title": "So điện áp pin với mốc tải",
+            "score": 0.041572
+          },
+          {
+            "pair_id": "P144",
+            "title": "Dung sai sai số đồng hồ áp",
+            "score": 0.039318
+          },
+          {
+            "pair_id": "P137",
+            "title": "Đánh giá tuổi bản chụp dữ liệu",
+            "score": 0.037244
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.1044
+          },
+          {
+            "pair_id": "VAL-022",
+            "title": "Bảng tuổi của các thư được xử lý trong ngày",
+            "score": 0.096524
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.095244
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-072",
+            "title": "Điều kiện nâng mức bảo hành theo số lần dùng",
+            "score": 0.11252
+          },
+          {
+            "pair_id": "TEST-033",
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "score": 0.106112
+          },
+          {
+            "pair_id": "TEST-068",
+            "title": "Chọn lớp học theo trung điểm đoạn điểm",
+            "score": 0.105838
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn lát cắt từ các bậc trong không gian mô phỏng. Đã đối chiếu với P144 (Dung sai sai số đồng hồ áp), VAL-025 (Bảng giữ ô nhiễu ngoài vùng chói), TEST-061 (Điều kiện chèn lại khung tiêu bản rung sáng).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-075",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P156",
+            "title": "Mã ca phản hồi trong cột TSV",
+            "score": 0.033748
+          },
+          {
+            "pair_id": "P067",
+            "title": "Chép tên mục trong bảng từ nguyên",
+            "score": 0.033086
+          },
+          {
+            "pair_id": "P108",
+            "title": "Bộ lọc từ khóa kho thơ",
+            "score": 0.032736
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.082484
+          },
+          {
+            "pair_id": "VAL-028",
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "score": 0.075274
+          },
+          {
+            "pair_id": "VAL-024",
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "score": 0.074339
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-056",
+            "title": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+            "score": 0.109277
+          },
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.108764
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.106953
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để chọn mục cần rà theo các cách đặt khoảng trắng. Đã đối chiếu với P108 (Bộ lọc từ khóa kho thơ), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-019 (Ghi từ chỉ hoạt động trong mục lục phỏng vấn).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-076",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "title": "Khớp hai hệ số phổ thực",
+            "score": 0.039655
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.039589
+          },
+          {
+            "pair_id": "P074",
+            "title": "Mã kệ mẫu trong dashboard",
+            "score": 0.034571
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.127425
+          },
+          {
+            "pair_id": "VAL-007",
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "score": 0.102258
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.100984
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-055",
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "score": 0.120575
+          },
+          {
+            "pair_id": "TEST-039",
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "score": 0.114818
+          },
+          {
+            "pair_id": "TEST-099",
+            "title": "Đọc hai áp suất khi test máy nén mô phỏng",
+            "score": 0.114574
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính hiệu hoặc so góc giữa hai thước trên gá cơ. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-093 (Đọc hai số vùng tối trong thước phim ghép).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-077",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.050212
+          },
+          {
+            "pair_id": "P113",
+            "title": "Đối chiếu số dấu mất và dấu thêm",
+            "score": 0.045451
+          },
+          {
+            "pair_id": "P065",
+            "title": "Đối chiếu hai mô men xoắn",
+            "score": 0.041301
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.143201
+          },
+          {
+            "pair_id": "VAL-038",
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "score": 0.125333
+          },
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.101129
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.151879
+          },
+          {
+            "pair_id": "TEST-026",
+            "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+            "score": 0.117931
+          },
+          {
+            "pair_id": "TEST-097",
+            "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+            "score": 0.113464
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so số người đổi ghế theo sơ đồ bàn tròn. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-091 (Đối chiếu hai số nghịch thế trong trò xếp thẻ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-078",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "title": "Khớp hai hệ số phổ thực",
+            "score": 0.042832
+          },
+          {
+            "pair_id": "P154",
+            "title": "Độ dài còn lại hai dòng OCR",
+            "score": 0.038812
+          },
+          {
+            "pair_id": "P124",
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "score": 0.037476
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.071253
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.068298
+          },
+          {
+            "pair_id": "VAL-034",
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "score": 0.063771
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-047",
+            "title": "Mật độ điểm in thử cho sơ đồ tường",
+            "score": 0.120772
+          },
+          {
+            "pair_id": "TEST-003",
+            "title": "Chú giải màu trên bản đồ đường ẩm",
+            "score": 0.119139
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.114176
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đối chiếu hệ số bệt màu giữa hai miếng in thử. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-087 (Đối chiếu chu kỳ con lắc ở các đầu treo).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-079",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P146",
+            "title": "Hai gia tốc trên bệ đo",
+            "score": 0.04204
+          },
+          {
+            "pair_id": "P126",
+            "title": "Hai mẫu của tín hiệu DC",
+            "score": 0.04069
+          },
+          {
+            "pair_id": "P101",
+            "title": "Mã nhóm cuộn dây kiểm nghiệm",
+            "score": 0.037492
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.099178
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.096899
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.09671
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-087",
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "score": 0.111004
+          },
+          {
+            "pair_id": "TEST-082",
+            "title": "Hai thể tích bơm thử qua nhịp trễ",
+            "score": 0.103279
+          },
+          {
+            "pair_id": "TEST-099",
+            "title": "Đọc hai áp suất khi test máy nén mô phỏng",
+            "score": 0.102504
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đối chiếu hai quãng đường trên dốc khi có phanh. Đã đối chiếu với P146 (Hai gia tốc trên bệ đo), VAL-039 (Biểu thức đối chiếu hai mức nước mưa theo ngày), TEST-087 (Đối chiếu chu kỳ con lắc ở các đầu treo).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-080",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.04382
+          },
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.042713
+          },
+          {
+            "pair_id": "P154",
+            "title": "Độ dài còn lại hai dòng OCR",
+            "score": 0.042389
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.087289
+          },
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.081852
+          },
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.079654
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-098",
+            "title": "Dòng so số khe PCI còn và cần trong máy giả lập",
+            "score": 0.121268
+          },
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.119907
+          },
+          {
+            "pair_id": "TEST-070",
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "score": 0.1162
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc quan hệ giữa hai chiều dài đường dẫn trong môi trường giả lập. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-100 (Đối chiếu số đoạn có chuyển giọng trong bản đọc).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-081",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P058",
+            "title": "Hạn mức kích hoạt flush",
+            "score": 0.035936
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.034005
+          },
+          {
+            "pair_id": "P114",
+            "title": "Nhãn chú giải bảng ghi hoạt động",
+            "score": 0.033995
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.07312
+          },
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.070991
+          },
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.065167
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.105988
+          },
+          {
+            "pair_id": "TEST-041",
+            "title": "Hệ số co giá trị trong bộ dự đoán lỗi truyền",
+            "score": 0.103387
+          },
+          {
+            "pair_id": "TEST-085",
+            "title": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+            "score": 0.103318
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so hai giá trị cuối từ các bộ hẹn giờ trên cùng một ca. Đã đối chiếu với P114 (Nhãn chú giải bảng ghi hoạt động), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-092 (Dòng xuất giá trị hai số bản ghi cây nhật ký).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-082",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.052725
+          },
+          {
+            "pair_id": "P080",
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "score": 0.048939
+          },
+          {
+            "pair_id": "P146",
+            "title": "Hai gia tốc trên bệ đo",
+            "score": 0.046895
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.088974
+          },
+          {
+            "pair_id": "VAL-025",
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "score": 0.080064
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.079389
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-079",
+            "title": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+            "score": 0.103279
+          },
+          {
+            "pair_id": "TEST-087",
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "score": 0.095636
+          },
+          {
+            "pair_id": "TEST-063",
+            "title": "Chọn bọt đo đường kính trong ống hẹp",
+            "score": 0.088837
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so hai thể tích trên đầu góp có nhịp trễ, đọc theo mặt khum. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-046 (Năng lượng cung cấp cho ca thử chống ẩm).  VAL-031 kiểm hai cao độ phao. Bài này dùng thể tích hai nhịp bơm với cùng một mốc tách ống.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-083",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.038677
+          },
+          {
+            "pair_id": "P139",
+            "title": "Đối chiếu số lần thử mạng",
+            "score": 0.035629
+          },
+          {
+            "pair_id": "P119",
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "score": 0.032127
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.08241
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.074867
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.073209
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-013",
+            "title": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard",
+            "score": 0.107741
+          },
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.104251
+          },
+          {
+            "pair_id": "TEST-081",
+            "title": "So hai giá trị kết thúc của số bộ hẹn giờ",
+            "score": 0.102284
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để diễn giải bộ đếm tệp đồng bộ hóa trên thông báo. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-091 (Đối chiếu hai số nghịch thế trong trò xếp thẻ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-084",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P066",
+            "title": "Đối chiếu hai điện thế nút",
+            "score": 0.04602
+          },
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.044867
+          },
+          {
+            "pair_id": "P102",
+            "title": "Chênh nhiệt trên bề mặt tản",
+            "score": 0.041515
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.077181
+          },
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.072039
+          },
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.071378
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "score": 0.102525
+          },
+          {
+            "pair_id": "TEST-098",
+            "title": "Dòng so số khe PCI còn và cần trong máy giả lập",
+            "score": 0.099039
+          },
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.096955
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc hiệu hai dấu thời gian cạnh lên và cạnh xuống của một xung ngắt. Đã đối chiếu với P066 (Đối chiếu hai điện thế nút), VAL-034 (Mẫu xuất dòng so hai độ dài bản in), TEST-087 (Đối chiếu chu kỳ con lắc ở các đầu treo). Đã thay bài so hai bộ đếm xác nhận cache sau khi đọc VAL-035. Bản hiện tại tính khoảng thời gian giữa hai cạnh của một xung ngắt.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-085",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P096",
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "score": 0.035161
+          },
+          {
+            "pair_id": "P055",
+            "title": "Ngân sách thời gian một tác vụ",
+            "score": 0.035132
+          },
+          {
+            "pair_id": "P048",
+            "title": "Chuyển điểm thành điểm chuẩn",
+            "score": 0.034945
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.070152
+          },
+          {
+            "pair_id": "VAL-027",
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "score": 0.06909
+          },
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.067069
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-098",
+            "title": "Dòng so số khe PCI còn và cần trong máy giả lập",
+            "score": 0.105084
+          },
+          {
+            "pair_id": "TEST-081",
+            "title": "So hai giá trị kết thúc của số bộ hẹn giờ",
+            "score": 0.103318
+          },
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.102798
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so số frame bị loại giữa hai tốc độ hoạt ảnh. Đã đối chiếu với P048 (Chuyển điểm thành điểm chuẩn), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-071 (Giới hạn độ sâu cảm biến đo bước cánh).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-086",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P147",
+            "title": "Đối chiếu hai dòng điện nhánh",
+            "score": 0.044876
+          },
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.04192
+          },
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.039078
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-034",
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "score": 0.0765
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.070814
+          },
+          {
+            "pair_id": "VAL-024",
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "score": 0.068008
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.11156
+          },
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.09264
+          },
+          {
+            "pair_id": "TEST-010",
+            "title": "Từ khóa bài đọc trên thẻ trò chơi",
+            "score": 0.090093
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so số mục kèm sơ đồ khi chuyển sổ chỉ đường sang bản in nổi. Đã đối chiếu với P147 (Đối chiếu hai dòng điện nhánh), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-100 (Đối chiếu số đoạn có chuyển giọng trong bản đọc). Đã thay bài so lỗi từ ghép ở hai cột sau khi đọc P153. Bản hiện tại kiểm số mục có sơ đồ giữa hai bản chỉ dẫn qua mã khu vực.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-087",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P146",
+            "title": "Hai gia tốc trên bệ đo",
+            "score": 0.048213
+          },
+          {
+            "pair_id": "P126",
+            "title": "Hai mẫu của tín hiệu DC",
+            "score": 0.046772
+          },
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.042306
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.099345
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.086216
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.085571
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-079",
+            "title": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+            "score": 0.111004
+          },
+          {
+            "pair_id": "TEST-027",
+            "title": "Mô men quán tính của bánh gỗ đối chứng",
+            "score": 0.108133
+          },
+          {
+            "pair_id": "TEST-023",
+            "title": "Tên mẫu lưới ở nhật ký phổ kế",
+            "score": 0.10243
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so hai chu kỳ con lắc theo đầu treo và góc nhỏ. Đã đối chiếu với P146 (Hai gia tốc trên bệ đo), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-078 (Kiểm hệ số bệt màu của hai miếng thử in).  VAL-017 lấy số vòng trọn trong một khoảng đo. Bài này đo chu kỳ của cùng con lắc theo hai đầu treo.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-088",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P113",
+            "title": "Đối chiếu số dấu mất và dấu thêm",
+            "score": 0.042189
+          },
+          {
+            "pair_id": "P154",
+            "title": "Độ dài còn lại hai dòng OCR",
+            "score": 0.037865
+          },
+          {
+            "pair_id": "P080",
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "score": 0.037729
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.123738
+          },
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.093006
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.092403
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-060",
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "score": 0.157407
+          },
+          {
+            "pair_id": "TEST-061",
+            "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+            "score": 0.149583
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.126841
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đối chiếu số nút trắng của hai phần mẫu chấm đối xứng. Đã đối chiếu với P113 (Đối chiếu số dấu mất và dấu thêm), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-100 (Đối chiếu số đoạn có chuyển giọng trong bản đọc).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-089",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P053",
+            "title": "Đối chiếu hai tổng xác suất ô",
+            "score": 0.050383
+          },
+          {
+            "pair_id": "P020",
+            "title": "Ma trận và các quan hệ với ma trận không",
+            "score": 0.049554
+          },
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.046072
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.115119
+          },
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.089407
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.084468
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.109637
+          },
+          {
+            "pair_id": "TEST-077",
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "score": 0.108601
+          },
+          {
+            "pair_id": "TEST-004",
+            "title": "Nhãn bảng ghép thăm dò nhiệt bề mặt",
+            "score": 0.09203
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đo lực lượng hai khối rời nhau trong một phân hoạch. Đã đối chiếu với P053 (Đối chiếu hai tổng xác suất ô), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-095 (Đối chiếu độ dài hai đường đi trong lược đồ).  VAL-032 so hai tổng lượt vé. Bài này so lực lượng hai khối rời nhau và kiểm tập giao.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-090",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P118",
+            "title": "Lọc số phiếu chờ xử lý",
+            "score": 0.037684
+          },
+          {
+            "pair_id": "P080",
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "score": 0.036207
+          },
+          {
+            "pair_id": "P119",
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "score": 0.036201
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "score": 0.105767
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.095318
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.09226
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-042",
+            "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+            "score": 0.140069
+          },
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.134513
+          },
+          {
+            "pair_id": "TEST-100",
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "score": 0.127433
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so tổng đầu mục ở hai phiên bản mục lục. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-091 (Đối chiếu hai số nghịch thế trong trò xếp thẻ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-091",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.053503
+          },
+          {
+            "pair_id": "P139",
+            "title": "Đối chiếu số lần thử mạng",
+            "score": 0.051775
+          },
+          {
+            "pair_id": "P053",
+            "title": "Đối chiếu hai tổng xác suất ô",
+            "score": 0.04869
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.13786
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.12099
+          },
+          {
+            "pair_id": "VAL-033",
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "score": 0.116237
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-077",
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "score": 0.151879
+          },
+          {
+            "pair_id": "TEST-067",
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "score": 0.146302
+          },
+          {
+            "pair_id": "TEST-053",
+            "title": "Giới hạn đường gấp đoạn đi qua ô vuông",
+            "score": 0.1352
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để tính và so số nghịch thế trong hoán vị thẻ. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-077 (Kiểm hai số người đổi chỗ trong bàn tròn).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-092",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P081",
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "score": 0.048709
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.042932
+          },
+          {
+            "pair_id": "P140",
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "score": 0.042388
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-040",
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "score": 0.106732
+          },
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.097083
+          },
+          {
+            "pair_id": "VAL-015",
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "score": 0.081053
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.119907
+          },
+          {
+            "pair_id": "TEST-041",
+            "title": "Hệ số co giá trị trong bộ dự đoán lỗi truyền",
+            "score": 0.11654
+          },
+          {
+            "pair_id": "TEST-020",
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "score": 0.113974
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc biểu thức từ số bản ghi ở hai nhánh nhật ký. Đã đối chiếu với P081 (Tên phiên chỉnh cân bằng trắng), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-082 (Hai thể tích bơm thử qua nhịp trễ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-093",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "title": "Đối chiếu hai số lỗi dấu",
+            "score": 0.035611
+          },
+          {
+            "pair_id": "P107",
+            "title": "So hai số đọc ẩm kế",
+            "score": 0.033492
+          },
+          {
+            "pair_id": "P160",
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "score": 0.03329
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.06538
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.061529
+          },
+          {
+            "pair_id": "VAL-002",
+            "title": "Nhãn mẫu ống mao dẫn",
+            "score": 0.061353
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-094",
+            "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+            "score": 0.12693
+          },
+          {
+            "pair_id": "TEST-069",
+            "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+            "score": 0.120335
+          },
+          {
+            "pair_id": "TEST-088",
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "score": 0.118404
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so số vùng tối đọc từ hai phần thước phim ghép. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-076 (So góc mở hai thước trong bản ghi sai lệch cơ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-094",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P073",
+            "title": "So độ lệch hai mốc baseline",
+            "score": 0.043143
+          },
+          {
+            "pair_id": "P093",
+            "title": "Đối chiếu tổng hai cấp số",
+            "score": 0.03838
+          },
+          {
+            "pair_id": "P100",
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "score": 0.036967
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.074523
+          },
+          {
+            "pair_id": "VAL-039",
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "score": 0.071794
+          },
+          {
+            "pair_id": "VAL-037",
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "score": 0.065716
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-093",
+            "title": "Đọc hai số vùng tối trong thước phim ghép",
+            "score": 0.12693
+          },
+          {
+            "pair_id": "TEST-088",
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "score": 0.120346
+          },
+          {
+            "pair_id": "TEST-047",
+            "title": "Mật độ điểm in thử cho sơ đồ tường",
+            "score": 0.116556
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so độ cao vệt strobe trên hai nửa ảnh. Đã đối chiếu với P073 (So độ lệch hai mốc baseline), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-095 (Đối chiếu độ dài hai đường đi trong lược đồ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-095",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P100",
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "score": 0.045119
+          },
+          {
+            "pair_id": "P041",
+            "title": "Bản ghi chú âm thanh phổ",
+            "score": 0.045091
+          },
+          {
+            "pair_id": "P050",
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "score": 0.04492
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.096974
+          },
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.091151
+          },
+          {
+            "pair_id": "VAL-012",
+            "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+            "score": 0.08439
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "score": 0.106766
+          },
+          {
+            "pair_id": "TEST-053",
+            "title": "Giới hạn đường gấp đoạn đi qua ô vuông",
+            "score": 0.10358
+          },
+          {
+            "pair_id": "TEST-097",
+            "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+            "score": 0.100448
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so độ dài đường rời rạc trên lưới, kể cả một vòng kín. Đã đối chiếu với P100 (Đối chiếu độ sâu hai nhánh cây), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-089 (Hai số phần tử của phân hoạch theo cỡ).  VAL-032 dùng tổng lượt vé. Bài này so độ dài đường đi trên lưới và thử chèn vòng kín quanh ô.",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-096",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "title": "Khớp hai hệ số phổ thực",
+            "score": 0.03951
+          },
+          {
+            "pair_id": "P090",
+            "title": "Điều kiện điểm hòa vốn mô hình",
+            "score": 0.03796
+          },
+          {
+            "pair_id": "P137",
+            "title": "Đánh giá tuổi bản chụp dữ liệu",
+            "score": 0.035861
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.113163
+          },
+          {
+            "pair_id": "VAL-008",
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "score": 0.103368
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.101209
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-052",
+            "title": "Chọn tỷ lệ bản đồ cho atlas",
+            "score": 0.12426
+          },
+          {
+            "pair_id": "TEST-067",
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "score": 0.117156
+          },
+          {
+            "pair_id": "TEST-097",
+            "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+            "score": 0.11392
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so điểm từ hai phép quay trên lưới. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-065 (Quy tắc đánh dấu cột dữ liệu xóa trống).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-097",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P126",
+            "title": "Hai mẫu của tín hiệu DC",
+            "score": 0.039121
+          },
+          {
+            "pair_id": "P134",
+            "title": "Đối chiếu phần dư của hai phép đo",
+            "score": 0.037748
+          },
+          {
+            "pair_id": "P082",
+            "title": "Khoảng cách lấy mẫu theo trục",
+            "score": 0.0377
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "score": 0.106788
+          },
+          {
+            "pair_id": "VAL-032",
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "score": 0.101879
+          },
+          {
+            "pair_id": "VAL-003",
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "score": 0.098028
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-096",
+            "title": "Biểu thức so điểm từ hai phép quay lưới",
+            "score": 0.11392
+          },
+          {
+            "pair_id": "TEST-077",
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "score": 0.113464
+          },
+          {
+            "pair_id": "TEST-050",
+            "title": "Độ rộng lề trong bài đóng khung tessellation",
+            "score": 0.111639
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so diện tích miền tô qua số ô phủ. Đã đối chiếu với P126 (Hai mẫu của tín hiệu DC), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-082 (Hai thể tích bơm thử qua nhịp trễ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-098",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P133",
+            "title": "Kiểm hệ hai hàm khả năng",
+            "score": 0.033856
+          },
+          {
+            "pair_id": "P055",
+            "title": "Ngân sách thời gian một tác vụ",
+            "score": 0.032742
+          },
+          {
+            "pair_id": "P086",
+            "title": "Điểm cân bằng hai kênh màu",
+            "score": 0.030882
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-035",
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "score": 0.086467
+          },
+          {
+            "pair_id": "VAL-030",
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "score": 0.082359
+          },
+          {
+            "pair_id": "VAL-020",
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "score": 0.065146
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "score": 0.121268
+          },
+          {
+            "pair_id": "TEST-085",
+            "title": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+            "score": 0.105084
+          },
+          {
+            "pair_id": "TEST-048",
+            "title": "Bước kéo thanh chọn tần số mô phỏng",
+            "score": 0.103639
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đối chiếu khe PCI còn và khe thiết bị cần trong máy giả lập. Đã đối chiếu với P055 (Ngân sách thời gian một tác vụ), VAL-035 (Dòng hiển thị số tác vụ đã lưu và đã gửi), TEST-080 (Dòng hiển thị so hai chiều dài đường dẫn giả).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-099",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P144",
+            "title": "Dung sai sai số đồng hồ áp",
+            "score": 0.04476
+          },
+          {
+            "pair_id": "P095",
+            "title": "Tên trạng thái trong máy hữu hạn",
+            "score": 0.037956
+          },
+          {
+            "pair_id": "P101",
+            "title": "Mã nhóm cuộn dây kiểm nghiệm",
+            "score": 0.035293
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "score": 0.090878
+          },
+          {
+            "pair_id": "VAL-002",
+            "title": "Nhãn mẫu ống mao dẫn",
+            "score": 0.086166
+          },
+          {
+            "pair_id": "VAL-017",
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "score": 0.085605
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-076",
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "score": 0.114574
+          },
+          {
+            "pair_id": "TEST-079",
+            "title": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+            "score": 0.102504
+          },
+          {
+            "pair_id": "TEST-087",
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "score": 0.101806
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để đọc hai áp suất trong mô phỏng máy nén ở từng ca thử. Đã đối chiếu với P144 (Dung sai sai số đồng hồ áp), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-076 (So góc mở hai thước trong bản ghi sai lệch cơ).",
+      "final_decision": "distinct_source_family"
+    },
+    {
+      "pair_id": "TEST-100",
+      "revision": 1,
+      "nearest": {
+        "train": [
+          {
+            "pair_id": "P080",
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "score": 0.045438
+          },
+          {
+            "pair_id": "P154",
+            "title": "Độ dài còn lại hai dòng OCR",
+            "score": 0.041949
+          },
+          {
+            "pair_id": "P004",
+            "title": "Sổ tay đọc một dòng ký hiệu",
+            "score": 0.041331
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-034",
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "score": 0.084347
+          },
+          {
+            "pair_id": "VAL-016",
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "score": 0.077109
+          },
+          {
+            "pair_id": "VAL-036",
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "score": 0.074686
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-090",
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "score": 0.127433
+          },
+          {
+            "pair_id": "TEST-086",
+            "title": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn",
+            "score": 0.11156
+          },
+          {
+            "pair_id": "TEST-042",
+            "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+            "score": 0.107141
+          }
+        ]
+      },
+      "prior_reason": "Bài Test dùng dữ kiện riêng để so số đoạn chuyển giọng giữa hai bản đọc. Đã đối chiếu với P080 (Đối chiếu số phiếu treo hai ca), VAL-039 (Biểu thức đối chiếu hai mức nước mưa theo ngày), TEST-080 (Dòng hiển thị so hai chiều dài đường dẫn giả).",
+      "final_decision": "distinct_source_family"
+    }
+  ],
+  "manual_review": {
+    "families_thumbnail_review": 100,
+    "perceptual_candidates_reviewed": [
+      {
+        "test": "TEST-005",
+        "reference": "VAL-021",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-008",
+        "reference": "VAL-028",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-020",
+        "reference": "VAL-028",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-021",
+        "reference": "VAL-021",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-030",
+        "reference": "VAL-006",
+        "reference_type": "reference_val",
+        "hamming": 6
+      },
+      {
+        "test": "TEST-033",
+        "reference": "VAL-037",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-064",
+        "reference": "VAL-028",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-081",
+        "reference": "VAL-021",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-088",
+        "reference": "VAL-036",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-090",
+        "reference": "VAL-006",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-094",
+        "reference": "VAL-022",
+        "reference_type": "reference_val",
+        "hamming": 8
+      },
+      {
+        "test": "TEST-096",
+        "reference": "VAL-036",
+        "reference_type": "reference_val",
+        "hamming": 8
+      }
+    ],
+    "examples": [
+      [
+        "TEST-035 / P062",
+        "Cùng quan hệ E=P×t. TEST-035 dùng thời lượng làm target, đầu đo tích lũy và ba mức công suất để thử độ nhạy. P062 dùng công suất tải điện trở làm target, giữ 60 giây và yêu cầu quy đổi J/Wh. Ghi nhận độ gần về dạng bài."
+      ],
+      [
+        "TEST-046 / P062",
+        "TEST-046 cho năng lượng Wh đo được và yêu cầu suy công suất trung bình theo ca. P062 cho công suất và suy năng lượng trong 60 giây."
+      ],
+      [
+        "TEST-062 / P144",
+        "TEST-062 đo lệch sắc độ của dải in so giấy chuẩn. P144 dùng dung sai đồng hồ áp theo kPa."
+      ],
+      [
+        "TEST-070 / P154",
+        "TEST-070 đếm dòng sau ngắt để bố trí khung. P154 đếm ký tự OCR chưa ghép sau NFC."
+      ],
+      [
+        "TEST-082 / P140",
+        "TEST-082 đọc thể tích hai nhịp bơm. P140 so hai vị trí trong buffer."
+      ],
+      [
+        "TEST-033 / VAL-018",
+        "Thưởng theo số mục duyệt của bảng chấm khác cộng trọng số theo số người chọn tuyến."
+      ],
+      [
+        "TEST-067 / VAL-018",
+        "Điểm còn lại sau bỏ hạng mục khác cộng trọng số tuyến từ số lượt chọn."
+      ],
+      [
+        "TEST-077 / VAL-032",
+        "Người đổi ghế trong sơ đồ bàn tròn khác tổng vé do hai người ghi."
+      ],
+      [
+        "TEST-055 / TEST-071",
+        "Giới hạn điện lượng của tụ tính bằng µC khác độ sâu gá cảm biến tính bằng cm. Dùng chung mẫu câu hỏi tại ngưỡng."
+      ],
+      [
+        "TEST-060 / TEST-088",
+        "Góc lệch mép khi ghép ảnh khác đếm điểm trắng và so tọa độ phản chiếu."
+      ],
+      [
+        "TEST-061 / TEST-088",
+        "Tỷ lệ lóa dùng sàng khung. TEST-088 dùng số chấm trắng và tọa độ để kiểm đối xứng."
+      ],
+      [
+        "TEST-077 / TEST-091",
+        "Đếm số người đổi ghế khác đếm các cặp thẻ sai thứ tự."
+      ],
+      [
+        "TEST-030 / VAL-006",
+        "Gần nhất theo pHash và có kiểu bảng tương tự. Máy quét theo tốc độ gương khác lưu trích dẫn cho bản đồ truyện."
+      ]
+    ],
+    "conclusion": "Không phát hiện giao họ nguồn qua các tiêu chí và ứng viên đã rà."
+  }
+}

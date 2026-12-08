@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-014",
+    "reservation_id": "VAL-014",
+    "source_family_id": "cs406-val40-v1:F014",
+    "source_content_id": "cs406-val40-v1:C014",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Căn lề cho thẻ mục lục cỡ lớn",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa.",
+    "target_values": [
+      "1.8",
+      "18"
+    ],
+    "target_slot": "x = 22 mm + {target} mm",
+    "presentation": "math",
+    "palette": "dark_plum",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 14,
+    "content": {
+      "intro": "Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn.",
+      "task": "x = 22 mm + {target} mm",
+      "analysis": "Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa.",
+      "detail": "Bài dùng lề trái đo từ cạnh giấy. Chừa vùng gáy theo phần mô tả chung và giữ gốc tọa độ khi in thử.",
+      "data": [
+        [
+          "Trang",
+          "210 mm",
+          "Bề ngang"
+        ],
+        [
+          "Gáy",
+          "22 mm",
+          "Lề trái"
+        ],
+        [
+          "Khung",
+          "155 mm",
+          "Bề ngang"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      688,
+      205,
+      1072,
+      589
+    ],
+    "roi_bbox": [
+      847,
+      376,
+      913,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      171,
+      225,
+      214
+    ],
+    "coverage": 0.552119140625,
+    "target_anchor": {
+      "x": 854,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nCăn lề cho thẻ mục lục cỡ lớn\nBản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nTrang\n210 mm\nBề ngang\nGáy\n22 mm\nLề trái\nKhung\n155 mm\nBề ngang\nĐọc các mốc trong bảng\nTrang\nGáy\nKhung\nViệc cần làm\nTính tọa độ dòng từ mép tờ giấy. So với vị\ntrí bắt đầu của dòng sau và mép khung\nminh họa.\nĐiều kiện hoặc biểu thức\nx = 22 mm + {target} mm\nĐối chiếu phép đo hoặc bản ghi\nBài dùng lề trái đo từ cạnh giấy. Chừa vùng gáy theo phần mô tả chung và giữ gốc tọa độ khi\nin thử.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      688,
+      205,
+      1072,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Căn lề cho thẻ mục lục cỡ lớn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        516,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1199,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        50,
+        249,
+        107,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "210 mm",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        249,
+        319,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bề ngang",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        247,
+        535,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gáy",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        286,
+        91,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "22 mm",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        287,
+        306,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lề trái",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        285,
+        502,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        114,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "155 mm",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        239,
+        325,
+        319,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bề ngang",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        323,
+        535,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Trang",
+      "x": 557,
+      "baseline_y": 433,
+      "bbox": [
+        556,
+        419,
+        612,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Gáy",
+      "x": 77,
+      "baseline_y": 499,
+      "bbox": [
+        78,
+        484,
+        115,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Khung",
+      "x": 417,
+      "baseline_y": 522,
+      "bbox": [
+        418,
+        508,
+        476,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính tọa độ dòng từ mép tờ giấy. So với vị",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        676,
+        204,
+        1217,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trí bắt đầu của dòng sau và mép khung",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        677,
+        237,
+        1186,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "minh họa.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        679,
+        275,
+        803,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        951,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "x = 22 mm + ",
+      "x": 677,
+      "baseline_y": 409,
+      "bbox": [
+        677,
+        391,
+        844,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mm",
+      "x": 904,
+      "baseline_y": 409,
+      "bbox": [
+        914,
+        395,
+        959,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 569,
+      "bbox": [
+        45,
+        550,
+        392,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bài dùng lề trái đo từ cạnh giấy. Chừa vùng gáy theo phần mô tả chung và giữ gốc tọa độ khi",
+      "x": 45,
+      "baseline_y": 604,
+      "bbox": [
+        47,
+        584,
+        1213,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "in thử.",
+      "x": 45,
+      "baseline_y": 638,
+      "bbox": [
+        47,
+        618,
+        124,
+        638
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

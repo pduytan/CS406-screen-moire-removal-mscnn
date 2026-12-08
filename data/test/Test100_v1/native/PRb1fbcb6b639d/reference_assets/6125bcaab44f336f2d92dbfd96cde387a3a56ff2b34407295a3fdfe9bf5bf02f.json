@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Điều kiện nâng mức bảo hành theo số lần dùng",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Xét nâng mức khi số lượt n {target} 16.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 2,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "c824b2faf146765f543d8b7e92002781a9e38344f450f2f1d301e6cf2874ad96"
+    },
+    "content": {
+      "intro": "Một nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát.",
+      "task": "Xét nâng mức khi số lượt n {target} 16.",
+      "analysis": "Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử.",
+      "data": [
+        [
+          "A",
+          "15 lượt",
+          "Đã dừng"
+        ],
+        [
+          "B",
+          "16 lượt",
+          "Đã dừng"
+        ],
+        [
+          "C",
+          "19 lượt",
+          "Đã dừng"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-072",
+    "reservation_id": "TEST-072",
+    "source_line": 72,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F072",
+    "source_content_id": "cs406-test100-v1:C072",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Xét nâng mức khi số lượt n {target} 16.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "table_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Điều kiện nâng mức bảo hành theo số lần dùng",
+      "Một nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát.",
+      "Xét nâng mức khi số lượt n {target} 16.",
+      "Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử.",
+      "A, 15 lượt, Đã dừng",
+      "B, 16 lượt, Đã dừng",
+      "C, 19 lượt, Đã dừng"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Điều kiện nâng mức bảo hành theo số lần dùng\nMột nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát.\nXét nâng mức khi số lượt n > 16.\nRà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử.\nA, 15 lượt, Đã dừng\nB, 16 lượt, Đã dừng\nC, 19 lượt, Đã dừng",
+      "v1": "Điều kiện nâng mức bảo hành theo số lần dùng\nMột nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát.\nXét nâng mức khi số lượt n ≥ 16.\nRà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử.\nA, 15 lượt, Đã dừng\nB, 16 lượt, Đã dừng\nC, 19 lượt, Đã dừng"
+    },
+    "source_review": {
+      "pair_id": "TEST-072",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để xét nâng bảo hành theo số lần thiết bị đã dùng. Đã đối chiếu với P118 (Lọc số phiếu chờ xử lý), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-073 (Mức truyền công suất để thử tầng khuếch đại).",
+      "nearest": {
+        "train": {
+          "pair_id": "P118",
+          "score": 0.039025,
+          "title": "Lọc số phiếu chờ xử lý",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và ho"
+        },
+        "val": {
+          "pair_id": "VAL-028",
+          "score": 0.057933,
+          "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-073",
+          "score": 0.0423,
+          "title": "Mức truyền công suất để thử tầng khuếch đại",
+          "text_preview": "Mức truyền công suất để thử tầng khuếch đại Thiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải. note = \"Nhận mẫu nếu công suất P {target} 18 mW.\" Xác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn. Mẫu 1, 17 mW, Dây ngắn Mẫu 2, 18 mW, Dây vừa Mẫu 3, 19 mW, Dây dài"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P118",
+            "score": 0.039025,
+            "title": "Lọc số phiếu chờ xử lý",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và ho"
+          },
+          {
+            "pair_id": "P092",
+            "score": 0.036921,
+            "title": "So hai độ lệch chuẩn mẫu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai độ lệch chuẩn mẫu Hai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng. Tính σ₁ Tính σ₂ Rà điều kiện Tạo ví dụ hai mẫu có độ lệch chuẩn dương bằng nhau và hai mẫu có độ lệch chuẩn bằng không. Dữ kiện cần phân tích Xét σ₁ {target} σ₂ = 0. Có thể lập hai mẫu bằng cách cộng hằng số vào toàn bộ phần tử của mẫu thứ nhất. Khi đó vị trí trung tâm đ"
+          },
+          {
+            "pair_id": "P087",
+            "score": 0.036214,
+            "title": "Ký hiệu hạng mục của mẫu phân tầng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ký hiệu hạng mục của mẫu phân tầng Tên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa. Tạo tầng Lấy mẫu Tổng hợp Tên tầng là mã phân loại. Kích thước tầng và cỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy. Bảng mã giúp tách hai nhóm ngay cả khi một tên nhóm được đổi cách trình bày. Tính tỷ lệ lấy của A và B theo quy mô từng tầng. Nếu cần gộp một đại lư"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "score": 0.057933,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.035395,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.03234,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-073",
+            "score": 0.0423,
+            "title": "Mức truyền công suất để thử tầng khuếch đại",
+            "text_preview": "Mức truyền công suất để thử tầng khuếch đại Thiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải. note = \"Nhận mẫu nếu công suất P {target} 18 mW.\" Xác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn. Mẫu 1, 17 mW, Dây ngắn Mẫu 2, 18 mW, Dây vừa Mẫu 3, 19 mW, Dây dài"
+          },
+          {
+            "pair_id": "TEST-074",
+            "score": 0.032068,
+            "title": "Điều kiện chọn lát cắt trong không gian bậc thang",
+            "text_preview": "Điều kiện chọn lát cắt trong không gian bậc thang Ba khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô. Giữ lát nếu cao độ h {target} 13 đơn vị. Dùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên. Lát A, 11, 8 ô Lát B, 13, 10 ô Lát C, 15, 14 ô"
+          },
+          {
+            "pair_id": "TEST-062",
+            "score": 0.032054,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 2,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "c824b2faf146765f543d8b7e92002781a9e38344f450f2f1d301e6cf2874ad96"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      796,
+      68,
+      1180,
+      452
+    ],
+    "roi_bbox": [
+      968,
+      241,
+      1009,
+      280
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.39173502604166666,
+    "target_anchor": {
+      "x": 975,
+      "baseline_y": 270,
+      "align": "left"
+    },
+    "inputs_sha256": "c824b2faf146765f543d8b7e92002781a9e38344f450f2f1d301e6cf2874ad96"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nĐiều kiện nâng mức bảo hành theo số lần dùng\nMột nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa\nvào bảng cần khảo sát.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n15 lượt\nĐã dừng\nB\n16 lượt\nĐã dừng\nC\n19 lượt\nĐã dừng\nÔ cần đọc\nXét nâng mức khi số lượt n {target} 16.\nViệc cần làm\nRà mẫu có 16 lượt. Đếm lại số mẫu giữ theo\ntừng ngưỡng và giải thích cách xử lý mẫu\nchưa kết thúc thử.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      796,
+      68,
+      1180,
+      452
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Điều kiện nâng mức bảo hành theo số lần dùng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        801,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1207,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "vào bảng cần khảo sát.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        324,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15 lượt",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        281,
+        306,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã dừng",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        419,
+        280,
+        503,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16 lượt",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        237,
+        319,
+        306,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã dừng",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        419,
+        318,
+        503,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 lượt",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        237,
+        357,
+        306,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã dừng",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        419,
+        356,
+        503,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        632,
+        208,
+        739,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét nâng mức khi số lượt n ",
+      "x": 631,
+      "baseline_y": 270,
+      "bbox": [
+        631,
+        250,
+        965,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 16.",
+      "x": 1002,
+      "baseline_y": 270,
+      "bbox": [
+        1012,
+        252,
+        1048,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        633,
+        340,
+        1198,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "từng ngưỡng và giải thích cách xử lý mẫu",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        631,
+        375,
+        1162,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chưa kết thúc thử.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        632,
+        411,
+        862,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

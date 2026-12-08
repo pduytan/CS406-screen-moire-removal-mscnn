@@ -1,0 +1,501 @@
+{
+  "design": {
+    "pair_id": "VAL-019",
+    "reservation_id": "VAL-019",
+    "source_family_id": "cs406-val40-v1:F019",
+    "source_content_id": "cs406-val40-v1:C019",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Lượng nước mẫu trong bể thu sương",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Tìm tổng thể tích của ca rồi chọn cốc đong 100 mL hoặc 1 L. Xử lý từng ca riêng nếu thay bộ gom.",
+    "target_values": [
+      "8.4",
+      "84"
+    ],
+    "target_slot": "V = {target} mL/h × 6 h",
+    "presentation": "math",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 19,
+    "content": {
+      "intro": "Bể nhỏ thu sương từ hai bề mặt cùng kích thước. Nhật ký tính lượng thu trung bình theo giờ trong một ca ổn định.",
+      "task": "V = {target} mL/h × 6 h",
+      "analysis": "Tìm tổng thể tích của ca rồi chọn cốc đong 100 mL hoặc 1 L. Xử lý từng ca riêng nếu thay bộ gom.",
+      "detail": "Nước còn trong ống có thể tới bình sau khi tắt bơm. Ghi tình trạng ống cùng điểm cuối là sáu giờ.",
+      "data": [
+        [
+          "Ca 1",
+          "6 giờ",
+          "Lưới A"
+        ],
+        [
+          "Ca 2",
+          "6 giờ",
+          "Lưới B"
+        ],
+        [
+          "Đối chứng",
+          "6 giờ",
+          "Khay kín"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      222,
+      384,
+      606
+    ],
+    "roi_bbox": [
+      90,
+      397,
+      140,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      90,
+      175,
+      140,
+      210
+    ],
+    "coverage": 0.5814366319444444,
+    "target_anchor": {
+      "x": 99,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nLượng nước mẫu trong bể thu sương\nBể nhỏ thu sương từ hai bề mặt cùng kích thước. Nhật ký tính lượng thu trung bình theo giờ trong\nmột ca ổn định.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCa 1\n6 giờ\nLưới A\nCa 2\n6 giờ\nLưới B\nĐối chứng\n6 giờ\nKhay kín\nĐọc các mốc trong bảng\nCa 1\nCa 2\nĐối chứng\nViệc cần làm\nTìm tổng thể tích của ca rồi chọn cốc đong\n100 mL hoặc 1 L. Xử lý từng ca riêng nếu\nthay bộ gom.\nĐiều kiện hoặc biểu thức\nV = {target} mL/h × 6 h\nĐối chiếu phép đo hoặc bản ghi\nNước còn trong ống có thể tới bình sau khi tắt bơm. Ghi tình trạng ống cùng điểm cuối là sáu\ngiờ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      222,
+      384,
+      606
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lượng nước mẫu trong bể thu sương",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        624,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bể nhỏ thu sương từ hai bề mặt cùng kích thước. Nhật ký tính lượng thu trung bình theo giờ trong",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1218,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "một ca ổn định.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        141,
+        230,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 1",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        726,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 giờ",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        280,
+        918,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lưới A",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        280,
+        1113,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 2",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        726,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 giờ",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        318,
+        918,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lưới B",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1112,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chứng",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        683,
+        355,
+        784,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 giờ",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        356,
+        918,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khay kín",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1136,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ca 1",
+      "x": 926,
+      "baseline_y": 465,
+      "bbox": [
+        927,
+        451,
+        968,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca 2",
+      "x": 926,
+      "baseline_y": 531,
+      "bbox": [
+        927,
+        517,
+        968,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Đối chứng",
+      "x": 926,
+      "baseline_y": 554,
+      "bbox": [
+        926,
+        538,
+        1021,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tìm tổng thể tích của ca rồi chọn cốc đong",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        44,
+        235,
+        593,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "100 mL hoặc 1 L. Xử lý từng ca riêng nếu",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        271,
+        575,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thay bộ gom.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        45,
+        306,
+        215,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        319,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "V = ",
+      "x": 45,
+      "baseline_y": 422,
+      "bbox": [
+        45,
+        404,
+        89,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mL/h × 6 h",
+      "x": 131,
+      "baseline_y": 422,
+      "bbox": [
+        141,
+        403,
+        276,
+        425
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 601,
+      "bbox": [
+        45,
+        582,
+        392,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nước còn trong ống có thể tới bình sau khi tắt bơm. Ghi tình trạng ống cùng điểm cuối là sáu",
+      "x": 45,
+      "baseline_y": 636,
+      "bbox": [
+        47,
+        615,
+        1209,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giờ.",
+      "x": 45,
+      "baseline_y": 670,
+      "bbox": [
+        46,
+        650,
+        89,
+        675
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

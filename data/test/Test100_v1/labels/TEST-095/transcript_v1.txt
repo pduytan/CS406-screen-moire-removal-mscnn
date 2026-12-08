@@ -1,0 +1,29 @@
+TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT
+Đối chiếu độ dài hai đường đi trong lược đồ
+Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của
+hai đường theo ba ca.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A
+13 ô
+14 ô
+B
+16 ô
+16 ô
+C
+21 ô
+18 ô
+Việc cần làm
+Đọc quan hệ rồi tìm kết luận cho hàng có độ
+dài trùng; kiểm xem kết luận còn đúng nếu
+cộng một đường vòng. Đường đi gồm các
+bước rời rạc trên lưới. Mỗi ô ngang hoặc dọc
+cộng một đơn vị, còn công thức trong bài so
+tổng chiều dài.
+Dữ kiện của bài
+Xét chiều dài L_1 = L_2.
+Đối chiếu phép đo hoặc bản ghi
+Thử bổ sung một vòng kín bốn bước vào một đường đi. Hai điểm đầu/cuối vẫn giữ nguyên
+trong khi số bước thay đổi.

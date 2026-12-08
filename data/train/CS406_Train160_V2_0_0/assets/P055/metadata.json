@@ -1,0 +1,671 @@
+{
+  "pair_id": "P055",
+  "target_values": [
+    "7.5",
+    "75"
+  ],
+  "target_anchor": {
+    "x": 1018,
+    "baseline_y": 317,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1019,
+      303,
+      1053,
+      317
+    ],
+    [
+      1019,
+      303,
+      1041,
+      317
+    ]
+  ],
+  "allowed_target_bbox": [
+    1019,
+    303,
+    1053,
+    317
+  ],
+  "roi_bbox": [
+    1009,
+    293,
+    1063,
+    327
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNgân sách thời gian một tác vụ\nThời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi.\ndef running_ms(start, stop):\n    return stop - start\nVào hàng\nBắt đầu\nKết thúc\nTừ các mốc vào hàng, bắt đầu và hết, tính thời\ngian chạy riêng rồi so với ngân sách.\nNếu cùng một yêu cầu bị thử lại, lưu mã của\nlần chạy để ghép đúng ba mốc. Lấy giờ từ\ncùng đồng hồ đơn điệu. Thử phương án đo từ\nkhi vào hàng để thấy số đo tổng thay đổi và\ngiải thích ảnh hưởng lên quyết định.\nTác vụ\nMốc (ms)\nGiá trị\nA\nVào hàng\n4\nA\nBắt đầu\n15\nA\nKết thúc\n33\nNgân sách cho mỗi tác vụ là {target} ms.\nThời gian chạy bằng mốc kết thúc trừ mốc bắt\nđầu. Thời gian chờ hàng là khoảng từ lúc vào\nhàng đến lúc bắt đầu. Hai số cần ghi riêng để\nxác định giới hạn nào đang bị vượt.\nTrình bày thứ tự kiểm: Vào hàng → Bắt đầu →\nKết thúc.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1172,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        335,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        224,
+        612,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        300,
+        616,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        378,
+        599,
+        523
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        295,
+        1105,
+        322
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        343,
+        1235,
+        459
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        480,
+        1221,
+        531
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Ngân sách thời gian một tác vụ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        42,
+        565,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        83,
+        1172,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def running_ms(start, stop):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        335,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return stop - start",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        156,
+        283,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Vào hàng",
+      "x": 40,
+      "baseline_y": 261,
+      "bbox": [
+        40,
+        247,
+        123,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bắt đầu",
+      "x": 294,
+      "baseline_y": 261,
+      "bbox": [
+        295,
+        246,
+        362,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kết thúc",
+      "x": 538,
+      "baseline_y": 261,
+      "bbox": [
+        539,
+        246,
+        612,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Từ các mốc vào hàng, bắt đầu và hết, tính thời",
+      "x": 31,
+      "baseline_y": 321,
+      "bbox": [
+        30,
+        300,
+        616,
+        326
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "gian chạy riêng rồi so với ngân sách.",
+      "x": 31,
+      "baseline_y": 351,
+      "bbox": [
+        32,
+        331,
+        489,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu cùng một yêu cầu bị thử lại, lưu mã của",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        33,
+        378,
+        587,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lần chạy để ghép đúng ba mốc. Lấy giờ từ",
+      "x": 31,
+      "baseline_y": 428,
+      "bbox": [
+        33,
+        407,
+        560,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng đồng hồ đơn điệu. Thử phương án đo từ",
+      "x": 31,
+      "baseline_y": 458,
+      "bbox": [
+        32,
+        438,
+        599,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi vào hàng để thấy số đo tổng thay đổi và",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        33,
+        467,
+        582,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giải thích ảnh hưởng lên quyết định.",
+      "x": 31,
+      "baseline_y": 518,
+      "bbox": [
+        32,
+        498,
+        484,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tác vụ",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        134,
+        725,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc (ms)",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        133,
+        937,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1111,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vào hàng",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        847,
+        172,
+        940,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1051,
+        173,
+        1063,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        661,
+        211,
+        675,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bắt đầu",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        208,
+        923,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1053,
+        211,
+        1075,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        249,
+        675,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kết thúc",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        247,
+        930,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1076,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngân sách cho mỗi tác vụ là ",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        295,
+        1009,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " ms.",
+      "x": 1054,
+      "baseline_y": 317,
+      "bbox": [
+        1064,
+        303,
+        1105,
+        317
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thời gian chạy bằng mốc kết thúc trừ mốc bắt",
+      "x": 655,
+      "baseline_y": 364,
+      "bbox": [
+        654,
+        343,
+        1235,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đầu. Thời gian chờ hàng là khoảng từ lúc vào",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        656,
+        374,
+        1218,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hàng đến lúc bắt đầu. Hai số cần ghi riêng để",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        403,
+        1227,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xác định giới hạn nào đang bị vượt.",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        655,
+        434,
+        1096,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Vào hàng → Bắt đầu →",
+      "x": 655,
+      "baseline_y": 501,
+      "bbox": [
+        654,
+        480,
+        1221,
+        506
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kết thúc.",
+      "x": 655,
+      "baseline_y": 531,
+      "bbox": [
+        657,
+        511,
+        766,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5011881510416667,
+    "coverage_70_80": false,
+    "M_pixels": 159,
+    "R_pixels": 1836,
+    "visible_word_count": 198,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      406,
+      419
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Vào hàng",
+      "Bắt đầu",
+      "Kết thúc"
+    ],
+    "table": {
+      "headers": [
+        "Tác vụ",
+        "Mốc (ms)",
+        "Giá trị"
+      ],
+      "rows": [
+        [
+          "A",
+          "Vào hàng",
+          "4"
+        ],
+        [
+          "A",
+          "Bắt đầu",
+          "15"
+        ],
+        [
+          "A",
+          "Kết thúc",
+          "33"
+        ]
+      ]
+    },
+    "analysis": "Thời gian chạy bằng mốc kết thúc trừ mốc bắt đầu. Thời gian chờ hàng là khoảng từ lúc vào hàng đến lúc bắt đầu. Hai số cần ghi riêng để xác định giới hạn nào đang bị vượt.",
+    "detail": "Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ đơn điệu. Thử phương án đo từ khi vào hàng để thấy số đo tổng thay đổi và giải thích ảnh hưởng lên quyết định.",
+    "intro": "Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi.",
+    "figure": "sequence",
+    "concept": "Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách.",
+    "task": "Ngân sách cho mỗi tác vụ là {target} ms.",
+    "practice": "Trình bày thứ tự kiểm: Vào hàng → Bắt đầu → Kết thúc.",
+    "code": "def running_ms(start, stop):\n    return stop - start\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "95a5b3d9da6cc21e6802613d14ede1de04fc0ed837901743b2791160ceed2e3e",
+    "v1.png": "c3de0300a8fe5e6aa44d0ec6f755c35e2790159730f154e09267af3c09780892",
+    "R.png": "0ad8f3be77caa8a3d8b9595983fd83c86fb29ab489dd27ba8d32e56e3066f8b9",
+    "M.png": "4d36683bb93d986ef7d2598625f2b5cd185ffca23bb0bf8f2feeae0960f119a7",
+    "common_canvas.png": "ed7fc976eb3e2b357dcc0b8f50ee37b5d5a8e4a40aff873eaf7e53bf4dc5b174",
+    "target_alpha_v0.png": "b1f9779c880919597d725fad7ca4d857413b7e2ffaaac264d760affe1f5274cb",
+    "target_alpha_v1.png": "20aaf2598c6146099f65c815b67c8891c0fb31d14e47863b24ee597507dddc24",
+    "transcript_v0.txt": "75eab045d23cab114c1c0c5bde611c7a9e84f408de858362f7e65c567dfdfd8b",
+    "transcript_v1.txt": "ecb2b1a72794e92b0927c2ae9f9079ccf4709eca63ddf71e692787fe19a22efc"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F055",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    844,
+    118,
+    1228,
+    502
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

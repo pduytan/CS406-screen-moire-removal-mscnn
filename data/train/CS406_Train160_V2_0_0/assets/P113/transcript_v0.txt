@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu số dấu mất và dấu thêm
+Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn.
+Căn văn bản
+Đếm dấu
+So loại lỗi
+Tạo ví dụ một dấu bị mất và một dấu bị thêm.
+Lập bảng cho cùng số lỗi và không có lỗi.
+Trình bày thứ tự kiểm: Căn văn bản → Đếm
+dấu → So loại lỗi.
+Với mỗi hàng, lưu cả hai đếm và kết quả biểu
+thức. Thử một ví dụ xóa dấu sắc ở một từ rồi
+thêm vào từ khác. Hai số đếm bằng nhau vẫn
+có thể gặp lỗi ở nhiều vị trí và cần xem được
+bản ghi gốc.
+Ca
+Dấu mất m
+Dấu thêm a
+A
+1
+1
+B
+0
+0
+C
+1
+0
+Dữ kiện cần phân tích
+Xét số dấu mất m - số dấu thêm a = 0.
+Đếm mất dấu và thêm dấu trên các ký tự đã
+căn chỉnh. Một từ bị đổi dấu có thể tạo cả thao
+tác mất và thêm theo quy ước tách nét. Ghi
+quy tắc căn chỉnh trước khi tổng hợp số lỗi.

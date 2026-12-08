@@ -1,0 +1,661 @@
+{
+  "pair_id": "P139",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 951,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      951,
+      344,
+      958,
+      346
+    ],
+    [
+      953,
+      342,
+      966,
+      348
+    ]
+  ],
+  "allowed_target_bbox": [
+    951,
+    342,
+    966,
+    348
+  ],
+  "roi_bbox": [
+    941,
+    332,
+    976,
+    358
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu số lần thử mạng\nBộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian.\nGom báo lỗi\nTách worker\nKiểm quan hệ\nTạo ví dụ hai worker cùng có một lỗi, rồi hai\nworker không lỗi. So sánh tính đúng của quy tắc.\nTrình bày thứ tự kiểm: Gom báo lỗi → Tách worker\n→ Kiểm quan hệ.\nGhi cả mã yêu cầu gốc nếu cần một bảng bổ sung\nđếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa hai\nworker có thể do các yêu cầu khác nhau. Để tìm\nnhóm lỗi chung, so theo mã yêu cầu gốc và loại\nlỗi trong bảng gốc.\nCa\nWorker A\nWorker B\nĐợt 1\n2 lượt\n2 lượt\nĐợt 2\n0 lượt\n0 lượt\nĐợt 3\n1 lượt\n3 lượt\nDữ kiện cần phân tích\nXét số lượt báo lỗi a {target} b = 0 của hai worker.\nĐếm mỗi lượt đã báo lỗi theo mã lần thử,\ntrong cùng cửa sổ theo dõi. Nếu một yêu\ncầu gửi lại nhiều lần, các mã lần thử có thể\nkhác nhau. Điền kết quả cho từng đợt bằng\nbiểu thức được giao.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        849,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        656,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        232,
+        642,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        309,
+        656,
+        366
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        387,
+        659,
+        533
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        1242,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        376,
+        1237,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu số lần thử mạng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        478,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        849,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gom báo lỗi",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        178,
+        148,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tách worker",
+      "x": 293,
+      "baseline_y": 194,
+      "bbox": [
+        292,
+        180,
+        404,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm quan hệ",
+      "x": 532,
+      "baseline_y": 194,
+      "bbox": [
+        533,
+        179,
+        656,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo ví dụ hai worker cùng có một lỗi, rồi hai",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        30,
+        232,
+        577,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "worker không lỗi. So sánh tính đúng của quy tắc.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        262,
+        642,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        309,
+        656,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Kiểm quan hệ.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        32,
+        340,
+        238,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        32,
+        387,
+        659,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa hai",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        32,
+        416,
+        655,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "worker có thể do các yêu cầu khác nhau. Để tìm",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        32,
+        447,
+        634,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhóm lỗi chung, so theo mã yêu cầu gốc và loại",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        33,
+        476,
+        628,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lỗi trong bảng gốc.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        33,
+        506,
+        265,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        726,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Worker A",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        887,
+        135,
+        979,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Worker B",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        135,
+        1164,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đợt 1",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        754,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 lượt",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        945,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 lượt",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1131,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đợt 2",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        701,
+        211,
+        754,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 lượt",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        945,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 lượt",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1131,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đợt 3",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        701,
+        249,
+        755,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 lượt",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        945,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 lượt",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1131,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét số lượt báo lỗi a ",
+      "x": 695,
+      "baseline_y": 351,
+      "bbox": [
+        695,
+        329,
+        942,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " b = 0 của hai worker.",
+      "x": 968,
+      "baseline_y": 351,
+      "bbox": [
+        978,
+        331,
+        1242,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đếm mỗi lượt đã báo lỗi theo mã lần thử,",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        695,
+        376,
+        1206,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong cùng cửa sổ theo dõi. Nếu một yêu",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        695,
+        407,
+        1206,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cầu gửi lại nhiều lần, các mã lần thử có thể",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        696,
+        437,
+        1237,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác nhau. Điền kết quả cho từng đợt bằng",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        697,
+        467,
+        1237,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "biểu thức được giao.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        697,
+        497,
+        949,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5031857638888889,
+    "coverage_70_80": false,
+    "M_pixels": 66,
+    "R_pixels": 910,
+    "visible_word_count": 210,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Gom báo lỗi",
+      "Tách worker",
+      "Kiểm quan hệ"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "Worker A",
+        "Worker B"
+      ],
+      "rows": [
+        [
+          "Đợt 1",
+          "2 lượt",
+          "2 lượt"
+        ],
+        [
+          "Đợt 2",
+          "0 lượt",
+          "0 lượt"
+        ],
+        [
+          "Đợt 3",
+          "1 lượt",
+          "3 lượt"
+        ]
+      ]
+    },
+    "analysis": "Đếm mỗi lượt đã báo lỗi theo mã lần thử, trong cùng cửa sổ theo dõi. Nếu một yêu cầu gửi lại nhiều lần, các mã lần thử có thể khác nhau. Điền kết quả cho từng đợt bằng biểu thức được giao.",
+    "detail": "Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa hai worker có thể do các yêu cầu khác nhau. Để tìm nhóm lỗi chung, so theo mã yêu cầu gốc và loại lỗi trong bảng gốc.",
+    "intro": "Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian.",
+    "figure": "sequence",
+    "concept": "Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc.",
+    "task": "Xét số lượt báo lỗi a {target} b = 0 của hai worker.",
+    "practice": "Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "799306f7c21ccf481bc243a7a1808b6d3d1304a950db09163ccf9f761056edc1",
+    "v1.png": "8e6a7edbe8362f7eb96540df22821dc50be83ae4f68ba32c71e317bc4472a926",
+    "R.png": "d87638d7e719ddfb707caf9ecb6fd876de91d2f6bcbe4386e36f99de3c2c2bef",
+    "M.png": "1d360c7522bc7e04c5fc60d4b841badd696918911543b58e8cb3314b6037212a",
+    "common_canvas.png": "25055a418d64615516eff0ed7218dae35736549facfbf069c671ebdd80ad0d18",
+    "target_alpha_v0.png": "f018119541da0a4f15148183183f1bb65a314f21cadd3e0a3b04a8ce4da78688",
+    "target_alpha_v1.png": "4b3a6b2c52749049e23d7b62f9fd771e3fa2edc6113bfef8eb783be36a1c95cb",
+    "transcript_v0.txt": "241bdb942140ac44a90e887d62006a4df5f455e3074ac3d786f5d82239b3def5",
+    "transcript_v1.txt": "fdcfba57b069e963992ff765630b8c042ee881530cd445e36f21a814ee410d09"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F139",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    766,
+    153,
+    1150,
+    537
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

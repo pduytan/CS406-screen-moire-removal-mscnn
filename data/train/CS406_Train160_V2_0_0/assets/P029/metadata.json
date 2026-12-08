@@ -1,0 +1,817 @@
+{
+  "pair_id": "P029",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F029",
+  "source_content_id": "cs406-pilot40-contextual:C029",
+  "title": "Tuần tự hóa chuỗi bằng JSON",
+  "topic": "Giữ Unicode khi tuần tự hóa; phân biệt escape với việc thay nội dung của chuỗi.",
+  "context_type": "code",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_no_hoi_nga",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "light_paper",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 251,
+    "baseline_y": 238,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTuần tự hóa chuỗi bằng JSON\nJSON biểu diễn dữ liệu thành văn bản có cấu trúc để lưu hoặc trao đổi. Việc mã hóa một ký tự bằng escape\nkhông đồng nghĩa thay nội dung của chuỗi. Ví dụ dưới dùng một đối tượng nhỏ và kiểm phép đọc lại mà không\nin sẵn giá trị của mục từ.\nimport json\npayload = {\"term\": \"{target}\"}\nwire = json.dumps(payload, ensure_ascii=False)\nrestored = json.loads(wire)\nassert restored == payload\nObject\njson.dumps\nVăn bản\njson.loads\nMột object JSON có các tên thuộc tính là chuỗi; kiểu dữ\nliệu của giá trị được xác định theo cú pháp. Trong Python,\ndict và văn bản JSON là hai đối tượng khác nhau. Cần tuần\ntự hóa bằng thư viện thay vì ghép chuỗi thủ công để tránh\nlỗi dấu nháy hoặc dấu gạch chéo. Trước khi lưu thành tệp\nbyte, còn phải chọn một encoding phù hợp như UTF-8.\nĐoạn mã tạo văn bản JSON rồi đọc lại. Hãy đối chiếu nội\ndung của trường term sau hai bước này và giải thích vai\ntrò của ensure_ascii. Không sửa một dấu thanh trong dữ\nliệu đầu vào chỉ vì hình thức escape của một bản ghi trông\nkhác cách hiển thị trực tiếp.\nGiai đoạn\nĐối tượng\nCần kiểm\nTrước dumps\ndict Python\nTên và kiểu trường\nSau dumps\nChuỗi JSON\nCú pháp, encoding\nSau loads\nDữ liệu đọc lại\nGiá trị tương\nđương\nMột phép round trip giữ dữ liệu không bảo đảm mọi bộ mã\nhóa tạo cùng thứ tự thuộc tính hoặc khoảng trắng. Đối\nchiếu byte cần quy định thêm định dạng và encoding. Với\ndữ liệu không tin cậy, kiểm cấu trúc và giới hạn kích\nthước; parse được JSON chưa chứng minh các trường có\nđúng ý nghĩa ứng dụng.\nBài tập: thêm một trường chuỗi có dấu nháy và một trường\nlà danh sách. Lưu, đọc lại và kiểm kiểu từng trường. So\nvăn bản có escape Unicode với văn bản hiện ký tự trực\ntiếp sau khi parse, rồi giải thích sự khác nhau giữa bằng\nnhau về dữ liệu và giống nhau về byte. Không dùng eval\nđể thay json.loads khi đọc văn bản JSON.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P029/v0.png",
+      "transcript_path": "pairs/P029/transcript_v0.txt",
+      "target_text": "nở",
+      "target_ink_bbox": [
+        253,
+        211,
+        289,
+        238
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P029/v1.png",
+      "transcript_path": "pairs/P029/transcript_v1.txt",
+      "target_text": "nỡ",
+      "target_ink_bbox": [
+        253,
+        213,
+        289,
+        238
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    253,
+    211,
+    289,
+    238
+  ],
+  "roi_bbox": [
+    243,
+    201,
+    299,
+    248
+  ],
+  "roi_path": "pairs/P029/R.png",
+  "delta_mask_path": "pairs/P029/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tuần tự hóa chuỗi bằng JSON",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        39,
+        533,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "JSON biểu diễn dữ liệu thành văn bản có cấu trúc để lưu hoặc trao đổi. Việc mã hóa một ký tự bằng escape",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        29,
+        83,
+        1205,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không đồng nghĩa thay nội dung của chuỗi. Ví dụ dưới dùng một đối tượng nhỏ và kiểm phép đọc lại mà không",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1245,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "in sẵn giá trị của mục từ.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        33,
+        138,
+        302,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "import json",
+      "x": 31,
+      "baseline_y": 198,
+      "bbox": [
+        32,
+        184,
+        151,
+        202
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "restored = json.loads(wire)",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        270,
+        325,
+        288
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "assert restored == payload",
+      "x": 31,
+      "baseline_y": 309,
+      "bbox": [
+        32,
+        295,
+        316,
+        313
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Object",
+      "x": 35,
+      "baseline_y": 348,
+      "bbox": [
+        36,
+        334,
+        93,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "json.dumps",
+      "x": 193,
+      "baseline_y": 348,
+      "bbox": [
+        192,
+        334,
+        295,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Văn bản",
+      "x": 351,
+      "baseline_y": 348,
+      "bbox": [
+        351,
+        334,
+        423,
+        348
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "json.loads",
+      "x": 509,
+      "baseline_y": 348,
+      "bbox": [
+        508,
+        334,
+        598,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Một object JSON có các tên thuộc tính là chuỗi; kiểu dữ",
+      "x": 31,
+      "baseline_y": 399,
+      "bbox": [
+        32,
+        382,
+        583,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liệu của giá trị được xác định theo cú pháp. Trong Python,",
+      "x": 31,
+      "baseline_y": 424,
+      "bbox": [
+        32,
+        408,
+        611,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dict và văn bản JSON là hai đối tượng khác nhau. Cần tuần",
+      "x": 31,
+      "baseline_y": 449,
+      "bbox": [
+        32,
+        432,
+        617,
+        453
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tự hóa bằng thư viện thay vì ghép chuỗi thủ công để tránh",
+      "x": 31,
+      "baseline_y": 474,
+      "bbox": [
+        31,
+        456,
+        618,
+        478
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lỗi dấu nháy hoặc dấu gạch chéo. Trước khi lưu thành tệp",
+      "x": 31,
+      "baseline_y": 499,
+      "bbox": [
+        32,
+        482,
+        608,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "byte, còn phải chọn một encoding phù hợp như UTF-8.",
+      "x": 31,
+      "baseline_y": 524,
+      "bbox": [
+        32,
+        508,
+        577,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn mã tạo văn bản JSON rồi đọc lại. Hãy đối chiếu nội",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        31,
+        541,
+        590,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dung của trường term sau hai bước này và giải thích vai",
+      "x": 31,
+      "baseline_y": 583,
+      "bbox": [
+        32,
+        567,
+        591,
+        587
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trò của ensure_ascii. Không sửa một dấu thanh trong dữ",
+      "x": 31,
+      "baseline_y": 608,
+      "bbox": [
+        31,
+        591,
+        594,
+        613
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liệu đầu vào chỉ vì hình thức escape của một bản ghi trông",
+      "x": 31,
+      "baseline_y": 633,
+      "bbox": [
+        32,
+        616,
+        619,
+        637
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khác cách hiển thị trực tiếp.",
+      "x": 31,
+      "baseline_y": 658,
+      "bbox": [
+        32,
+        641,
+        311,
+        662
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giai đoạn",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        662,
+        189,
+        755,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối tượng",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        847,
+        187,
+        944,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần kiểm",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        187,
+        1144,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trước dumps",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        660,
+        226,
+        791,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dict Python",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        848,
+        227,
+        959,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tên và kiểu trường",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1050,
+        225,
+        1238,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau dumps",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        265,
+        773,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi JSON",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        848,
+        264,
+        959,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cú pháp, encoding",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        264,
+        1238,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau loads",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        662,
+        303,
+        758,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu đọc lại",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        848,
+        302,
+        988,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị tương",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1052,
+        302,
+        1176,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đương",
+      "x": 1051,
+      "baseline_y": 343,
+      "bbox": [
+        1052,
+        328,
+        1113,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một phép round trip giữ dữ liệu không bảo đảm mọi bộ mã",
+      "x": 655,
+      "baseline_y": 382,
+      "bbox": [
+        656,
+        366,
+        1240,
+        386
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hóa tạo cùng thứ tự thuộc tính hoặc khoảng trắng. Đối",
+      "x": 655,
+      "baseline_y": 407,
+      "bbox": [
+        656,
+        389,
+        1201,
+        411
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chiếu byte cần quy định thêm định dạng và encoding. Với",
+      "x": 655,
+      "baseline_y": 432,
+      "bbox": [
+        656,
+        415,
+        1235,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dữ liệu không tin cậy, kiểm cấu trúc và giới hạn kích",
+      "x": 655,
+      "baseline_y": 457,
+      "bbox": [
+        656,
+        440,
+        1179,
+        461
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thước; parse được JSON chưa chứng minh các trường có",
+      "x": 655,
+      "baseline_y": 482,
+      "bbox": [
+        655,
+        466,
+        1214,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đúng ý nghĩa ứng dụng.",
+      "x": 655,
+      "baseline_y": 507,
+      "bbox": [
+        656,
+        491,
+        896,
+        511
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: thêm một trường chuỗi có dấu nháy và một trường",
+      "x": 655,
+      "baseline_y": 541,
+      "bbox": [
+        656,
+        524,
+        1245,
+        545
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "là danh sách. Lưu, đọc lại và kiểm kiểu từng trường. So",
+      "x": 655,
+      "baseline_y": 566,
+      "bbox": [
+        656,
+        549,
+        1206,
+        570
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "văn bản có escape Unicode với văn bản hiện ký tự trực",
+      "x": 655,
+      "baseline_y": 591,
+      "bbox": [
+        655,
+        575,
+        1204,
+        595
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tiếp sau khi parse, rồi giải thích sự khác nhau giữa bằng",
+      "x": 655,
+      "baseline_y": 616,
+      "bbox": [
+        655,
+        598,
+        1216,
+        620
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhau về dữ liệu và giống nhau về byte. Không dùng eval",
+      "x": 655,
+      "baseline_y": 641,
+      "bbox": [
+        656,
+        624,
+        1222,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "để thay json.loads khi đọc văn bản JSON.",
+      "x": 655,
+      "baseline_y": 666,
+      "bbox": [
+        656,
+        649,
+        1064,
+        670
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        29,
+        11,
+        1245,
+        162
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        184,
+        534,
+        313
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        323,
+        628,
+        360
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        382,
+        618,
+        528
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        541,
+        619,
+        662
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        366,
+        1240,
+        511
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        524,
+        1245,
+        670
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://docs.python.org/3.12/library/json.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P029/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P029/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P029/target_alpha_v0.png",
+        "sources/P029/target_alpha_v1.png"
+      ],
+      "target_color": "#213448"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7640169270833334,
+        "coverage_70_80": true,
+        "M_pixels": 66,
+        "R_pixels": 2632,
+        "visible_word_count": 379,
+        "drawn_text_runs": 51,
+        "table_cells": 12,
+        "column_heights": [
+          492,
+          500
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": true,
+      "subject": "Tuần tự hóa chuỗi bằng JSON",
+      "actual_layout_template": "code_flow"
+    }
+  }
+}

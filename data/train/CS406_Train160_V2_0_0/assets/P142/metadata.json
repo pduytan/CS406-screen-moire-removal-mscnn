@@ -1,0 +1,674 @@
+{
+  "pair_id": "P142",
+  "target_values": [
+    "3.6",
+    "36"
+  ],
+  "target_anchor": {
+    "x": 301,
+    "baseline_y": 367,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      302,
+      348,
+      341,
+      367
+    ],
+    [
+      302,
+      348,
+      333,
+      367
+    ]
+  ],
+  "allowed_target_bbox": [
+    302,
+    348,
+    341,
+    367
+  ],
+  "roi_bbox": [
+    292,
+    338,
+    351,
+    377
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLưu lượng qua ống đo\nLưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống.\ne₁\ne₂\nx\ny\nDữ kiện cần phân tích\nLưu lượng đo được là {target} L/min.\nKết quả biểu diễn vận tốc trung bình theo\nmặt cắt. Tại từng điểm, vận tốc cục bộ có\nthể khác do hình dạng phân bố dòng. Khi\nso hai lần đo cần giữ cùng tiết diện và ghi\nvị trí đồng hồ để tránh trộn số liệu từ các\nđoạn ống khác nhau.\nMục\nGiá trị\nĐơn vị\nDiện tích ống\n20\ncm²\nLưu lượng\nTheo đề\nL/min\nVận tốc\nCần tính\nm/s\nĐổi sang m³/s và tính vận tốc với tiết diện 0.002\nm². Giữ nguyên đơn vị từng bước.\nỐng được giả định chảy đầy với tiết diện 20 cm².\nDùng lưu lượng theo đề chia cho diện tích tiết\ndiện để tìm vận tốc trung bình. Đổi L/min sang\nm³/s và cm² sang m² trước khi chia.\nTrình bày thứ tự kiểm: Đọc lưu lượng → Đổi đơn vị\n→ Tính vận tốc.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        907,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        133,
+        565,
+        281
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        312,
+        426,
+        372
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        391,
+        555,
+        568
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        296,
+        1218,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        370,
+        1226,
+        489
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        510,
+        1235,
+        566
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Lưu lượng qua ống đo",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        405,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        907,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "e₁",
+      "x": 220,
+      "baseline_y": 166,
+      "bbox": [
+        221,
+        155,
+        239,
+        166
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e₂",
+      "x": 350,
+      "baseline_y": 226,
+      "bbox": [
+        351,
+        215,
+        369,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x",
+      "x": 553,
+      "baseline_y": 281,
+      "bbox": [
+        553,
+        271,
+        563,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 31,
+      "baseline_y": 152,
+      "bbox": [
+        31,
+        142,
+        42,
+        156
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        312,
+        271,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lưu lượng đo được là ",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        33,
+        347,
+        292,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " L/min.",
+      "x": 343,
+      "baseline_y": 367,
+      "bbox": [
+        353,
+        348,
+        426,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kết quả biểu diễn vận tốc trung bình theo",
+      "x": 31,
+      "baseline_y": 413,
+      "bbox": [
+        33,
+        391,
+        554,
+        418
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mặt cắt. Tại từng điểm, vận tốc cục bộ có",
+      "x": 31,
+      "baseline_y": 443,
+      "bbox": [
+        33,
+        422,
+        552,
+        448
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thể khác do hình dạng phân bố dòng. Khi",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        31,
+        452,
+        546,
+        478
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "so hai lần đo cần giữ cùng tiết diện và ghi",
+      "x": 31,
+      "baseline_y": 503,
+      "bbox": [
+        32,
+        483,
+        555,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vị trí đồng hồ để tránh trộn số liệu từ các",
+      "x": 31,
+      "baseline_y": 533,
+      "bbox": [
+        31,
+        512,
+        544,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoạn ống khác nhau.",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        32,
+        543,
+        292,
+        568
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mục",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        135,
+        661,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        879,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1036,
+        135,
+        1099,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Diện tích ống",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        622,
+        171,
+        753,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        844,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cm²",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1073,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lưu lượng",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        719,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        818,
+        209,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L/min",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1090,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vận tốc",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        621,
+        247,
+        696,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        247,
+        902,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m/s",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        249,
+        1072,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đổi sang m³/s và tính vận tốc với tiết diện 0.002",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        615,
+        296,
+        1218,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "m². Giữ nguyên đơn vị từng bước.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        617,
+        327,
+        1035,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ống được giả định chảy đầy với tiết diện 20 cm².",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        616,
+        370,
+        1226,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng lưu lượng theo đề chia cho diện tích tiết",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        617,
+        404,
+        1190,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "diện để tìm vận tốc trung bình. Đổi L/min sang",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        433,
+        1197,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "m³/s và cm² sang m² trước khi chia.",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        464,
+        1058,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc lưu lượng → Đổi đơn vị",
+      "x": 615,
+      "baseline_y": 531,
+      "bbox": [
+        614,
+        510,
+        1235,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Tính vận tốc.",
+      "x": 615,
+      "baseline_y": 561,
+      "bbox": [
+        616,
+        541,
+        805,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5627701822916666,
+    "coverage_70_80": false,
+    "M_pixels": 279,
+    "R_pixels": 2301,
+    "visible_word_count": 196,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      451,
+      449
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc lưu lượng",
+      "Đổi đơn vị",
+      "Tính vận tốc"
+    ],
+    "table": {
+      "headers": [
+        "Mục",
+        "Giá trị",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Diện tích ống",
+          "20",
+          "cm²"
+        ],
+        [
+          "Lưu lượng",
+          "Theo đề",
+          "L/min"
+        ],
+        [
+          "Vận tốc",
+          "Cần tính",
+          "m/s"
+        ]
+      ]
+    },
+    "analysis": "Ống được giả định chảy đầy với tiết diện 20 cm². Dùng lưu lượng theo đề chia cho diện tích tiết diện để tìm vận tốc trung bình. Đổi L/min sang m³/s và cm² sang m² trước khi chia.",
+    "detail": "Kết quả biểu diễn vận tốc trung bình theo mặt cắt. Tại từng điểm, vận tốc cục bộ có thể khác do hình dạng phân bố dòng. Khi so hai lần đo cần giữ cùng tiết diện và ghi vị trí đồng hồ để tránh trộn số liệu từ các đoạn ống khác nhau.",
+    "intro": "Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống.",
+    "figure": "vectors",
+    "concept": "Đổi sang m³/s và tính vận tốc với tiết diện 0.002 m². Giữ nguyên đơn vị từng bước.",
+    "task": "Lưu lượng đo được là {target} L/min.",
+    "practice": "Trình bày thứ tự kiểm: Đọc lưu lượng → Đổi đơn vị → Tính vận tốc."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "54977aa1a70f3dbe041efbfbf6bb50cf8b99a1e482865f101cd2fd471fe849e4",
+    "v1.png": "4c8d9976d4b6bfdfcc9b160740a21c7b378904d98ab3d0cfce3d78f9bc8a16fd",
+    "R.png": "176c7b29a66b36e59d822f7de0a3ae321b5fcdafd1640033355c0031d2569b1b",
+    "M.png": "14426486a0e1337d0afa174c35224499b5ebddd0f9aa8647cf5c1e9c3823034d",
+    "common_canvas.png": "2babb6ddfcffddef718692df20e59bab89c54e9aa4df4d943c4fa3e0b919e135",
+    "target_alpha_v0.png": "19be09bf6b03fa2c5bd55b7393c19d87f6d2ff2fd7a0e9e675835796f65a8391",
+    "target_alpha_v1.png": "1f2787c8f5cc6bb521c28a21022ad4964dfd92551f8ef889179a805317a127ac",
+    "transcript_v0.txt": "15f9cfd4b7fa4534eec2d9128afe53720f5084b9558ca4612745e857bce35c6b",
+    "transcript_v1.txt": "d80802f63521abbf88077e26f773017c1d6dc7860ef29160da1403c5846a64fa"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F142",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    129,
+    165,
+    513,
+    549
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

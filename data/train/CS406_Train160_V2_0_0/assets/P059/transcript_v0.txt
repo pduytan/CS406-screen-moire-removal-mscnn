@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Kiểm phần dư quota theo luồng
+Quota còn lại là dung lượng chưa cấp sau khi trừ lượng đã dùng từ hạn mức từng luồng.
+Đọc hạn mức
+Tính phần dư
+So luồng
+Quota còn lại bằng hạn mức trừ số đã dùng trong
+cùng cửa sổ. Hai luồng dùng cùng đơn vị và thời
+điểm. Khi phần dư bằng 0, luồng đó đã dùng hết
+hạn mức trong mô hình bài.
+Với mỗi hàng, để riêng kết quả biểu thức và trạng
+thái của từng luồng. Thêm ví dụ với hai hạn mức
+ban đầu khác nhau để thấy cùng phần dư không
+phản ánh cùng mức sử dụng. Ghi tên cửa sổ theo
+dõi trong bảng.
+Kịch bản
+Luồng A
+Luồng B
+A
+10
+10
+B
+0
+0
+C
+10
+0
+Với a,b bằng 10,10 và 0,0, quyết định điều
+kiện nào gắn với việc cả hai đã hết quota.
+Dữ kiện cần phân tích
+Xét quota còn lại a - b = 0.
+Trình bày thứ tự kiểm: Đọc hạn mức → Tính
+phần dư → So luồng.

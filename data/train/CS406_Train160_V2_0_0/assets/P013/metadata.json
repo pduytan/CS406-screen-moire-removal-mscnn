@@ -1,0 +1,826 @@
+{
+  "pair_id": "P013",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F013",
+  "source_content_id": "cs406-pilot40-contextual:C013",
+  "title": "Danh sách chuỗi và hàm ánh xạ",
+  "topic": "Hiểu phép biến đổi từng chuỗi, thứ tự phần tử và dữ liệu Unicode trong Python.",
+  "context_type": "code",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_bo",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "soft_mint",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 141,
+    "baseline_y": 186,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nDanh sách chuỗi và hàm ánh xạ\nMột danh sách lưu một dãy phần tử có thứ tự. Hàm ánh xạ áp dụng một quy tắc cho từng phần tử để tạo dãy\nkết quả tương ứng. Ví dụ dùng chuỗi Unicode và không in sẵn kết quả chứa mục từ của biến thể.\nitems = [\"{target}\", \"sông\", \"núi\"]\ndef frame(text):\n    return \"[\" + text + \"]\"\n\nresult = [frame(x) for x in items]\nassert len(result) == len(items)\nChuỗi đầu vào\nframe(text)\nChuỗi đầu ra\nBảng dùng ví dụ khác để mô tả vai trò của từng bước. Khi kiểm\nhàm, thêm chuỗi rỗng và một chuỗi có khoảng trắng ở giữa;\nkhông loại chúng trước nếu quy tắc cần giữ nội dung. Số phần\ntử đầu ra là một tính chất có thể kiểm mà không tiết lộ giá trị\ncủa mục từ đang khảo sát. Chuỗi đầu vào vẫn được lưu để đối\nchiếu sau phép biến đổi.\nBài tập: thay hàm frame bằng một hàm thêm hậu tố cố định rồi\ndự đoán kết quả trên dữ liệu do bạn tự đặt. Viết kiểm thử cho\nthứ tự và độ dài danh sách. Nếu sau này dùng iterator, hãy nêu\nkhi nào phép biến đổi thực sự được thực hiện. Không đồng nhất\nviệc có thể duyệt một lần với việc luôn có một danh sách lưu sẵn\ntrong bộ nhớ.\nBước\nĐối tượng\nKiểm được\nĐọc phần tử\nMột chuỗi\nKhông đổi dấu\nGọi hàm\nQuy tắc frame\nĐúng biểu thức\nGom kết quả\nDanh sách mới\nGiữ thứ tự\nTrong list comprehension, biểu thức ở đầu được tính\ncho mỗi phần tử mà vòng lặp đưa ra. Các chuỗi là dữ\nliệu, không phải tên lệnh cần thực thi. Khi quy tắc là\nmột hàm thuần trên chuỗi, có thể kiểm riêng một\nphần tử rồi đối chiếu cả danh sách. Cần phân biệt\ntạo danh sách mới với sửa cấu trúc đầu vào tại chỗ.\nĐoạn mã nhận ba chuỗi rồi tạo một danh sách mới.\nGiữ nguyên chữ và dấu trong literal đang có. Thứ tự\nkết quả đi theo thứ tự phần tử được duyệt; không tự\nsắp lại theo bảng chữ cái nếu đề bài không yêu cầu.\nChưa có bảng đáp án của mã nguồn này.\nChỉ số bắt đầu từ 0; items[1] là phần tử thứ hai. Chỉ\nsố ngoài miền gây IndexError. Duyệt danh sách rỗng\nvẫn tạo danh sách rỗng.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P013/v0.png",
+      "transcript_path": "pairs/P013/transcript_v0.txt",
+      "target_text": "bo",
+      "target_ink_bbox": [
+        143,
+        161,
+        178,
+        186
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P013/v1.png",
+      "transcript_path": "pairs/P013/transcript_v1.txt",
+      "target_text": "bò",
+      "target_ink_bbox": [
+        143,
+        160,
+        178,
+        186
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    143,
+    160,
+    178,
+    186
+  ],
+  "roi_bbox": [
+    133,
+    150,
+    188,
+    196
+  ],
+  "roi_path": "pairs/P013/R.png",
+  "delta_mask_path": "pairs/P013/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Danh sách chuỗi và hàm ánh xạ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        581,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một danh sách lưu một dãy phần tử có thứ tự. Hàm ánh xạ áp dụng một quy tắc cho từng phần tử để tạo dãy",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1229,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kết quả tương ứng. Ví dụ dùng chuỗi Unicode và không in sẵn kết quả chứa mục từ của biến thể.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1095,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "    return \"[\" + text + \"]\"",
+      "x": 31,
+      "baseline_y": 232,
+      "bbox": [
+        76,
+        218,
+        325,
+        236
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "result = [frame(x) for x in items]",
+      "x": 31,
+      "baseline_y": 282,
+      "bbox": [
+        32,
+        268,
+        401,
+        286
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "assert len(result) == len(items)",
+      "x": 31,
+      "baseline_y": 307,
+      "bbox": [
+        32,
+        293,
+        380,
+        310
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Chuỗi đầu vào",
+      "x": 35,
+      "baseline_y": 346,
+      "bbox": [
+        36,
+        330,
+        164,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "frame(text)",
+      "x": 265,
+      "baseline_y": 346,
+      "bbox": [
+        265,
+        332,
+        367,
+        348
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chuỗi đầu ra",
+      "x": 495,
+      "baseline_y": 346,
+      "bbox": [
+        496,
+        330,
+        608,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng dùng ví dụ khác để mô tả vai trò của từng bước. Khi kiểm",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        32,
+        380,
+        663,
+        401
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hàm, thêm chuỗi rỗng và một chuỗi có khoảng trắng ở giữa;",
+      "x": 31,
+      "baseline_y": 422,
+      "bbox": [
+        32,
+        404,
+        631,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không loại chúng trước nếu quy tắc cần giữ nội dung. Số phần",
+      "x": 31,
+      "baseline_y": 447,
+      "bbox": [
+        32,
+        429,
+        655,
+        451
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tử đầu ra là một tính chất có thể kiểm mà không tiết lộ giá trị",
+      "x": 31,
+      "baseline_y": 472,
+      "bbox": [
+        31,
+        455,
+        643,
+        476
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "của mục từ đang khảo sát. Chuỗi đầu vào vẫn được lưu để đối",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        32,
+        480,
+        649,
+        501
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chiếu sau phép biến đổi.",
+      "x": 31,
+      "baseline_y": 522,
+      "bbox": [
+        32,
+        505,
+        276,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: thay hàm frame bằng một hàm thêm hậu tố cố định rồi",
+      "x": 31,
+      "baseline_y": 556,
+      "bbox": [
+        32,
+        538,
+        664,
+        560
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dự đoán kết quả trên dữ liệu do bạn tự đặt. Viết kiểm thử cho",
+      "x": 31,
+      "baseline_y": 581,
+      "bbox": [
+        32,
+        564,
+        647,
+        585
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thứ tự và độ dài danh sách. Nếu sau này dùng iterator, hãy nêu",
+      "x": 31,
+      "baseline_y": 606,
+      "bbox": [
+        31,
+        589,
+        664,
+        610
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khi nào phép biến đổi thực sự được thực hiện. Không đồng nhất",
+      "x": 31,
+      "baseline_y": 631,
+      "bbox": [
+        32,
+        614,
+        670,
+        635
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "việc có thể duyệt một lần với việc luôn có một danh sách lưu sẵn",
+      "x": 31,
+      "baseline_y": 656,
+      "bbox": [
+        31,
+        639,
+        679,
+        660
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trong bộ nhớ.",
+      "x": 31,
+      "baseline_y": 681,
+      "bbox": [
+        31,
+        665,
+        165,
+        685
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bước",
+      "x": 721,
+      "baseline_y": 177,
+      "bbox": [
+        722,
+        161,
+        770,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối tượng",
+      "x": 901,
+      "baseline_y": 177,
+      "bbox": [
+        901,
+        160,
+        998,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm được",
+      "x": 1081,
+      "baseline_y": 177,
+      "bbox": [
+        1082,
+        160,
+        1185,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc phần tử",
+      "x": 721,
+      "baseline_y": 215,
+      "bbox": [
+        721,
+        198,
+        845,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một chuỗi",
+      "x": 901,
+      "baseline_y": 215,
+      "bbox": [
+        902,
+        199,
+        997,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không đổi dấu",
+      "x": 1081,
+      "baseline_y": 215,
+      "bbox": [
+        1082,
+        198,
+        1224,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gọi hàm",
+      "x": 721,
+      "baseline_y": 253,
+      "bbox": [
+        722,
+        237,
+        804,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy tắc frame",
+      "x": 901,
+      "baseline_y": 253,
+      "bbox": [
+        902,
+        235,
+        1043,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng biểu thức",
+      "x": 1081,
+      "baseline_y": 253,
+      "bbox": [
+        1081,
+        236,
+        1236,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gom kết quả",
+      "x": 721,
+      "baseline_y": 291,
+      "bbox": [
+        722,
+        274,
+        849,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Danh sách mới",
+      "x": 901,
+      "baseline_y": 291,
+      "bbox": [
+        902,
+        275,
+        1047,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ thứ tự",
+      "x": 1081,
+      "baseline_y": 291,
+      "bbox": [
+        1082,
+        275,
+        1184,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trong list comprehension, biểu thức ở đầu được tính",
+      "x": 715,
+      "baseline_y": 331,
+      "bbox": [
+        714,
+        314,
+        1237,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cho mỗi phần tử mà vòng lặp đưa ra. Các chuỗi là dữ",
+      "x": 715,
+      "baseline_y": 356,
+      "bbox": [
+        716,
+        339,
+        1245,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liệu, không phải tên lệnh cần thực thi. Khi quy tắc là",
+      "x": 715,
+      "baseline_y": 381,
+      "bbox": [
+        716,
+        363,
+        1240,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một hàm thuần trên chuỗi, có thể kiểm riêng một",
+      "x": 715,
+      "baseline_y": 406,
+      "bbox": [
+        716,
+        389,
+        1209,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phần tử rồi đối chiếu cả danh sách. Cần phân biệt",
+      "x": 715,
+      "baseline_y": 431,
+      "bbox": [
+        716,
+        414,
+        1214,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tạo danh sách mới với sửa cấu trúc đầu vào tại chỗ.",
+      "x": 715,
+      "baseline_y": 456,
+      "bbox": [
+        715,
+        439,
+        1229,
+        460
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn mã nhận ba chuỗi rồi tạo một danh sách mới.",
+      "x": 715,
+      "baseline_y": 490,
+      "bbox": [
+        715,
+        473,
+        1226,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ nguyên chữ và dấu trong literal đang có. Thứ tự",
+      "x": 715,
+      "baseline_y": 515,
+      "bbox": [
+        716,
+        498,
+        1237,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kết quả đi theo thứ tự phần tử được duyệt; không tự",
+      "x": 715,
+      "baseline_y": 540,
+      "bbox": [
+        716,
+        523,
+        1241,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sắp lại theo bảng chữ cái nếu đề bài không yêu cầu.",
+      "x": 715,
+      "baseline_y": 565,
+      "bbox": [
+        716,
+        547,
+        1237,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chưa có bảng đáp án của mã nguồn này.",
+      "x": 715,
+      "baseline_y": 590,
+      "bbox": [
+        716,
+        573,
+        1125,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ số bắt đầu từ 0; items[1] là phần tử thứ hai. Chỉ",
+      "x": 715,
+      "baseline_y": 624,
+      "bbox": [
+        716,
+        606,
+        1231,
+        628
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "số ngoài miền gây IndexError. Duyệt danh sách rỗng",
+      "x": 715,
+      "baseline_y": 649,
+      "bbox": [
+        716,
+        632,
+        1240,
+        653
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vẫn tạo danh sách rỗng.",
+      "x": 715,
+      "baseline_y": 674,
+      "bbox": [
+        715,
+        658,
+        956,
+        678
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1229,
+        135
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        160,
+        401,
+        310
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        321,
+        686,
+        358
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        380,
+        663,
+        526
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        538,
+        679,
+        685
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        712,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        714,
+        314,
+        1245,
+        460
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        715,
+        473,
+        1241,
+        594
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        715,
+        606,
+        1240,
+        678
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://docs.python.org/3.12/tutorial/datastructures.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P013/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P013/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P013/target_alpha_v0.png",
+        "sources/P013/target_alpha_v1.png"
+      ],
+      "target_color": "#253d35"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7342708333333333,
+        "coverage_70_80": true,
+        "M_pixels": 27,
+        "R_pixels": 2530,
+        "visible_word_count": 423,
+        "drawn_text_runs": 51,
+        "table_cells": 12,
+        "column_heights": [
+          542,
+          535
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Danh sách chuỗi và hàm ánh xạ",
+      "actual_layout_template": "code_table"
+    }
+  }
+}

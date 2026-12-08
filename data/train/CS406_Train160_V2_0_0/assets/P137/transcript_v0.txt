@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đánh giá tuổi bản chụp dữ liệu
+Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh.
+Đọc mốc lưu
+Tính tuổi
+Rà hạn
+Dữ kiện cần phân tích
+Cho dùng snapshot khi tuổi a < 30 phút.
+Tuổi được tính từ lúc ghi xong snapshot đến
+lúc cần đọc. Chuyển cả hai thời điểm sang
+cùng thang và dùng số phút chưa làm tròn
+khi so với biên. Nếu tuổi âm, làm rõ mốc
+thời gian trước khi đưa bản đó vào bảng.
+Trình bày thứ tự kiểm: Đọc mốc lưu → Tính
+tuổi → Rà hạn.
+Bản chụp
+Tuổi
+Mốc cần xét
+A
+29 phút
+Trước biên
+B
+30 phút
+Tại biên
+C
+31 phút
+Sau biên
+Dùng a bằng 29, 30, 31 phút, ghi quyết định bằng
+bảng. Kiểm riêng trường hợp đồng hồ quay lùi.
+Dùng thời gian trôi qua từ đồng hồ đơn điệu khi
+thực hiện trong cùng tiến trình. Kiểm riêng
+snapshot ở phút thứ 30 và ghi cách hiểu biên vào
+kết quả. Khi cần kiểm nội dung bản chụp, đọc
+thêm hash dữ liệu và mã định dạng đã lưu.

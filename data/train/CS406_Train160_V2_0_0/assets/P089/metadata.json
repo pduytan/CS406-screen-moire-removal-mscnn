@@ -1,0 +1,700 @@
+{
+  "pair_id": "P089",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 350,
+    "baseline_y": 253,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      353,
+      234,
+      374,
+      251
+    ],
+    [
+      353,
+      234,
+      374,
+      253
+    ]
+  ],
+  "allowed_target_bbox": [
+    353,
+    234,
+    374,
+    253
+  ],
+  "roi_bbox": [
+    343,
+    224,
+    384,
+    263
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nCận chiều dài cạnh tam giác\nKiểm cận số trong bài được làm trước bước kiểm bất đẳng thức tam giác.\nLọc số\nKiểm tam giác\nGhi kết quả\nDữ kiện cần phân tích\nChấp nhận độ dài x khi x {target} 9 cm.\nTrình bày thứ tự kiểm: Lọc số → Kiểm tam giác\n→ Ghi kết quả.\nMột tiêu chí lọc có thể do bài toán đặt thêm\nngoài các ràng buộc hình học. Ở đây, sau bước\nlọc theo số, một ứng viên chỉ dùng được để\ndựng hình nếu tổng độ dài của hai cạnh bất kỳ\nlớn hơn cạnh còn lại. Nêu rõ cặp điều kiện nào\nloại ứng viên ở từng hàng và ghi riêng kết quả\ncuối.\nỨng viên\nHai cạnh cố định\nViệc cần kiểm\n8 cm\n5 và 6 cm\nHai kiểm tra\n9 cm\n5 và 6 cm\nĐúng cận trên\n10 cm\n5 và 6 cm\nHai kiểm tra\nPhân loại x bằng 8, 9, 10 ở bước cận. Với hai\ncạnh cố định 5 và 6 cm, kiểm riêng điều kiện\ntam giác.\nCận được đặt cho một công đoạn. Hai cạnh đã\ncho cho phép suy thêm cận từ định lý tam\ngiác. Ghi bảng hai cột quyết định, một cho\ndòng điều kiện và một cho khả năng tạo tam\ngiác, để tránh trộn hai tiêu chí.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        829,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        453,
+        258
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        279,
+        611,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        356,
+        622,
+        557
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        296,
+        1216,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        404,
+        1234,
+        549
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Cận chiều dài cạnh tam giác",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        518,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Kiểm cận số trong bài được làm trước bước kiểm bất đẳng thức tam giác.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        829,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lọc số",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        92,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm tam giác",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        246,
+        134,
+        375,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi kết quả",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        134,
+        557,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 212,
+      "bbox": [
+        33,
+        193,
+        271,
+        217
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chấp nhận độ dài x khi x ",
+      "x": 31,
+      "baseline_y": 253,
+      "bbox": [
+        32,
+        233,
+        341,
+        258
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 9 cm.",
+      "x": 377,
+      "baseline_y": 253,
+      "bbox": [
+        386,
+        235,
+        453,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Lọc số → Kiểm tam giác",
+      "x": 31,
+      "baseline_y": 300,
+      "bbox": [
+        30,
+        279,
+        611,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Ghi kết quả.",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        310,
+        210,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một tiêu chí lọc có thể do bài toán đặt thêm",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        33,
+        356,
+        579,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngoài các ràng buộc hình học. Ở đây, sau bước",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        33,
+        382,
+        622,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lọc theo số, một ứng viên chỉ dùng được để",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        33,
+        416,
+        575,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dựng hình nếu tổng độ dài của hai cạnh bất kỳ",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        32,
+        446,
+        616,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lớn hơn cạnh còn lại. Nêu rõ cặp điều kiện nào",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        33,
+        477,
+        610,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "loại ứng viên ở từng hàng và ghi riêng kết quả",
+      "x": 31,
+      "baseline_y": 527,
+      "bbox": [
+        33,
+        507,
+        610,
+        532
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cuối.",
+      "x": 31,
+      "baseline_y": 557,
+      "bbox": [
+        32,
+        537,
+        89,
+        557
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ứng viên",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        131,
+        751,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai cạnh cố định",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        133,
+        1013,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần kiểm",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        133,
+        1190,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 cm",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        173,
+        709,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 và 6 cm",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        172,
+        944,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai kiểm tra",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        171,
+        1172,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 cm",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        709,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 và 6 cm",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        210,
+        944,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng cận trên",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        210,
+        1193,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 cm",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        663,
+        249,
+        722,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 và 6 cm",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        248,
+        944,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai kiểm tra",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        247,
+        1172,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phân loại x bằng 8, 9, 10 ở bước cận. Với hai",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        296,
+        1211,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cạnh cố định 5 và 6 cm, kiểm riêng điều kiện",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        326,
+        1216,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tam giác.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        655,
+        357,
+        770,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Cận được đặt cho một công đoạn. Hai cạnh đã",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        656,
+        404,
+        1234,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cho cho phép suy thêm cận từ định lý tam",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        434,
+        1185,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giác. Ghi bảng hai cột quyết định, một cho",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        656,
+        464,
+        1189,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng điều kiện và một cho khả năng tạo tam",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        656,
+        494,
+        1216,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giác, để tránh trộn hai tiêu chí.",
+      "x": 655,
+      "baseline_y": 544,
+      "bbox": [
+        656,
+        523,
+        1041,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5438172743055556,
+    "coverage_70_80": false,
+    "M_pixels": 239,
+    "R_pixels": 1599,
+    "visible_word_count": 241,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      445,
+      432
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Lọc số",
+      "Kiểm tam giác",
+      "Ghi kết quả"
+    ],
+    "table": {
+      "headers": [
+        "Ứng viên",
+        "Hai cạnh cố định",
+        "Việc cần kiểm"
+      ],
+      "rows": [
+        [
+          "8 cm",
+          "5 và 6 cm",
+          "Hai kiểm tra"
+        ],
+        [
+          "9 cm",
+          "5 và 6 cm",
+          "Đúng cận trên"
+        ],
+        [
+          "10 cm",
+          "5 và 6 cm",
+          "Hai kiểm tra"
+        ]
+      ]
+    },
+    "analysis": "Cận được đặt cho một công đoạn. Hai cạnh đã cho cho phép suy thêm cận từ định lý tam giác. Ghi bảng hai cột quyết định, một cho dòng điều kiện và một cho khả năng tạo tam giác, để tránh trộn hai tiêu chí.",
+    "detail": "Một tiêu chí lọc có thể do bài toán đặt thêm ngoài các ràng buộc hình học. Ở đây, sau bước lọc theo số, một ứng viên chỉ dùng được để dựng hình nếu tổng độ dài của hai cạnh bất kỳ lớn hơn cạnh còn lại. Nêu rõ cặp điều kiện nào loại ứng viên ở từng hàng và ghi riêng kết quả cuối.",
+    "intro": "Kiểm cận số trong bài được làm trước bước kiểm bất đẳng thức tam giác.",
+    "figure": "mapping",
+    "concept": "Phân loại x bằng 8, 9, 10 ở bước cận. Với hai cạnh cố định 5 và 6 cm, kiểm riêng điều kiện tam giác.",
+    "task": "Chấp nhận độ dài x khi x {target} 9 cm.",
+    "practice": "Trình bày thứ tự kiểm: Lọc số → Kiểm tam giác → Ghi kết quả."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "29e7eedb609a326e6b9ccb02413b30b56666ded0db51356eaba60f934774a0bc",
+    "v1.png": "24ce75cb95e5244c57c2e441e991fede1af863a0aa753f00ff4015911a0ff6d5",
+    "R.png": "4f51c9b7c9b08e9c3a6e7a5c6fc48206892ee6f4c26c6f1bed2360257b8ccdba",
+    "M.png": "089e8068409ccf916e4d165539ddda9255543d9de62b787ed543c0618108bc13",
+    "common_canvas.png": "25270fc5900e415dbc176b9d266bf18bf1d38f1fa75cc6e31d5bb69a8cc62996",
+    "target_alpha_v0.png": "7df07e6130233c56ffc7a42238a78595261b75db462ab84ac31c26ef8c43647a",
+    "target_alpha_v1.png": "c3f83aa7773c430f67cd1b5838cda235ae1dc10a99e67ae65b3c7b6cea01f993",
+    "transcript_v0.txt": "cf1286040dfee422df1a06a504b30a600bb2f75f2733974c7574a9db92a370ad",
+    "transcript_v1.txt": "0276c352eb549ccdebb2c7cb958e52cf2484d1023f54634cf8c25d1c660614a5"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F089",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    171,
+    51,
+    555,
+    435
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

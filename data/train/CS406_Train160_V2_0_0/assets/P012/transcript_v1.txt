@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Cây cú pháp của điều kiện đại số
+Cây cú pháp biểu diễn cách các thành phần được kết hợp trong một biểu thức. Thứ tự ưu tiên toán tử và cấu
+trúc quan hệ phải được xác định trước khi đánh giá giá trị. Ví dụ cây ở đây độc lập với dòng đầu vào cần phân
+tích.
++
+m
+*
+n
+k
+Ở một cây biểu thức, lá thường biểu diễn tên hoặc literal,
+còn nút trong biểu diễn phép toán. Một chuỗi quan hệ cần
+một cấu trúc biểu diễn phù hợp thay vì mặc định là một
+phép toán nhị phân. Trình phân tích phải dựa trên ngữ
+pháp đã chọn. Ký hiệu toán học trên trang chưa tự động là
+một câu lệnh hợp lệ trong một ngôn ngữ lập trình bất kỳ.
+Dữ kiện cần phân tích
+Dòng đầu vào: a = b = c. Hãy phân tích cấu trúc toán học
+của dòng này rồi đề xuất cách lưu các phép toán và quan
+hệ. Mọi biến là đại lượng thực chưa gán giá trị. Chưa vẽ
+cây đáp án hoặc công bố giá trị cho dòng đầu vào.
+Loại nút
+Dữ liệu cần giữ
+Câu hỏi kiểm
+Tên biến
+Tên chính xác
+Có mất ký tự?
+Phép toán
+Toán tử, con
+Đúng thứ tự?
+Quan hệ
+Các vế liên hệ
+Đủ ràng buộc?
+Cây minh họa cho biểu thức m + n*k có nút cộng ở gốc và
+phép nhân ở một nhánh. Nó giúp thảo luận vai trò của cấu
+trúc, không cung cấp cây cho điều kiện đang khảo sát. Khi
+làm bộ phân tích, cần kiểm việc giữ tên biến, loại nút và
+thứ tự toán hạng. Hai cây có cùng số nút vẫn có thể biểu
+diễn hai phép tính khác nhau.
+Bài tập: viết một cấu trúc dữ liệu cho nút lá, nút phép toán
+và danh sách quan hệ. Duyệt cấu trúc để in lại biểu thức
+có ngoặc, rồi đối chiếu với cách hiểu ban đầu. Dùng một
+biểu thức phụ có cả cộng và nhân để kiểm thứ tự ưu tiên.
+Không chạy một chuỗi bằng eval chỉ để thay cho bước xác
+định ngữ pháp và kiểm đầu vào.

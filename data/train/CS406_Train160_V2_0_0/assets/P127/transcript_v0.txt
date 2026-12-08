@@ -1,0 +1,37 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu hai giá trị sau khử nền
+Hiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau.
+Lấy B và F
+Kiểm biểu thức
+Ghi mask
+Hai mức đều lấy tại cùng một tọa độ nên trường
+hợp ảnh lệch không thuộc giả định. Dùng bảng để
+phân loại từng mẫu theo biểu thức đã cho. Nếu
+làm với ảnh thực, kiểm cưỡng bức kiểu số trước
+khi trừ để tránh hiệu âm bị cuộn vòng.
+Giả sử giá trị B là ước lượng nền được lưu cho mỗi
+điểm và F là giá trị quan sát cùng thang đo. Lập
+bảng ghi từng giá trị trước khi biến đổi để có thể
+kiểm ngược. Khi một pixel bị che bởi vật thể di
+chuyển, giá trị F có thể khác B. Nhận xét giới hạn
+của ví dụ ba mẫu nếu mức nền thay đổi dần theo
+thời gian.
+Mẫu
+B
+F
+A
+4
+4
+B
+0
+0
+C
+4
+0
+Thử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả
+điều kiện diễn đạt bằng từ.
+Dữ kiện cần phân tích
+Xét B - F = 0 cho hai giá trị mức xám tại
+cùng tọa độ.
+Trình bày thứ tự kiểm: Lấy B và F → Kiểm
+biểu thức → Ghi mask.

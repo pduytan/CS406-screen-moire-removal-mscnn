@@ -1,0 +1,648 @@
+{
+  "pair_id": "P054",
+  "target_values": [
+    "sửa",
+    "sữa"
+  ],
+  "target_anchor": {
+    "x": 327,
+    "baseline_y": 253,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      328,
+      227,
+      381,
+      253
+    ],
+    [
+      328,
+      228,
+      381,
+      253
+    ]
+  ],
+  "allowed_target_bbox": [
+    328,
+    227,
+    381,
+    253
+  ],
+  "roi_bbox": [
+    318,
+    217,
+    391,
+    263
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMã hàng đợi công việc thủ công\nHàng đợi công việc giữ mã tuyến ở metadata và xử lý theo thứ tự nạp khi cùng độ ưu tiên.\nNhập mã\nLọc đúng\nLấy đầu\nDữ kiện cần phân tích\nMã tuyến công việc là “{target}”.\nTrình bày thứ tự kiểm: Nhập mã → Lọc đúng\n→ Lấy đầu.\nNếu có nhiều việc trùng tuyến và ưu tiên,\ndùng thời điểm nhận và ID để sắp thứ tự ổn\nđịnh. Ghi số việc còn lại sau lọc rồi ghi phần\ntử được chọn. Thử làm lại với bộ lọc đã bỏ\ndấu để quan sát trường hợp ghép nhầm.\nViệc\nTuyến\nƯu tiên\nT11\nsữa\n2\nT12\nsửa\n2\nT13\nsửa\n4\nThử hai mã tương tự với cùng mức ưu tiên, đối\nchiếu bộ lọc chính xác trước khi lấy phần tử đầu.\nMã tuyến chọn một luồng xử lý. Hãy so chuỗi\nđúng ký tự sau khi chuẩn hóa NFC. Thứ tự ưu tiên\nchỉ được áp dụng sau khi lọc tuyến, vì hai tuyến\nkhác nhau có thể tình cờ dùng cùng mức ưu tiên.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1024,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        193,
+        403,
+        258
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        279,
+        580,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        357,
+        581,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        297,
+        1224,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        372,
+        1235,
+        489
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Mã hàng đợi công việc thủ công",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        577,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Hàng đợi công việc giữ mã tuyến ở metadata và xử lý theo thứ tự nạp khi cùng độ ưu tiên.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1024,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhập mã",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        115,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lọc đúng",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        135,
+        312,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lấy đầu",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        134,
+        499,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 212,
+      "bbox": [
+        33,
+        193,
+        271,
+        217
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã tuyến công việc là “",
+      "x": 31,
+      "baseline_y": 253,
+      "bbox": [
+        33,
+        233,
+        325,
+        258
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 384,
+      "baseline_y": 253,
+      "bbox": [
+        386,
+        235,
+        403,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Nhập mã → Lọc đúng",
+      "x": 31,
+      "baseline_y": 300,
+      "bbox": [
+        30,
+        279,
+        580,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Lấy đầu.",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        310,
+        165,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu có nhiều việc trùng tuyến và ưu tiên,",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        33,
+        357,
+        551,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng thời điểm nhận và ID để sắp thứ tự ổn",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        32,
+        386,
+        576,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "định. Ghi số việc còn lại sau lọc rồi ghi phần",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        32,
+        417,
+        581,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tử được chọn. Thử làm lại với bộ lọc đã bỏ",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        31,
+        447,
+        554,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu để quan sát trường hợp ghép nhầm.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        32,
+        476,
+        536,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        621,
+        134,
+        663,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tuyến",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        818,
+        133,
+        879,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ưu tiên",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1109,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T11",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        620,
+        173,
+        657,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sữa",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        172,
+        853,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1047,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T12",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        620,
+        211,
+        657,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sửa",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        210,
+        853,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1047,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T13",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        620,
+        249,
+        658,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sửa",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        248,
+        853,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1036,
+        249,
+        1048,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thử hai mã tương tự với cùng mức ưu tiên, đối",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        614,
+        297,
+        1195,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu bộ lọc chính xác trước khi lấy phần tử đầu.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        327,
+        1224,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mã tuyến chọn một luồng xử lý. Hãy so chuỗi",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        617,
+        372,
+        1180,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng ký tự sau khi chuẩn hóa NFC. Thứ tự ưu tiên",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        616,
+        403,
+        1235,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chỉ được áp dụng sau khi lọc tuyến, vì hai tuyến",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        434,
+        1215,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác nhau có thể tình cờ dùng cùng mức ưu tiên.",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        463,
+        1231,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.49344618055555556,
+    "coverage_70_80": false,
+    "M_pixels": 50,
+    "R_pixels": 3358,
+    "visible_word_count": 197,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      385,
+      372
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Nhập mã",
+      "Lọc đúng",
+      "Lấy đầu"
+    ],
+    "table": {
+      "headers": [
+        "Việc",
+        "Tuyến",
+        "Ưu tiên"
+      ],
+      "rows": [
+        [
+          "T11",
+          "sữa",
+          "2"
+        ],
+        [
+          "T12",
+          "sửa",
+          "2"
+        ],
+        [
+          "T13",
+          "sửa",
+          "4"
+        ]
+      ]
+    },
+    "analysis": "Mã tuyến chọn một luồng xử lý. Hãy so chuỗi đúng ký tự sau khi chuẩn hóa NFC. Thứ tự ưu tiên chỉ được áp dụng sau khi lọc tuyến, vì hai tuyến khác nhau có thể tình cờ dùng cùng mức ưu tiên.",
+    "detail": "Nếu có nhiều việc trùng tuyến và ưu tiên, dùng thời điểm nhận và ID để sắp thứ tự ổn định. Ghi số việc còn lại sau lọc rồi ghi phần tử được chọn. Thử làm lại với bộ lọc đã bỏ dấu để quan sát trường hợp ghép nhầm.",
+    "intro": "Hàng đợi công việc giữ mã tuyến ở metadata và xử lý theo thứ tự nạp khi cùng độ ưu tiên.",
+    "figure": "mapping",
+    "concept": "Thử hai mã tương tự với cùng mức ưu tiên, đối chiếu bộ lọc chính xác trước khi lấy phần tử đầu.",
+    "task": "Mã tuyến công việc là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Nhập mã → Lọc đúng → Lấy đầu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "202f8085278964a3677d4a42f30bd2caf2cf0f21bf09536b43159adb44b157c6",
+    "v1.png": "c26212ec9a9897018e4ddb330c5d4416b987c3738d6cbc31fe83f23ccdd1d679",
+    "R.png": "52d21087af53daeb80b71130d73b75f943b41adb142f65f75a27da4fc586d6cb",
+    "M.png": "87c8bdb6c267285ba77ab19b163fe3885d5a43def9cf52007cc6efecd8057aa3",
+    "common_canvas.png": "dd1514d469f4aed84dff0faac67aaca3fc2c754a850ba777b83db979a3b90a12",
+    "target_alpha_v0.png": "4be375e9dea6ce8776709553ebdc9d7194eb3d8fdfec9e6b48c7fe050a290647",
+    "target_alpha_v1.png": "0d25a536ef9f06869de32475af21c1b3c92c67f93e98b29eed5fcc23301905a4",
+    "transcript_v0.txt": "b1c9107c9775c88360c3674e3be73fe33f55f658b099412995d990539ef3db3d",
+    "transcript_v1.txt": "0d051681b040bd6ff14d335752ee5ecb9b4b54d389329291f5c71fbdbaa4c16e"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F054",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    162,
+    48,
+    546,
+    432
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

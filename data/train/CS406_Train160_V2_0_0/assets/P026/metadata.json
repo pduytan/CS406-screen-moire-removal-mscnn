@@ -1,0 +1,756 @@
+{
+  "pair_id": "P026",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F026",
+  "source_content_id": "cs406-pilot40-contextual:C026",
+  "title": "Nồng độ khối lượng trong dung dịch",
+  "topic": "Dùng C = m/V, kiểm đơn vị g và L; dữ liệu chỉ là bài tập lý thuyết.",
+  "context_type": "table",
+  "edit_type": "decimal",
+  "target_ref": "dec_12",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "compact_table",
+  "style_id": "light_paper",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 232,
+    "baseline_y": 558,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNồng độ khối lượng trong dung dịch\nNồng độ khối lượng cho biết lượng chất tan theo khối lượng trong một thể tích dung dịch. Bảng là bài tập lý\nthuyết, không phải hướng dẫn pha hóa chất hoặc kết quả thí nghiệm. Các biến được giữ ký hiệu để không in\nđáp số phụ thuộc dữ kiện.\nV\nDùng C = m/V với m là khối lượng chất tan và V là thể tích\ndung dịch cuối. Nếu m tính bằng gram và V bằng lít thì\nđơn vị C là g/L. Thể tích dung dịch không mặc nhiên bằng\nthể tích dung môi trước khi hòa tan. Khi đổi đơn vị, cần đổi\ncả giá trị số theo cùng quy tắc, không chỉ thay nhãn đơn vị\ntrong bảng.\nDữ kiện cần phân tích\nNồng độ đề bài C = {target} g/L. Hãy chọn một thể tích dung\ndịch để lập biểu thức khối lượng chất tan cần xét. Chưa\ntính một giá trị khối lượng cụ thể cho dữ kiện này. Hình\ncốc chỉ mô tả đối tượng và ký hiệu, không biểu diễn nồng\nđộ bằng màu hoặc mức cao của chất lỏng.\nKý hiệu\nĐịnh nghĩa trong\nbài\nĐơn vị\nC\nNồng độ khối\nlượng\ng/L\nm\nKhối lượng chất\ntan\ng\nV\nThể tích dung\ndịch\nL\nTrước phép tính, ghi đại lượng đã cho, lượng cần tìm và\nđơn vị. Với dữ liệu đo thật còn phải nêu độ không đảm bảo\nvà điều kiện đo thể tích. Bài tập ký hiệu này không có các\nthông tin đo đó và không được giới thiệu như bằng chứng\nthực nghiệm.\nBài tập: lập hai phép tính với hai thể tích tự chọn và kiểm\nthứ nguyên. Chuyển một trường hợp từ lít sang mili lít để\nđối chiếu. Giữ rõ C, m, V trong lời giải. Phân biệt nồng độ\nkhối lượng với phần khối lượng khi đọc một nhãn dữ liệu\nkhác.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P026/v0.png",
+      "transcript_path": "pairs/P026/transcript_v0.txt",
+      "target_text": "1.2",
+      "target_ink_bbox": [
+        234,
+        539,
+        271,
+        558
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P026/v1.png",
+      "transcript_path": "pairs/P026/transcript_v1.txt",
+      "target_text": "12",
+      "target_ink_bbox": [
+        234,
+        539,
+        263,
+        558
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    234,
+    539,
+    271,
+    558
+  ],
+  "roi_bbox": [
+    224,
+    529,
+    281,
+    568
+  ],
+  "roi_path": "pairs/P026/R.png",
+  "delta_mask_path": "pairs/P026/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Nồng độ khối lượng trong dung dịch",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        647,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Nồng độ khối lượng cho biết lượng chất tan theo khối lượng trong một thể tích dung dịch. Bảng là bài tập lý",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1212,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thuyết, không phải hướng dẫn pha hóa chất hoặc kết quả thí nghiệm. Các biến được giữ ký hiệu để không in",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        31,
+        111,
+        1224,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đáp số phụ thuộc dữ kiện.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        138,
+        315,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "V",
+      "x": 320,
+      "baseline_y": 288,
+      "bbox": [
+        320,
+        270,
+        337,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dùng C = m/V với m là khối lượng chất tan và V là thể tích",
+      "x": 31,
+      "baseline_y": 359,
+      "bbox": [
+        32,
+        342,
+        615,
+        363
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dung dịch cuối. Nếu m tính bằng gram và V bằng lít thì",
+      "x": 31,
+      "baseline_y": 384,
+      "bbox": [
+        32,
+        366,
+        583,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đơn vị C là g/L. Thể tích dung dịch không mặc nhiên bằng",
+      "x": 31,
+      "baseline_y": 409,
+      "bbox": [
+        32,
+        391,
+        609,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thể tích dung môi trước khi hòa tan. Khi đổi đơn vị, cần đổi",
+      "x": 31,
+      "baseline_y": 434,
+      "bbox": [
+        31,
+        417,
+        618,
+        438
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cả giá trị số theo cùng quy tắc, không chỉ thay nhãn đơn vị",
+      "x": 31,
+      "baseline_y": 459,
+      "bbox": [
+        32,
+        441,
+        620,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trong bảng.",
+      "x": 31,
+      "baseline_y": 484,
+      "bbox": [
+        31,
+        468,
+        147,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 522,
+      "bbox": [
+        33,
+        503,
+        271,
+        527
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nồng độ đề bài C = ",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        32,
+        541,
+        224,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": " g/L. Hãy chọn một thể tích dung",
+      "x": 274,
+      "baseline_y": 558,
+      "bbox": [
+        281,
+        541,
+        601,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tính một giá trị khối lượng cụ thể cho dữ kiện này. Hình",
+      "x": 31,
+      "baseline_y": 607,
+      "bbox": [
+        31,
+        590,
+        585,
+        611
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cốc chỉ mô tả đối tượng và ký hiệu, không biểu diễn nồng",
+      "x": 31,
+      "baseline_y": 632,
+      "bbox": [
+        32,
+        615,
+        606,
+        636
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "độ bằng màu hoặc mức cao của chất lỏng.",
+      "x": 31,
+      "baseline_y": 657,
+      "bbox": [
+        32,
+        639,
+        454,
+        661
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        662,
+        188,
+        734,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Định nghĩa trong",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        847,
+        188,
+        1016,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bài",
+      "x": 847,
+      "baseline_y": 229,
+      "bbox": [
+        848,
+        213,
+        876,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1051,
+        189,
+        1114,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 266,
+      "bbox": [
+        662,
+        251,
+        674,
+        266
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nồng độ khối",
+      "x": 847,
+      "baseline_y": 266,
+      "bbox": [
+        848,
+        249,
+        978,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lượng",
+      "x": 847,
+      "baseline_y": 291,
+      "bbox": [
+        848,
+        276,
+        902,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "g/L",
+      "x": 1051,
+      "baseline_y": 266,
+      "bbox": [
+        1052,
+        251,
+        1083,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m",
+      "x": 661,
+      "baseline_y": 328,
+      "bbox": [
+        662,
+        317,
+        679,
+        328
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khối lượng chất",
+      "x": 847,
+      "baseline_y": 328,
+      "bbox": [
+        848,
+        311,
+        1004,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tan",
+      "x": 847,
+      "baseline_y": 353,
+      "bbox": [
+        847,
+        339,
+        878,
+        353
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "g",
+      "x": 1051,
+      "baseline_y": 328,
+      "bbox": [
+        1052,
+        317,
+        1062,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "V",
+      "x": 661,
+      "baseline_y": 390,
+      "bbox": [
+        661,
+        375,
+        675,
+        390
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thể tích dung",
+      "x": 847,
+      "baseline_y": 390,
+      "bbox": [
+        846,
+        373,
+        984,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dịch",
+      "x": 847,
+      "baseline_y": 415,
+      "bbox": [
+        848,
+        400,
+        888,
+        419
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L",
+      "x": 1051,
+      "baseline_y": 390,
+      "bbox": [
+        1052,
+        375,
+        1063,
+        390
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trước phép tính, ghi đại lượng đã cho, lượng cần tìm và",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        654,
+        437,
+        1210,
+        458
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đơn vị. Với dữ liệu đo thật còn phải nêu độ không đảm bảo",
+      "x": 655,
+      "baseline_y": 479,
+      "bbox": [
+        656,
+        463,
+        1243,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và điều kiện đo thể tích. Bài tập ký hiệu này không có các",
+      "x": 655,
+      "baseline_y": 504,
+      "bbox": [
+        655,
+        487,
+        1235,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thông tin đo đó và không được giới thiệu như bằng chứng",
+      "x": 655,
+      "baseline_y": 529,
+      "bbox": [
+        655,
+        511,
+        1233,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thực nghiệm.",
+      "x": 655,
+      "baseline_y": 554,
+      "bbox": [
+        655,
+        538,
+        787,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: lập hai phép tính với hai thể tích tự chọn và kiểm",
+      "x": 655,
+      "baseline_y": 588,
+      "bbox": [
+        656,
+        571,
+        1232,
+        592
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thứ nguyên. Chuyển một trường hợp từ lít sang mili lít để",
+      "x": 655,
+      "baseline_y": 613,
+      "bbox": [
+        655,
+        596,
+        1230,
+        617
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đối chiếu. Giữ rõ C, m, V trong lời giải. Phân biệt nồng độ",
+      "x": 655,
+      "baseline_y": 638,
+      "bbox": [
+        656,
+        621,
+        1225,
+        642
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khối lượng với phần khối lượng khi đọc một nhãn dữ liệu",
+      "x": 655,
+      "baseline_y": 663,
+      "bbox": [
+        656,
+        646,
+        1220,
+        667
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khác.",
+      "x": 655,
+      "baseline_y": 688,
+      "bbox": [
+        656,
+        672,
+        708,
+        688
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1224,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        257,
+        187,
+        400,
+        315
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        342,
+        620,
+        488
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        503,
+        606,
+        661
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        426
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        437,
+        1243,
+        558
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        571,
+        1232,
+        688
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://goldbook.iupac.org/terms/view/M03713.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P026/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P026/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P026/target_alpha_v0.png",
+        "sources/P026/target_alpha_v1.png"
+      ],
+      "target_color": "#213448"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7192588975694445,
+        "coverage_70_80": true,
+        "M_pixels": 215,
+        "R_pixels": 2223,
+        "visible_word_count": 340,
+        "drawn_text_runs": 45,
+        "table_cells": 12,
+        "column_heights": [
+          491,
+          522
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Nồng độ khối lượng trong dung dịch",
+      "actual_layout_template": "table_formula"
+    }
+  }
+}

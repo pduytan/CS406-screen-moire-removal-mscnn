@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đếm điểm phía trên phân vị mẫu
+Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó.
+Đọc dãy
+So giá trị
+Đếm
+Dãy đã được sắp tăng. Quy tắc ở dòng đề
+dùng mốc 7 trên số đo và áp dụng cho từng
+bản ghi. Nếu hai quan sát trùng giá trị và đều
+đạt, vẫn giữ cả hai vị trí trong phép đếm.
+Lập bảng cờ bằng tay rồi cộng số cờ đúng.
+Muốn chuyển số đếm thành tỷ lệ, dùng đủ
+năm quan sát làm mẫu số. Nếu một phần mềm
+tính phân vị theo nội suy, ghi thuật toán đó ở
+bước xác định mốc trước khi tái chạy bộ lọc.
+Vị trí
+Số đo
+Rà
+1
+5
+Tự xét
+2, 3
+7
+Hai lần bằng mốc
+4, 5
+8 và 9
+Tự xét
+Với dãy 5, 7, 7, 8, 9, đếm số được chọn và ghi
+cách xử lý hai phần tử bằng mốc.
+Dữ kiện cần phân tích
+Gắn nhãn quan sát nếu giá trị x ≥ 7.
+Trình bày thứ tự kiểm: Đọc dãy → So giá trị →
+Đếm.

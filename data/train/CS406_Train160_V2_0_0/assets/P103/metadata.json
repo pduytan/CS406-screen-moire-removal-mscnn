@@ -1,0 +1,661 @@
+{
+  "pair_id": "P103",
+  "target_values": [
+    "1.65",
+    "165"
+  ],
+  "target_anchor": {
+    "x": 288,
+    "baseline_y": 366,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      290,
+      351,
+      331,
+      366
+    ],
+    [
+      290,
+      351,
+      325,
+      366
+    ]
+  ],
+  "allowed_target_bbox": [
+    290,
+    351,
+    331,
+    366
+  ],
+  "roi_bbox": [
+    280,
+    341,
+    341,
+    376
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLi độ cực đại của lò xo\nBiên độ đo từ vị trí cân bằng đến cực trị, bằng nửa khoảng cách đỉnh–đỉnh.\nt\ns(t)\nDữ kiện cần phân tích\nBiên độ dao động là {target} mm.\nSơ đồ sóng minh họa hai phía của vị trí cân\nbằng. Khoảng cách giữa hai cực trị bằng hai\nlần biên độ khi dao động đối xứng. Bài\ndùng lò xo lý tưởng trong miền tuyến tính.\nTrình bày thứ tự kiểm: Chọn cân bằng → Đo\ncực trị → Đổi đơn vị.\nDữ kiện\nKý hiệu\nĐơn vị\nCân bằng\nx = 0\nmm\nBiên độ\nA theo đề\nmm\nĐỉnh–đỉnh\n2A\nm cần đổi\nTính đỉnh–đỉnh và đổi sang mét. Giải thích có suy\nđược chu kỳ từ biên độ hay không trong mô hình\ntuyến tính.\nĐổi kết quả đỉnh–đỉnh sang mét và ghi rõ đã nhân\nhai hay chưa. Muốn tính chu kỳ trong mô hình\nđơn giản cần độ cứng và khối lượng hoặc số đo\nthời gian. Dùng đồ thị một chu kỳ để phân biệt\nđọc độ dài theo phương đứng với đo chu kỳ theo\nphương ngang.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        850,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        133,
+        565,
+        281
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        312,
+        395,
+        371
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        393,
+        581,
+        508
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        529,
+        575,
+        585
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        296,
+        1232,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        403,
+        1240,
+        579
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Li độ cực đại của lò xo",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        411,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Biên độ đo từ vị trí cân bằng đến cực trị, bằng nửa khoảng cách đỉnh–đỉnh.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        850,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "t",
+      "x": 553,
+      "baseline_y": 281,
+      "bbox": [
+        553,
+        268,
+        560,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "s(t)",
+      "x": 31,
+      "baseline_y": 152,
+      "bbox": [
+        31,
+        138,
+        60,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        312,
+        271,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Biên độ dao động là ",
+      "x": 31,
+      "baseline_y": 366,
+      "bbox": [
+        33,
+        346,
+        279,
+        371
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mm.",
+      "x": 333,
+      "baseline_y": 366,
+      "bbox": [
+        343,
+        352,
+        395,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Sơ đồ sóng minh họa hai phía của vị trí cân",
+      "x": 31,
+      "baseline_y": 413,
+      "bbox": [
+        32,
+        393,
+        571,
+        418
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bằng. Khoảng cách giữa hai cực trị bằng hai",
+      "x": 31,
+      "baseline_y": 443,
+      "bbox": [
+        33,
+        422,
+        581,
+        448
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lần biên độ khi dao động đối xứng. Bài",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        33,
+        453,
+        510,
+        478
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng lò xo lý tưởng trong miền tuyến tính.",
+      "x": 31,
+      "baseline_y": 503,
+      "bbox": [
+        32,
+        483,
+        562,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn cân bằng → Đo",
+      "x": 31,
+      "baseline_y": 550,
+      "bbox": [
+        30,
+        529,
+        575,
+        555
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cực trị → Đổi đơn vị.",
+      "x": 31,
+      "baseline_y": 580,
+      "bbox": [
+        32,
+        559,
+        279,
+        585
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        134,
+        696,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        892,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1036,
+        135,
+        1099,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cân bằng",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        622,
+        170,
+        715,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x = 0",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        819,
+        173,
+        872,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        177,
+        1073,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Biên độ",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        210,
+        697,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A theo đề",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        819,
+        209,
+        915,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        215,
+        1073,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đỉnh–đỉnh",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        621,
+        248,
+        722,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2A",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        846,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m cần đổi",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        247,
+        1132,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tính đỉnh–đỉnh và đổi sang mét. Giải thích có suy",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        614,
+        296,
+        1232,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được chu kỳ từ biên độ hay không trong mô hình",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        327,
+        1224,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tuyến tính.",
+      "x": 615,
+      "baseline_y": 377,
+      "bbox": [
+        615,
+        357,
+        750,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đổi kết quả đỉnh–đỉnh sang mét và ghi rõ đã nhân",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        615,
+        403,
+        1240,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai hay chưa. Muốn tính chu kỳ trong mô hình",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        617,
+        434,
+        1192,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đơn giản cần độ cứng và khối lượng hoặc số đo",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        616,
+        464,
+        1204,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thời gian. Dùng đồ thị một chu kỳ để phân biệt",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        615,
+        493,
+        1202,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đọc độ dài theo phương đứng với đo chu kỳ theo",
+      "x": 615,
+      "baseline_y": 544,
+      "bbox": [
+        616,
+        524,
+        1222,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phương ngang.",
+      "x": 615,
+      "baseline_y": 574,
+      "bbox": [
+        617,
+        555,
+        803,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5792306857638889,
+    "coverage_70_80": false,
+    "M_pixels": 322,
+    "R_pixels": 2135,
+    "visible_word_count": 203,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      468,
+      462
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn cân bằng",
+      "Đo cực trị",
+      "Đổi đơn vị"
+    ],
+    "table": {
+      "headers": [
+        "Dữ kiện",
+        "Ký hiệu",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Cân bằng",
+          "x = 0",
+          "mm"
+        ],
+        [
+          "Biên độ",
+          "A theo đề",
+          "mm"
+        ],
+        [
+          "Đỉnh–đỉnh",
+          "2A",
+          "m cần đổi"
+        ]
+      ]
+    },
+    "analysis": "Sơ đồ sóng minh họa hai phía của vị trí cân bằng. Khoảng cách giữa hai cực trị bằng hai lần biên độ khi dao động đối xứng. Bài dùng lò xo lý tưởng trong miền tuyến tính.",
+    "detail": "Đổi kết quả đỉnh–đỉnh sang mét và ghi rõ đã nhân hai hay chưa. Muốn tính chu kỳ trong mô hình đơn giản cần độ cứng và khối lượng hoặc số đo thời gian. Dùng đồ thị một chu kỳ để phân biệt đọc độ dài theo phương đứng với đo chu kỳ theo phương ngang.",
+    "intro": "Biên độ đo từ vị trí cân bằng đến cực trị, bằng nửa khoảng cách đỉnh–đỉnh.",
+    "figure": "wave",
+    "concept": "Tính đỉnh–đỉnh và đổi sang mét. Giải thích có suy được chu kỳ từ biên độ hay không trong mô hình tuyến tính.",
+    "task": "Biên độ dao động là {target} mm.",
+    "practice": "Trình bày thứ tự kiểm: Chọn cân bằng → Đo cực trị → Đổi đơn vị."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d11ff0c18f5ffbb4366e6b3dd09d8ac2be14a6f3230335e84a35916728873330",
+    "v1.png": "615edd2cc6c1b90955a480e5cb922f13fac382cfde73359555a0ca98410cec83",
+    "R.png": "d5ea1029471fb3e2573034b8789e961c69b6f47da28d755573b84cc8f73815b5",
+    "M.png": "10e156edac21a5cbe63af8870f4aed7634e7a93c86390b50690f525399851f64",
+    "common_canvas.png": "7bc687ebde419a15c7f56eccfb040af36931ea30ca3f98fda42fe262fdb95e1e",
+    "target_alpha_v0.png": "f8038472cf2e3cdf2d6d5db49fd7af26037b49c94fcfab1f0956c5548b4545a8",
+    "target_alpha_v1.png": "262005c6710a814191237f434171e0028c143d94ff1eba5518b45ddc800c89e4",
+    "transcript_v0.txt": "9d52f1b9d52aa07fe33f874eda6430709b8128430ef578c70e019a226a999a5e",
+    "transcript_v1.txt": "cc7e2d289a030089c08346702d82a300036217ace0c17b0e6b46bb706e5a087e"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F103",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    118,
+    166,
+    502,
+    550
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,38 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Ngưỡng chiều rộng dấu khi căn bbox
+BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel.
+from math import floor, ceil
+def cover_pixels(x, width):
+    return floor(x), ceil(x + width)
+Đọc tọa độ thực
+Bao ngoài
+Đếm pixel
+Bề rộng vùng phân tích là 55 px trên ảnh đã
+quy đổi.
+Tọa độ sau phép quy đổi thường là số thực.
+Lấy chiều rộng để tính mép phải trong cùng hệ
+tọa độ rồi mới làm tròn hai mép. Khung pixel
+dùng quy ước nửa mở nên chiều rộng bằng
+hiệu hai cận nguyên.
+Trình bày thứ tự kiểm: Đọc tọa độ thực → Bao
+ngoài → Đếm pixel.
+Thành phần
+Giá trị
+Quy ước
+Mép trái
+10.25 px
+Làm tròn xuống
+Mép phải
+Trái + rộng
+Làm tròn lên
+Khung pixel
+Tự tính
+Nửa mở
+Cho mép trái x = 10.25 px. Tính mép phải rồi
+làm tròn mép trái xuống và mép phải lên. Tính
+chiều rộng pixel của khung thu được.
+Đối chiếu vị trí nét đầu và nét cuối với khung
+đã bao. Nếu khung chạm biên ảnh, ghi thao
+tác chặn cận thành bước riêng. Thử tính bằng
+cách làm tròn chiều rộng trước để giải thích vì
+sao có thể bỏ mất pixel ở một phía.

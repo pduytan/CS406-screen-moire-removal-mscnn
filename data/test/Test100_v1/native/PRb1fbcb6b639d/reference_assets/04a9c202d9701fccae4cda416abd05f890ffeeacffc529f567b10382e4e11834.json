@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Đưa vào nhóm nếu điểm còn lại p {target} 24.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Nêu bản đúng 24 điểm trong ba túi. Giữ lý do bỏ điểm cạnh kết quả để kiểm toán.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 3,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "6f34923fc9b3cf958dc61e881c1f2480f674348b1d17e2eeaa5d98593ef26fab"
+    },
+    "content": {
+      "intro": "Mỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông báo.",
+      "task": "Đưa vào nhóm nếu điểm còn lại p {target} 24.",
+      "analysis": "Nêu bản đúng 24 điểm trong ba túi. Giữ lý do bỏ điểm cạnh kết quả để kiểm toán.",
+      "data": [
+        [
+          "A",
+          "26 điểm",
+          "Bỏ 3"
+        ],
+        [
+          "B",
+          "28 điểm",
+          "Bỏ 4"
+        ],
+        [
+          "C",
+          "31 điểm",
+          "Bỏ 5"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-067",
+    "reservation_id": "TEST-067",
+    "source_line": 67,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F067",
+    "source_content_id": "cs406-test100-v1:C067",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Đưa vào nhóm nếu điểm còn lại p {target} 24.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+      "Mỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông báo.",
+      "Đưa vào nhóm nếu điểm còn lại p {target} 24.",
+      "Nêu bản đúng 24 điểm trong ba túi. Giữ lý do bỏ điểm cạnh kết quả để kiểm toán.",
+      "A, 26 điểm, Bỏ 3",
+      "B, 28 điểm, Bỏ 4",
+      "C, 31 điểm, Bỏ 5"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ\nMỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông báo.\nĐưa vào nhóm nếu điểm còn lại p > 24.\nNêu bản đúng 24 điểm trong ba túi. Giữ lý do bỏ điểm cạnh kết quả để kiểm toán.\nA, 26 điểm, Bỏ 3\nB, 28 điểm, Bỏ 4\nC, 31 điểm, Bỏ 5",
+      "v1": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ\nMỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông báo.\nĐưa vào nhóm nếu điểm còn lại p ≥ 24.\nNêu bản đúng 24 điểm trong ba túi. Giữ lý do bỏ điểm cạnh kết quả để kiểm toán.\nA, 26 điểm, Bỏ 3\nB, 28 điểm, Bỏ 4\nC, 31 điểm, Bỏ 5"
+    },
+    "source_review": {
+      "pair_id": "TEST-067",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để phân túi điểm sau khi bỏ hạng mục đã chỉ định. Đã đối chiếu với P059 (Kiểm phần dư quota theo luồng), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-054 (Xét mức phạt trong bài bốc thăm vé đổi màu).",
+      "nearest": {
+        "train": {
+          "pair_id": "P059",
+          "score": 0.037695,
+          "title": "Kiểm phần dư quota theo luồng",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm phần dư quota theo luồng Quota còn lại là dung lượng chưa cấp sau khi trừ lượng đã dùng từ hạn mức từng luồng. Đọc hạn mức Tính phần dư So luồng Quota còn lại bằng hạn mức trừ số đã dùng trong cùng cửa sổ. Hai luồng dùng cùng đơn vị và thời điểm. Khi phần dư bằng 0, luồng đó đã dùng hết hạn mức trong mô hình bài. Với mỗi hàng, để riêng kết quả biểu thức và trạng thái của từng luồng"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.041779,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-054",
+          "score": 0.036884,
+          "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+          "text_preview": "Xét mức phạt trong bài bốc thăm vé đổi màu Một hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất. Đưa vé vào nhóm xét nếu điểm phạt f {target} 7. Tính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số. A, Điểm 5, 1 vé B, Điểm 7, 2 vé C, Điểm 9, 2 vé"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P059",
+            "score": 0.037695,
+            "title": "Kiểm phần dư quota theo luồng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm phần dư quota theo luồng Quota còn lại là dung lượng chưa cấp sau khi trừ lượng đã dùng từ hạn mức từng luồng. Đọc hạn mức Tính phần dư So luồng Quota còn lại bằng hạn mức trừ số đã dùng trong cùng cửa sổ. Hai luồng dùng cùng đơn vị và thời điểm. Khi phần dư bằng 0, luồng đó đã dùng hết hạn mức trong mô hình bài. Với mỗi hàng, để riêng kết quả biểu thức và trạng thái của từng luồng"
+          },
+          {
+            "pair_id": "P118",
+            "score": 0.037026,
+            "title": "Lọc số phiếu chờ xử lý",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và ho"
+          },
+          {
+            "pair_id": "P093",
+            "score": 0.036202,
+            "title": "Đối chiếu tổng hai cấp số",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu tổng hai cấp số Tổng có thể triệt tiêu do hạng tử trái dấu. Đây là điều kiện trên tổng, không áp dụng cho từng hạng tử. Ghi dãy Tính tổng So hai số Tạo hai dãy khác nhau có cùng tổng 3, rồi hai dãy khác nhau có tổng 0. Đánh giá từng trường hợp. Dữ kiện cần phân tích Xét tổng hữu hạn A {target} B = 0. Hãy dùng số hạng thực của từng dãy để kiểm tổng. Hai dãy có cùng tổng vẫn có "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.041779,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-040",
+            "score": 0.035033,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.03438,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-054",
+            "score": 0.036884,
+            "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+            "text_preview": "Xét mức phạt trong bài bốc thăm vé đổi màu Một hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất. Đưa vé vào nhóm xét nếu điểm phạt f {target} 7. Tính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số. A, Điểm 5, 1 vé B, Điểm 7, 2 vé C, Điểm 9, 2 vé"
+          },
+          {
+            "pair_id": "TEST-092",
+            "score": 0.03472,
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+          },
+          {
+            "pair_id": "TEST-091",
+            "score": 0.029427,
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 3,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "6f34923fc9b3cf958dc61e881c1f2480f674348b1d17e2eeaa5d98593ef26fab"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      290,
+      205,
+      674,
+      589
+    ],
+    "roi_bbox": [
+      466,
+      381,
+      499,
+      413
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      176,
+      209,
+      208
+    ],
+    "coverage": 0.4531879340277778,
+    "target_anchor": {
+      "x": 474,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "inputs_sha256": "6f34923fc9b3cf958dc61e881c1f2480f674348b1d17e2eeaa5d98593ef26fab"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nPhân nhóm túi điểm sau khi trừ hạng mục bỏ\nMỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông\nbáo.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n26 điểm\nBỏ 3\nB\n28 điểm\nBỏ 4\nC\n31 điểm\nBỏ 5\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nNêu bản đúng 24 điểm trong ba túi. Giữ lý do\nbỏ điểm cạnh kết quả để kiểm toán.\nĐiều kiện hoặc biểu thức\nĐưa vào nhóm nếu điểm còn lại p {target} 24.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      290,
+      205,
+      674,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        763,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1201,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "báo.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        94,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "26 điểm",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        279,
+        948,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bỏ 3",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        280,
+        1095,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28 điểm",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        317,
+        948,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bỏ 4",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1095,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31 điểm",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        355,
+        948,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bỏ 5",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1094,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 709,
+      "baseline_y": 465,
+      "bbox": [
+        709,
+        451,
+        722,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 883,
+      "baseline_y": 531,
+      "bbox": [
+        884,
+        517,
+        895,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1156,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nêu bản đúng 24 điểm trong ba túi. Giữ lý do",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        47,
+        235,
+        631,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bỏ điểm cạnh kết quả để kiểm toán.",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        270,
+        511,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        319,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đưa vào nhóm nếu điểm còn lại p ",
+      "x": 45,
+      "baseline_y": 403,
+      "bbox": [
+        45,
+        382,
+        465,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 24.",
+      "x": 491,
+      "baseline_y": 403,
+      "bbox": [
+        500,
+        385,
+        537,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

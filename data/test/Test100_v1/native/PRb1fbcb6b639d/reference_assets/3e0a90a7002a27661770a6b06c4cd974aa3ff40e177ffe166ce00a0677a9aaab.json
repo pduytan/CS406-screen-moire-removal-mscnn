@@ -1,0 +1,518 @@
+{
+  "design": {
+    "title": "Chọn bọt đo đường kính trong ống hẹp",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Giữ thể hiện nếu đường kính d {target} 3 mm.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "So ba bọt và ghi lại trường hợp bằng đúng 3 mm. Giữ vị trí phóng khi đọc ca khác.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 6,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "16223c6de92ca2dd7656853ad0ddf812c4158dd5f2a0a398b93c0f711e2de9ba"
+    },
+    "content": {
+      "intro": "Thước quang đọc đường kính bọt tại vùng ống thẳng. Một ca có đường kính vừa bằng vạch chuẩn.",
+      "task": "Giữ thể hiện nếu đường kính d {target} 3 mm.",
+      "analysis": "So ba bọt và ghi lại trường hợp bằng đúng 3 mm. Giữ vị trí phóng khi đọc ca khác.",
+      "data": [
+        [
+          "A",
+          "2,8 mm",
+          "Ống 1"
+        ],
+        [
+          "B",
+          "3,0 mm",
+          "Ống 1"
+        ],
+        [
+          "C",
+          "3,2 mm",
+          "Ống 1"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-063",
+    "reservation_id": "TEST-063",
+    "source_line": 63,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F063",
+    "source_content_id": "cs406-test100-v1:C063",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Giữ thể hiện nếu đường kính d {target} 3 mm.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "table_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn bọt đo đường kính trong ống hẹp",
+      "Thước quang đọc đường kính bọt tại vùng ống thẳng. Một ca có đường kính vừa bằng vạch chuẩn.",
+      "Giữ thể hiện nếu đường kính d {target} 3 mm.",
+      "So ba bọt và ghi lại trường hợp bằng đúng 3 mm. Giữ vị trí phóng khi đọc ca khác.",
+      "A, 2,8 mm, Ống 1",
+      "B, 3,0 mm, Ống 1",
+      "C, 3,2 mm, Ống 1"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn bọt đo đường kính trong ống hẹp\nThước quang đọc đường kính bọt tại vùng ống thẳng. Một ca có đường kính vừa bằng vạch chuẩn.\nGiữ thể hiện nếu đường kính d > 3 mm.\nSo ba bọt và ghi lại trường hợp bằng đúng 3 mm. Giữ vị trí phóng khi đọc ca khác.\nA, 2,8 mm, Ống 1\nB, 3,0 mm, Ống 1\nC, 3,2 mm, Ống 1",
+      "v1": "Chọn bọt đo đường kính trong ống hẹp\nThước quang đọc đường kính bọt tại vùng ống thẳng. Một ca có đường kính vừa bằng vạch chuẩn.\nGiữ thể hiện nếu đường kính d ≥ 3 mm.\nSo ba bọt và ghi lại trường hợp bằng đúng 3 mm. Giữ vị trí phóng khi đọc ca khác.\nA, 2,8 mm, Ống 1\nB, 3,0 mm, Ống 1\nC, 3,2 mm, Ống 1"
+    },
+    "source_review": {
+      "pair_id": "TEST-063",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn bọt đủ đường kính để đo trong ống hẹp. Đã đối chiếu với P106 (So dịch chuyển hai đầu đo), VAL-025 (Bảng giữ ô nhiễu ngoài vùng chói), TEST-060 (Rà góc đường nối khi ghép hai ảnh băng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P106",
+          "score": 0.043631,
+          "title": "So dịch chuyển hai đầu đo",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So dịch chuyển hai đầu đo Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí ngoài gốc. Chọn mốc Đọc hai đầu So chuyển vị Cả hai đầu đo dùng cùng gốc và chiều dương. Độ dịch chung có thể khác không trong khi hiệu bằng không. Ghi các số đọc trước rồi mới đánh giá biểu thức để thấy mỗi đầu đã di chuyển bao nhiêu. Vẽ một cơ cấu trong đó "
+        },
+        "val": {
+          "pair_id": "VAL-025",
+          "score": 0.030088,
+          "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+        },
+        "test": {
+          "pair_id": "TEST-060",
+          "score": 0.03321,
+          "title": "Rà góc đường nối khi ghép hai ảnh băng",
+          "text_preview": "Rà góc đường nối khi ghép hai ảnh băng Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm. Duyệt đường nối nếu góc g {target} 6°. So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo. A, 4°, Băng đầu B, 6°, Băng giữa C, 8°, Băng cuối"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P106",
+            "score": 0.043631,
+            "title": "So dịch chuyển hai đầu đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So dịch chuyển hai đầu đo Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí ngoài gốc. Chọn mốc Đọc hai đầu So chuyển vị Cả hai đầu đo dùng cùng gốc và chiều dương. Độ dịch chung có thể khác không trong khi hiệu bằng không. Ghi các số đọc trước rồi mới đánh giá biểu thức để thấy mỗi đầu đã di chuyển bao nhiêu. Vẽ một cơ cấu trong đó "
+          },
+          {
+            "pair_id": "P107",
+            "score": 0.035609,
+            "title": "So hai số đọc ẩm kế",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau "
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.034768,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-025",
+            "score": 0.030088,
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+          },
+          {
+            "pair_id": "VAL-005",
+            "score": 0.029893,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-029",
+            "score": 0.029864,
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-060",
+            "score": 0.03321,
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "text_preview": "Rà góc đường nối khi ghép hai ảnh băng Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm. Duyệt đường nối nếu góc g {target} 6°. So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo. A, 4°, Băng đầu B, 6°, Băng giữa C, 8°, Băng cuối"
+          },
+          {
+            "pair_id": "TEST-093",
+            "score": 0.032274,
+            "title": "Đọc hai số vùng tối trong thước phim ghép",
+            "text_preview": "Đọc hai số vùng tối trong thước phim ghép Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng. Xét số vùng d_A {target} d_B. Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp. Khung 10, 13, 11 Khung 20, 18, 18 Khung 30, 24, 27"
+          },
+          {
+            "pair_id": "TEST-080",
+            "score": 0.031942,
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 6,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "16223c6de92ca2dd7656853ad0ddf812c4158dd5f2a0a398b93c0f711e2de9ba"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      252,
+      204,
+      636,
+      588
+    ],
+    "roi_bbox": [
+      425,
+      379,
+      463,
+      414
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.3355078125,
+    "target_anchor": {
+      "x": 433,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "inputs_sha256": "16223c6de92ca2dd7656853ad0ddf812c4158dd5f2a0a398b93c0f711e2de9ba"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nChọn bọt đo đường kính trong ống hẹp\nThước quang đọc đường kính bọt tại vùng ống thẳng. Một ca có đường kính vừa bằng vạch chuẩn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n2,8 mm\nỐng 1\nB\n3,0 mm\nỐng 1\nC\n3,2 mm\nỐng 1\nViệc cần làm\nSo ba bọt và ghi lại trường hợp bằng đúng 3\nmm. Giữ vị trí phóng khi đọc ca khác.\nÔ cần đọc\nGiữ thể hiện nếu đường kính d {target} 3 mm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      252,
+      204,
+      636,
+      588
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn bọt đo đường kính trong ống hẹp",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        661,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Thước quang đọc đường kính bọt tại vùng ống thẳng. Một ca có đường kính vừa bằng vạch chuẩn.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1222,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        683,
+        249,
+        697,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2,8 mm",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        868,
+        249,
+        942,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống 1",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        243,
+        1110,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        696,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3,0 mm",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        287,
+        942,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống 1",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        281,
+        1110,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        696,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3,2 mm",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        942,
+        343
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống 1",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        319,
+        1110,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So ba bọt và ghi lại trường hợp bằng đúng 3",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        46,
+        202,
+        617,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mm. Giữ vị trí phóng khi đọc ca khác.",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        47,
+        239,
+        524,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        46,
+        347,
+        153,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ thể hiện nếu đường kính d ",
+      "x": 45,
+      "baseline_y": 404,
+      "bbox": [
+        46,
+        383,
+        423,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 3 mm.",
+      "x": 455,
+      "baseline_y": 404,
+      "bbox": [
+        464,
+        386,
+        541,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

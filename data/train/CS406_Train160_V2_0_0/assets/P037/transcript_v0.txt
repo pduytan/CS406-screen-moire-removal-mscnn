@@ -1,0 +1,46 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Gán nhãn tập dữ liệu văn bản
+Một tập dữ liệu phân loại cần quy ước nhãn rõ ràng và tách văn bản đầu vào khỏi nhãn tham chiếu. Ví dụ ở
+đây nói về quản trị nhãn của một bài học độc lập, không cung cấp dữ liệu train cho mô hình khử moiré của
+collection này.
+Hướng dẫn
+Gán độc lập
+Rà bất đồng
+Lưu phiên bản
+Nhãn lớp là một mã do bài toán quy định; ý nghĩa của mã phải
+nằm trong tài liệu hướng dẫn gán nhãn. Hai người có thể dùng
+hai chuỗi khác nhau cho cùng một khái niệm nếu không thống
+nhất quy ước. Ngoài văn bản và nhãn, nên lưu định danh tài
+liệu, phiên bản hướng dẫn và người gán để tìm lại căn cứ khi
+có bất đồng.
+Bảng phân biệt đầu vào, nhãn tham chiếu và dự đoán. Khi
+đánh giá một mô hình, không đọc nhãn tham chiếu như một
+phần văn bản đầu vào nếu thiết kế không cho phép. Sự tách
+biệt theo tài liệu hoặc họ nguồn giúp tránh rò rỉ giữa các vai
+trò dữ liệu. Tên file hoặc thư mục không thay thế một manifest
+có thể kiểm về vai trò và nguồn của từng bản ghi.
+Trường
+Ai tạo
+Dùng để làm gì
+Văn bản
+Nguồn dữ liệu
+Đầu vào
+Nhãn tham
+chiếu
+Người gán theo
+quy ước
+Đối chiếu
+Dự đoán
+Mô hình đã chạy
+Đánh giá
+Dữ kiện cần phân tích
+Nhãn lớp được quy ước là “ban”. Hãy coi đây là một
+chuỗi mã của bài tập và mô tả cách lưu nó cùng các
+trường dữ liệu. Không suy nghĩa lớp chỉ từ việc chuỗi
+mã giống một từ trong ngôn ngữ tự nhiên. Chưa có
+đầu ra dự đoán của bộ phân loại trên slide.
+Bài tập: viết hướng dẫn cho hai lớp, kèm ví dụ và một
+trường hợp mơ hồ. Cho hai người gán độc lập và giữ
+quyết định trước phân xử. Khi sửa quy ước, tăng phiên
+bản và ghi những bản cần rà. Không thay nhãn theo
+dự đoán chỉ để tăng điểm đánh giá.

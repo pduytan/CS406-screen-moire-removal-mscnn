@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu độ sâu hai nhánh cây
+Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác.
+Chọn gốc
+Đếm cạnh
+So độ sâu
+Dùng hai nhánh độ sâu 2 và hai nhánh độ
+sâu 0 để tách các điều kiện.
+Trình bày thứ tự kiểm: Chọn gốc → Đếm
+cạnh → So độ sâu.
+Đối chiếu độ sâu của hai nhánh theo biểu
+thức và lưu cả cặp số trong kết quả. Thử
+thêm nút lá vào một nhánh ở độ sâu nhỏ
+hơn cực đại hiện có. Giải thích khi nào dữ
+liệu cây thay đổi nhưng cặp độ sâu vẫn như
+cũ.
+Ca
+dL
+dR
+A
+2
+2
+B
+0
+0
+C
+2
+1
+Dữ kiện cần phân tích
+Xét dL - dR = 0 với hai độ sâu nguyên không âm.
+Dùng số cạnh từ gốc đang xét đến nút xa nhất
+của nhánh theo quy ước bài. Trường hợp độ sâu 0
+được biểu diễn tại chính mốc gốc của phép đo.
+Ghi quy ước trước khi vẽ hai sơ đồ nhánh.

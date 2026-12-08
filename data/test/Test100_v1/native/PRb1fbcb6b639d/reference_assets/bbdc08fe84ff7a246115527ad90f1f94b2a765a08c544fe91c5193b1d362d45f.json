@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Đọc α_A {target} α_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 11,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "2864bac03a5dd6bbc087df87b75242d2b5cd451c4819e05ce7da0529aecebda0"
+    },
+    "content": {
+      "intro": "Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận.",
+      "task": "Đọc α_A {target} α_B.",
+      "analysis": "Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so.",
+      "data": [
+        [
+          "A",
+          "18°",
+          "19°"
+        ],
+        [
+          "B",
+          "24°",
+          "24°"
+        ],
+        [
+          "C",
+          "35°",
+          "33°"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-076",
+    "reservation_id": "TEST-076",
+    "source_line": 76,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F076",
+    "source_content_id": "cs406-test100-v1:C076",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Đọc α_A {target} α_B.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "table_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "So góc mở hai thước trong bản ghi sai lệch cơ",
+      "Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận.",
+      "Đọc α_A {target} α_B.",
+      "Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so.",
+      "A, 18°, 19°",
+      "B, 24°, 24°",
+      "C, 35°, 33°"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "So góc mở hai thước trong bản ghi sai lệch cơ\nHai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận.\nĐọc α_A - α_B.\nTính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so.\nA, 18°, 19°\nB, 24°, 24°\nC, 35°, 33°",
+      "v1": "So góc mở hai thước trong bản ghi sai lệch cơ\nHai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận.\nĐọc α_A = α_B.\nTính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so.\nA, 18°, 19°\nB, 24°, 24°\nC, 35°, 33°"
+    },
+    "source_review": {
+      "pair_id": "TEST-076",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính hiệu hoặc so góc giữa hai thước trên gá cơ. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-093 (Đọc hai số vùng tối trong thước phim ghép).",
+      "nearest": {
+        "train": {
+          "pair_id": "P046",
+          "score": 0.037882,
+          "title": "Khớp hai hệ số phổ thực",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.04927,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-093",
+          "score": 0.058387,
+          "title": "Đọc hai số vùng tối trong thước phim ghép",
+          "text_preview": "Đọc hai số vùng tối trong thước phim ghép Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng. Xét số vùng d_A {target} d_B. Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp. Khung 10, 13, 11 Khung 20, 18, 18 Khung 30, 24, 27"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "score": 0.037882,
+            "title": "Khớp hai hệ số phổ thực",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+          },
+          {
+            "pair_id": "P107",
+            "score": 0.036132,
+            "title": "So hai số đọc ẩm kế",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau "
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.032811,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.04927,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-036",
+            "score": 0.041153,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          },
+          {
+            "pair_id": "VAL-040",
+            "score": 0.036614,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-093",
+            "score": 0.058387,
+            "title": "Đọc hai số vùng tối trong thước phim ghép",
+            "text_preview": "Đọc hai số vùng tối trong thước phim ghép Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng. Xét số vùng d_A {target} d_B. Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp. Khung 10, 13, 11 Khung 20, 18, 18 Khung 30, 24, 27"
+          },
+          {
+            "pair_id": "TEST-090",
+            "score": 0.04571,
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+          },
+          {
+            "pair_id": "TEST-088",
+            "score": 0.044187,
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "text_preview": "So số nút trắng trong mẫu chấm đối xứng Hình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên. Ghi biểu thức w_L {target} w_R. Xét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng. A, 15, 18 B, 24, 24 C, 31, 26"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 11,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "2864bac03a5dd6bbc087df87b75242d2b5cd451c4819e05ce7da0529aecebda0"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      558,
+      34,
+      942,
+      418
+    ],
+    "roi_bbox": [
+      733,
+      212,
+      768,
+      241
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      178,
+      210,
+      207
+    ],
+    "coverage": 0.33624240451388887,
+    "target_anchor": {
+      "x": 741,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "inputs_sha256": "2864bac03a5dd6bbc087df87b75242d2b5cd451c4819e05ce7da0529aecebda0"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nSo góc mở hai thước trong bản ghi sai lệch cơ\nHai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n18°\n19°\nB\n24°\n24°\nC\n35°\n33°\nÔ cần đọc\nĐọc α_A {target} α_B.\nViệc cần làm\nTính hoặc đối chiếu cho ba mốc. Khi đổi sang\nradian dùng cùng hệ số trước và sau phép\nso.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      558,
+      34,
+      942,
+      418
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So góc mở hai thước trong bản ghi sai lệch cơ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        65,
+        778,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1224,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18°",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        237,
+        249,
+        270,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19°",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        421,
+        249,
+        454,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24°",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        270,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24°",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        287,
+        454,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "35°",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        325,
+        270,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33°",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        325,
+        454,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        632,
+        176,
+        739,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc α_A ",
+      "x": 631,
+      "baseline_y": 238,
+      "bbox": [
+        631,
+        220,
+        733,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " α_B.",
+      "x": 760,
+      "baseline_y": 238,
+      "bbox": [
+        769,
+        220,
+        820,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc đối chiếu cho ba mốc. Khi đổi sang",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        630,
+        308,
+        1212,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "radian dùng cùng hệ số trước và sau phép",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        633,
+        344,
+        1178,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "so.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        386,
+        667,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

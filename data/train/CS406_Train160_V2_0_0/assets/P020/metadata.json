@@ -1,0 +1,845 @@
+{
+  "pair_id": "P020",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F020",
+  "source_content_id": "cs406-pilot40-contextual:C020",
+  "title": "Ma trận và các quan hệ với ma trận không",
+  "topic": "Giữ đúng kích thước; phân biệt hiệu bằng không với hai ma trận đều bằng không.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "light_paper",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 160,
+    "baseline_y": 376,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMa trận và các quan hệ với ma trận không\nPhép toán giữa ma trận cần đúng kích thước trước khi xét giá trị các phần tử. Ma trận không là đối tượng cùng\nkích thước có mọi phần tử bằng không. Bài học phân tích các quan hệ giữa hai ma trận thay vì chỉ nhìn một\ndòng ký hiệu.\nA = [a_ij]\na11\na12\na21\na22\nB = [b_ij]\nb11\nb12\nb21\nb22\nDữ kiện cần phân tích\nĐiều kiện: A {target} B = 0. Hãy chuyển thành các quan hệ\ntheo từng phần tử rồi mô tả những ma trận thỏa mãn.\nCác ma trận trong hình dùng phần tử ký hiệu, chưa\ncho một nghiệm số cụ thể. Không đếm số dấu trên\ndòng thay cho việc phân tích các ràng buộc.\nMột đối tượng ma trận có nhiều phần tử nên cần kiểm\ntoàn bộ các vị trí, không chỉ phần tử ở góc. Khi nhập\ndữ liệu bằng mảng, lưu shape và kiểu số cùng dữ liệu.\nPhép nhân ma trận có quy tắc khác phép nhân từng\nphần tử; dù bài này xét hiệu và đẳng thức, việc phân\nbiệt hai phép nhân giúp tránh kéo nhầm một quy tắc\nsang thao tác khác.\nĐối tượng\nKích thước\nDữ liệu phần tử\nA\n2×2\na_ij\nB\n2×2\nb_ij\n0\n2×2\nMọi phần tử bằng 0\nCho A và B là hai ma trận thực kích thước 2×2. Tổng và hiệu\nđược tính theo từng vị trí tương ứng; đẳng thức ma trận yêu\ncầu mọi phần tử tương ứng bằng nhau. Số 0 trong điều kiện\ndưới được quy ước là ma trận không 2×2, không phải một số\nvô hướng có thể thay vào mọi phép toán mà không giải thích.\nBài tập: tự chọn hai ma trận cùng kích thước rồi kiểm trực tiếp\ndòng điều kiện được giao. Dùng một trường hợp có phần tử\nngoài đường chéo khác không để tránh chỉ kiểm đường chéo\nchính. Sau đó xét một cặp mảng khác kích thước và giải thích\nvì sao không thể áp dụng phép trừ ma trận theo định nghĩa\nthông thường. Không dựa vào broadcasting của thư viện để\nâm thầm đổi bài toán.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P020/v0.png",
+      "transcript_path": "pairs/P020/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        161,
+        368,
+        169,
+        370
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P020/v1.png",
+      "transcript_path": "pairs/P020/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        162,
+        364,
+        180,
+        371
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    161,
+    364,
+    180,
+    371
+  ],
+  "roi_bbox": [
+    151,
+    354,
+    190,
+    381
+  ],
+  "roi_path": "pairs/P020/R.png",
+  "delta_mask_path": "pairs/P020/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Ma trận và các quan hệ với ma trận không",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        42,
+        758,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Phép toán giữa ma trận cần đúng kích thước trước khi xét giá trị các phần tử. Ma trận không là đối tượng cùng",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1242,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kích thước có mọi phần tử bằng không. Bài học phân tích các quan hệ giữa hai ma trận thay vì chỉ nhìn một",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        110,
+        1211,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dòng ký hiệu.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        139,
+        179,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A = [a_ij]",
+      "x": 48,
+      "baseline_y": 203,
+      "bbox": [
+        48,
+        188,
+        140,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "a11",
+      "x": 63,
+      "baseline_y": 243,
+      "bbox": [
+        64,
+        227,
+        102,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "a12",
+      "x": 148,
+      "baseline_y": 243,
+      "bbox": [
+        149,
+        227,
+        187,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "a21",
+      "x": 63,
+      "baseline_y": 277,
+      "bbox": [
+        64,
+        261,
+        102,
+        277
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "a22",
+      "x": 148,
+      "baseline_y": 277,
+      "bbox": [
+        149,
+        261,
+        187,
+        277
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "B = [b_ij]",
+      "x": 328,
+      "baseline_y": 203,
+      "bbox": [
+        329,
+        188,
+        421,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "b11",
+      "x": 343,
+      "baseline_y": 243,
+      "bbox": [
+        345,
+        226,
+        383,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "b12",
+      "x": 428,
+      "baseline_y": 243,
+      "bbox": [
+        430,
+        226,
+        468,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "b21",
+      "x": 343,
+      "baseline_y": 277,
+      "bbox": [
+        345,
+        260,
+        383,
+        277
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "b22",
+      "x": 428,
+      "baseline_y": 277,
+      "bbox": [
+        430,
+        260,
+        468,
+        277
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 340,
+      "bbox": [
+        33,
+        321,
+        271,
+        345
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "theo từng phần tử rồi mô tả những ma trận thỏa mãn.",
+      "x": 31,
+      "baseline_y": 400,
+      "bbox": [
+        31,
+        383,
+        569,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Các ma trận trong hình dùng phần tử ký hiệu, chưa",
+      "x": 31,
+      "baseline_y": 425,
+      "bbox": [
+        32,
+        408,
+        545,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cho một nghiệm số cụ thể. Không đếm số dấu trên",
+      "x": 31,
+      "baseline_y": 450,
+      "bbox": [
+        32,
+        433,
+        534,
+        454
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dòng thay cho việc phân tích các ràng buộc.",
+      "x": 31,
+      "baseline_y": 475,
+      "bbox": [
+        32,
+        459,
+        475,
+        479
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một đối tượng ma trận có nhiều phần tử nên cần kiểm",
+      "x": 31,
+      "baseline_y": 509,
+      "bbox": [
+        32,
+        492,
+        570,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "toàn bộ các vị trí, không chỉ phần tử ở góc. Khi nhập",
+      "x": 31,
+      "baseline_y": 534,
+      "bbox": [
+        31,
+        517,
+        554,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dữ liệu bằng mảng, lưu shape và kiểu số cùng dữ liệu.",
+      "x": 31,
+      "baseline_y": 559,
+      "bbox": [
+        32,
+        541,
+        573,
+        563
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phép nhân ma trận có quy tắc khác phép nhân từng",
+      "x": 31,
+      "baseline_y": 584,
+      "bbox": [
+        32,
+        566,
+        551,
+        588
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phần tử; dù bài này xét hiệu và đẳng thức, việc phân",
+      "x": 31,
+      "baseline_y": 609,
+      "bbox": [
+        32,
+        591,
+        562,
+        613
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biệt hai phép nhân giúp tránh kéo nhầm một quy tắc",
+      "x": 31,
+      "baseline_y": 634,
+      "bbox": [
+        32,
+        616,
+        562,
+        638
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sang thao tác khác.",
+      "x": 31,
+      "baseline_y": 659,
+      "bbox": [
+        32,
+        643,
+        226,
+        663
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối tượng",
+      "x": 621,
+      "baseline_y": 204,
+      "bbox": [
+        621,
+        187,
+        718,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kích thước",
+      "x": 819,
+      "baseline_y": 204,
+      "bbox": [
+        820,
+        188,
+        924,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu phần tử",
+      "x": 1036,
+      "baseline_y": 204,
+      "bbox": [
+        1037,
+        187,
+        1192,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 242,
+      "bbox": [
+        621,
+        227,
+        635,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2×2",
+      "x": 819,
+      "baseline_y": 242,
+      "bbox": [
+        820,
+        227,
+        860,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "a_ij",
+      "x": 1036,
+      "baseline_y": 242,
+      "bbox": [
+        1037,
+        227,
+        1068,
+        247
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 280,
+      "bbox": [
+        622,
+        265,
+        634,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2×2",
+      "x": 819,
+      "baseline_y": 280,
+      "bbox": [
+        820,
+        265,
+        860,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "b_ij",
+      "x": 1036,
+      "baseline_y": 280,
+      "bbox": [
+        1037,
+        265,
+        1069,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 621,
+      "baseline_y": 318,
+      "bbox": [
+        622,
+        303,
+        633,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2×2",
+      "x": 819,
+      "baseline_y": 318,
+      "bbox": [
+        820,
+        303,
+        860,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mọi phần tử bằng 0",
+      "x": 1036,
+      "baseline_y": 318,
+      "bbox": [
+        1037,
+        300,
+        1230,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cho A và B là hai ma trận thực kích thước 2×2. Tổng và hiệu",
+      "x": 615,
+      "baseline_y": 358,
+      "bbox": [
+        616,
+        341,
+        1220,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "được tính theo từng vị trí tương ứng; đẳng thức ma trận yêu",
+      "x": 615,
+      "baseline_y": 383,
+      "bbox": [
+        616,
+        365,
+        1216,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cầu mọi phần tử tương ứng bằng nhau. Số 0 trong điều kiện",
+      "x": 615,
+      "baseline_y": 408,
+      "bbox": [
+        616,
+        390,
+        1215,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dưới được quy ước là ma trận không 2×2, không phải một số",
+      "x": 615,
+      "baseline_y": 433,
+      "bbox": [
+        616,
+        416,
+        1224,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vô hướng có thể thay vào mọi phép toán mà không giải thích.",
+      "x": 615,
+      "baseline_y": 458,
+      "bbox": [
+        615,
+        441,
+        1232,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: tự chọn hai ma trận cùng kích thước rồi kiểm trực tiếp",
+      "x": 615,
+      "baseline_y": 492,
+      "bbox": [
+        616,
+        475,
+        1240,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dòng điều kiện được giao. Dùng một trường hợp có phần tử",
+      "x": 615,
+      "baseline_y": 517,
+      "bbox": [
+        616,
+        500,
+        1211,
+        521
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ngoài đường chéo khác không để tránh chỉ kiểm đường chéo",
+      "x": 615,
+      "baseline_y": 542,
+      "bbox": [
+        616,
+        525,
+        1224,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chính. Sau đó xét một cặp mảng khác kích thước và giải thích",
+      "x": 615,
+      "baseline_y": 567,
+      "bbox": [
+        616,
+        551,
+        1233,
+        571
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vì sao không thể áp dụng phép trừ ma trận theo định nghĩa",
+      "x": 615,
+      "baseline_y": 592,
+      "bbox": [
+        615,
+        575,
+        1210,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thông thường. Không dựa vào broadcasting của thư viện để",
+      "x": 615,
+      "baseline_y": 617,
+      "bbox": [
+        615,
+        600,
+        1214,
+        621
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "âm thầm đổi bài toán.",
+      "x": 615,
+      "baseline_y": 642,
+      "bbox": [
+        616,
+        625,
+        834,
+        642
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1242,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        188,
+        493,
+        294
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        321,
+        569,
+        479
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        492,
+        573,
+        663
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        341,
+        1232,
+        462
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        475,
+        1240,
+        642
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P020/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P020/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P020/target_alpha_v0.png",
+        "sources/P020/target_alpha_v1.png"
+      ],
+      "target_color": "#213448"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7428602430555555,
+        "coverage_70_80": true,
+        "M_pixels": 76,
+        "R_pixels": 1053,
+        "visible_word_count": 387,
+        "drawn_text_runs": 53,
+        "table_cells": 12,
+        "column_heights": [
+          493,
+          476
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Ma trận và các quan hệ với ma trận không",
+      "actual_layout_template": "matrix_notes"
+    }
+  }
+}

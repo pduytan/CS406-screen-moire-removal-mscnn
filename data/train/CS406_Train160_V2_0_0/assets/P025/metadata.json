@@ -1,0 +1,743 @@
+{
+  "pair_id": "P025",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F025",
+  "source_content_id": "cs406-pilot40-contextual:C025",
+  "title": "Chỉ mục đảo và truy vấn văn bản",
+  "topic": "Mô tả chỉ mục đảo, chuẩn hóa thống nhất và tìm đúng từ có dấu.",
+  "context_type": "prose_slide",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_co_hoi_nga",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "soft_blue",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 868,
+    "baseline_y": 416,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChỉ mục đảo và truy vấn văn bản\nChỉ mục đảo tổ chức dữ liệu từ mục từ đến những tài liệu chứa nó. Cấu trúc này hỗ trợ truy vấn mà không\nphải quét lại toàn bộ văn bản ở mỗi lần tìm. Bảng dùng các từ phụ độc lập; chưa có danh sách kết quả cho\ntruy vấn của biến thể.\nVăn bản\nTách và chuẩn hóa\nKhóa từ\nDanh sách tài liệu\nMỗi mục từ có thể gắn với một danh sách định danh tài liệu,\nthường gọi là postings. Tùy mục đích, danh sách còn giữ số lần\nxuất hiện hoặc vị trí. Quy trình tạo chỉ mục phải nêu cách tách\ntừ và chuẩn hóa. Truy vấn cần đi qua quy tắc tương thích với\ndữ liệu đã lập chỉ mục, nếu không cùng một chữ có thể bị tìm\nnhư hai khóa khác nhau.\nBảng chỉ ra một khóa có thể xuất hiện ở nhiều tài liệu và hai\nkhóa có thể cùng trỏ đến một tài liệu. Với truy vấn nhiều từ,\nphép giao hoặc hợp postings phải theo nghĩa truy vấn đã\nchọn. Một chỉ mục dùng mã tài liệu không tự cho biết đoạn\nvăn phù hợp; muốn hiển thị ngữ cảnh, hệ thống cần giữ thêm\nvị trí hoặc truy cập lại tài liệu nguồn.\nMục từ phụ\nPostings minh\nhọa\nÝ nghĩa\nsông\nD01, D03\nHai tài liệu\nnúi\nD02\nMột tài liệu\nmây\nD01, D02\nCó tài liệu chung\nDữ kiện cần phân tích\nTừ truy vấn q = “{target}”. Hãy mô tả các bước biến q thành\nkhóa tra cứu và những dữ liệu cần đọc khi trả lời.\nKhông có kết quả postings của q trên trang. Giữ\nnguyên dấu của từ khi chưa có một chính sách tìm\nkiếm cho phép phép biến đổi khác.\nBài tập: lập chỉ mục cho ba văn bản, thêm một văn\nbản mới rồi cập nhật các mục chịu ảnh hưởng. Kiểm\nkhóa không có trong chỉ mục và khóa xuất hiện nhiều\nlần. Khi đổi chuẩn hóa, ghi phiên bản và tái lập chỉ\nmục; không sửa riêng kết quả tìm kiếm để che một\nquy tắc đã thay đổi.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P025/v0.png",
+      "transcript_path": "pairs/P025/transcript_v0.txt",
+      "target_text": "cổ",
+      "target_ink_bbox": [
+        869,
+        399,
+        891,
+        416
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P025/v1.png",
+      "transcript_path": "pairs/P025/transcript_v1.txt",
+      "target_text": "cỗ",
+      "target_ink_bbox": [
+        869,
+        400,
+        891,
+        416
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    869,
+    399,
+    891,
+    416
+  ],
+  "roi_bbox": [
+    859,
+    389,
+    901,
+    426
+  ],
+  "roi_path": "pairs/P025/R.png",
+  "delta_mask_path": "pairs/P025/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chỉ mục đảo và truy vấn văn bản",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        599,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Chỉ mục đảo tổ chức dữ liệu từ mục từ đến những tài liệu chứa nó. Cấu trúc này hỗ trợ truy vấn mà không",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        1192,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phải quét lại toàn bộ văn bản ở mỗi lần tìm. Bảng dùng các từ phụ độc lập; chưa có danh sách kết quả cho",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1200,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "truy vấn của biến thể.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        31,
+        138,
+        273,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Văn bản",
+      "x": 35,
+      "baseline_y": 203,
+      "bbox": [
+        35,
+        189,
+        107,
+        203
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tách và chuẩn hóa",
+      "x": 371,
+      "baseline_y": 203,
+      "bbox": [
+        370,
+        188,
+        540,
+        203
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Khóa từ",
+      "x": 35,
+      "baseline_y": 253,
+      "bbox": [
+        36,
+        239,
+        106,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Danh sách tài liệu",
+      "x": 371,
+      "baseline_y": 253,
+      "bbox": [
+        372,
+        239,
+        531,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mỗi mục từ có thể gắn với một danh sách định danh tài liệu,",
+      "x": 31,
+      "baseline_y": 304,
+      "bbox": [
+        32,
+        286,
+        632,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thường gọi là postings. Tùy mục đích, danh sách còn giữ số lần",
+      "x": 31,
+      "baseline_y": 329,
+      "bbox": [
+        31,
+        312,
+        660,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xuất hiện hoặc vị trí. Quy trình tạo chỉ mục phải nêu cách tách",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        31,
+        337,
+        657,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "từ và chuẩn hóa. Truy vấn cần đi qua quy tắc tương thích với",
+      "x": 31,
+      "baseline_y": 379,
+      "bbox": [
+        31,
+        361,
+        641,
+        383
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dữ liệu đã lập chỉ mục, nếu không cùng một chữ có thể bị tìm",
+      "x": 31,
+      "baseline_y": 404,
+      "bbox": [
+        32,
+        387,
+        647,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "như hai khóa khác nhau.",
+      "x": 31,
+      "baseline_y": 429,
+      "bbox": [
+        32,
+        413,
+        278,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bảng chỉ ra một khóa có thể xuất hiện ở nhiều tài liệu và hai",
+      "x": 31,
+      "baseline_y": 463,
+      "bbox": [
+        32,
+        446,
+        635,
+        467
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khóa có thể cùng trỏ đến một tài liệu. Với truy vấn nhiều từ,",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        32,
+        471,
+        631,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép giao hoặc hợp postings phải theo nghĩa truy vấn đã",
+      "x": 31,
+      "baseline_y": 513,
+      "bbox": [
+        32,
+        496,
+        604,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chọn. Một chỉ mục dùng mã tài liệu không tự cho biết đoạn",
+      "x": 31,
+      "baseline_y": 538,
+      "bbox": [
+        32,
+        521,
+        621,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "văn phù hợp; muốn hiển thị ngữ cảnh, hệ thống cần giữ thêm",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        31,
+        546,
+        649,
+        567
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vị trí hoặc truy cập lại tài liệu nguồn.",
+      "x": 31,
+      "baseline_y": 588,
+      "bbox": [
+        31,
+        571,
+        400,
+        592
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục từ phụ",
+      "x": 701,
+      "baseline_y": 204,
+      "bbox": [
+        702,
+        188,
+        812,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Postings minh",
+      "x": 887,
+      "baseline_y": 204,
+      "bbox": [
+        888,
+        189,
+        1026,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "họa",
+      "x": 887,
+      "baseline_y": 229,
+      "bbox": [
+        888,
+        214,
+        923,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ý nghĩa",
+      "x": 1073,
+      "baseline_y": 204,
+      "bbox": [
+        1073,
+        185,
+        1147,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sông",
+      "x": 701,
+      "baseline_y": 266,
+      "bbox": [
+        702,
+        250,
+        747,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D01, D03",
+      "x": 887,
+      "baseline_y": 266,
+      "bbox": [
+        888,
+        251,
+        980,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai tài liệu",
+      "x": 1073,
+      "baseline_y": 266,
+      "bbox": [
+        1074,
+        250,
+        1179,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "núi",
+      "x": 701,
+      "baseline_y": 304,
+      "bbox": [
+        702,
+        288,
+        731,
+        304
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D02",
+      "x": 887,
+      "baseline_y": 304,
+      "bbox": [
+        888,
+        289,
+        926,
+        304
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một tài liệu",
+      "x": 1073,
+      "baseline_y": 304,
+      "bbox": [
+        1074,
+        288,
+        1183,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mây",
+      "x": 701,
+      "baseline_y": 342,
+      "bbox": [
+        702,
+        326,
+        744,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D01, D02",
+      "x": 887,
+      "baseline_y": 342,
+      "bbox": [
+        888,
+        327,
+        979,
+        345
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có tài liệu chung",
+      "x": 1073,
+      "baseline_y": 342,
+      "bbox": [
+        1074,
+        326,
+        1241,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không có kết quả postings của q trên trang. Giữ",
+      "x": 695,
+      "baseline_y": 466,
+      "bbox": [
+        696,
+        449,
+        1177,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nguyên dấu của từ khi chưa có một chính sách tìm",
+      "x": 695,
+      "baseline_y": 491,
+      "bbox": [
+        696,
+        474,
+        1202,
+        495
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kiếm cho phép phép biến đổi khác.",
+      "x": 695,
+      "baseline_y": 516,
+      "bbox": [
+        696,
+        499,
+        1046,
+        520
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: lập chỉ mục cho ba văn bản, thêm một văn",
+      "x": 695,
+      "baseline_y": 550,
+      "bbox": [
+        696,
+        534,
+        1205,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bản mới rồi cập nhật các mục chịu ảnh hưởng. Kiểm",
+      "x": 695,
+      "baseline_y": 575,
+      "bbox": [
+        696,
+        558,
+        1215,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khóa không có trong chỉ mục và khóa xuất hiện nhiều",
+      "x": 695,
+      "baseline_y": 600,
+      "bbox": [
+        696,
+        583,
+        1234,
+        604
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lần. Khi đổi chuẩn hóa, ghi phiên bản và tái lập chỉ",
+      "x": 695,
+      "baseline_y": 625,
+      "bbox": [
+        696,
+        608,
+        1203,
+        629
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mục; không sửa riêng kết quả tìm kiếm để che một",
+      "x": 695,
+      "baseline_y": 650,
+      "bbox": [
+        696,
+        633,
+        1207,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quy tắc đã thay đổi.",
+      "x": 695,
+      "baseline_y": 675,
+      "bbox": [
+        696,
+        657,
+        894,
+        679
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1200,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        178,
+        668,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        286,
+        660,
+        429
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        446,
+        649,
+        592
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        367,
+        1242,
+        520
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        534,
+        1234,
+        679
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://nlp.stanford.edu/IR-book/html/htmledition/a-first-take-at-building-an-inverted-index-1.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P025/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P025/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P025/target_alpha_v0.png",
+        "sources/P025/target_alpha_v1.png"
+      ],
+      "target_color": "#263d58"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7300217013888889,
+        "coverage_70_80": true,
+        "M_pixels": 26,
+        "R_pixels": 1554,
+        "visible_word_count": 382,
+        "drawn_text_runs": 47,
+        "table_cells": 12,
+        "column_heights": [
+          422,
+          509
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": true,
+      "subject": "Chỉ mục đảo và truy vấn văn bản",
+      "actual_layout_template": "table_flow"
+    }
+  }
+}

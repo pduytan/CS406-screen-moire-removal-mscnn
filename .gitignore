@@ -1,0 +1,44 @@
+# Exclude Word documents and temporary lock files in docs/
+docs/*.docx
+docs/**/*.docx
+docs/*.DOCX
+docs/**/*.DOCX
+~$*
+
+# Heavy binary media, archive, and font assets in data/
+# (Dataset scripts, READMEs, configs, manifests, and metadata remain tracked)
+data/**/*.png
+data/**/*.PNG
+data/**/*.jpg
+data/**/*.JPG
+data/**/*.jpeg
+data/**/*.JPEG
+data/**/*.bmp
+data/**/*.BMP
+data/**/*.tif
+data/**/*.tiff
+data/**/*.webp
+data/**/*.zip
+data/**/*.ZIP
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.7z
+data/**/*.ttf
+data/**/*.TTF
+data/**/*.otf
+data/**/*.OTF
+
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+desktop.ini

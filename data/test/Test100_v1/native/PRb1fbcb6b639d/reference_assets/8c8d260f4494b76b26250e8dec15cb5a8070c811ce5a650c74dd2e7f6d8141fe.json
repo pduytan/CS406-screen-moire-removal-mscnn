@@ -1,0 +1,635 @@
+{
+  "design": {
+    "title": "Giới hạn đường gấp đoạn đi qua ô vuông",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Chấp nhận đường nếu số lần đổi hướng k {target} 4.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Đếm trên ba dãy hướng rồi kết luận cho đường có đúng bốn lần đổi hướng. Giữ số đoạn riêng với số lượt rẽ.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 1,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "5d06b5cd8d22ac2b21da326e5f1d49eb4f57092e761221745c06fe3dd242b073"
+    },
+    "content": {
+      "intro": "Lưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi hướng.",
+      "task": "Chấp nhận đường nếu số lần đổi hướng k {target} 4.",
+      "analysis": "Đếm trên ba dãy hướng rồi kết luận cho đường có đúng bốn lần đổi hướng. Giữ số đoạn riêng với số lượt rẽ.",
+      "data": [
+        [
+          "A",
+          "Đông Bắc Tây Nam",
+          "3 lần rẽ"
+        ],
+        [
+          "B",
+          "Đông Bắc Tây Nam Đông",
+          "4 lần rẽ"
+        ],
+        [
+          "C",
+          "Đông Bắc Tây Nam Đông Bắc",
+          "5 lần rẽ"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-053",
+    "reservation_id": "TEST-053",
+    "source_line": 53,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F053",
+    "source_content_id": "cs406-test100-v1:C053",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Chấp nhận đường nếu số lần đổi hướng k {target} 4.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "math_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Giới hạn đường gấp đoạn đi qua ô vuông",
+      "Lưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi hướng.",
+      "Chấp nhận đường nếu số lần đổi hướng k {target} 4.",
+      "Đếm trên ba dãy hướng rồi kết luận cho đường có đúng bốn lần đổi hướng. Giữ số đoạn riêng với số lượt rẽ.",
+      "A, Đông Bắc Tây Nam, 3 lần rẽ",
+      "B, Đông Bắc Tây Nam Đông, 4 lần rẽ",
+      "C, Đông Bắc Tây Nam Đông Bắc, 5 lần rẽ"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Giới hạn đường gấp đoạn đi qua ô vuông\nLưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi hướng.\nChấp nhận đường nếu số lần đổi hướng k < 4.\nĐếm trên ba dãy hướng rồi kết luận cho đường có đúng bốn lần đổi hướng. Giữ số đoạn riêng với số lượt rẽ.\nA, Đông Bắc Tây Nam, 3 lần rẽ\nB, Đông Bắc Tây Nam Đông, 4 lần rẽ\nC, Đông Bắc Tây Nam Đông Bắc, 5 lần rẽ",
+      "v1": "Giới hạn đường gấp đoạn đi qua ô vuông\nLưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi hướng.\nChấp nhận đường nếu số lần đổi hướng k ≤ 4.\nĐếm trên ba dãy hướng rồi kết luận cho đường có đúng bốn lần đổi hướng. Giữ số đoạn riêng với số lượt rẽ.\nA, Đông Bắc Tây Nam, 3 lần rẽ\nB, Đông Bắc Tây Nam Đông, 4 lần rẽ\nC, Đông Bắc Tây Nam Đông Bắc, 5 lần rẽ"
+    },
+    "source_review": {
+      "pair_id": "TEST-053",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để kiểm đường gấp đoạn bằng số ô vuông đi qua. Đã đối chiếu với P050 (Lấy mẫu trong khoảng cách rời rạc), VAL-024 (Giới hạn số dòng cho nhãn kệ sách), TEST-095 (Đối chiếu độ dài hai đường đi trong lược đồ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P050",
+          "score": 0.03157,
+          "title": "Lấy mẫu trong khoảng cách rời rạc",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lấy mẫu trong khoảng cách rời rạc Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục. Chọn gốc Đếm bước So bán kính Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để phân loại và nêu lý do đối với điểm trên biên. Dữ kiện cần phân tích Chọn điểm có khoảng cách Manhattan d {target} 4. Lập bảng khoảng cách cho ba điểm. Nếu đi theo trục khác trước, quãng đường tối thiểu vẫn bằng cùn"
+        },
+        "val": {
+          "pair_id": "VAL-024",
+          "score": 0.034302,
+          "title": "Giới hạn số dòng cho nhãn kệ sách",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Giới hạn số dòng cho nhãn kệ sách Phòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 3 dòng Kệ báo K2 4 dòng Kệ sách ảnh K3 5 dòng Kệ truyện Dữ kiện của bài In nhãn nếu số dòng n {target} 4. Việc cần làm Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn. Đối chiếu phép "
+        },
+        "test": {
+          "pair_id": "TEST-095",
+          "score": 0.039073,
+          "title": "Đối chiếu độ dài hai đường đi trong lược đồ",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Đối chiếu độ dài hai đường đi trong lược đồ Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 13 ô 14 ô B 16 ô 16 ô C 21 ô 18 ô Việc cần làm Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P050",
+            "score": 0.03157,
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lấy mẫu trong khoảng cách rời rạc Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục. Chọn gốc Đếm bước So bán kính Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để phân loại và nêu lý do đối với điểm trên biên. Dữ kiện cần phân tích Chọn điểm có khoảng cách Manhattan d {target} 4. Lập bảng khoảng cách cho ba điểm. Nếu đi theo trục khác trước, quãng đường tối thiểu vẫn bằng cùn"
+          },
+          {
+            "pair_id": "P144",
+            "score": 0.028306,
+            "title": "Dung sai sai số đồng hồ áp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+          },
+          {
+            "pair_id": "P096",
+            "score": 0.027713,
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Truy cập phần tử vòng theo chỉ số Miền chỉ số bắt đầu từ 0. Vòng modulo và bộ lọc cận trên là các bước độc lập. Kiểm cận Tính modulo Truy cập Thử 7, 8, 9 và giải thích trường hợp i=8 trước khi quyết định có áp dụng phép modulo. Dữ kiện cần phân tích Chấp nhận chỉ số i nếu i {target} 8 ở bước lọc trên cận trên. Lập một cột kết quả lọc và một cột ô vật lý cho những giá trị được giữ. Kiểm "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-024",
+            "score": 0.034302,
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Giới hạn số dòng cho nhãn kệ sách Phòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 3 dòng Kệ báo K2 4 dòng Kệ sách ảnh K3 5 dòng Kệ truyện Dữ kiện của bài In nhãn nếu số dòng n {target} 4. Việc cần làm Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn. Đối chiếu phép "
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.021966,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-037",
+            "score": 0.021619,
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-095",
+            "score": 0.039073,
+            "title": "Đối chiếu độ dài hai đường đi trong lược đồ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Đối chiếu độ dài hai đường đi trong lược đồ Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 13 ô 14 ô B 16 ô 16 ô C 21 ô 18 ô Việc cần làm Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên "
+          },
+          {
+            "pair_id": "TEST-056",
+            "score": 0.035897,
+            "title": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+            "text_preview": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu Hồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai; lời của điều phối viên cũng tính nếu có trong đoạn. Chọn đoạn khi số người nói n {target} 3. Lập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt. A, 2 vai, 5 lượt nói B, 3 vai, 6 lượt nói C, 4 vai, 7 lượt nói"
+          },
+          {
+            "pair_id": "TEST-075",
+            "score": 0.035056,
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "text_preview": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường. Gửi mục đi rà nếu số dạng n {target} 4. So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên. A, 3 dạng, Tiêu đề B, 4 dạng, Đầu mục C, 5 dạng, Chú giải"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 1,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "5d06b5cd8d22ac2b21da326e5f1d49eb4f57092e761221745c06fe3dd242b073"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      386,
+      65,
+      770,
+      449
+    ],
+    "roi_bbox": [
+      559,
+      240,
+      597,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.5564496527777778,
+    "target_anchor": {
+      "x": 567,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "5d06b5cd8d22ac2b21da326e5f1d49eb4f57092e761221745c06fe3dd242b073"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nGiới hạn đường gấp đoạn đi qua ô vuông\nLưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi\nhướng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\nĐông Bắc Tây\nNam\n3 lần rẽ\nB\nĐông Bắc Tây\nNam Đông\n4 lần rẽ\nC\nĐông Bắc Tây\nNam Đông Bắc\n5 lần rẽ\nĐọc các mốc trong bảng\nA\nB\nC\nĐiều kiện hoặc biểu thức\nChấp nhận đường nếu số lần đổi hướng k {target}\n4.\nViệc cần làm\nĐếm trên ba dãy hướng rồi kết luận cho\nđường có đúng bốn lần đổi hướng. Giữ số\nđoạn riêng với số lượt rẽ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      386,
+      65,
+      770,
+      449
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giới hạn đường gấp đoạn đi qua ô vuông",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        692,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Lưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1178,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "hướng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        124,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        651,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đông Bắc Tây",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        823,
+        278,
+        962,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nam",
+      "x": 823,
+      "baseline_y": 321,
+      "bbox": [
+        824,
+        306,
+        868,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 lần rẽ",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        279,
+        1103,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 358,
+      "bbox": [
+        638,
+        343,
+        650,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đông Bắc Tây",
+      "x": 823,
+      "baseline_y": 358,
+      "bbox": [
+        823,
+        340,
+        962,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nam Đông",
+      "x": 823,
+      "baseline_y": 383,
+      "bbox": [
+        824,
+        367,
+        927,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 lần rẽ",
+      "x": 1027,
+      "baseline_y": 358,
+      "bbox": [
+        1027,
+        341,
+        1103,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 420,
+      "bbox": [
+        638,
+        405,
+        650,
+        420
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đông Bắc Tây",
+      "x": 823,
+      "baseline_y": 420,
+      "bbox": [
+        823,
+        402,
+        962,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nam Đông Bắc",
+      "x": 823,
+      "baseline_y": 445,
+      "bbox": [
+        824,
+        427,
+        971,
+        449
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 lần rẽ",
+      "x": 1027,
+      "baseline_y": 420,
+      "bbox": [
+        1028,
+        403,
+        1103,
+        420
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 631,
+      "baseline_y": 499,
+      "bbox": [
+        631,
+        480,
+        896,
+        504
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 663,
+      "baseline_y": 537,
+      "bbox": [
+        663,
+        523,
+        676,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 903,
+      "baseline_y": 603,
+      "bbox": [
+        904,
+        589,
+        915,
+        603
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 1143,
+      "baseline_y": 626,
+      "bbox": [
+        1144,
+        612,
+        1156,
+        626
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        319,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chấp nhận đường nếu số lần đổi hướng k ",
+      "x": 45,
+      "baseline_y": 265,
+      "bbox": [
+        46,
+        244,
+        560,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "4.",
+      "x": 45,
+      "baseline_y": 302,
+      "bbox": [
+        46,
+        284,
+        67,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 364,
+      "bbox": [
+        45,
+        345,
+        184,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đếm trên ba dãy hướng rồi kết luận cho",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        45,
+        379,
+        560,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đường có đúng bốn lần đổi hướng. Giữ số",
+      "x": 45,
+      "baseline_y": 435,
+      "bbox": [
+        46,
+        413,
+        577,
+        440
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đoạn riêng với số lượt rẽ.",
+      "x": 45,
+      "baseline_y": 470,
+      "bbox": [
+        46,
+        449,
+        367,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

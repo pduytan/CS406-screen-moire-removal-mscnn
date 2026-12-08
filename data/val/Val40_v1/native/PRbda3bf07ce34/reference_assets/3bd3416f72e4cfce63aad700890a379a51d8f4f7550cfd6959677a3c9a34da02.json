@@ -1,0 +1,501 @@
+{
+  "design": {
+    "pair_id": "VAL-018",
+    "reservation_id": "VAL-018",
+    "source_family_id": "cs406-val40-v1:F018",
+    "source_content_id": "cs406-val40-v1:C018",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Số điểm tích lũy trong khảo sát lối đi",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm có trọng số.",
+    "target_values": [
+      "3.8",
+      "38"
+    ],
+    "target_slot": "S_A = 25 × {target} điểm",
+    "presentation": "math",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 18,
+    "content": {
+      "intro": "Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến.",
+      "task": "S_A = 25 × {target} điểm",
+      "analysis": "Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm có trọng số.",
+      "detail": "Mỗi người chỉ được tính vào một tuyến. Với người chọn nhiều tuyến, ghi phiếu cần kiểm trước khi lập bảng xếp hạng.",
+      "data": [
+        [
+          "A",
+          "25 phiếu",
+          "Theo đề"
+        ],
+        [
+          "B",
+          "20 phiếu",
+          "5 điểm/phiếu"
+        ],
+        [
+          "C",
+          "15 phiếu",
+          "10 điểm/phiếu"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      657,
+      221,
+      1041,
+      605
+    ],
+    "roi_bbox": [
+      820,
+      394,
+      879,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      163,
+      173,
+      222,
+      212
+    ],
+    "coverage": 0.5971267361111111,
+    "target_anchor": {
+      "x": 829,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nSố điểm tích lũy trong khảo sát lối đi\nPhiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn\ntừng tuyến.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n25 phiếu\nTheo đề\nB\n20 phiếu\n5 điểm/phiếu\nC\n15 phiếu\n10 điểm/phiếu\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nTính điểm của tuyến A và so với tổng đã\ntính cho hai tuyến khác. Ghi số người\nchọn cạnh điểm có trọng số.\nĐiều kiện hoặc biểu thức\nS_A = 25 × {target} điểm\nĐối chiếu phép đo hoặc bản ghi\nMỗi người chỉ được tính vào một tuyến. Với người chọn nhiều tuyến, ghi phiếu cần kiểm trước\nkhi lập bảng xếp hạng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      657,
+      221,
+      1041,
+      605
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Số điểm tích lũy trong khảo sát lối đi",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        63,
+        630,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1227,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "từng tuyến.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        179,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "25 phiếu",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        279,
+        324,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        440,
+        279,
+        521,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 phiếu",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        317,
+        324,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 điểm/phiếu",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        317,
+        572,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15 phiếu",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        239,
+        355,
+        324,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 điểm/phiếu",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        443,
+        355,
+        585,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 557,
+      "baseline_y": 465,
+      "bbox": [
+        557,
+        451,
+        570,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 317,
+      "baseline_y": 531,
+      "bbox": [
+        318,
+        517,
+        329,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 77,
+      "baseline_y": 554,
+      "bbox": [
+        78,
+        540,
+        90,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính điểm của tuyến A và so với tổng đã",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        235,
+        1195,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tính cho hai tuyến khác. Ghi số người",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        677,
+        271,
+        1152,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chọn cạnh điểm có trọng số.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        678,
+        305,
+        1042,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        677,
+        368,
+        951,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "S_A = 25 × ",
+      "x": 677,
+      "baseline_y": 423,
+      "bbox": [
+        678,
+        405,
+        818,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " điểm",
+      "x": 871,
+      "baseline_y": 423,
+      "bbox": [
+        880,
+        402,
+        940,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 601,
+      "bbox": [
+        45,
+        582,
+        392,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mỗi người chỉ được tính vào một tuyến. Với người chọn nhiều tuyến, ghi phiếu cần kiểm trước",
+      "x": 45,
+      "baseline_y": 636,
+      "bbox": [
+        47,
+        614,
+        1214,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi lập bảng xếp hạng.",
+      "x": 45,
+      "baseline_y": 670,
+      "bbox": [
+        47,
+        650,
+        330,
+        675
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

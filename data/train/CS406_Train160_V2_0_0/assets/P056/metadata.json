@@ -1,0 +1,661 @@
+{
+  "pair_id": "P056",
+  "target_values": [
+    "2.4",
+    "24"
+  ],
+  "target_anchor": {
+    "x": 315,
+    "baseline_y": 325,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      316,
+      306,
+      356,
+      325
+    ],
+    [
+      316,
+      306,
+      348,
+      325
+    ]
+  ],
+  "allowed_target_bbox": [
+    316,
+    306,
+    356,
+    325
+  ],
+  "roi_bbox": [
+    306,
+    296,
+    366,
+    335
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nThông lượng ghi bộ đệm tuyến tính\nThông lượng trung bình dùng lượng dữ liệu hoàn thành chia thời gian, kể cả khoảng nghỉ giữa các lần ghi.\nGửi chunk\nGhi đệm\nXả\nTính thời gian ghi 120 MB và giải thích vì sao kích\nthước chunk khác có thể thay đổi thời gian đo.\nDữ kiện cần phân tích\nThông lượng duy trì là {target} MB/s.\nNếu có bộ đệm, đo từ lúc ghi yêu cầu đầu đến khi\nphần cuối thực sự được xả. So hai kích thước\nchunk trong cùng điều kiện bộ nhớ và thiết bị. Ghi\nriêng mép đầu và mép cuối để tránh đánh đồng\ntốc độ đỉnh với tốc độ duy trì.\nKhối lượng\nGiá trị\nĐơn vị\nTổng dữ liệu\n120\nMB\nChunk nhỏ\n4\nMB\nChunk lớn\n12\nMB\nVới thông lượng duy trì cố định, thời gian lý\ntưởng bằng khối lượng chia thông lượng.\nBảng dùng MB nhất quán. Chunk chỉ thay\nđổi cách chia cùng khối lượng và số lần gọi,\nnên hãy tính riêng chi phí tổ chức ghi.\nTrình bày thứ tự kiểm: Gửi chunk → Ghi\nđệm → Xả.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1189,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        193,
+        653,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        270,
+        431,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        351,
+        659,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        1240,
+        442
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        463,
+        1184,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Thông lượng ghi bộ đệm tuyến tính",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        634,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Thông lượng trung bình dùng lượng dữ liệu hoàn thành chia thời gian, kể cả khoảng nghỉ giữa các lần ghi.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1189,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gửi chunk",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        125,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi đệm",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        135,
+        333,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xả",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        483,
+        135,
+        505,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính thời gian ghi 120 MB và giải thích vì sao kích",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        193,
+        653,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thước chunk khác có thể thay đổi thời gian đo.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        31,
+        222,
+        612,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thông lượng duy trì là ",
+      "x": 31,
+      "baseline_y": 325,
+      "bbox": [
+        30,
+        305,
+        306,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " MB/s.",
+      "x": 357,
+      "baseline_y": 325,
+      "bbox": [
+        367,
+        307,
+        431,
+        328
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu có bộ đệm, đo từ lúc ghi yêu cầu đầu đến khi",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        351,
+        653,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phần cuối thực sự được xả. So hai kích thước",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        33,
+        381,
+        592,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chunk trong cùng điều kiện bộ nhớ và thiết bị. Ghi",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        32,
+        411,
+        659,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "riêng mép đầu và mép cuối để tránh đánh đồng",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        33,
+        440,
+        628,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tốc độ đỉnh với tốc độ duy trì.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        31,
+        471,
+        399,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khối lượng",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        133,
+        806,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        947,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        135,
+        1136,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tổng dữ liệu",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        700,
+        171,
+        824,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "120",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        925,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "MB",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1103,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chunk nhỏ",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        210,
+        810,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        887,
+        211,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "MB",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1103,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chunk lớn",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        248,
+        801,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        911,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "MB",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1103,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Với thông lượng duy trì cố định, thời gian lý",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        695,
+        297,
+        1238,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tưởng bằng khối lượng chia thông lượng.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        695,
+        326,
+        1202,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bảng dùng MB nhất quán. Chunk chỉ thay",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        697,
+        357,
+        1217,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi cách chia cùng khối lượng và số lần gọi,",
+      "x": 695,
+      "baseline_y": 407,
+      "bbox": [
+        696,
+        386,
+        1240,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nên hãy tính riêng chi phí tổ chức ghi.",
+      "x": 695,
+      "baseline_y": 437,
+      "bbox": [
+        697,
+        416,
+        1171,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Gửi chunk → Ghi",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        694,
+        463,
+        1184,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đệm → Xả.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        696,
+        494,
+        825,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5176573350694444,
+    "coverage_70_80": false,
+    "M_pixels": 240,
+    "R_pixels": 2340,
+    "visible_word_count": 204,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Gửi chunk",
+      "Ghi đệm",
+      "Xả"
+    ],
+    "table": {
+      "headers": [
+        "Khối lượng",
+        "Giá trị",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Tổng dữ liệu",
+          "120",
+          "MB"
+        ],
+        [
+          "Chunk nhỏ",
+          "4",
+          "MB"
+        ],
+        [
+          "Chunk lớn",
+          "12",
+          "MB"
+        ]
+      ]
+    },
+    "analysis": "Với thông lượng duy trì cố định, thời gian lý tưởng bằng khối lượng chia thông lượng. Bảng dùng MB nhất quán. Chunk chỉ thay đổi cách chia cùng khối lượng và số lần gọi, nên hãy tính riêng chi phí tổ chức ghi.",
+    "detail": "Nếu có bộ đệm, đo từ lúc ghi yêu cầu đầu đến khi phần cuối thực sự được xả. So hai kích thước chunk trong cùng điều kiện bộ nhớ và thiết bị. Ghi riêng mép đầu và mép cuối để tránh đánh đồng tốc độ đỉnh với tốc độ duy trì.",
+    "intro": "Thông lượng trung bình dùng lượng dữ liệu hoàn thành chia thời gian, kể cả khoảng nghỉ giữa các lần ghi.",
+    "figure": "mapping",
+    "concept": "Tính thời gian ghi 120 MB và giải thích vì sao kích thước chunk khác có thể thay đổi thời gian đo.",
+    "task": "Thông lượng duy trì là {target} MB/s.",
+    "practice": "Trình bày thứ tự kiểm: Gửi chunk → Ghi đệm → Xả."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "52115c5a3212b0a4fdd7dbc851ce2a68ccd3669d9d4daa62e3fcb39661a9806f",
+    "v1.png": "d2ac286f3ccfb61363404c8c2516e32539bfd4fef687f7837ea8522108e4f8a9",
+    "R.png": "e72980bc662a2bc7a1547286e43294cd912ab63adaab7f1b0e8c272c85470700",
+    "M.png": "ee467eb4bdb3921d36500654a957c0c7f223ecf2b4325c8495709713fadf145e",
+    "common_canvas.png": "4cd26509fcd44781043fbbc86aa2ee5d4aa32be514ca594360a37456cf89b88d",
+    "target_alpha_v0.png": "142f5dd39020b201838b8d7510e2f24a8ccb666a78422692c605cd66b20c9abd",
+    "target_alpha_v1.png": "65a92de8fcc610341e78725c418c069caf5977ba4e36d6de92cb47ea6cb69741",
+    "transcript_v0.txt": "f05670297be633c1dfeefdccf1a44eda66ca98ca741b908c6a32fb940865f319",
+    "transcript_v1.txt": "934fd425856a0455b2a4710aa4f4238e2a73917fe46e392d4c276a4f5141ec96"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F056",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    144,
+    123,
+    528,
+    507
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

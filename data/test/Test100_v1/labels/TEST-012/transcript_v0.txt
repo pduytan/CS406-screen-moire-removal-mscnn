@@ -1,0 +1,29 @@
+XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG
+Nhãn đọc trên biển một làn ảnh pano
+Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao
+nhau.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+I21
+Lệch 18 px
+Ảnh trái
+I24
+Lệch 43 px
+Ảnh giữa
+I28
+Lệch 59 px
+Ảnh phải
+Dữ kiện của bài
+Nhãn trên vạch pano là “soi”.
+Việc cần làm
+Chép nhãn rồi tìm vị trí biển theo độ lệch
+ngang. Ghi vùng nào ghép từ hai ảnh khi
+kiểm đường nối. Tấm pano dài gồm ba
+nguồn. Ở mép chồng, một biển có thể xuất
+hiện hai lần do góc máy thay đổi. Dùng số
+lệch và mã ảnh để truy vị trí.
+Đối chiếu phép đo hoặc bản ghi
+Kiểm lại đường nối bằng các nét đứng cạnh biển trước khi đọc chữ. Ưu tiên bản ảnh còn đủ
+hai cạnh làm mốc.

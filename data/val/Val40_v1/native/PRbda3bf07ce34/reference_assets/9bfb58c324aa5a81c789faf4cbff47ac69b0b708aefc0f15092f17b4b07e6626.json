@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-037",
+    "reservation_id": "VAL-037",
+    "source_family_id": "cs406-val40-v1:F037",
+    "source_content_id": "cs406-val40-v1:C037",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "So lần đọc khe siết của dụng cụ kẹp",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Xét số đọc k_1 {target} k_2.",
+    "presentation": "prose_slide",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 37,
+    "content": {
+      "intro": "Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải.",
+      "task": "Xét số đọc k_1 {target} k_2.",
+      "analysis": "Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi.",
+      "detail": "Đặt thước vuông góc cạnh kẹp để phép đọc lặp lại được. Ghi số thô nếu quy tắc làm tròn ảnh hưởng kết luận.",
+      "data": [
+        [
+          "K1",
+          "8 mm",
+          "7 mm"
+        ],
+        [
+          "K2",
+          "6 mm",
+          "6 mm"
+        ],
+        [
+          "K3",
+          "3 mm",
+          "4 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      55,
+      36,
+      439,
+      420
+    ],
+    "roi_bbox": [
+      226,
+      213,
+      269,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.458642578125,
+    "target_anchor": {
+      "x": 235,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nSo lần đọc khe siết của dụng cụ kẹp\nHai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK1\n8 mm\n7 mm\nK2\n6 mm\n6 mm\nK3\n3 mm\n4 mm\nDữ kiện của bài\nXét số đọc k_1 {target} k_2.\nViệc cần làm\nChú ý dấu của hiệu khi đổi thứ tự người\nđo. Nếu ký hiệu là đẳng thức, xét hai giá\ntrị theo đúng phân giải được ghi.\nĐối chiếu phép đo hoặc bản ghi\nĐặt thước vuông góc cạnh kẹp để phép đọc lặp lại được. Ghi số thô nếu quy tắc làm tròn ảnh\nhưởng kết luận.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      55,
+      36,
+      439,
+      420
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So lần đọc khe siết của dụng cụ kẹp",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        64,
+        622,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        111,
+        1189,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K1",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        249,
+        661,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 mm",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        249,
+        879,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 mm",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        249,
+        1083,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K2",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        661,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 mm",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        287,
+        879,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 mm",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        287,
+        1083,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K3",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        662,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 mm",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        325,
+        879,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 mm",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1027,
+        325,
+        1083,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        47,
+        179,
+        215,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét số đọc k_1 ",
+      "x": 45,
+      "baseline_y": 238,
+      "bbox": [
+        45,
+        218,
+        225,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " k_2.",
+      "x": 262,
+      "baseline_y": 238,
+      "bbox": [
+        272,
+        219,
+        319,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chú ý dấu của hiệu khi đổi thứ tự người",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        46,
+        308,
+        548,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đo. Nếu ký hiệu là đẳng thức, xét hai giá",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        46,
+        341,
+        565,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trị theo đúng phân giải được ghi.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        45,
+        379,
+        466,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đặt thước vuông góc cạnh kẹp để phép đọc lặp lại được. Ghi số thô nếu quy tắc làm tròn ảnh",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        45,
+        466,
+        1210,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hưởng kết luận.",
+      "x": 45,
+      "baseline_y": 521,
+      "bbox": [
+        47,
+        501,
+        239,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

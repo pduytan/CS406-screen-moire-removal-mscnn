@@ -1,0 +1,648 @@
+{
+  "pair_id": "P061",
+  "target_values": [
+    "vỏ",
+    "võ"
+  ],
+  "target_anchor": {
+    "x": 898,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      898,
+      333,
+      921,
+      351
+    ],
+    [
+      898,
+      335,
+      921,
+      351
+    ]
+  ],
+  "allowed_target_bbox": [
+    898,
+    333,
+    921,
+    351
+  ],
+  "roi_bbox": [
+    888,
+    323,
+    931,
+    361
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChú giải mẫu vật trong ảnh hiển vi\nMã mẫu liên kết ảnh, vật kính và thước chuẩn dù tên mã không mô tả thành phần vật liệu.\nTrục quang học\nĐổi vật kính giả định và ghi mục phải cập\nnhật; kiểm cách tránh nhập nhầm mã khi mở\nlại ảnh.\nMột mẫu có thể được ghi nhiều ảnh bằng các\nvật kính khác nhau. Mã mẫu dùng để nối hồ\nsơ, còn thước đo ảnh phụ thuộc hiệu chuẩn\ncủa thiết bị ở chế độ chụp. Lưu mã mẫu cùng\nID ảnh thay vì chọn theo vị trí tệp.\nẢnh\nVật kính\nThang đo\nA01\n10×\nCần lưu\nA02\n40×\nCần tính lại\nA03\n40×\nCùng hiệu chuẩn\nDữ kiện cần phân tích\nMã mẫu hiển vi là “{target}”.\nTrình bày thứ tự kiểm: Chụp → Gán mã → Đối\nchiếu.\nKhi đổi vật kính, kiểm lại tỉ lệ µm trên pixel và\ntrường độ phóng đại. Dùng phiếu mẫu để xác\nnhận đúng nhãn khi mở một ảnh cũ. Thử hai\nmã gần giống ở cùng độ phóng đại để phát\nhiện lỗi do chọn nhầm khóa.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1027,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        42,
+        134,
+        612,
+        267
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        301,
+        596,
+        387
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        407,
+        598,
+        554
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        297,
+        941,
+        351
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        377,
+        1216,
+        428
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        454,
+        1229,
+        600
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chú giải mẫu vật trong ảnh hiển vi",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        39,
+        625,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mã mẫu liên kết ảnh, vật kính và thước chuẩn dù tên mã không mô tả thành phần vật liệu.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1027,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Trục quang học",
+      "x": 48,
+      "baseline_y": 238,
+      "bbox": [
+        47,
+        224,
+        185,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đổi vật kính giả định và ghi mục phải cập",
+      "x": 31,
+      "baseline_y": 322,
+      "bbox": [
+        31,
+        301,
+        551,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhật; kiểm cách tránh nhập nhầm mã khi mở",
+      "x": 31,
+      "baseline_y": 352,
+      "bbox": [
+        33,
+        331,
+        596,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại ảnh.",
+      "x": 31,
+      "baseline_y": 382,
+      "bbox": [
+        33,
+        362,
+        121,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một mẫu có thể được ghi nhiều ảnh bằng các",
+      "x": 31,
+      "baseline_y": 429,
+      "bbox": [
+        33,
+        407,
+        597,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vật kính khác nhau. Mã mẫu dùng để nối hồ",
+      "x": 31,
+      "baseline_y": 459,
+      "bbox": [
+        31,
+        437,
+        581,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sơ, còn thước đo ảnh phụ thuộc hiệu chuẩn",
+      "x": 31,
+      "baseline_y": 489,
+      "bbox": [
+        32,
+        468,
+        573,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "của thiết bị ở chế độ chụp. Lưu mã mẫu cùng",
+      "x": 31,
+      "baseline_y": 519,
+      "bbox": [
+        32,
+        497,
+        598,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ID ảnh thay vì chọn theo vị trí tệp.",
+      "x": 31,
+      "baseline_y": 549,
+      "bbox": [
+        33,
+        529,
+        459,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ảnh",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        661,
+        130,
+        699,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vật kính",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        847,
+        134,
+        929,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thang đo",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1050,
+        135,
+        1145,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A01",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        699,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10×",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        887,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần lưu",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        171,
+        1126,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A02",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        661,
+        211,
+        699,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40×",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        847,
+        211,
+        887,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính lại",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        209,
+        1164,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A03",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        249,
+        700,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40×",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        847,
+        249,
+        887,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cùng hiệu chuẩn",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        247,
+        1220,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 316,
+      "bbox": [
+        657,
+        297,
+        895,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã mẫu hiển vi là “",
+      "x": 655,
+      "baseline_y": 351,
+      "bbox": [
+        657,
+        329,
+        896,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 922,
+      "baseline_y": 351,
+      "bbox": [
+        924,
+        333,
+        941,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chụp → Gán mã → Đối",
+      "x": 655,
+      "baseline_y": 398,
+      "bbox": [
+        654,
+        377,
+        1216,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu.",
+      "x": 655,
+      "baseline_y": 428,
+      "bbox": [
+        656,
+        408,
+        729,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi đổi vật kính, kiểm lại tỉ lệ µm trên pixel và",
+      "x": 655,
+      "baseline_y": 475,
+      "bbox": [
+        657,
+        454,
+        1229,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trường độ phóng đại. Dùng phiếu mẫu để xác",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        655,
+        483,
+        1224,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhận đúng nhãn khi mở một ảnh cũ. Thử hai",
+      "x": 655,
+      "baseline_y": 535,
+      "bbox": [
+        657,
+        515,
+        1210,
+        540
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mã gần giống ở cùng độ phóng đại để phát",
+      "x": 655,
+      "baseline_y": 565,
+      "bbox": [
+        657,
+        544,
+        1196,
+        570
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hiện lỗi do chọn nhầm khóa.",
+      "x": 655,
+      "baseline_y": 595,
+      "bbox": [
+        657,
+        573,
+        1007,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5677799479166666,
+    "coverage_70_80": false,
+    "M_pixels": 36,
+    "R_pixels": 1634,
+    "visible_word_count": 200,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      437,
+      483
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chụp",
+      "Gán mã",
+      "Đối chiếu"
+    ],
+    "table": {
+      "headers": [
+        "Ảnh",
+        "Vật kính",
+        "Thang đo"
+      ],
+      "rows": [
+        [
+          "A01",
+          "10×",
+          "Cần lưu"
+        ],
+        [
+          "A02",
+          "40×",
+          "Cần tính lại"
+        ],
+        [
+          "A03",
+          "40×",
+          "Cùng hiệu chuẩn"
+        ]
+      ]
+    },
+    "analysis": "Một mẫu có thể được ghi nhiều ảnh bằng các vật kính khác nhau. Mã mẫu dùng để nối hồ sơ, còn thước đo ảnh phụ thuộc hiệu chuẩn của thiết bị ở chế độ chụp. Lưu mã mẫu cùng ID ảnh thay vì chọn theo vị trí tệp.",
+    "detail": "Khi đổi vật kính, kiểm lại tỉ lệ µm trên pixel và trường độ phóng đại. Dùng phiếu mẫu để xác nhận đúng nhãn khi mở một ảnh cũ. Thử hai mã gần giống ở cùng độ phóng đại để phát hiện lỗi do chọn nhầm khóa.",
+    "intro": "Mã mẫu liên kết ảnh, vật kính và thước chuẩn dù tên mã không mô tả thành phần vật liệu.",
+    "figure": "lens",
+    "concept": "Đổi vật kính giả định và ghi mục phải cập nhật; kiểm cách tránh nhập nhầm mã khi mở lại ảnh.",
+    "task": "Mã mẫu hiển vi là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Chụp → Gán mã → Đối chiếu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d19b2c38e05fe9a4d1131afd04b572f3559745f564f8937676420e3e9e08b478",
+    "v1.png": "3b00c38b0236cba1cf9e6022c5bb274395b0fb5f92ced5a9ca0be6f2516f5654",
+    "R.png": "d02355f1f9ba80d4feefa56d66777d6e27573096271e2f0854f9de7c3a9e6d02",
+    "M.png": "6721d4a0e5347244d8481d68424de76751512d25f51c85075a7196ec7292bfda",
+    "common_canvas.png": "489b2efe0371cd7cf57d8140d61881b81d5b225c100a067a6392602b5ac1e2dd",
+    "target_alpha_v0.png": "fe6c3fbba7672375ae06dfd9d18bb49d3a507e4269680e9248a487d75234732f",
+    "target_alpha_v1.png": "310f95a0a369b9202a002cb2e6224c7b2f84993862f5e8912f53586a8d031327",
+    "transcript_v0.txt": "08f89a8a67a4442733cf8dbef4ae158ac3c124581bfa2ba23ea7a109c3c81647",
+    "transcript_v1.txt": "e0b6689d57850c1e2588325d16002f52b645efd072467f7723bb6012714f20c4"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F061",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    717,
+    150,
+    1101,
+    534
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

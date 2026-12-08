@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Góc vặn vít trên gá đo biến dạng",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Góc quay thước đĩa là {target}°.",
+    "target_values": [
+      "1.75",
+      "175"
+    ],
+    "learning_goal": "Quy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 7,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "9c482382853f06e96b78fd0a03ca4cdfdc9db617007372c7f562284a8c073118"
+    },
+    "content": {
+      "intro": "Vít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay.",
+      "task": "Góc quay thước đĩa là {target}°.",
+      "analysis": "Quy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó.",
+      "data": [
+        [
+          "Một vòng",
+          "360°",
+          "2 mm"
+        ],
+        [
+          "Nửa vòng",
+          "180°",
+          "1 mm"
+        ],
+        [
+          "Lần kiểm",
+          "Theo đề",
+          "Cần tính"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-038",
+    "reservation_id": "TEST-038",
+    "source_line": 38,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F038",
+    "source_content_id": "cs406-test100-v1:C038",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Góc quay thước đĩa là {target}°.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Góc vặn vít trên gá đo biến dạng",
+      "Vít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay.",
+      "Góc quay thước đĩa là {target}°.",
+      "Quy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó.",
+      "Một vòng, 360°, 2 mm",
+      "Nửa vòng, 180°, 1 mm",
+      "Lần kiểm, Theo đề, Cần tính"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Góc vặn vít trên gá đo biến dạng\nVít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay.\nGóc quay thước đĩa là 1.75°.\nQuy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó.\nMột vòng, 360°, 2 mm\nNửa vòng, 180°, 1 mm\nLần kiểm, Theo đề, Cần tính",
+      "v1": "Góc vặn vít trên gá đo biến dạng\nVít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay.\nGóc quay thước đĩa là 175°.\nQuy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó.\nMột vòng, 360°, 2 mm\nNửa vòng, 180°, 1 mm\nLần kiểm, Theo đề, Cần tính"
+    },
+    "source_review": {
+      "pair_id": "TEST-038",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đổi góc vít trên gá để diễn giải số đo biến dạng. Đã đối chiếu với P099 (So hai mức khóa đệ quy), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-030 (Tốc độ quay gương trên máy quét thử).",
+      "nearest": {
+        "train": {
+          "pair_id": "P099",
+          "score": 0.02875,
+          "title": "So hai mức khóa đệ quy",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+        },
+        "val": {
+          "pair_id": "VAL-033",
+          "score": 0.020896,
+          "title": "Cân đối hai tải đặt trên cầu cân",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+        },
+        "test": {
+          "pair_id": "TEST-030",
+          "score": 0.032686,
+          "title": "Tốc độ quay gương trên máy quét thử",
+          "text_preview": "Tốc độ quay gương trên máy quét thử Một cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây. Gương quét chạy {target} vòng/s. Tính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm. Mỗi vòng, 60 xung, Quy ước Cửa đo, 5 s, Cố định Tần số, Cần tính, Hz"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P099",
+            "score": 0.02875,
+            "title": "So hai mức khóa đệ quy",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+          },
+          {
+            "pair_id": "P077",
+            "score": 0.027834,
+            "title": "Tỷ lệ hoàn thành trên dashboard",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tỷ lệ hoàn thành trên dashboard Giá trị 0–100 biểu diễn phần trăm, không phải tỷ lệ 0–1. Cần giữ đơn vị ở schema và báo cáo. Đếm hoàn tất Chia tổng Hiển thị % Giữ cùng mẫu số khi so hai nhóm trong bài, sau đó lập thêm một trường hợp nhóm có tổng khác. Khi bảng hiển thị phần trăm, việc nhân tỷ lệ thô với một trăm chỉ dành cho lớp trình bày. Tách đó khỏi bước tính số tác vụ. Đặt một quy t"
+          },
+          {
+            "pair_id": "P143",
+            "score": 0.027533,
+            "title": "Độ dày theo thước quang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "score": 0.020896,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-016",
+            "score": 0.020344,
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Chiều cao minh họa chữ nổi đánh vần Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Bìa Mặt phẳng B Nhựa Mặt nhám C Gỗ Mặt nhẵn Dữ kiện của bài Độ nổi được ghi là {target} mm. Việc cần làm Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước. Đối chiếu phép đo hoặ"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.020083,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-030",
+            "score": 0.032686,
+            "title": "Tốc độ quay gương trên máy quét thử",
+            "text_preview": "Tốc độ quay gương trên máy quét thử Một cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây. Gương quét chạy {target} vòng/s. Tính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm. Mỗi vòng, 60 xung, Quy ước Cửa đo, 5 s, Cố định Tần số, Cần tính, Hz"
+          },
+          {
+            "pair_id": "TEST-039",
+            "score": 0.032351,
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "text_preview": "Tính vị trí dịch tâm vệt huỳnh quang Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn. Vệt giữa dịch {target} µm. Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy. Gốc, 0 vạch, Mốc đọc Mẫu giữa, Theo đề, Dịch phải Đối chứng, 50 µm, Dịch trái"
+          },
+          {
+            "pair_id": "TEST-049",
+            "score": 0.026809,
+            "title": "Hệ số dịch con trỏ theo vòng núm mã hóa",
+            "text_preview": "Hệ số dịch con trỏ theo vòng núm mã hóa Bộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt đầu tại x = 100 trên dải rộng 2048 pixel. gain = {target} Tính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy. A, 0,25 vòng, Xoay chậm B, 1 vòng, Đủ một vòng C, 2 vòng, Lặp lại"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 7,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "9c482382853f06e96b78fd0a03ca4cdfdc9db617007372c7f562284a8c073118"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      795,
+      202,
+      1179,
+      586
+    ],
+    "roi_bbox": [
+      950,
+      375,
+      1025,
+      414
+    ],
+    "roi_xyxy_in_crop": [
+      155,
+      173,
+      230,
+      212
+    ],
+    "coverage": 0.3388140190972222,
+    "target_anchor": {
+      "x": 958,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "inputs_sha256": "9c482382853f06e96b78fd0a03ca4cdfdc9db617007372c7f562284a8c073118"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nGóc vặn vít trên gá đo biến dạng\nVít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nMột vòng\n360°\n2 mm\nNửa vòng\n180°\n1 mm\nLần kiểm\nTheo đề\nCần tính\nViệc cần làm\nQuy đổi góc thành phần của một vòng rồi\ntính dịch chuyển. Chọn thước phù hợp với\nmức dịch chuyển đó.\nÔ cần đọc\nGóc quay thước đĩa là {target}°.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      795,
+      202,
+      1179,
+      586
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Góc vặn vít trên gá đo biến dạng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        569,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Vít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        43,
+        109,
+        1110,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một vòng",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        248,
+        142,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "360°",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        249,
+        285,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 mm",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        249,
+        497,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nửa vòng",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        286,
+        145,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "180°",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        239,
+        287,
+        285,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 mm",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        443,
+        287,
+        497,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần kiểm",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        323,
+        141,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        323,
+        317,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        323,
+        524,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Quy đổi góc thành phần của một vòng rồi",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        678,
+        203,
+        1211,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tính dịch chuyển. Chọn thước phù hợp với",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        677,
+        238,
+        1209,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mức dịch chuyển đó.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        679,
+        273,
+        942,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        678,
+        347,
+        785,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Góc quay thước đĩa là ",
+      "x": 677,
+      "baseline_y": 404,
+      "bbox": [
+        678,
+        384,
+        949,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "°.",
+      "x": 1017,
+      "baseline_y": 404,
+      "bbox": [
+        1019,
+        386,
+        1036,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

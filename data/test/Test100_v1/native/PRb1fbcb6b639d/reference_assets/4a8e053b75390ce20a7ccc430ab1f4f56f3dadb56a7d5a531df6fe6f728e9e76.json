@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Phiếu giọng đọc ghi “{target}”.",
+    "target_values": [
+      "vai",
+      "vài"
+    ],
+    "learning_goal": "Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 3,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "7489ef8c6fb96b5e150be5d06dde84c374836cec8fd2970b13e4af7f74d399f6"
+    },
+    "content": {
+      "intro": "Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu.",
+      "task": "Phiếu giọng đọc ghi “{target}”.",
+      "analysis": "Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu.",
+      "data": [
+        [
+          "GR7",
+          "Câu 11",
+          "Bản nháp"
+        ],
+        [
+          "GR8",
+          "Câu 13",
+          "Bản thu 1"
+        ],
+        [
+          "GR9",
+          "Câu 18",
+          "Bản thu 2"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-017",
+    "reservation_id": "TEST-017",
+    "source_line": 17,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F017",
+    "source_content_id": "cs406-test100-v1:C017",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Phiếu giọng đọc ghi “{target}”.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "math_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tên giọng đọc trong kịch bản lồng tiếng",
+      "Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu.",
+      "Phiếu giọng đọc ghi “{target}”.",
+      "Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu.",
+      "GR7, Câu 11, Bản nháp",
+      "GR8, Câu 13, Bản thu 1",
+      "GR9, Câu 18, Bản thu 2"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tên giọng đọc trong kịch bản lồng tiếng\nKịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu.\nPhiếu giọng đọc ghi “vai”.\nTra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu.\nGR7, Câu 11, Bản nháp\nGR8, Câu 13, Bản thu 1\nGR9, Câu 18, Bản thu 2",
+      "v1": "Tên giọng đọc trong kịch bản lồng tiếng\nKịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu.\nPhiếu giọng đọc ghi “vài”.\nTra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu.\nGR7, Câu 11, Bản nháp\nGR8, Câu 13, Bản thu 1\nGR9, Câu 18, Bản thu 2"
+    },
+    "source_review": {
+      "pair_id": "TEST-017",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để ghép tên giọng với buổi lồng tiếng trong kịch bản. Đã đối chiếu với P155 (Danh mục nhãn cho bảng khảo sát), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-001 (Nhãn mốc trong bản phiên âm đồng dao).",
+      "nearest": {
+        "train": {
+          "pair_id": "P155",
+          "score": 0.033561,
+          "title": "Danh mục nhãn cho bảng khảo sát",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+        },
+        "val": {
+          "pair_id": "VAL-005",
+          "score": 0.03242,
+          "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+        },
+        "test": {
+          "pair_id": "TEST-001",
+          "score": 0.048585,
+          "title": "Nhãn mốc trong bản phiên âm đồng dao",
+          "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P155",
+            "score": 0.033561,
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+          },
+          {
+            "pair_id": "P128",
+            "score": 0.03302,
+            "title": "Đổi nhãn đỉnh của đồ thị vô hướng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đổi nhãn đỉnh của đồ thị vô hướng Đổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác. A B C D Đường đi A – B – C – D · đổi nhãn đỉnh B Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và kiểm bậc, cạnh, thành phần khi tra nhãn chính xác. Một phép đổi tên hợp lệ cập nhật cả khóa trong danh sách đỉnh và từng đầu mút tương ứng trong bảng cạnh. Nế"
+          },
+          {
+            "pair_id": "P080",
+            "score": 0.032636,
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "score": 0.03242,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-001",
+            "score": 0.032403,
+            "title": "Mục từ trong sổ tay sân khấu",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mục từ trong sổ tay sân khấu Cảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Màn 2 Trang 14 Từ bên lề Màn 3 Trang 21 Tên nhân vật Màn 4 Trang 29 Chỉ dẫn sân khấu Dữ kiện của bài Từ đã đánh dấu là “{target}”. Việc cần làm Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà v"
+          },
+          {
+            "pair_id": "VAL-008",
+            "score": 0.028636,
+            "title": "Mã trích lục in trên thẻ xe buýt",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Mã trích lục in trên thẻ xe buýt Mỗi thẻ hành trình có nhãn ngắn phục vụ kiểm đối chiếu, còn thời lượng lấy từ sổ chuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T08 Sáng 19 phút T20 Trưa 23 phút T32 Chiều 31 phút Đọc các mốc trong bảng T08 T20 T32 Điều kiện hoặc biểu thức Ký hiệu thẻ đọc được là “{target}”. Việc cần làm Gom theo mã chuyến rồi tính trung vị thời lượng từ các chuyến đã k"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-001",
+            "score": 0.048585,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          },
+          {
+            "pair_id": "TEST-016",
+            "score": 0.046701,
+            "title": "Tên cờ trong bản ghi bàn phím trợ năng",
+            "text_preview": "Tên cờ trong bản ghi bàn phím trợ năng Phần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng đổi sơ đồ gõ. label = \"{target}\" Thử ba mã phím giả lập. Ghép theo mã scan để đối chiếu trình tự, rồi ghi nhãn thực đã in ra cho người đọc. K1, Mã 42, Bấm K2, Mã 54, Nhả K3, Mã 29, Bấm"
+          },
+          {
+            "pair_id": "TEST-021",
+            "score": 0.034667,
+            "title": "Tên động tác trong sổ từ điệu múa",
+            "text_preview": "Tên động tác trong sổ từ điệu múa Sổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn. Mục động tác trên phiếu là “{target}”. Chép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay. D3, Khung 18, Bắt đầu D8, Khung 30, Giữ D9, Khung 45, Kết"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 3,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "7489ef8c6fb96b5e150be5d06dde84c374836cec8fd2970b13e4af7f74d399f6"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      139,
+      62,
+      523,
+      446
+    ],
+    "roi_bbox": [
+      303,
+      234,
+      359,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      164,
+      172,
+      220,
+      213
+    ],
+    "coverage": 0.47406032986111113,
+    "target_anchor": {
+      "x": 313,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "7489ef8c6fb96b5e150be5d06dde84c374836cec8fd2970b13e4af7f74d399f6"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nTên giọng đọc trong kịch bản lồng tiếng\nKịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể\nđổi vai nhưng giữ mã câu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nGR7\nCâu 11\nBản nháp\nGR8\nCâu 13\nBản thu 1\nGR9\nCâu 18\nBản thu 2\nĐọc các mốc trong bảng\nGR7\nGR8\nGR9\nĐiều kiện hoặc biểu thức\nPhiếu giọng đọc ghi “{target}”.\nViệc cần làm\nTra phiếu theo mã giọng rồi đối chiếu\ndanh sách câu. Ghi lại đúng từ in trên\nphiếu khi tham chiếu bản thu.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      139,
+      62,
+      523,
+      446
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên giọng đọc trong kịch bản lồng tiếng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        681,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1204,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đổi vai nhưng giữ mã câu.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        141,
+        355,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "GR7",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        679,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu 11",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        280,
+        892,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản nháp",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        280,
+        1122,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "GR8",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        679,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu 13",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        318,
+        893,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản thu 1",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1123,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "GR9",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        679,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu 18",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        356,
+        893,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản thu 2",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        356,
+        1123,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 631,
+      "baseline_y": 427,
+      "bbox": [
+        631,
+        408,
+        896,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "GR7",
+      "x": 663,
+      "baseline_y": 465,
+      "bbox": [
+        664,
+        451,
+        702,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "GR8",
+      "x": 800,
+      "baseline_y": 531,
+      "bbox": [
+        801,
+        517,
+        839,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "GR9",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1182,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        319,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Phiếu giọng đọc ghi “",
+      "x": 45,
+      "baseline_y": 265,
+      "bbox": [
+        47,
+        245,
+        311,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 351,
+      "baseline_y": 265,
+      "bbox": [
+        353,
+        247,
+        370,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tra phiếu theo mã giọng rồi đối chiếu",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        341,
+        530,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "danh sách câu. Ghi lại đúng từ in trên",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        376,
+        528,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "phiếu khi tham chiếu bản thu.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        47,
+        411,
+        428,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

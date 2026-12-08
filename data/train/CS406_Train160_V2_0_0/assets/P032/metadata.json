@@ -1,0 +1,789 @@
+{
+  "pair_id": "P032",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F032",
+  "source_content_id": "cs406-pilot40-contextual:C032",
+  "title": "Đồng dư và đại diện phần dư",
+  "topic": "Phân biệt đẳng thức giữa đại diện phần dư với việc cả hai đại diện đều bằng không.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "light_warm",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 243,
+    "baseline_y": 503,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐồng dư và đại diện phần dư\nĐồng dư mô tả quan hệ giữa các số nguyên theo một mô đun, còn đẳng thức giữa các đại diện là quan hệ trên\nnhững số đã chọn. Cần giữ hai mức biểu diễn này riêng khi làm phép toán và kiểm điều kiện.\n0\n1\n2\n3\n4\nCho m là số nguyên dương. Hai số nguyên a và b đồng dư\ntheo m khi hiệu của chúng chia hết cho m. Mỗi lớp đồng\ndư có nhiều đại diện; một cách chọn thường dùng là phần\ndư trong khoảng từ 0 đến m-1. Sau khi đã chọn các đại\ndiện chuẩn, có thể hỏi chúng bằng nhau như số nguyên\nhoặc có bằng không hay không.\nDữ kiện cần phân tích\nĐiều kiện kiểm tra: r {target} s = 0. Ở đây r và s là các đại diện\nphần dư chuẩn theo cùng mô đun m. Hãy phân tích các\nquan hệ số nguyên của dòng này. Không thay dấu bằng\ncủa điều kiện bằng ký hiệu đồng dư chỉ vì chủ đề đang nói\nvề mô đun.\na ≡ b (mod m) khi m chia hết a - b\nSố nguyên phụ\nĐại diện mod 5\nQuan sát\n7\n2\nCùng lớp với 2\n-1\n4\nĐại diện không âm\n10\n0\nChia hết cho 5\nBảng đưa ví dụ phụ theo mô đun năm, không gán giá trị\ncho r hoặc s. Các đại diện khác nhau của cùng một lớp\nkhông nhất thiết bằng nhau như số nguyên. Khi cài đặt\nphép lấy phần dư với số âm, cần đọc quy tắc của ngôn ngữ\nhoặc thư viện đã dùng; không mặc định mọi phép chia\nnguyên đều chọn cùng một cặp thương và dư.\nBài tập: chọn một mô đun nhỏ và lập bảng một số số\nnguyên với đại diện chuẩn của chúng. Dùng bảng ấy để\nphân biệt bằng nhau theo lớp và bằng nhau về giá trị. Sau\nđó tự chọn r, s để kiểm dòng điều kiện được giao. Ghi rõ\nmiền của các đại diện và không dùng một kết luận đúng\ntrên lớp tương đương thay cho một đẳng thức số nguyên\nchưa được chứng minh.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P032/v0.png",
+      "transcript_path": "pairs/P032/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        247,
+        492,
+        258,
+        495
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P032/v1.png",
+      "transcript_path": "pairs/P032/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        245,
+        487,
+        260,
+        496
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    245,
+    487,
+    260,
+    496
+  ],
+  "roi_bbox": [
+    235,
+    477,
+    270,
+    506
+  ],
+  "roi_path": "pairs/P032/R.png",
+  "delta_mask_path": "pairs/P032/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đồng dư và đại diện phần dư",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        531,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Đồng dư mô tả quan hệ giữa các số nguyên theo một mô đun, còn đẳng thức giữa các đại diện là quan hệ trên",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        83,
+        1246,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "những số đã chọn. Cần giữ hai mức biểu diễn này riêng khi làm phép toán và kiểm điều kiện.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1052,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "0",
+      "x": 56,
+      "baseline_y": 243,
+      "bbox": [
+        57,
+        230,
+        67,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "1",
+      "x": 181,
+      "baseline_y": 243,
+      "bbox": [
+        182,
+        230,
+        191,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "2",
+      "x": 306,
+      "baseline_y": 243,
+      "bbox": [
+        307,
+        230,
+        316,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "3",
+      "x": 431,
+      "baseline_y": 243,
+      "bbox": [
+        432,
+        230,
+        441,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "4",
+      "x": 556,
+      "baseline_y": 243,
+      "bbox": [
+        556,
+        230,
+        567,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cho m là số nguyên dương. Hai số nguyên a và b đồng dư",
+      "x": 31,
+      "baseline_y": 299,
+      "bbox": [
+        32,
+        282,
+        611,
+        303
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "theo m khi hiệu của chúng chia hết cho m. Mỗi lớp đồng",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        31,
+        307,
+        592,
+        328
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dư có nhiều đại diện; một cách chọn thường dùng là phần",
+      "x": 31,
+      "baseline_y": 349,
+      "bbox": [
+        32,
+        332,
+        611,
+        353
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dư trong khoảng từ 0 đến m-1. Sau khi đã chọn các đại",
+      "x": 31,
+      "baseline_y": 374,
+      "bbox": [
+        32,
+        357,
+        581,
+        378
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "diện chuẩn, có thể hỏi chúng bằng nhau như số nguyên",
+      "x": 31,
+      "baseline_y": 399,
+      "bbox": [
+        32,
+        381,
+        590,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hoặc có bằng không hay không.",
+      "x": 31,
+      "baseline_y": 424,
+      "bbox": [
+        32,
+        406,
+        351,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 462,
+      "bbox": [
+        33,
+        443,
+        271,
+        467
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phần dư chuẩn theo cùng mô đun m. Hãy phân tích các",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        32,
+        511,
+        587,
+        532
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quan hệ số nguyên của dòng này. Không thay dấu bằng",
+      "x": 31,
+      "baseline_y": 553,
+      "bbox": [
+        32,
+        535,
+        591,
+        557
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "của điều kiện bằng ký hiệu đồng dư chỉ vì chủ đề đang nói",
+      "x": 31,
+      "baseline_y": 578,
+      "bbox": [
+        32,
+        560,
+        618,
+        582
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "về mô đun.",
+      "x": 31,
+      "baseline_y": 603,
+      "bbox": [
+        31,
+        586,
+        142,
+        603
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "a ≡ b (mod m) khi m chia hết a - b",
+      "x": 31,
+      "baseline_y": 639,
+      "bbox": [
+        32,
+        620,
+        410,
+        642
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Số nguyên phụ",
+      "x": 661,
+      "baseline_y": 177,
+      "bbox": [
+        662,
+        160,
+        811,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại diện mod 5",
+      "x": 847,
+      "baseline_y": 177,
+      "bbox": [
+        847,
+        161,
+        998,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quan sát",
+      "x": 1051,
+      "baseline_y": 177,
+      "bbox": [
+        1052,
+        161,
+        1141,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 661,
+      "baseline_y": 215,
+      "bbox": [
+        662,
+        200,
+        673,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 847,
+      "baseline_y": 215,
+      "bbox": [
+        848,
+        200,
+        858,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cùng lớp với 2",
+      "x": 1051,
+      "baseline_y": 215,
+      "bbox": [
+        1052,
+        199,
+        1194,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "-1",
+      "x": 661,
+      "baseline_y": 253,
+      "bbox": [
+        661,
+        238,
+        679,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 847,
+      "baseline_y": 253,
+      "bbox": [
+        847,
+        238,
+        859,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại diện không âm",
+      "x": 1051,
+      "baseline_y": 253,
+      "bbox": [
+        1051,
+        237,
+        1240,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 661,
+      "baseline_y": 291,
+      "bbox": [
+        663,
+        276,
+        686,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 291,
+      "bbox": [
+        848,
+        276,
+        859,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chia hết cho 5",
+      "x": 1051,
+      "baseline_y": 291,
+      "bbox": [
+        1052,
+        274,
+        1194,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bảng đưa ví dụ phụ theo mô đun năm, không gán giá trị",
+      "x": 655,
+      "baseline_y": 331,
+      "bbox": [
+        656,
+        315,
+        1217,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cho r hoặc s. Các đại diện khác nhau của cùng một lớp",
+      "x": 655,
+      "baseline_y": 356,
+      "bbox": [
+        656,
+        340,
+        1201,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không nhất thiết bằng nhau như số nguyên. Khi cài đặt",
+      "x": 655,
+      "baseline_y": 381,
+      "bbox": [
+        656,
+        363,
+        1210,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép lấy phần dư với số âm, cần đọc quy tắc của ngôn ngữ",
+      "x": 655,
+      "baseline_y": 406,
+      "bbox": [
+        656,
+        388,
+        1248,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hoặc thư viện đã dùng; không mặc định mọi phép chia",
+      "x": 655,
+      "baseline_y": 431,
+      "bbox": [
+        656,
+        415,
+        1203,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nguyên đều chọn cùng một cặp thương và dư.",
+      "x": 655,
+      "baseline_y": 456,
+      "bbox": [
+        656,
+        439,
+        1118,
+        460
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn một mô đun nhỏ và lập bảng một số số",
+      "x": 655,
+      "baseline_y": 490,
+      "bbox": [
+        656,
+        473,
+        1184,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nguyên với đại diện chuẩn của chúng. Dùng bảng ấy để",
+      "x": 655,
+      "baseline_y": 515,
+      "bbox": [
+        656,
+        498,
+        1218,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phân biệt bằng nhau theo lớp và bằng nhau về giá trị. Sau",
+      "x": 655,
+      "baseline_y": 540,
+      "bbox": [
+        656,
+        522,
+        1240,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đó tự chọn r, s để kiểm dòng điều kiện được giao. Ghi rõ",
+      "x": 655,
+      "baseline_y": 565,
+      "bbox": [
+        656,
+        548,
+        1217,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "miền của các đại diện và không dùng một kết luận đúng",
+      "x": 655,
+      "baseline_y": 590,
+      "bbox": [
+        656,
+        573,
+        1220,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trên lớp tương đương thay cho một đẳng thức số nguyên",
+      "x": 655,
+      "baseline_y": 615,
+      "bbox": [
+        655,
+        597,
+        1222,
+        619
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chưa được chứng minh.",
+      "x": 655,
+      "baseline_y": 640,
+      "bbox": [
+        656,
+        624,
+        890,
+        644
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1246,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        52,
+        199,
+        605,
+        243
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        282,
+        611,
+        428
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        443,
+        618,
+        603
+      ]
+    },
+    {
+      "type": "math",
+      "bbox": [
+        32,
+        620,
+        410,
+        642
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        315,
+        1248,
+        460
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        473,
+        1240,
+        644
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P032/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P032/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P032/target_alpha_v0.png",
+        "sources/P032/target_alpha_v1.png"
+      ],
+      "target_color": "#3b342b"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.6933409288194444,
+        "coverage_70_80": false,
+        "M_pixels": 91,
+        "R_pixels": 1015,
+        "visible_word_count": 387,
+        "drawn_text_runs": 48,
+        "table_cells": 12,
+        "column_heights": [
+          500,
+          501
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Đồng dư và đại diện phần dư",
+      "actual_layout_template": "formula_table"
+    }
+  }
+}

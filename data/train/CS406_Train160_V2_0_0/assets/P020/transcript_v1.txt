@@ -1,0 +1,52 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Ma trận và các quan hệ với ma trận không
+Phép toán giữa ma trận cần đúng kích thước trước khi xét giá trị các phần tử. Ma trận không là đối tượng cùng
+kích thước có mọi phần tử bằng không. Bài học phân tích các quan hệ giữa hai ma trận thay vì chỉ nhìn một
+dòng ký hiệu.
+A = [a_ij]
+a11
+a12
+a21
+a22
+B = [b_ij]
+b11
+b12
+b21
+b22
+Dữ kiện cần phân tích
+Điều kiện: A = B = 0. Hãy chuyển thành các quan hệ
+theo từng phần tử rồi mô tả những ma trận thỏa mãn.
+Các ma trận trong hình dùng phần tử ký hiệu, chưa
+cho một nghiệm số cụ thể. Không đếm số dấu trên
+dòng thay cho việc phân tích các ràng buộc.
+Một đối tượng ma trận có nhiều phần tử nên cần kiểm
+toàn bộ các vị trí, không chỉ phần tử ở góc. Khi nhập
+dữ liệu bằng mảng, lưu shape và kiểu số cùng dữ liệu.
+Phép nhân ma trận có quy tắc khác phép nhân từng
+phần tử; dù bài này xét hiệu và đẳng thức, việc phân
+biệt hai phép nhân giúp tránh kéo nhầm một quy tắc
+sang thao tác khác.
+Đối tượng
+Kích thước
+Dữ liệu phần tử
+A
+2×2
+a_ij
+B
+2×2
+b_ij
+0
+2×2
+Mọi phần tử bằng 0
+Cho A và B là hai ma trận thực kích thước 2×2. Tổng và hiệu
+được tính theo từng vị trí tương ứng; đẳng thức ma trận yêu
+cầu mọi phần tử tương ứng bằng nhau. Số 0 trong điều kiện
+dưới được quy ước là ma trận không 2×2, không phải một số
+vô hướng có thể thay vào mọi phép toán mà không giải thích.
+Bài tập: tự chọn hai ma trận cùng kích thước rồi kiểm trực tiếp
+dòng điều kiện được giao. Dùng một trường hợp có phần tử
+ngoài đường chéo khác không để tránh chỉ kiểm đường chéo
+chính. Sau đó xét một cặp mảng khác kích thước và giải thích
+vì sao không thể áp dụng phép trừ ma trận theo định nghĩa
+thông thường. Không dựa vào broadcasting của thư viện để
+âm thầm đổi bài toán.

@@ -1,0 +1,24 @@
+LẬP TRÌNH VÀ HỆ THỐNG
+Gắn nhãn nhánh hội thoại trợ giúp
+Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+N1
+Yêu cầu
+N2
+N2
+Trình bày
+N3
+N3
+Xác nhận
+N4
+Việc cần làm
+Từ ảnh minh họa, ghi tên nút rồi dò hai
+hàng chuyển tiếp. Một lần đổi nhãn vẫn
+giữ nguyên mã nút và đích liên kết.
+Đoạn cấu hình
+node_label = "rủ"
+Đối chiếu phép đo hoặc bản ghi
+Rà cây nhánh từ tín hiệu nhập để phát hiện liên kết thiếu trước khi chỉnh giao diện.

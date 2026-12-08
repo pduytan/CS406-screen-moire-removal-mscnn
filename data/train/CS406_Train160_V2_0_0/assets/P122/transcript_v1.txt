@@ -1,0 +1,39 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tỷ lệ thu nhỏ khi xem ảnh
+Thu nhỏ thay đổi lưới hiển thị. Khi hai ảnh đầu vào giống nhau vẫn có thể thấy viền khác do thuật toán nội
+suy.
+Đọc chiều rộng
+Áp tỷ lệ
+Kiểm ảnh xem
+Dữ kiện cần phân tích
+Tỷ lệ hiển thị là 64%.
+Đặt cạnh nhau một đường biên chéo và
+một vùng chữ nhỏ. Dùng cùng ảnh nguồn
+để so lấy mẫu gần nhất với nội suy song
+tuyến tính. Mức zoom dùng cho xem trước,
+còn dữ liệu xuất dựa vào kích thước nguồn
+ghi trong hồ sơ. Bài tập kiểm thêm một ảnh
+lẻ pixel để thấy khi nào quy tắc làm tròn
+ảnh hưởng kết quả.
+Ảnh
+Chiều rộng gốc
+Việc cần làm
+A
+1000 px
+Tính chiều rộng xem
+B
+750 px
+Tính chiều cao nếu
+khóa tỷ lệ
+C
+640 px
+Kiểm quy tắc làm
+tròn
+Tính số điểm ảnh hiển thị từ chiều rộng 1000 px
+rồi so sánh nearest và bilinear trên chữ nhỏ.
+Tính số pixel ngang từ kích thước gốc rồi mới làm
+tròn về số nguyên. Nếu giữ tỷ lệ khung, chiều cao
+phải dùng cùng hệ số với chiều rộng. Đọc lại kích
+thước khi bảng xem đã hiển thị.
+Trình bày thứ tự kiểm: Đọc chiều rộng → Áp tỷ lệ
+→ Kiểm ảnh xem.

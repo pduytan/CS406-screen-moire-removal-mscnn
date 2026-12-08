@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Mẫu tăng {target} mg sau ca thử.",
+    "target_values": [
+      "12.04",
+      "1204"
+    ],
+    "learning_goal": "Tính khối lượng cuối và tỷ lệ tăng phần trăm. Giữ số đầy đủ đến bước cuối của phép tính.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 12,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "edfc18e60356fe774ebf8daa6498e28b4f28bf39460d6da92cb3417cf8fb07fb"
+    },
+    "content": {
+      "intro": "Một thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg.",
+      "task": "Mẫu tăng {target} mg sau ca thử.",
+      "analysis": "Tính khối lượng cuối và tỷ lệ tăng phần trăm. Giữ số đầy đủ đến bước cuối của phép tính.",
+      "data": [
+        [
+          "Ban đầu",
+          "2,0 g",
+          "Khô"
+        ],
+        [
+          "Tăng",
+          "Theo đề",
+          "Sau ca"
+        ],
+        [
+          "Cuối",
+          "Cần tính",
+          "Đã hút ẩm"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-037",
+    "reservation_id": "TEST-037",
+    "source_line": 37,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F037",
+    "source_content_id": "cs406-test100-v1:C037",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Mẫu tăng {target} mg sau ca thử.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm",
+      "Một thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg.",
+      "Mẫu tăng {target} mg sau ca thử.",
+      "Tính khối lượng cuối và tỷ lệ tăng phần trăm. Giữ số đầy đủ đến bước cuối của phép tính.",
+      "Ban đầu, 2,0 g, Khô",
+      "Tăng, Theo đề, Sau ca",
+      "Cuối, Cần tính, Đã hút ẩm"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm\nMột thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg.\nMẫu tăng 12.04 mg sau ca thử.\nTính khối lượng cuối và tỷ lệ tăng phần trăm. Giữ số đầy đủ đến bước cuối của phép tính.\nBan đầu, 2,0 g, Khô\nTăng, Theo đề, Sau ca\nCuối, Cần tính, Đã hút ẩm",
+      "v1": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm\nMột thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg.\nMẫu tăng 1204 mg sau ca thử.\nTính khối lượng cuối và tỷ lệ tăng phần trăm. Giữ số đầy đủ đến bước cuối của phép tính.\nBan đầu, 2,0 g, Khô\nTăng, Theo đề, Sau ca\nCuối, Cần tính, Đã hút ẩm"
+    },
+    "source_review": {
+      "pair_id": "TEST-037",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tách phần khối lượng tăng của mẫu hấp thụ ẩm. Đã đối chiếu với P141 (Khối lượng riêng suy từ thể tích), VAL-013 (Lượng vật liệu phủ mái mô hình), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "nearest": {
+        "train": {
+          "pair_id": "P141",
+          "score": 0.036315,
+          "title": "Khối lượng riêng suy từ thể tích",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khối lượng riêng suy từ thể tích Khối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ. Cân mẫu Đọc thể tích Tính riêng Mẫu giả định đồng nhất và khối lượng 12 g đã trừ bì. Chia khối lượng cho thể tích theo đề, rồi ghi kết quả bằng g/cm³. Khi làm tròn, giữ đủ chữ số trung gian để so hai phương án. Nếu đo bằng chất lỏng dâng lên, thể tích mẫu bằng "
+        },
+        "val": {
+          "pair_id": "VAL-013",
+          "score": 0.033418,
+          "title": "Lượng vật liệu phủ mái mô hình",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng vật liệu phủ mái mô hình Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B M1 0,5 m² Một tấm M2 1 m² Hai tấm M3 1,5 m² Ba tấm Ô cần đọc {target} g/m² Việc cần làm Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân. Đối chiếu phép đo ho"
+        },
+        "test": {
+          "pair_id": "TEST-043",
+          "score": 0.035461,
+          "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+          "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P141",
+            "score": 0.036315,
+            "title": "Khối lượng riêng suy từ thể tích",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khối lượng riêng suy từ thể tích Khối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ. Cân mẫu Đọc thể tích Tính riêng Mẫu giả định đồng nhất và khối lượng 12 g đã trừ bì. Chia khối lượng cho thể tích theo đề, rồi ghi kết quả bằng g/cm³. Khi làm tròn, giữ đủ chữ số trung gian để so hai phương án. Nếu đo bằng chất lỏng dâng lên, thể tích mẫu bằng "
+          },
+          {
+            "pair_id": "P076",
+            "score": 0.027929,
+            "title": "Tốc độ tải bàn giao số liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tốc độ tải bàn giao số liệu Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng. Chốt đầu Đếm nhận Chốt cuối Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn tất và mô tả ảnh hưởng của một lượt retry. Mức tải được tính bằng số bản ghi hoàn tất chia số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ đếm một bản ghi thành công theo quy tắc của báo cáo. Lượt gọi"
+          },
+          {
+            "pair_id": "P077",
+            "score": 0.026841,
+            "title": "Tỷ lệ hoàn thành trên dashboard",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tỷ lệ hoàn thành trên dashboard Giá trị 0–100 biểu diễn phần trăm, không phải tỷ lệ 0–1. Cần giữ đơn vị ở schema và báo cáo. Đếm hoàn tất Chia tổng Hiển thị % Giữ cùng mẫu số khi so hai nhóm trong bài, sau đó lập thêm một trường hợp nhóm có tổng khác. Khi bảng hiển thị phần trăm, việc nhân tỷ lệ thô với một trăm chỉ dành cho lớp trình bày. Tách đó khỏi bước tính số tác vụ. Đặt một quy t"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-013",
+            "score": 0.033418,
+            "title": "Lượng vật liệu phủ mái mô hình",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng vật liệu phủ mái mô hình Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B M1 0,5 m² Một tấm M2 1 m² Hai tấm M3 1,5 m² Ba tấm Ô cần đọc {target} g/m² Việc cần làm Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân. Đối chiếu phép đo ho"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.027368,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.027022,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-043",
+            "score": 0.035461,
+            "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+            "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+          },
+          {
+            "pair_id": "TEST-046",
+            "score": 0.035211,
+            "title": "Năng lượng cung cấp cho ca thử chống ẩm",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Năng lượng cung cấp cho ca thử chống ẩm Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công suất trung bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca chính 8 h Theo đề Ca ngắn 2 h So quy đổi Ca nghỉ 0 h Đo nền Đọc các mốc trong bảng Ca chính Ca ngắn Ca nghỉ Việc cần làm Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai"
+          },
+          {
+            "pair_id": "TEST-036",
+            "score": 0.028235,
+            "title": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+            "text_preview": "Độ xê dịch cột số bài trong sổ kho tư liệu Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy. Cột số bài dịch sang trái {target} px. Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải. Gốc, 0 px, Mép trái Gáy, 200 px, Biên an toàn Cột, 620 px, Trước chỉnh"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 12,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "edfc18e60356fe774ebf8daa6498e28b4f28bf39460d6da92cb3417cf8fb07fb"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      17,
+      31,
+      401,
+      415
+    ],
+    "roi_bbox": [
+      163,
+      204,
+      256,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      146,
+      173,
+      239,
+      212
+    ],
+    "coverage": 0.3489995659722222,
+    "target_anchor": {
+      "x": 171,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "inputs_sha256": "edfc18e60356fe774ebf8daa6498e28b4f28bf39460d6da92cb3417cf8fb07fb"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nGhi khoảng tăng khối lượng trong thí nghiệm hút ẩm\nMột thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nBan đầu\n2,0 g\nKhô\nTăng\nTheo đề\nSau ca\nCuối\nCần tính\nĐã hút ẩm\nÔ cần đọc\nMẫu tăng {target} mg sau ca thử.\nViệc cần làm\nTính khối lượng cuối và tỷ lệ tăng phần\ntrăm. Giữ số đầy đủ đến bước cuối của\nphép tính.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      17,
+      31,
+      401,
+      415
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        886,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1219,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ban đầu",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        247,
+        718,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2,0 g",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        249,
+        872,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khô",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        248,
+        1065,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tăng",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        636,
+        286,
+        685,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        822,
+        285,
+        903,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau ca",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        287,
+        1093,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        323,
+        680,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        323,
+        906,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã hút ẩm",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1027,
+        323,
+        1131,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        46,
+        176,
+        153,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mẫu tăng ",
+      "x": 45,
+      "baseline_y": 233,
+      "bbox": [
+        47,
+        211,
+        161,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mg sau ca thử.",
+      "x": 247,
+      "baseline_y": 233,
+      "bbox": [
+        257,
+        213,
+        440,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính khối lượng cuối và tỷ lệ tăng phần",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        44,
+        309,
+        545,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trăm. Giữ số đầy đủ đến bước cuối của",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        45,
+        344,
+        542,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "phép tính.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        47,
+        379,
+        174,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

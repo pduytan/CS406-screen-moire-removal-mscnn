@@ -1,0 +1,25 @@
+LẬP TRÌNH VÀ HỆ THỐNG
+Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình
+Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A
+24 MiB
+20 MiB
+B
+28 MiB
+28 MiB
+C
+17 MiB
+21 MiB
+Đoạn cấu hình
+label = "after - before"
+Việc cần làm
+Đọc chuỗi báo trên màn hình rồi áp dụng
+biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ
+tự after đứng trước before.
+Đối chiếu phép đo hoặc bản ghi
+Đọc giá trị sau khi tệp được thu hồi nếu khảo sát rò bộ nhớ. Mỗi hàng dùng cùng phương pháp
+đo và cùng mô tả thao tác.

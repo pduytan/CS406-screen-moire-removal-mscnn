@@ -1,0 +1,37 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Mã phát âm trong bảng chú thích
+Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính.
+from unicodedata import normalize
+def source_key(entry):
+    return normalize('NFC', entry['term'])
+Chép mục
+Ghi cách đọc
+Lưu khóa
+Thiết kế cặp trường chuỗi nhận được và gợi ý
+hiệu đính để phân biệt lỗi OCR với biên tập.
+Khi chưa ghi được cách đọc, để trường chú
+thích chờ rà thay vì suy ra bằng mã ký tự. Có
+thể lưu nhiều ghi chú đọc đi kèm một mục nếu
+có nguồn cho từng ghi chú. Dùng mã dòng để
+phân biệt các phiếu có chung chữ đầu hoặc
+chung nhãn.
+Trường
+Dữ liệu
+Mục đích
+term
+Từ thử
+Khóa nhập gốc
+reading
+Chú thích
+Cách đọc đang ghi
+source
+Mã dòng
+Truy lại phiếu
+Từ thử trong phiếu phát âm là “ngã”.
+Phiếu có trường từ viết, chú thích phát âm và
+vùng dùng lời đọc. Giữ nguyên chính tả của từ
+thử trong trường term. Đoạn mã lấy khóa NFC
+của trường này, còn hướng dẫn đọc nằm ở
+trường khác.
+Trình bày thứ tự kiểm: Chép mục → Ghi cách
+đọc → Lưu khóa.

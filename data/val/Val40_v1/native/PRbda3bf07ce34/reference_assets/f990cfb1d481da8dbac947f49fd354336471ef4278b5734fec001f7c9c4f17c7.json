@@ -1,0 +1,449 @@
+{
+  "design": {
+    "pair_id": "VAL-034",
+    "reservation_id": "VAL-034",
+    "source_family_id": "cs406-val40-v1:F034",
+    "source_content_id": "cs406-val40-v1:C034",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Mẫu xuất dòng so hai độ dài bản in",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "display = \"left {target} right\"",
+    "presentation": "code",
+    "palette": "light_paper",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 34,
+    "content": {
+      "intro": "Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh.",
+      "task": "display = \"left {target} right\"",
+      "analysis": "Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu.",
+      "detail": "Đo chiều ngang phần có chữ trên hai bản sao. Giữ cùng độ phóng trình xem trước khi truy lại sai lệch.",
+      "data": [
+        [
+          "A",
+          "67 mm",
+          "63 mm"
+        ],
+        [
+          "B",
+          "72 mm",
+          "72 mm"
+        ],
+        [
+          "C",
+          "65 mm",
+          "69 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      667,
+      220,
+      1051,
+      604
+    ],
+    "roi_bbox": [
+      844,
+      399,
+      874,
+      426
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.49382921006944447,
+    "target_anchor": {
+      "x": 853,
+      "baseline_y": 420,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nMẫu xuất dòng so hai độ dài bản in\nCông cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức\ntheo ảnh.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n67 mm\n63 mm\nB\n72 mm\n72 mm\nC\n65 mm\n69 mm\nViệc cần làm\nDùng bảng số đo cùng đơn vị để tính hiệu\nhoặc xét bằng nhau. Chuỗi display giữ\nnguyên ký hiệu đọc được trên phiếu.\nĐoạn cấu hình\ndisplay = \"left {target} right\"\nĐối chiếu phép đo hoặc bản ghi\nĐo chiều ngang phần có chữ trên hai bản sao. Giữ cùng độ phóng trình xem trước khi truy lại\nsai lệch.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      667,
+      220,
+      1051,
+      604
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mẫu xuất dòng so hai độ dài bản in",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        605,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1186,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "theo ảnh.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        143,
+        156,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "67 mm",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        306,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "63 mm",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        281,
+        510,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "72 mm",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        306,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "72 mm",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        319,
+        510,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "65 mm",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        306,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "69 mm",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        357,
+        510,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng bảng số đo cùng đơn vị để tính hiệu",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        679,
+        235,
+        1217,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hoặc xét bằng nhau. Chuỗi display giữ",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        269,
+        1174,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nguyên ký hiệu đọc được trên phiếu.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        1147,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        677,
+        368,
+        834,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "display = \"left ",
+      "x": 677,
+      "baseline_y": 420,
+      "bbox": [
+        678,
+        406,
+        841,
+        424
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " right\"",
+      "x": 865,
+      "baseline_y": 420,
+      "bbox": [
+        877,
+        406,
+        939,
+        424
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 465,
+      "bbox": [
+        45,
+        446,
+        392,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đo chiều ngang phần có chữ trên hai bản sao. Giữ cùng độ phóng trình xem trước khi truy lại",
+      "x": 45,
+      "baseline_y": 500,
+      "bbox": [
+        45,
+        480,
+        1210,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sai lệch.",
+      "x": 45,
+      "baseline_y": 534,
+      "bbox": [
+        46,
+        514,
+        146,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

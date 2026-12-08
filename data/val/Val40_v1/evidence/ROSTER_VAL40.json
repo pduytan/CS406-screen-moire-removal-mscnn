@@ -1,0 +1,3562 @@
+[
+  {
+    "pair_id": "VAL-001",
+    "reservation_id": "VAL-001",
+    "source_family_id": "cs406-val40-v1:F001",
+    "source_content_id": "cs406-val40-v1:C001",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Mục từ trong sổ tay sân khấu",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà và giữ nguyên ảnh gốc.",
+    "target_values": [
+      "canh",
+      "cảnh"
+    ],
+    "target_slot": "Từ đã đánh dấu là “{target}”.",
+    "presentation": "prose_slide",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 1,
+    "content": {
+      "intro": "Cảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu.",
+      "task": "Từ đã đánh dấu là “{target}”.",
+      "analysis": "Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà và giữ nguyên ảnh gốc.",
+      "detail": "Sổ có ba trường gồm mã màn, số trang và từ nhìn thấy. Bản sửa phải truy ngược được về dòng đã gõ.",
+      "data": [
+        [
+          "Màn 2",
+          "Trang 14",
+          "Từ bên lề"
+        ],
+        [
+          "Màn 3",
+          "Trang 21",
+          "Tên nhân vật"
+        ],
+        [
+          "Màn 4",
+          "Trang 29",
+          "Chỉ dẫn sân khấu"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      124,
+      32,
+      508,
+      416
+    ],
+    "roi_bbox": [
+      283,
+      206,
+      349,
+      242
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      174,
+      225,
+      210
+    ],
+    "coverage": 0.4530056423611111,
+    "target_anchor": {
+      "x": 292,
+      "baseline_y": 232,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tra mục từ theo màn và trang kịch bản",
+      "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-002",
+    "reservation_id": "VAL-002",
+    "source_family_id": "cs406-val40-v1:F002",
+    "source_content_id": "cs406-val40-v1:C002",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Nhãn mẫu ống mao dẫn",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định.",
+    "target_values": [
+      "ngon",
+      "ngọn"
+    ],
+    "target_slot": "Tem hiện tại ghi “{target}”.",
+    "presentation": "prose_slide",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 2,
+    "content": {
+      "intro": "Hai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử.",
+      "task": "Tem hiện tại ghi “{target}”.",
+      "analysis": "Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định.",
+      "detail": "Nếu một tem đổi vị trí, giữ mã khay và thời điểm phát hiện để rà lịch sử. Bài tập yêu cầu chép đúng tem nhìn thấy.",
+      "data": [
+        [
+          "A1",
+          "Ống hẹp",
+          "18 mm"
+        ],
+        [
+          "B1",
+          "Ống rộng",
+          "11 mm"
+        ],
+        [
+          "R1",
+          "Ống rỗng",
+          "Mốc đáy"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      742,
+      207,
+      1126,
+      591
+    ],
+    "roi_bbox": [
+      893,
+      380,
+      975,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      151,
+      173,
+      233,
+      212
+    ],
+    "coverage": 0.4398101128472222,
+    "target_anchor": {
+      "x": 901,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Gắn tem vào phép đo mao dẫn",
+      "nearest_train_task": "So hai số đọc ẩm kế",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-003",
+    "reservation_id": "VAL-003",
+    "source_family_id": "cs406-val40-v1:F003",
+    "source_content_id": "cs406-val40-v1:C003",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất.",
+    "target_values": [
+      "chen",
+      "chèn"
+    ],
+    "target_slot": "Từ khóa trong phiếu là “{target}”.",
+    "presentation": "table",
+    "palette": "soft_mint",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 3,
+    "content": {
+      "intro": "Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.",
+      "task": "Từ khóa trong phiếu là “{target}”.",
+      "analysis": "Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất.",
+      "detail": "Số lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều phiên bản.",
+      "data": [
+        [
+          "E04",
+          "Sân ga",
+          "4 dòng"
+        ],
+        [
+          "E17",
+          "Bến đỗ",
+          "6 dòng"
+        ],
+        [
+          "E28",
+          "Cửa toa",
+          "5 dòng"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      194,
+      204,
+      578,
+      588
+    ],
+    "roi_bbox": [
+      339,
+      373,
+      434,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      145,
+      169,
+      240,
+      215
+    ],
+    "coverage": 0.43458550347222225,
+    "target_anchor": {
+      "x": 348,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Mã hóa lời kể theo thẻ chuyến đi và đoạn trích",
+      "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-004",
+    "reservation_id": "VAL-004",
+    "source_family_id": "cs406-val40-v1:F004",
+    "source_content_id": "cs406-val40-v1:C004",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Sơ đồ cọc mốc đường ven đầm",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến.",
+    "target_values": [
+      "bơ",
+      "bờ"
+    ],
+    "target_slot": "Tên trên cọc giữa là “{target}”.",
+    "presentation": "math",
+    "palette": "light_warm",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 4,
+    "content": {
+      "intro": "Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định.",
+      "task": "Tên trên cọc giữa là “{target}”.",
+      "analysis": "Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến.",
+      "detail": "Sau một đợt nước lớn có thể phải cắm lại cọc. Mốc km được lấy từ tuyến cũ trước khi cập nhật bảng tên.",
+      "data": [
+        [
+          "K1",
+          "Bến",
+          "0 m"
+        ],
+        [
+          "K2",
+          "Cạnh cỏ",
+          "45 m"
+        ],
+        [
+          "K3",
+          "Đầm",
+          "90 m"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      720,
+      32,
+      1104,
+      416
+    ],
+    "roi_bbox": [
+      891,
+      207,
+      934,
+      242
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      175,
+      214,
+      210
+    ],
+    "coverage": 0.5176714409722222,
+    "target_anchor": {
+      "x": 900,
+      "baseline_y": 232,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tra vị trí cọc địa chính và hướng dọc tuyến",
+      "nearest_train_task": "Đối chiếu độ sâu hai nhánh cây",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-005",
+    "reservation_id": "VAL-005",
+    "source_family_id": "cs406-val40-v1:F005",
+    "source_content_id": "cs406-val40-v1:C005",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc.",
+    "target_values": [
+      "kem",
+      "kèm"
+    ],
+    "target_slot": "label = \"{target}\"",
+    "presentation": "code",
+    "palette": "dark_plum",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 5,
+    "content": {
+      "intro": "Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu.",
+      "task": "label = \"{target}\"",
+      "analysis": "Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc.",
+      "detail": "Khi chuyển font, đối chiếu dấu trên bản xuất ở kích thước in. Tag dạng văn bản có thể giống nhau dù mã thẻ khác.",
+      "data": [
+        [
+          "B04",
+          "Hộp đầu",
+          "Đã in"
+        ],
+        [
+          "B15",
+          "Hộp hai",
+          "Chờ in"
+        ],
+        [
+          "B22",
+          "Hộp ba",
+          "Giữ mẫu"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      34,
+      384,
+      418
+    ],
+    "roi_bbox": [
+      136,
+      206,
+      201,
+      246
+    ],
+    "roi_xyxy_in_crop": [
+      136,
+      172,
+      201,
+      212
+    ],
+    "coverage": 0.40759440104166667,
+    "target_anchor": {
+      "x": 144,
+      "baseline_y": 236,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu nhãn chuỗi với bản in thẻ và mã hộp",
+      "nearest_train_task": "Sắp xếp khóa hiển thị tiếng Việt",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-006",
+    "reservation_id": "VAL-006",
+    "source_family_id": "cs406-val40-v1:F006",
+    "source_content_id": "cs406-val40-v1:C006",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Lời chú thích dưới bản đồ truyện dân gian",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh.",
+    "target_values": [
+      "dao",
+      "dạo"
+    ],
+    "target_slot": "Từ cần tìm là “{target}”.",
+    "presentation": "prose_slide",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 6,
+    "content": {
+      "intro": "Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép.",
+      "task": "Từ cần tìm là “{target}”.",
+      "analysis": "Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh.",
+      "detail": "Một mục có thể xuất hiện ở nhiều bản chép. Lưu mã bản và số trang cạnh chú thích để kiểm lại nguồn.",
+      "data": [
+        [
+          "B03",
+          "Bản chép xanh",
+          "Trang 9"
+        ],
+        [
+          "B12",
+          "Bản chép đỏ",
+          "Trang 24"
+        ],
+        [
+          "B16",
+          "Bản chép nâu",
+          "Trang 31"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      698,
+      208,
+      1082,
+      592
+    ],
+    "roi_bbox": [
+      852,
+      375,
+      929,
+      425
+    ],
+    "roi_xyxy_in_crop": [
+      154,
+      167,
+      231,
+      217
+    ],
+    "coverage": 0.4429752604166667,
+    "target_anchor": {
+      "x": 861,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tra từ trong ba bản truyện theo bản chép và trang",
+      "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-007",
+    "reservation_id": "VAL-007",
+    "source_family_id": "cs406-val40-v1:F007",
+    "source_content_id": "cs406-val40-v1:C007",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Tem đựng linh kiện thử truyền nhiệt",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng.",
+    "target_values": [
+      "đong",
+      "đóng"
+    ],
+    "target_slot": "Nhãn của hộp thứ hai là “{target}”.",
+    "presentation": "table",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 7,
+    "content": {
+      "intro": "Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh.",
+      "task": "Nhãn của hộp thứ hai là “{target}”.",
+      "analysis": "Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng.",
+      "detail": "Hai mẫu cùng màu có thể có đáp ứng khác nhau. Cặp nhiệt được chuyển theo thứ tự ghi trong nhật ký.",
+      "data": [
+        [
+          "H1",
+          "Nhôm",
+          "20 giây"
+        ],
+        [
+          "H2",
+          "Gốm",
+          "20 giây"
+        ],
+        [
+          "H3",
+          "Gỗ",
+          "20 giây"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      199,
+      205,
+      583,
+      589
+    ],
+    "roi_bbox": [
+      357,
+      377,
+      425,
+      417
+    ],
+    "roi_xyxy_in_crop": [
+      158,
+      172,
+      226,
+      212
+    ],
+    "coverage": 0.4547200520833333,
+    "target_anchor": {
+      "x": 366,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Gắn tên hộp với mẫu nhôm, gốm và gỗ",
+      "nearest_train_task": "Đối chiếu hai số lỗi dấu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-008",
+    "reservation_id": "VAL-008",
+    "source_family_id": "cs406-val40-v1:F008",
+    "source_content_id": "cs406-val40-v1:C008",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Mã trích lục in trên thẻ xe buýt",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Gom theo mã chuyến rồi tính trung vị thời lượng từ các chuyến đã kết thúc. Kiểm riêng các chuyến đổi lộ trình.",
+    "target_values": [
+      "lai",
+      "lại"
+    ],
+    "target_slot": "Ký hiệu thẻ đọc được là “{target}”.",
+    "presentation": "math",
+    "palette": "dark_navy",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 8,
+    "content": {
+      "intro": "Mỗi thẻ hành trình có nhãn ngắn phục vụ kiểm đối chiếu, còn thời lượng lấy từ sổ chuyến.",
+      "task": "Ký hiệu thẻ đọc được là “{target}”.",
+      "analysis": "Gom theo mã chuyến rồi tính trung vị thời lượng từ các chuyến đã kết thúc. Kiểm riêng các chuyến đổi lộ trình.",
+      "detail": "Nhãn giúp truy về ảnh gốc khi có tranh luận về cách mã hóa. Thời gian tuy cùng tuyến có thể khác vào hai ca.",
+      "data": [
+        [
+          "T08",
+          "Sáng",
+          "19 phút"
+        ],
+        [
+          "T20",
+          "Trưa",
+          "23 phút"
+        ],
+        [
+          "T32",
+          "Chiều",
+          "31 phút"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      778,
+      34,
+      1162,
+      418
+    ],
+    "roi_bbox": [
+      938,
+      204,
+      1003,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      160,
+      170,
+      225,
+      214
+    ],
+    "coverage": 0.5357638888888889,
+    "target_anchor": {
+      "x": 946,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tra nhãn chuyến xe và trung vị hành trình",
+      "nearest_train_task": "Đối chiếu số lần thử mạng",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-009",
+    "reservation_id": "VAL-009",
+    "source_family_id": "cs406-val40-v1:F009",
+    "source_content_id": "cs406-val40-v1:C009",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Tìm bản ghi theo cả mã luống và khay. Ghi lại nhãn dưới dạng chuỗi Unicode để tìm lại sau mùa gieo.",
+    "target_values": [
+      "rẻ",
+      "rẽ"
+    ],
+    "target_slot": "tag = \"{target}\"",
+    "presentation": "code",
+    "palette": "soft_blue",
+    "font_id": "mono",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 9,
+    "content": {
+      "intro": "Trạm vườn ươm đưa một nhãn chữ vào phiếu lấy mẫu, đi cùng mã luống và số khay.",
+      "task": "tag = \"{target}\"",
+      "analysis": "Tìm bản ghi theo cả mã luống và khay. Ghi lại nhãn dưới dạng chuỗi Unicode để tìm lại sau mùa gieo.",
+      "detail": "Số khay trùng giữa hai luống vẫn là hai vị trí khác nhau. Đọc mã luống trước khi điền bảng tưới.",
+      "data": [
+        [
+          "L04",
+          "Khay 3",
+          "Húng"
+        ],
+        [
+          "L08",
+          "Khay 3",
+          "Cải"
+        ],
+        [
+          "L19",
+          "Khay 6",
+          "Mùi"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      37,
+      384,
+      421
+    ],
+    "roi_bbox": [
+      113,
+      206,
+      169,
+      253
+    ],
+    "roi_xyxy_in_crop": [
+      113,
+      169,
+      169,
+      216
+    ],
+    "coverage": 0.42778211805555555,
+    "target_anchor": {
+      "x": 122,
+      "baseline_y": 243,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Giữ tên điểm gieo cùng mã luống và khay",
+      "nearest_train_task": "Đối chiếu hai số lỗi dấu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-010",
+    "reservation_id": "VAL-010",
+    "source_family_id": "cs406-val40-v1:F010",
+    "source_content_id": "cs406-val40-v1:C010",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết.",
+    "target_values": [
+      "ru",
+      "rủ"
+    ],
+    "target_slot": "node_label = \"{target}\"",
+    "presentation": "code",
+    "palette": "light_warm",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 10,
+    "content": {
+      "intro": "Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau.",
+      "task": "node_label = \"{target}\"",
+      "analysis": "Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết.",
+      "detail": "Rà cây nhánh từ tín hiệu nhập để phát hiện liên kết thiếu trước khi chỉnh giao diện.",
+      "data": [
+        [
+          "N1",
+          "Yêu cầu",
+          "N2"
+        ],
+        [
+          "N2",
+          "Trình bày",
+          "N3"
+        ],
+        [
+          "N3",
+          "Xác nhận",
+          "N4"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      651,
+      200,
+      1035,
+      584
+    ],
+    "roi_bbox": [
+      822,
+      373,
+      864,
+      411
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      173,
+      213,
+      211
+    ],
+    "coverage": 0.3945388454861111,
+    "target_anchor": {
+      "x": 831,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tra nhãn nút và cạnh của sơ đồ hội thoại",
+      "nearest_train_task": "Tên phiên chỉnh cân bằng trắng",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-011",
+    "reservation_id": "VAL-011",
+    "source_family_id": "cs406-val40-v1:F011",
+    "source_content_id": "cs406-val40-v1:C011",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem.",
+    "target_values": [
+      "7.2",
+      "72"
+    ],
+    "target_slot": "Tốc độ tua thử là {target} khung/s.",
+    "presentation": "prose_slide",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 11,
+    "content": {
+      "intro": "Một phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn.",
+      "task": "Tốc độ tua thử là {target} khung/s.",
+      "analysis": "So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem.",
+      "detail": "Ba mốc đã được ghi số khung trong sổ. Hãy dùng một bảng gồm số khung và thời gian thay vì đo trên đồng hồ của trình xem.",
+      "data": [
+        [
+          "Mở",
+          "120",
+          "Lá 1"
+        ],
+        [
+          "Giao",
+          "360",
+          "Lá 2"
+        ],
+        [
+          "Dừng",
+          "720",
+          "Lá 3"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      98,
+      205,
+      482,
+      589
+    ],
+    "roi_bbox": [
+      257,
+      376,
+      323,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      171,
+      225,
+      214
+    ],
+    "coverage": 0.45670030381944443,
+    "target_anchor": {
+      "x": 265,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đổi số khung phim sang thời lượng khi tua",
+      "nearest_train_task": "Bản ghi chú âm thanh phổ",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-012",
+    "reservation_id": "VAL-012",
+    "source_family_id": "cs406-val40-v1:F012",
+    "source_content_id": "cs406-val40-v1:C012",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngày khác.",
+    "target_values": [
+      "2.7",
+      "27"
+    ],
+    "target_slot": "{target} nghìn đồng/tuần",
+    "presentation": "table",
+    "palette": "soft_mint",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 12,
+    "content": {
+      "intro": "Chi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một loại nhạc cụ.",
+      "task": "{target} nghìn đồng/tuần",
+      "analysis": "Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngày khác.",
+      "detail": "Khi trả sớm, số tuần hoàn lại theo quy định cho mượn. Để đối chiếu ví dụ ban đầu, giả định giữ nhạc cụ qua đủ số tuần.",
+      "data": [
+        [
+          "A",
+          "Đàn gỗ",
+          "2 tuần"
+        ],
+        [
+          "B",
+          "Sáo",
+          "3 tuần"
+        ],
+        [
+          "C",
+          "Trống",
+          "5 tuần"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      457,
+      65,
+      841,
+      449
+    ],
+    "roi_bbox": [
+      622,
+      240,
+      676,
+      274
+    ],
+    "roi_xyxy_in_crop": [
+      165,
+      175,
+      219,
+      209
+    ],
+    "coverage": 0.5019487847222223,
+    "target_anchor": {
+      "x": 631,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tính phí mượn nhạc cụ theo số tuần",
+      "nearest_train_task": "Chi phí theo phút vận hành",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-013",
+    "reservation_id": "VAL-013",
+    "source_family_id": "cs406-val40-v1:F013",
+    "source_content_id": "cs406-val40-v1:C013",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Lượng vật liệu phủ mái mô hình",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân.",
+    "target_values": [
+      "4.6",
+      "46"
+    ],
+    "target_slot": "{target} g/m²",
+    "presentation": "table",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 13,
+    "content": {
+      "intro": "Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng.",
+      "task": "{target} g/m²",
+      "analysis": "Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân.",
+      "detail": "Bảng chỉ tính lượng hạt nằm trên mái. Lượng dự phòng thi công có thể tính thành dòng riêng để so giữa hai loại mái.",
+      "data": [
+        [
+          "M1",
+          "0,5 m²",
+          "Một tấm"
+        ],
+        [
+          "M2",
+          "1 m²",
+          "Hai tấm"
+        ],
+        [
+          "M3",
+          "1,5 m²",
+          "Ba tấm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      63,
+      384,
+      447
+    ],
+    "roi_bbox": [
+      36,
+      236,
+      95,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      36,
+      173,
+      95,
+      212
+    ],
+    "coverage": 0.4865993923611111,
+    "target_anchor": {
+      "x": 45,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tính khối lượng hạt phủ theo diện tích mái",
+      "nearest_train_task": "Đếm điểm phía trên phân vị mẫu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-014",
+    "reservation_id": "VAL-014",
+    "source_family_id": "cs406-val40-v1:F014",
+    "source_content_id": "cs406-val40-v1:C014",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Căn lề cho thẻ mục lục cỡ lớn",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa.",
+    "target_values": [
+      "1.8",
+      "18"
+    ],
+    "target_slot": "x = 22 mm + {target} mm",
+    "presentation": "math",
+    "palette": "dark_plum",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 14,
+    "content": {
+      "intro": "Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn.",
+      "task": "x = 22 mm + {target} mm",
+      "analysis": "Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa.",
+      "detail": "Bài dùng lề trái đo từ cạnh giấy. Chừa vùng gáy theo phần mô tả chung và giữ gốc tọa độ khi in thử.",
+      "data": [
+        [
+          "Trang",
+          "210 mm",
+          "Bề ngang"
+        ],
+        [
+          "Gáy",
+          "22 mm",
+          "Lề trái"
+        ],
+        [
+          "Khung",
+          "155 mm",
+          "Bề ngang"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      688,
+      205,
+      1072,
+      589
+    ],
+    "roi_bbox": [
+      847,
+      376,
+      913,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      171,
+      225,
+      214
+    ],
+    "coverage": 0.552119140625,
+    "target_anchor": {
+      "x": 854,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Định vị độ thụt dòng giấy A4 từ cạnh gáy",
+      "nearest_train_task": "Kiểm cặp nghiệm trên hệ tọa độ",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-015",
+    "reservation_id": "VAL-015",
+    "source_family_id": "cs406-val40-v1:F015",
+    "source_content_id": "cs406-val40-v1:C015",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Ước tính số giây cần cho một khối 590 kilobyte ở tốc độ đã ghi. Tính riêng thời gian đọc dữ liệu và thời gian đợi mở tệp.",
+    "target_values": [
+      "5.9",
+      "59"
+    ],
+    "target_slot": "rate_kb = {target}",
+    "presentation": "code",
+    "palette": "soft_blue",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 15,
+    "content": {
+      "intro": "Một tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi giây.",
+      "task": "rate_kb = {target}",
+      "analysis": "Ước tính số giây cần cho một khối 590 kilobyte ở tốc độ đã ghi. Tính riêng thời gian đọc dữ liệu và thời gian đợi mở tệp.",
+      "detail": "Bảng ghi ba lần thử có cùng hệ lưu nhưng khác khối dữ liệu. So sánh bằng đơn vị thống nhất trước khi đọc log.",
+      "data": [
+        [
+          "A",
+          "295 kB",
+          "Mở ngay"
+        ],
+        [
+          "B",
+          "590 kB",
+          "Mở ngay"
+        ],
+        [
+          "C",
+          "1180 kB",
+          "Có độ trễ"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      221,
+      384,
+      605
+    ],
+    "roi_bbox": [
+      146,
+      396,
+      200,
+      430
+    ],
+    "roi_xyxy_in_crop": [
+      146,
+      175,
+      200,
+      209
+    ],
+    "coverage": 0.48902452256944445,
+    "target_anchor": {
+      "x": 155,
+      "baseline_y": 420,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tính thời gian đọc tệp theo số kilobyte",
+      "nearest_train_task": "Đánh giá tuổi bản chụp dữ liệu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-016",
+    "reservation_id": "VAL-016",
+    "source_family_id": "cs406-val40-v1:F016",
+    "source_content_id": "cs406-val40-v1:C016",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Chiều cao minh họa chữ nổi đánh vần",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước.",
+    "target_values": [
+      "2.8",
+      "28"
+    ],
+    "target_slot": "Độ nổi được ghi là {target} mm.",
+    "presentation": "prose_slide",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 16,
+    "content": {
+      "intro": "Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô.",
+      "task": "Độ nổi được ghi là {target} mm.",
+      "analysis": "Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước.",
+      "detail": "Các ô trên phiếu có một vị trí cố định cho số và đơn vị. Lưu văn bản gốc cùng số đã phân tích.",
+      "data": [
+        [
+          "A",
+          "Bìa",
+          "Mặt phẳng"
+        ],
+        [
+          "B",
+          "Nhựa",
+          "Mặt nhám"
+        ],
+        [
+          "C",
+          "Gỗ",
+          "Mặt nhẵn"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      693,
+      31,
+      1077,
+      415
+    ],
+    "roi_bbox": [
+      856,
+      204,
+      915,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      163,
+      173,
+      222,
+      212
+    ],
+    "coverage": 0.4163943142361111,
+    "target_anchor": {
+      "x": 865,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đọc độ nổi trên bìa, nhựa và gỗ",
+      "nearest_train_task": "Đọc số liệu trong bảng đo minh họa",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-017",
+    "reservation_id": "VAL-017",
+    "source_family_id": "cs406-val40-v1:F017",
+    "source_content_id": "cs406-val40-v1:C017",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Chu kỳ bánh quay chụp stroboscope",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng.",
+    "target_values": [
+      "9.2",
+      "92"
+    ],
+    "target_slot": "{target} s/vòng",
+    "presentation": "table",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 17,
+    "content": {
+      "intro": "Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây.",
+      "task": "{target} s/vòng",
+      "analysis": "Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng.",
+      "detail": "Đồng hồ bắt đầu ở lần dấu trắng đi qua cửa. Cần giữ mốc kết thúc dùng cùng vị trí để kiểm một bảng khác.",
+      "data": [
+        [
+          "A",
+          "0 s",
+          "Bắt đầu"
+        ],
+        [
+          "B",
+          "460 s",
+          "Mốc giữa"
+        ],
+        [
+          "C",
+          "920 s",
+          "Mốc cuối"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      34,
+      384,
+      418
+    ],
+    "roi_bbox": [
+      37,
+      205,
+      103,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      37,
+      171,
+      103,
+      214
+    ],
+    "coverage": 0.4399956597222222,
+    "target_anchor": {
+      "x": 45,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đếm vòng từ chu kỳ ghi ở cửa stroboscope",
+      "nearest_train_task": "Đối chiếu vị trí hai con trỏ",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-018",
+    "reservation_id": "VAL-018",
+    "source_family_id": "cs406-val40-v1:F018",
+    "source_content_id": "cs406-val40-v1:C018",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Số điểm tích lũy trong khảo sát lối đi",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm có trọng số.",
+    "target_values": [
+      "3.8",
+      "38"
+    ],
+    "target_slot": "S_A = 25 × {target} điểm",
+    "presentation": "math",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 18,
+    "content": {
+      "intro": "Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến.",
+      "task": "S_A = 25 × {target} điểm",
+      "analysis": "Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm có trọng số.",
+      "detail": "Mỗi người chỉ được tính vào một tuyến. Với người chọn nhiều tuyến, ghi phiếu cần kiểm trước khi lập bảng xếp hạng.",
+      "data": [
+        [
+          "A",
+          "25 phiếu",
+          "Theo đề"
+        ],
+        [
+          "B",
+          "20 phiếu",
+          "5 điểm/phiếu"
+        ],
+        [
+          "C",
+          "15 phiếu",
+          "10 điểm/phiếu"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      657,
+      221,
+      1041,
+      605
+    ],
+    "roi_bbox": [
+      820,
+      394,
+      879,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      163,
+      173,
+      222,
+      212
+    ],
+    "coverage": 0.5971267361111111,
+    "target_anchor": {
+      "x": 829,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tổng có trọng số theo số phiếu chọn tuyến",
+      "nearest_train_task": "Đếm điểm phía trên phân vị mẫu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-019",
+    "reservation_id": "VAL-019",
+    "source_family_id": "cs406-val40-v1:F019",
+    "source_content_id": "cs406-val40-v1:C019",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Lượng nước mẫu trong bể thu sương",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Tìm tổng thể tích của ca rồi chọn cốc đong 100 mL hoặc 1 L. Xử lý từng ca riêng nếu thay bộ gom.",
+    "target_values": [
+      "8.4",
+      "84"
+    ],
+    "target_slot": "V = {target} mL/h × 6 h",
+    "presentation": "math",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 19,
+    "content": {
+      "intro": "Bể nhỏ thu sương từ hai bề mặt cùng kích thước. Nhật ký tính lượng thu trung bình theo giờ trong một ca ổn định.",
+      "task": "V = {target} mL/h × 6 h",
+      "analysis": "Tìm tổng thể tích của ca rồi chọn cốc đong 100 mL hoặc 1 L. Xử lý từng ca riêng nếu thay bộ gom.",
+      "detail": "Nước còn trong ống có thể tới bình sau khi tắt bơm. Ghi tình trạng ống cùng điểm cuối là sáu giờ.",
+      "data": [
+        [
+          "Ca 1",
+          "6 giờ",
+          "Lưới A"
+        ],
+        [
+          "Ca 2",
+          "6 giờ",
+          "Lưới B"
+        ],
+        [
+          "Đối chứng",
+          "6 giờ",
+          "Khay kín"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      222,
+      384,
+      606
+    ],
+    "roi_bbox": [
+      90,
+      397,
+      140,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      90,
+      175,
+      140,
+      210
+    ],
+    "coverage": 0.5814366319444444,
+    "target_anchor": {
+      "x": 99,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tính thể tích thu sương rồi chọn dụng cụ đong",
+      "nearest_train_task": "Đối chiếu số phiếu treo hai ca",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-020",
+    "reservation_id": "VAL-020",
+    "source_family_id": "cs406-val40-v1:F020",
+    "source_content_id": "cs406-val40-v1:C020",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Cấu hình phí dung lượng lưu nhật ký",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng.",
+    "target_values": [
+      "6.3",
+      "63"
+    ],
+    "target_slot": "unit_cost = {target}",
+    "presentation": "code",
+    "palette": "light_paper",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 20,
+    "content": {
+      "intro": "Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập.",
+      "task": "unit_cost = {target}",
+      "analysis": "Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng.",
+      "detail": "Ghi riêng nhật ký nén và chưa nén để so các tùy chọn. Chỉ số dung lượng lấy ở cùng một thời điểm trước khi luân phiên tệp.",
+      "data": [
+        [
+          "L1",
+          "2 GB",
+          "Nhật ký đọc"
+        ],
+        [
+          "L2",
+          "3 GB",
+          "Nhật ký ghi"
+        ],
+        [
+          "L3",
+          "3 GB",
+          "Nhật ký dò"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      594,
+      67,
+      978,
+      451
+    ],
+    "roi_bbox": [
+      754,
+      240,
+      819,
+      278
+    ],
+    "roi_xyxy_in_crop": [
+      160,
+      173,
+      225,
+      211
+    ],
+    "coverage": 0.47885308159722223,
+    "target_anchor": {
+      "x": 763,
+      "baseline_y": 268,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Tính chi phí bộ nhớ nhật ký theo gigabyte",
+      "nearest_train_task": "Cờ tỷ lệ giao đúng hẹn",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-021",
+    "reservation_id": "VAL-021",
+    "source_family_id": "cs406-val40-v1:F021",
+    "source_content_id": "cs406-val40-v1:C021",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Chọn vệt mực khi đo rung con lắc",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi tổng hợp nhóm.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Giữ dấu nếu độ lệch d {target} 18 mm.",
+    "presentation": "prose_slide",
+    "palette": "soft_mint",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 21,
+    "content": {
+      "intro": "Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng.",
+      "task": "Giữ dấu nếu độ lệch d {target} 18 mm.",
+      "analysis": "Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi tổng hợp nhóm.",
+      "detail": "Nếu giấy dịch dọc, dịch tọa độ của toàn vệt theo cùng mốc. Giữ ảnh dải giấy cùng bảng đếm.",
+      "data": [
+        [
+          "D1",
+          "17 mm",
+          "Đầu dải"
+        ],
+        [
+          "D2",
+          "18 mm",
+          "Giữa dải"
+        ],
+        [
+          "D3",
+          "19 mm",
+          "Cuối dải"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      147,
+      65,
+      531,
+      449
+    ],
+    "roi_bbox": [
+      320,
+      240,
+      358,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.4604047309027778,
+    "target_anchor": {
+      "x": 328,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Lọc dấu lệch tâm trên giấy ghi con lắc",
+      "nearest_train_task": "So độ lệch hai mốc baseline",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-022",
+    "reservation_id": "VAL-022",
+    "source_family_id": "cs406-val40-v1:F022",
+    "source_content_id": "cs406-val40-v1:C022",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Bảng tuổi của các thư được xử lý trong ngày",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Tuổi thư a {target} 8 giờ",
+    "presentation": "table",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 22,
+    "content": {
+      "intro": "Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên.",
+      "task": "Tuổi thư a {target} 8 giờ",
+      "analysis": "Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu.",
+      "detail": "Thư đến sát giờ khóa sổ phải được đối chiếu nguồn giờ ở cả hai hệ thống. Giữ giá trị phút trong sổ thô.",
+      "data": [
+        [
+          "H01",
+          "7 giờ",
+          "Thư tay"
+        ],
+        [
+          "H06",
+          "8 giờ",
+          "Bản sao"
+        ],
+        [
+          "H09",
+          "9 giờ",
+          "Phiếu kèm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      632,
+      229,
+      1016,
+      613
+    ],
+    "roi_bbox": [
+      804,
+      402,
+      845,
+      441
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.46875325520833333,
+    "target_anchor": {
+      "x": 811,
+      "baseline_y": 431,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Chọn thư theo tuổi tính từ dấu tiếp nhận",
+      "nearest_train_task": "Đếm điểm phía trên phân vị mẫu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-023",
+    "reservation_id": "VAL-023",
+    "source_family_id": "cs406-val40-v1:F023",
+    "source_content_id": "cs406-val40-v1:C023",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Mực nước an toàn cho khay giâm cành",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Xét ba mực trong bảng rồi nêu phương án ở đúng 14 mm. Đọc thước tại mặt thoáng ngang để tránh nhầm mực ướt cũ.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Chuyển khay khi h {target} 14 mm.",
+    "presentation": "math",
+    "palette": "dark_plum",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 23,
+    "content": {
+      "intro": "Khay giâm có thước bên thành. Vạch đánh dấu biểu diễn mực nước cần xét trước khi chuyển cây.",
+      "task": "Chuyển khay khi h {target} 14 mm.",
+      "analysis": "Xét ba mực trong bảng rồi nêu phương án ở đúng 14 mm. Đọc thước tại mặt thoáng ngang để tránh nhầm mực ướt cũ.",
+      "detail": "Mỗi lần kiểm ghi cả nhiệt độ và thời điểm. Mực thay đổi khi khay nghiêng, vì vậy đặt khay phẳng khi đọc.",
+      "data": [
+        [
+          "K1",
+          "13 mm",
+          "Sáng"
+        ],
+        [
+          "K2",
+          "14 mm",
+          "Trưa"
+        ],
+        [
+          "K3",
+          "15 mm",
+          "Chiều"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      101,
+      205,
+      485,
+      589
+    ],
+    "roi_bbox": [
+      277,
+      381,
+      310,
+      413
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      176,
+      209,
+      208
+    ],
+    "coverage": 0.5428114149305555,
+    "target_anchor": {
+      "x": 285,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Chọn chuyển khay theo mực mặt thoáng",
+      "nearest_train_task": "Lọc số phiếu chờ xử lý",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-024",
+    "reservation_id": "VAL-024",
+    "source_family_id": "cs406-val40-v1:F024",
+    "source_content_id": "cs406-val40-v1:C024",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Giới hạn số dòng cho nhãn kệ sách",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "In nhãn nếu số dòng n {target} 4.",
+    "presentation": "prose_slide",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 24,
+    "content": {
+      "intro": "Phòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng.",
+      "task": "In nhãn nếu số dòng n {target} 4.",
+      "analysis": "Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn.",
+      "detail": "Mỗi lần đổi chiều rộng khung cần lưu bản xem mới. Mã kệ gốc nối được về nhãn dù nội dung in được rút gọn.",
+      "data": [
+        [
+          "K1",
+          "3 dòng",
+          "Kệ báo"
+        ],
+        [
+          "K2",
+          "4 dòng",
+          "Kệ sách ảnh"
+        ],
+        [
+          "K3",
+          "5 dòng",
+          "Kệ truyện"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      738,
+      33,
+      1122,
+      417
+    ],
+    "roi_bbox": [
+      911,
+      208,
+      949,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.4558615451388889,
+    "target_anchor": {
+      "x": 919,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Chọn nhãn kệ theo số dòng sau khi dàn trang",
+      "nearest_train_task": "Dung sai sai số đồng hồ áp",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-025",
+    "reservation_id": "VAL-025",
+    "source_family_id": "cs406-val40-v1:F025",
+    "source_content_id": "cs406-val40-v1:C025",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Mức sáng b {target} 164",
+    "presentation": "table",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 25,
+    "content": {
+      "intro": "Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc.",
+      "task": "Mức sáng b {target} 164",
+      "analysis": "Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ.",
+      "detail": "Nếu áp chuẩn theo từng khung, cố định thang số trước khi so mức hiệu chuẩn. Nhãn ô được ghi theo vị trí hàng và cột.",
+      "data": [
+        [
+          "A",
+          "163",
+          "Hàng 8"
+        ],
+        [
+          "B",
+          "164",
+          "Hàng 9"
+        ],
+        [
+          "C",
+          "165",
+          "Hàng 10"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      18,
+      36,
+      402,
+      420
+    ],
+    "roi_bbox": [
+      190,
+      209,
+      231,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.44057508680555557,
+    "target_anchor": {
+      "x": 197,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Chọn các ô hình theo mức sáng và chỉ số hàng",
+      "nearest_train_task": "Chọn ô phổ có tín hiệu nổi",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-026",
+    "reservation_id": "VAL-026",
+    "source_family_id": "cs406-val40-v1:F026",
+    "source_content_id": "cs406-val40-v1:C026",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "Khoảng trống đạt khi g {target} 26 px.",
+    "presentation": "math",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 26,
+    "content": {
+      "intro": "Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại.",
+      "task": "Khoảng trống đạt khi g {target} 26 px.",
+      "analysis": "So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font.",
+      "detail": "Đo khoảng theo mép hộp chữ và giữ cùng quy ước khi chuyển tài liệu sang trang tiếp theo.",
+      "data": [
+        [
+          "A",
+          "25 px",
+          "Bản tin"
+        ],
+        [
+          "B",
+          "26 px",
+          "Mục lục"
+        ],
+        [
+          "C",
+          "27 px",
+          "Ghi chú"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      793,
+      226,
+      1177,
+      610
+    ],
+    "roi_bbox": [
+      965,
+      399,
+      1006,
+      438
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.5539800347222222,
+    "target_anchor": {
+      "x": 972,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đo khoảng hộp tiêu đề đến hộp chú thích",
+      "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-027",
+    "reservation_id": "VAL-027",
+    "source_family_id": "cs406-val40-v1:F027",
+    "source_content_id": "cs406-val40-v1:C027",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "rule = \"tickets {target} 12\"",
+    "presentation": "code",
+    "palette": "soft_blue",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 27,
+    "content": {
+      "intro": "Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình.",
+      "task": "rule = \"tickets {target} 12\"",
+      "analysis": "Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử.",
+      "detail": "Sau khi nhập cấu hình, in lại giá trị đã đọc. Sổ thử giữ số lượng gốc cùng mã chuyến để kiểm trường hợp bằng ngưỡng.",
+      "data": [
+        [
+          "S11",
+          "11 vé",
+          "Mã A"
+        ],
+        [
+          "S12",
+          "12 vé",
+          "Mã B"
+        ],
+        [
+          "S13",
+          "13 vé",
+          "Mã C"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      35,
+      203,
+      419,
+      587
+    ],
+    "roi_bbox": [
+      212,
+      378,
+      242,
+      412
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      175,
+      207,
+      209
+    ],
+    "coverage": 0.4292111545138889,
+    "target_anchor": {
+      "x": 221,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Lọc bản ghi giá vé theo số vé mỗi mã chuyến",
+      "nearest_train_task": "Sắp xếp khóa hiển thị tiếng Việt",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-028",
+    "reservation_id": "VAL-028",
+    "source_family_id": "cs406-val40-v1:F028",
+    "source_content_id": "cs406-val40-v1:C028",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "Số phiếu n {target} 16",
+    "presentation": "table",
+    "palette": "light_warm",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 28,
+    "content": {
+      "intro": "Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ.",
+      "task": "Số phiếu n {target} 16",
+      "analysis": "Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh.",
+      "detail": "Ghi số phiếu ban đầu và số hợp lệ theo nhóm. Cỡ mẫu sau lọc dùng để giải thích độ ổn định khi so tỷ lệ.",
+      "data": [
+        [
+          "A",
+          "15 phiếu",
+          "Điểm gần"
+        ],
+        [
+          "B",
+          "16 phiếu",
+          "Điểm giữa"
+        ],
+        [
+          "C",
+          "17 phiếu",
+          "Điểm xa"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      587,
+      33,
+      971,
+      417
+    ],
+    "roi_bbox": [
+      763,
+      207,
+      796,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      174,
+      209,
+      210
+    ],
+    "coverage": 0.446474609375,
+    "target_anchor": {
+      "x": 772,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Lọc nhóm khảo sát theo cỡ mẫu hợp lệ",
+      "nearest_train_task": "Lọc số phiếu chờ xử lý",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-029",
+    "reservation_id": "VAL-029",
+    "source_family_id": "cs406-val40-v1:F029",
+    "source_content_id": "cs406-val40-v1:C029",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm biến khi so các điều kiện vận hành.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "Bật hỗ trợ nếu nhiệt T {target} 38 °C.",
+    "presentation": "math",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 29,
+    "content": {
+      "intro": "Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến.",
+      "task": "Bật hỗ trợ nếu nhiệt T {target} 38 °C.",
+      "analysis": "Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm biến khi so các điều kiện vận hành.",
+      "detail": "Nhiệt kế trễ nếu đặt sát bề mặt nóng. Lấy số đọc sau khi ổn định và ghi phương pháp kiểm trong sổ.",
+      "data": [
+        [
+          "Ca A",
+          "37 °C",
+          "Mẻ nhỏ"
+        ],
+        [
+          "Ca B",
+          "38 °C",
+          "Mẻ vừa"
+        ],
+        [
+          "Ca C",
+          "39 °C",
+          "Mẻ lớn"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      148,
+      36,
+      532,
+      420
+    ],
+    "roi_bbox": [
+      320,
+      209,
+      361,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.5467230902777778,
+    "target_anchor": {
+      "x": 327,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Điều khiển quạt phụ theo nhiệt cuối buồng sấy",
+      "nearest_train_task": "So hai số đọc ẩm kế",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-030",
+    "reservation_id": "VAL-030",
+    "source_family_id": "cs406-val40-v1:F030",
+    "source_content_id": "cs406-val40-v1:C030",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "rule = \"duration_ms {target} 250\"",
+    "presentation": "code",
+    "palette": "dark_navy",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 30,
+    "content": {
+      "intro": "Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết.",
+      "task": "rule = \"duration_ms {target} 250\"",
+      "analysis": "Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại.",
+      "detail": "Phần thu log giữ cả mốc đầu và cuối; cần đo cùng đồng hồ trong một tiến trình để tránh sai đơn vị.",
+      "data": [
+        [
+          "L1",
+          "249 ms",
+          "Tác vụ đọc"
+        ],
+        [
+          "L2",
+          "250 ms",
+          "Tác vụ ghi"
+        ],
+        [
+          "L3",
+          "251 ms",
+          "Tác vụ sao"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      711,
+      203,
+      1095,
+      587
+    ],
+    "roi_bbox": [
+      888,
+      378,
+      918,
+      412
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      175,
+      207,
+      209
+    ],
+    "coverage": 0.4411805555555556,
+    "target_anchor": {
+      "x": 897,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Định tuyến log chi tiết theo thời lượng tác vụ",
+      "nearest_train_task": "Ngân sách thời gian một tác vụ",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-031",
+    "reservation_id": "VAL-031",
+    "source_family_id": "cs406-val40-v1:F031",
+    "source_content_id": "cs406-val40-v1:C031",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Đối chiếu cao độ hai phao trong ống nước",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Xét dòng h_A {target} h_B.",
+    "presentation": "prose_slide",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 31,
+    "content": {
+      "intro": "Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao.",
+      "task": "Xét dòng h_A {target} h_B.",
+      "analysis": "Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi.",
+      "detail": "Thử lần đọc thứ hai sau khi gõ nhẹ thành ống. Ghi trị số riêng của từng phao cạnh kết quả để rà lại.",
+      "data": [
+        [
+          "A",
+          "18 mm",
+          "18 mm"
+        ],
+        [
+          "B",
+          "19 mm",
+          "14 mm"
+        ],
+        [
+          "C",
+          "14 mm",
+          "19 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      35,
+      205,
+      419,
+      589
+    ],
+    "roi_bbox": [
+      210,
+      384,
+      245,
+      410
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.4522243923611111,
+    "target_anchor": {
+      "x": 220,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu hai phao theo mốc bình chung",
+      "nearest_train_task": "Dung sai sai số đồng hồ áp",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-032",
+    "reservation_id": "VAL-032",
+    "source_family_id": "cs406-val40-v1:F032",
+    "source_content_id": "cs406-val40-v1:C032",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Ô đối chiếu hai tổng số vé vào cửa",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "n_A {target} n_B",
+    "presentation": "table",
+    "palette": "dark_plum",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 32,
+    "content": {
+      "intro": "Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập.",
+      "task": "n_A {target} n_B",
+      "analysis": "Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số.",
+      "detail": "Nếu tổng bằng nhau, vẫn dò mã vé khi cần tìm hai danh sách có cùng các mục. Dùng ví dụ ở ca C để kiểm.",
+      "data": [
+        [
+          "A",
+          "48 vé",
+          "51 vé"
+        ],
+        [
+          "B",
+          "50 vé",
+          "50 vé"
+        ],
+        [
+          "C",
+          "43 vé",
+          "43 vé"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      500,
+      31,
+      884,
+      415
+    ],
+    "roi_bbox": [
+      676,
+      210,
+      709,
+      237
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      179,
+      209,
+      206
+    ],
+    "coverage": 0.4336382378472222,
+    "target_anchor": {
+      "x": 685,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu hai tổng vé từ người đếm độc lập",
+      "nearest_train_task": "Đối chiếu hai số lỗi dấu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-033",
+    "reservation_id": "VAL-033",
+    "source_family_id": "cs406-val40-v1:F033",
+    "source_content_id": "cs406-val40-v1:C033",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Cân đối hai tải đặt trên cầu cân",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng nhau.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Đọc dòng W_L {target} W_R.",
+    "presentation": "math",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 33,
+    "content": {
+      "intro": "Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam.",
+      "task": "Đọc dòng W_L {target} W_R.",
+      "analysis": "Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng nhau.",
+      "detail": "Kiểm cân về 0 trước lần đo. Nếu đòn thay chiều dài, cần tính mômen của mỗi bên theo khoảng cách đến trục.",
+      "data": [
+        [
+          "A",
+          "4 kg",
+          "4 kg"
+        ],
+        [
+          "B",
+          "5 kg",
+          "6 kg"
+        ],
+        [
+          "C",
+          "6 kg",
+          "5 kg"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      52,
+      36,
+      436,
+      420
+    ],
+    "roi_bbox": [
+      223,
+      213,
+      266,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.5278754340277778,
+    "target_anchor": {
+      "x": 232,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu hai tải và mômen trên cầu cân",
+      "nearest_train_task": "Đối chiếu vị trí hai con trỏ",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-034",
+    "reservation_id": "VAL-034",
+    "source_family_id": "cs406-val40-v1:F034",
+    "source_content_id": "cs406-val40-v1:C034",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Mẫu xuất dòng so hai độ dài bản in",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "display = \"left {target} right\"",
+    "presentation": "code",
+    "palette": "light_paper",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 34,
+    "content": {
+      "intro": "Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh.",
+      "task": "display = \"left {target} right\"",
+      "analysis": "Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu.",
+      "detail": "Đo chiều ngang phần có chữ trên hai bản sao. Giữ cùng độ phóng trình xem trước khi truy lại sai lệch.",
+      "data": [
+        [
+          "A",
+          "67 mm",
+          "63 mm"
+        ],
+        [
+          "B",
+          "72 mm",
+          "72 mm"
+        ],
+        [
+          "C",
+          "65 mm",
+          "69 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      667,
+      220,
+      1051,
+      604
+    ],
+    "roi_bbox": [
+      844,
+      399,
+      874,
+      426
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.49382921006944447,
+    "target_anchor": {
+      "x": 853,
+      "baseline_y": 420,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu hai bề ngang bản in trong chuỗi xuất",
+      "nearest_train_task": "So độ lệch hai mốc baseline",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-035",
+    "reservation_id": "VAL-035",
+    "source_family_id": "cs406-val40-v1:F035",
+    "source_content_id": "cs406-val40-v1:C035",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "message = \"written {target} sent\"",
+    "presentation": "code",
+    "palette": "dark_navy",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 35,
+    "content": {
+      "intro": "Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật.",
+      "task": "message = \"written {target} sent\"",
+      "analysis": "Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái.",
+      "detail": "Nếu việc gửi lại tạo nhiều sự kiện, sổ ghi bộ đếm theo ID tác vụ. Có thể rà ID cụ thể sau bước so sánh tổng.",
+      "data": [
+        [
+          "09:00",
+          "12",
+          "10"
+        ],
+        [
+          "09:05",
+          "16",
+          "16"
+        ],
+        [
+          "09:10",
+          "16",
+          "18"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      68,
+      201,
+      452,
+      585
+    ],
+    "roi_bbox": [
+      245,
+      380,
+      275,
+      407
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.45234375,
+    "target_anchor": {
+      "x": 254,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu số tác vụ đã ghi và đã gửi",
+      "nearest_train_task": "Dung sai sai số đồng hồ áp",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-036",
+    "reservation_id": "VAL-036",
+    "source_family_id": "cs406-val40-v1:F036",
+    "source_content_id": "cs406-val40-v1:C036",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "So số trang của hai bản tài liệu sau ghép",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang nào được đưa vào.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Hãy diễn giải N_A {target} N_B.",
+    "presentation": "prose_slide",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 36,
+    "content": {
+      "intro": "Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục.",
+      "task": "Hãy diễn giải N_A {target} N_B.",
+      "analysis": "Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang nào được đưa vào.",
+      "detail": "Nếu có trang rời ở cuối, rà dãy số trang và mục lục trước khi đổi tên tập.",
+      "data": [
+        [
+          "T01",
+          "34 trang",
+          "34 trang"
+        ],
+        [
+          "T02",
+          "31 trang",
+          "33 trang"
+        ],
+        [
+          "T03",
+          "45 trang",
+          "42 trang"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      678,
+      32,
+      1062,
+      416
+    ],
+    "roi_bbox": [
+      851,
+      211,
+      890,
+      238
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.3935047743055556,
+    "target_anchor": {
+      "x": 860,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu số trang sau ghép phụ lục",
+      "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-037",
+    "reservation_id": "VAL-037",
+    "source_family_id": "cs406-val40-v1:F037",
+    "source_content_id": "cs406-val40-v1:C037",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "So lần đọc khe siết của dụng cụ kẹp",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Xét số đọc k_1 {target} k_2.",
+    "presentation": "prose_slide",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 37,
+    "content": {
+      "intro": "Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải.",
+      "task": "Xét số đọc k_1 {target} k_2.",
+      "analysis": "Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi.",
+      "detail": "Đặt thước vuông góc cạnh kẹp để phép đọc lặp lại được. Ghi số thô nếu quy tắc làm tròn ảnh hưởng kết luận.",
+      "data": [
+        [
+          "K1",
+          "8 mm",
+          "7 mm"
+        ],
+        [
+          "K2",
+          "6 mm",
+          "6 mm"
+        ],
+        [
+          "K3",
+          "3 mm",
+          "4 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      55,
+      36,
+      439,
+      420
+    ],
+    "roi_bbox": [
+      226,
+      213,
+      269,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.458642578125,
+    "target_anchor": {
+      "x": 235,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu trị số khe kẹp của hai người đo",
+      "nearest_train_task": "Dung sai sai số đồng hồ áp",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-038",
+    "reservation_id": "VAL-038",
+    "source_family_id": "cs406-val40-v1:F038",
+    "source_content_id": "cs406-val40-v1:C038",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể che chênh lệch tiêu chí.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "total_A {target} total_B",
+    "presentation": "table",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 38,
+    "content": {
+      "intro": "Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí.",
+      "task": "total_A {target} total_B",
+      "analysis": "Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể che chênh lệch tiêu chí.",
+      "detail": "Các điểm được nhập theo nguyên mẫu phiếu. Chỉ làm tròn sau khi tổng hợp nếu hệ thống dùng điểm lẻ.",
+      "data": [
+        [
+          "A",
+          "31 điểm",
+          "28 điểm"
+        ],
+        [
+          "B",
+          "30 điểm",
+          "30 điểm"
+        ],
+        [
+          "C",
+          "27 điểm",
+          "29 điểm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      587,
+      259,
+      971,
+      643
+    ],
+    "roi_bbox": [
+      762,
+      438,
+      797,
+      464
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.5156043836805555,
+    "target_anchor": {
+      "x": 772,
+      "baseline_y": 457,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu tổng điểm của hai phiếu chấm",
+      "nearest_train_task": "Chọn ô phổ có tín hiệu nổi",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-039",
+    "reservation_id": "VAL-039",
+    "source_family_id": "cs406-val40-v1:F039",
+    "source_content_id": "cs406-val40-v1:C039",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh lệch.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Kiểm dòng m_đông {target} m_tây.",
+    "presentation": "math",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 39,
+    "content": {
+      "intro": "Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình.",
+      "task": "Kiểm dòng m_đông {target} m_tây.",
+      "analysis": "Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh lệch.",
+      "detail": "Kiểm mốc đọc sau khi đặt bình về phương thẳng đứng. Cần ghi lượng nước tràn nếu ngày mưa lớn.",
+      "data": [
+        [
+          "Thứ hai",
+          "12 mm",
+          "10 mm"
+        ],
+        [
+          "Thứ tư",
+          "0 mm",
+          "0 mm"
+        ],
+        [
+          "Thứ sáu",
+          "8 mm",
+          "11 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      112,
+      203,
+      496,
+      587
+    ],
+    "roi_bbox": [
+      285,
+      382,
+      324,
+      409
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.5369694010416667,
+    "target_anchor": {
+      "x": 294,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu hai bình hứng mưa theo ngày",
+      "nearest_train_task": "Đối chiếu phần dư của hai phép đo",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  },
+  {
+    "pair_id": "VAL-040",
+    "reservation_id": "VAL-040",
+    "source_family_id": "cs406-val40-v1:F040",
+    "source_content_id": "cs406-val40-v1:C040",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước before.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "label = \"after {target} before\"",
+    "presentation": "code",
+    "palette": "soft_mint",
+    "font_id": "mono",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 40,
+    "content": {
+      "intro": "Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB.",
+      "task": "label = \"after {target} before\"",
+      "analysis": "Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước before.",
+      "detail": "Đọc giá trị sau khi tệp được thu hồi nếu khảo sát rò bộ nhớ. Mỗi hàng dùng cùng phương pháp đo và cùng mô tả thao tác.",
+      "data": [
+        [
+          "A",
+          "24 MiB",
+          "20 MiB"
+        ],
+        [
+          "B",
+          "28 MiB",
+          "28 MiB"
+        ],
+        [
+          "C",
+          "17 MiB",
+          "21 MiB"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      613,
+      39,
+      997,
+      423
+    ],
+    "roi_bbox": [
+      788,
+      217,
+      823,
+      246
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      178,
+      210,
+      207
+    ],
+    "coverage": 0.46081922743055553,
+    "target_anchor": {
+      "x": 796,
+      "baseline_y": 243,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf",
+    "family_review": {
+      "revision": 1,
+      "decision": "retain_new_family",
+      "actual_val_task": "Đối chiếu bộ nhớ trước và sau khi tải một tệp",
+      "nearest_train_task": "So hai độ lệch chuẩn mẫu",
+      "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+    }
+  }
+]

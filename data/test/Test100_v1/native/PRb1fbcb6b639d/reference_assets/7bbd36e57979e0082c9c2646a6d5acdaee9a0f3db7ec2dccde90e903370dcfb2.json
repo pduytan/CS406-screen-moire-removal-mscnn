@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Đọc hai số vùng tối trong thước phim ghép",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Xét số vùng d_A {target} d_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 19,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "b495823c4b2def15ff2cb2a15f18f5aed439d2c4b50884b312ab55cbede17d1c"
+    },
+    "content": {
+      "intro": "Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng.",
+      "task": "Xét số vùng d_A {target} d_B.",
+      "analysis": "Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp.",
+      "data": [
+        [
+          "Khung 10",
+          "13",
+          "11"
+        ],
+        [
+          "Khung 20",
+          "18",
+          "18"
+        ],
+        [
+          "Khung 30",
+          "24",
+          "27"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-093",
+    "reservation_id": "TEST-093",
+    "source_line": 93,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F093",
+    "source_content_id": "cs406-test100-v1:C093",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Xét số vùng d_A {target} d_B.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "prose_slide_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đọc hai số vùng tối trong thước phim ghép",
+      "Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng.",
+      "Xét số vùng d_A {target} d_B.",
+      "Tính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp.",
+      "Khung 10, 13, 11",
+      "Khung 20, 18, 18",
+      "Khung 30, 24, 27"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đọc hai số vùng tối trong thước phim ghép\nMột thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng.\nXét số vùng d_A - d_B.\nTính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp.\nKhung 10, 13, 11\nKhung 20, 18, 18\nKhung 30, 24, 27",
+      "v1": "Đọc hai số vùng tối trong thước phim ghép\nMột thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy tắc gộp vùng.\nXét số vùng d_A = d_B.\nTính hoặc đối chiếu trên ba khung, đồng thời giữ vị trí từng vùng để phát hiện đối chiếu sai cặp.\nKhung 10, 13, 11\nKhung 20, 18, 18\nKhung 30, 24, 27"
+    },
+    "source_review": {
+      "pair_id": "TEST-093",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so số vùng tối đọc từ hai phần thước phim ghép. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-076 (So góc mở hai thước trong bản ghi sai lệch cơ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P153",
+          "score": 0.036256,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.031097,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-076",
+          "score": 0.058387,
+          "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+          "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "score": 0.036256,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P107",
+            "score": 0.033972,
+            "title": "So hai số đọc ẩm kế",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau "
+          },
+          {
+            "pair_id": "P075",
+            "score": 0.032033,
+            "title": "Đồng bộ nhãn hai bảng theo dõi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đồng bộ nhãn hai bảng theo dõi Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join. Đọc hai bảng Nối khóa Đếm hàng Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột. Dữ kiện cần phân tích Khóa đối chiếu là “{target}”. Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.031097,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-040",
+            "score": 0.029111,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          },
+          {
+            "pair_id": "VAL-002",
+            "score": 0.028308,
+            "title": "Nhãn mẫu ống mao dẫn",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Nhãn mẫu ống mao dẫn Hai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A1 Ống hẹp 18 mm B1 Ống rộng 11 mm R1 Ống rỗng Mốc đáy Việc cần làm Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định. Dữ kiện của bài Tem hiện tại ghi “{target}”. Đối chiếu phép đo hoặc bản ghi Nếu một "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-076",
+            "score": 0.058387,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          },
+          {
+            "pair_id": "TEST-077",
+            "score": 0.047999,
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "text_preview": "Kiểm hai số người đổi chỗ trong bàn tròn Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên. Dòng kiểm là m_A {target} m_B. Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau. A, 9, 8 B, 6, 6 C, 4, 7"
+          },
+          {
+            "pair_id": "TEST-090",
+            "score": 0.042963,
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 19,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "b495823c4b2def15ff2cb2a15f18f5aed439d2c4b50884b312ab55cbede17d1c"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      71,
+      66,
+      455,
+      450
+    ],
+    "roi_bbox": [
+      246,
+      245,
+      281,
+      271
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.38241753472222223,
+    "target_anchor": {
+      "x": 256,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "b495823c4b2def15ff2cb2a15f18f5aed439d2c4b50884b312ab55cbede17d1c"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nĐọc hai số vùng tối trong thước phim ghép\nMột thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy\ntắc gộp vùng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nKhung 10\n13\n11\nKhung 20\n18\n18\nKhung 30\n24\n27\nDữ kiện của bài\nXét số vùng d_A {target} d_B.\nViệc cần làm\nTính hoặc đối chiếu trên ba khung, đồng\nthời giữ vị trí từng vùng để phát hiện đối\nchiếu sai cặp.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      71,
+      66,
+      455,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc hai số vùng tối trong thước phim ghép",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        729,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một thước phim được chia thành nửa trên và dưới. Hai lần dò dùng cùng tiêu chí ngưỡng và quy",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1196,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "tắc gộp vùng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        206,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 10",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        733,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        825,
+        281,
+        848,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1029,
+        281,
+        1051,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 20",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        733,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        825,
+        319,
+        848,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1029,
+        319,
+        1052,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 30",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        733,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        848,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "27",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        357,
+        1052,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        47,
+        211,
+        215,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét số vùng d_A ",
+      "x": 45,
+      "baseline_y": 264,
+      "bbox": [
+        45,
+        244,
+        248,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " d_B.",
+      "x": 273,
+      "baseline_y": 264,
+      "bbox": [
+        282,
+        245,
+        333,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc đối chiếu trên ba khung, đồng",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        341,
+        565,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thời giữ vị trí từng vùng để phát hiện đối",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        45,
+        375,
+        564,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chiếu sai cặp.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        411,
+        220,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

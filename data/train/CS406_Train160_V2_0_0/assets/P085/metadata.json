@@ -1,0 +1,661 @@
+{
+  "pair_id": "P085",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 339,
+    "baseline_y": 248,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      341,
+      233,
+      359,
+      247
+    ],
+    [
+      341,
+      233,
+      359,
+      248
+    ]
+  ],
+  "allowed_target_bbox": [
+    341,
+    233,
+    359,
+    248
+  ],
+  "roi_bbox": [
+    331,
+    223,
+    369,
+    258
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nGiữ thành phần liên thông đủ lớn\nDiện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông.\nTìm thành phần\nĐếm pixel\nGiữ vùng\nDữ kiện cần phân tích\nGiữ vùng khi diện tích A {target} 32 px².\nMỗi vùng trong bảng đã có một nhãn thành\nphần. Đếm cả pixel thuộc vùng, giữ quy\nước liên thông cố định giữa hai lần. Sau khi\nđếm, mới áp dụng điều kiện diện tích để\nchọn các nhãn giữ lại.\nTrình bày thứ tự kiểm: Tìm thành phần →\nĐếm pixel → Giữ vùng.\nVùng\nDiện tích (px²)\nRà\nA\n31\nDưới mốc\nB\n32\nĐúng mốc\nC\n33\nTrên mốc\nSo sánh các diện tích 31, 32, 33. Giải thích vì sao\nđổi liên thông có thể đổi trước cả bước ngưỡng.\nĐặt hai điểm tiếp xúc chéo trong một ảnh nhị\nphân nhỏ và mô tả chuyện gì xảy ra nếu đổi từ 4\nsang 8 láng giềng. Riêng vùng B có diện tích\nđúng 32 nên quyết định phải đọc từ ký hiệu trong\nđề. Lưu nhãn và diện tích trước khi xóa.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        927,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        456,
+        253
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        272,
+        575,
+        419
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        440,
+        543,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        297,
+        1233,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        373,
+        1238,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Giữ thành phần liên thông đủ lớn",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        595,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        927,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tìm thành phần",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        34,
+        134,
+        175,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm pixel",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        232,
+        134,
+        323,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giữ vùng",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        135,
+        508,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 212,
+      "bbox": [
+        33,
+        193,
+        271,
+        217
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ vùng khi diện tích A ",
+      "x": 31,
+      "baseline_y": 248,
+      "bbox": [
+        32,
+        228,
+        331,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 32 px².",
+      "x": 361,
+      "baseline_y": 248,
+      "bbox": [
+        370,
+        230,
+        456,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mỗi vùng trong bảng đã có một nhãn thành",
+      "x": 31,
+      "baseline_y": 294,
+      "bbox": [
+        33,
+        272,
+        575,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phần. Đếm cả pixel thuộc vùng, giữ quy",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        33,
+        304,
+        532,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ước liên thông cố định giữa hai lần. Sau khi",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        33,
+        334,
+        570,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đếm, mới áp dụng điều kiện diện tích để",
+      "x": 31,
+      "baseline_y": 384,
+      "bbox": [
+        32,
+        363,
+        538,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chọn các nhãn giữ lại.",
+      "x": 31,
+      "baseline_y": 414,
+      "bbox": [
+        32,
+        394,
+        304,
+        419
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tìm thành phần →",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        30,
+        440,
+        543,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đếm pixel → Giữ vùng.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        31,
+        471,
+        313,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Vùng",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        621,
+        134,
+        672,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Diện tích (px²)",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        963,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rà",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1061,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        843,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dưới mốc",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        171,
+        1129,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "32",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        843,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1036,
+        209,
+        1138,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        844,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trên mốc",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1035,
+        247,
+        1128,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So sánh các diện tích 31, 32, 33. Giải thích vì sao",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        616,
+        297,
+        1233,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi liên thông có thể đổi trước cả bước ngưỡng.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        326,
+        1207,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đặt hai điểm tiếp xúc chéo trong một ảnh nhị",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        615,
+        373,
+        1184,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân nhỏ và mô tả chuyện gì xảy ra nếu đổi từ 4",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        617,
+        403,
+        1226,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sang 8 láng giềng. Riêng vùng B có diện tích",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        434,
+        1174,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng 32 nên quyết định phải đọc từ ký hiệu trong",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        616,
+        464,
+        1238,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đề. Lưu nhãn và diện tích trước khi xóa.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        616,
+        494,
+        1111,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5031032986111111,
+    "coverage_70_80": false,
+    "M_pixels": 175,
+    "R_pixels": 1330,
+    "visible_word_count": 202,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tìm thành phần",
+      "Đếm pixel",
+      "Giữ vùng"
+    ],
+    "table": {
+      "headers": [
+        "Vùng",
+        "Diện tích (px²)",
+        "Rà"
+      ],
+      "rows": [
+        [
+          "A",
+          "31",
+          "Dưới mốc"
+        ],
+        [
+          "B",
+          "32",
+          "Đúng mốc"
+        ],
+        [
+          "C",
+          "33",
+          "Trên mốc"
+        ]
+      ]
+    },
+    "analysis": "Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các nhãn giữ lại.",
+    "detail": "Đặt hai điểm tiếp xúc chéo trong một ảnh nhị phân nhỏ và mô tả chuyện gì xảy ra nếu đổi từ 4 sang 8 láng giềng. Riêng vùng B có diện tích đúng 32 nên quyết định phải đọc từ ký hiệu trong đề. Lưu nhãn và diện tích trước khi xóa.",
+    "intro": "Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông.",
+    "figure": "mapping",
+    "concept": "So sánh các diện tích 31, 32, 33. Giải thích vì sao đổi liên thông có thể đổi trước cả bước ngưỡng.",
+    "task": "Giữ vùng khi diện tích A {target} 32 px².",
+    "practice": "Trình bày thứ tự kiểm: Tìm thành phần → Đếm pixel → Giữ vùng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "cb744aa5fa3f86f51036d89769ce781d4b7633e8edca72ed7178ac0ee62d364c",
+    "v1.png": "b223b56effc09b3fe69a9a7a564f24e6162f6a9588777c765e317a593332edcd",
+    "R.png": "a697532a334286e4306aabbf95a4a080775b16f5963322c6697cc74678822456",
+    "M.png": "1baa7d2dda4971ae50f94b36e881811d95b7985bfb2ef3e50cb9b5f721b3140e",
+    "common_canvas.png": "b19f331954fd2438ec95198c3f8f45d589d3e78bfb6f9126d3869c934a5aa4e0",
+    "target_alpha_v0.png": "79ae80b39dc5e42b564f5b3497ccaa13d354eb98579d2e8ea05910261fed93c7",
+    "target_alpha_v1.png": "4dbfc07cb25ee766c3688ee3631fff8cb16249c9c774212566f395b0aeadc793",
+    "transcript_v0.txt": "6379004be9c7eb327b8d78e45e5845e73d0635db958f0d05cc5e3c5312e1d21f",
+    "transcript_v1.txt": "095b889b3f90ff424ab32f6fb90cf5a7220e4956b3285c4c4b15ff9d37a2ed03"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F085",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    158,
+    48,
+    542,
+    432
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

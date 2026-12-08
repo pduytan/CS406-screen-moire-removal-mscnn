@@ -1,0 +1,40 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Thử phân biệt khóa từ điển
+Bảng băm dùng bằng khóa để truy giá trị. Chuẩn hóa Unicode NFC vẫn bảo toàn dấu ngôn ngữ.
+def tra_nhan(bang, nhan):
+    return bang.get(nhan)
+Tạo khóa
+Lưu
+Truy vấn
+Tạo từ điển chứa cả hai khóa với hai giá trị
+riêng, kiểm tra giá trị được lấy và khả năng ghi
+đè.
+Chọn hai khóa nhìn gần giống nhau và gán hai
+giá trị khác nhau để phát hiện truy vấn nhầm.
+Một phép tra cứu chính xác sẽ dùng cùng quy
+tắc biểu diễn cho khóa lưu và khóa truy vấn.
+Với ca C, ghi riêng chuỗi đầu vào và giá trị trả
+về cho từng khóa. Ở ca B, dùng danh sách mã
+Unicode để kiểm dạng biểu diễn trước khi
+chuẩn hóa.
+Ca kiểm
+Dạng khóa
+Kỳ vọng
+A
+Chuỗi NFC
+Tra đúng khóa
+B
+Dạng tổ hợp
+Chuẩn hóa trước
+C
+Dấu khác
+Giữ biệt lập
+Khóa kiểm thử là “đâu”.
+Dùng một giá trị số để biết khóa nào đã được
+truy cập. Chuẩn hóa đầu vào và khóa trong
+cùng một bước, trước khi thử truy vấn lại. Ghi
+rõ NFC xử lý các dạng tương đương theo
+Unicode, còn việc xóa dấu làm thay đổi chính
+sách so sánh.
+Trình bày thứ tự kiểm: Tạo khóa → Lưu → Truy
+vấn.

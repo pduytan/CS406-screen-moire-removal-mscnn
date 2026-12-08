@@ -1,0 +1,462 @@
+{
+  "design": {
+    "pair_id": "VAL-038",
+    "reservation_id": "VAL-038",
+    "source_family_id": "cs406-val40-v1:F038",
+    "source_content_id": "cs406-val40-v1:C038",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể che chênh lệch tiêu chí.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "total_A {target} total_B",
+    "presentation": "table",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 38,
+    "content": {
+      "intro": "Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí.",
+      "task": "total_A {target} total_B",
+      "analysis": "Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể che chênh lệch tiêu chí.",
+      "detail": "Các điểm được nhập theo nguyên mẫu phiếu. Chỉ làm tròn sau khi tổng hợp nếu hệ thống dùng điểm lẻ.",
+      "data": [
+        [
+          "A",
+          "31 điểm",
+          "28 điểm"
+        ],
+        [
+          "B",
+          "30 điểm",
+          "30 điểm"
+        ],
+        [
+          "C",
+          "27 điểm",
+          "29 điểm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      587,
+      259,
+      971,
+      643
+    ],
+    "roi_bbox": [
+      762,
+      438,
+      797,
+      464
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.5156043836805555,
+    "target_anchor": {
+      "x": 772,
+      "baseline_y": 457,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nBảng đối chiếu hai tổng điểm tuyển chọn nội bộ\nHai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi\nđối chiếu từng tiêu chí.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n31 điểm\n28 điểm\nB\n30 điểm\n30 điểm\nC\n27 điểm\n29 điểm\nViệc cần làm\nÁp dụng cách hiểu của ký hiệu vào ba\ndòng. Tiếp theo chọn một dòng để giải\nthích việc hai tổng giống nhau vẫn có thể\nche chênh lệch tiêu chí.\nÔ cần đọc\ntotal_A {target} total_B\nĐối chiếu phép đo hoặc bản ghi\nCác điểm được nhập theo nguyên mẫu phiếu. Chỉ làm tròn sau khi tổng hợp nếu hệ thống\ndùng điểm lẻ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      587,
+      259,
+      971,
+      643
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        810,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1204,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đối chiếu từng tiêu chí.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        318,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31 điểm",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        279,
+        318,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28 điểm",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        279,
+        522,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 điểm",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        317,
+        318,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 điểm",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        317,
+        522,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "27 điểm",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        355,
+        318,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "29 điểm",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        355,
+        522,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Áp dụng cách hiểu của ký hiệu vào ba",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        677,
+        233,
+        1166,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dòng. Tiếp theo chọn một dòng để giải",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        678,
+        270,
+        1178,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thích việc hai tổng giống nhau vẫn có thể",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        677,
+        305,
+        1210,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "che chênh lệch tiêu chí.",
+      "x": 677,
+      "baseline_y": 362,
+      "bbox": [
+        678,
+        341,
+        978,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 422,
+      "bbox": [
+        678,
+        401,
+        785,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "total_A ",
+      "x": 677,
+      "baseline_y": 457,
+      "bbox": [
+        677,
+        438,
+        764,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " total_B",
+      "x": 789,
+      "baseline_y": 457,
+      "bbox": [
+        797,
+        438,
+        883,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 513,
+      "bbox": [
+        45,
+        494,
+        392,
+        518
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Các điểm được nhập theo nguyên mẫu phiếu. Chỉ làm tròn sau khi tổng hợp nếu hệ thống",
+      "x": 45,
+      "baseline_y": 548,
+      "bbox": [
+        46,
+        526,
+        1167,
+        553
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng điểm lẻ.",
+      "x": 45,
+      "baseline_y": 582,
+      "bbox": [
+        46,
+        561,
+        215,
+        587
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

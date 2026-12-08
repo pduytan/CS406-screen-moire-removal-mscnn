@@ -1,0 +1,661 @@
+{
+  "pair_id": "P100",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 703,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      703,
+      344,
+      710,
+      346
+    ],
+    [
+      705,
+      342,
+      718,
+      348
+    ]
+  ],
+  "allowed_target_bbox": [
+    703,
+    342,
+    718,
+    348
+  ],
+  "roi_bbox": [
+    693,
+    332,
+    728,
+    358
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu độ sâu hai nhánh cây\nĐộ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác.\nChọn gốc\nĐếm cạnh\nSo độ sâu\nDùng hai nhánh độ sâu 2 và hai nhánh độ\nsâu 0 để tách các điều kiện.\nTrình bày thứ tự kiểm: Chọn gốc → Đếm\ncạnh → So độ sâu.\nĐối chiếu độ sâu của hai nhánh theo biểu\nthức và lưu cả cặp số trong kết quả. Thử\nthêm nút lá vào một nhánh ở độ sâu nhỏ\nhơn cực đại hiện có. Giải thích khi nào dữ\nliệu cây thay đổi nhưng cặp độ sâu vẫn như\ncũ.\nCa\ndL\ndR\nA\n2\n2\nB\n0\n0\nC\n2\n1\nDữ kiện cần phân tích\nXét dL {target} dR = 0 với hai độ sâu nguyên không âm.\nDùng số cạnh từ gốc đang xét đến nút xa nhất\ncủa nhánh theo quy ước bài. Trường hợp độ sâu 0\nđược biểu diễn tại chính mốc gốc của phép đo.\nGhi quy ước trước khi vẽ hai sơ đồ nhánh.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1160,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        555,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        269,
+        528,
+        325
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        346,
+        581,
+        517
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        297,
+        1236,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        378,
+        1238,
+        493
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu độ sâu hai nhánh cây",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        571,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1160,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn gốc",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        118,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm cạnh",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        232,
+        134,
+        323,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So độ sâu",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        135,
+        515,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng hai nhánh độ sâu 2 và hai nhánh độ",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        555,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sâu 0 để tách các điều kiện.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        222,
+        380,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn gốc → Đếm",
+      "x": 31,
+      "baseline_y": 290,
+      "bbox": [
+        30,
+        269,
+        528,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cạnh → So độ sâu.",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        32,
+        300,
+        257,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu độ sâu của hai nhánh theo biểu",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        31,
+        346,
+        549,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thức và lưu cả cặp số trong kết quả. Thử",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        31,
+        377,
+        539,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thêm nút lá vào một nhánh ở độ sâu nhỏ",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        31,
+        407,
+        541,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hơn cực đại hiện có. Giải thích khi nào dữ",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        33,
+        437,
+        550,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "liệu cây thay đổi nhưng cặp độ sâu vẫn như",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        33,
+        465,
+        581,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cũ.",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        32,
+        498,
+        67,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        135,
+        646,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dL",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        135,
+        844,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dR",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        135,
+        1063,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        830,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1047,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        831,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1048,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        830,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1038,
+        249,
+        1047,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 615,
+      "baseline_y": 316,
+      "bbox": [
+        617,
+        297,
+        855,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét dL ",
+      "x": 615,
+      "baseline_y": 351,
+      "bbox": [
+        615,
+        331,
+        695,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " dR = 0 với hai độ sâu nguyên không âm.",
+      "x": 720,
+      "baseline_y": 351,
+      "bbox": [
+        729,
+        331,
+        1236,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng số cạnh từ gốc đang xét đến nút xa nhất",
+      "x": 615,
+      "baseline_y": 398,
+      "bbox": [
+        617,
+        378,
+        1201,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "của nhánh theo quy ước bài. Trường hợp độ sâu 0",
+      "x": 615,
+      "baseline_y": 428,
+      "bbox": [
+        616,
+        408,
+        1238,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được biểu diễn tại chính mốc gốc của phép đo.",
+      "x": 615,
+      "baseline_y": 458,
+      "bbox": [
+        616,
+        436,
+        1200,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi quy ước trước khi vẽ hai sơ đồ nhánh.",
+      "x": 615,
+      "baseline_y": 488,
+      "bbox": [
+        616,
+        468,
+        1135,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5277213541666667,
+    "coverage_70_80": false,
+    "M_pixels": 66,
+    "R_pixels": 910,
+    "visible_word_count": 201,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      405,
+      376
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn gốc",
+      "Đếm cạnh",
+      "So độ sâu"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "dL",
+        "dR"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "2"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    "analysis": "Dùng số cạnh từ gốc đang xét đến nút xa nhất của nhánh theo quy ước bài. Trường hợp độ sâu 0 được biểu diễn tại chính mốc gốc của phép đo. Ghi quy ước trước khi vẽ hai sơ đồ nhánh.",
+    "detail": "Đối chiếu độ sâu của hai nhánh theo biểu thức và lưu cả cặp số trong kết quả. Thử thêm nút lá vào một nhánh ở độ sâu nhỏ hơn cực đại hiện có. Giải thích khi nào dữ liệu cây thay đổi nhưng cặp độ sâu vẫn như cũ.",
+    "intro": "Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác.",
+    "figure": "mapping",
+    "concept": "Dùng hai nhánh độ sâu 2 và hai nhánh độ sâu 0 để tách các điều kiện.",
+    "task": "Xét dL {target} dR = 0 với hai độ sâu nguyên không âm.",
+    "practice": "Trình bày thứ tự kiểm: Chọn gốc → Đếm cạnh → So độ sâu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "0c1aaa10152454045cb1c13469764970eac300b564a648dcc2768dcd35d05651",
+    "v1.png": "f3042a3dbabbed85ed707475360ee885b63e8bcb70f483926cf2e369243f00bb",
+    "R.png": "75e7734c550429943950bf7ab7f372436c89f3e714ec1e609cf1ffeadecbb234",
+    "M.png": "64e8563d5103e95d699d987f45c326df0cf11cb89de3dbf5c44a70247140a300",
+    "common_canvas.png": "d53d9b5f71b8fe34de960fa225cf3bb642c608efe0701ab3e21c5f0751e5d886",
+    "target_alpha_v0.png": "1b41ab9fdf8279ce7e263f08751527ada39980a94d5fc0e80fb0846db963acd0",
+    "target_alpha_v1.png": "8ad61c8b4a4c1fa7513db38ac23311a819c9e247191ad63fd7605a709d7339f9",
+    "transcript_v0.txt": "51d2d36c86c7dd9ce146cf1d9975ac381d44673a90fc053aeff811db7b090f09",
+    "transcript_v1.txt": "566c198e8d37d728207025243bbebaa7b58f59de79ff411ec45ca790201c5953"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F100",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    518,
+    153,
+    902,
+    537
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

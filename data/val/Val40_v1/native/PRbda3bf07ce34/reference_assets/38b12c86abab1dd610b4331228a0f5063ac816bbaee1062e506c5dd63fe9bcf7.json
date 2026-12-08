@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-011",
+    "reservation_id": "VAL-011",
+    "source_family_id": "cs406-val40-v1:F011",
+    "source_content_id": "cs406-val40-v1:C011",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem.",
+    "target_values": [
+      "7.2",
+      "72"
+    ],
+    "target_slot": "Tốc độ tua thử là {target} khung/s.",
+    "presentation": "prose_slide",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 11,
+    "content": {
+      "intro": "Một phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn.",
+      "task": "Tốc độ tua thử là {target} khung/s.",
+      "analysis": "So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem.",
+      "detail": "Ba mốc đã được ghi số khung trong sổ. Hãy dùng một bảng gồm số khung và thời gian thay vì đo trên đồng hồ của trình xem.",
+      "data": [
+        [
+          "Mở",
+          "120",
+          "Lá 1"
+        ],
+        [
+          "Giao",
+          "360",
+          "Lá 2"
+        ],
+        [
+          "Dừng",
+          "720",
+          "Lá 3"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      98,
+      205,
+      482,
+      589
+    ],
+    "roi_bbox": [
+      257,
+      376,
+      323,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      171,
+      225,
+      214
+    ],
+    "coverage": 0.45670030381944443,
+    "target_anchor": {
+      "x": 265,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nHiệu chỉnh tốc độ tua phim thí nghiệm\nMột phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nMở\n120\nLá 1\nGiao\n360\nLá 2\nDừng\n720\nLá 3\nViệc cần làm\nSo thời gian phát của đoạn 720 khung với\nthời gian quay gốc. Ghi hệ số tua và phân\nbiệt thời gian hiện trên trình xem.\nDữ kiện của bài\nTốc độ tua thử là {target} khung/s.\nĐối chiếu phép đo hoặc bản ghi\nBa mốc đã được ghi số khung trong sổ. Hãy dùng một bảng gồm số khung và thời gian thay vì\nđo trên đồng hồ của trình xem.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      98,
+      205,
+      482,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        657,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1150,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mở",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        248,
+        713,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "120",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        869,
+        249,
+        905,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lá 1",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1091,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giao",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        729,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "360",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        287,
+        905,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lá 2",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        286,
+        1091,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dừng",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        324,
+        735,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "720",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        905,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lá 3",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        324,
+        1092,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So thời gian phát của đoạn 720 khung với",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        46,
+        204,
+        584,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thời gian quay gốc. Ghi hệ số tua và phân",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        45,
+        239,
+        583,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "biệt thời gian hiện trên trình xem.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        274,
+        478,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        47,
+        350,
+        215,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tốc độ tua thử là ",
+      "x": 45,
+      "baseline_y": 409,
+      "bbox": [
+        44,
+        389,
+        256,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " khung/s.",
+      "x": 315,
+      "baseline_y": 409,
+      "bbox": [
+        325,
+        390,
+        428,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 459,
+      "bbox": [
+        45,
+        440,
+        392,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ba mốc đã được ghi số khung trong sổ. Hãy dùng một bảng gồm số khung và thời gian thay vì",
+      "x": 45,
+      "baseline_y": 494,
+      "bbox": [
+        47,
+        473,
+        1225,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đo trên đồng hồ của trình xem.",
+      "x": 45,
+      "baseline_y": 528,
+      "bbox": [
+        46,
+        508,
+        433,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

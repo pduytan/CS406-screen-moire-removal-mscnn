@@ -1,0 +1,648 @@
+{
+  "pair_id": "P078",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 555,
+    "baseline_y": 371,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      558,
+      352,
+      579,
+      369
+    ],
+    [
+      558,
+      352,
+      579,
+      371
+    ]
+  ],
+  "allowed_target_bbox": [
+    558,
+    352,
+    579,
+    371
+  ],
+  "roi_bbox": [
+    548,
+    342,
+    589,
+    381
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nBáo tiến độ vượt mốc công việc\nGiờ tự khai từng người cần gom đúng tuần trước khi so ngưỡng. Giờ dự kiến nằm ở cột riêng.\nChốt tuần\nTính H\nLọc\nDùng nhóm 39, 40, 41 h, đánh dấu hàng đúng\nmốc và nêu ảnh hưởng nếu gom sang tuần khác.\nDữ kiện cần phân tích\nChọn nhóm vào báo cáo nếu giờ đã ghi H {target} 40 h.\nCác giờ là tổng giờ đã ghi trong cùng tuần theo\nmột đơn vị. Giờ dự kiến nằm ở cột riêng. Khi có\nngười thuộc hai nhóm, phải chốt quy tắc phân giờ\ntrước khi áp dụng mốc cho tổng nhóm.\nNhóm\nGiờ đã ghi\nDuyệt\nA\n39\nTự xét\nB\n40\nĐúng mốc\nC\n41\nTự xét\nTrình bày thứ tự kiểm: Chốt tuần → Tính H\n→ Lọc.\nLiệt kê nhóm được chọn và kiểm riêng B tại\nđúng 40. Thử dịch một bản ghi cuối tuần\nsang tuần sau, rồi tính lại H của hai tuần.\nGhi rõ mốc tuần và thời điểm chốt để một\nngười khác lặp lại phân loại.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1046,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        642,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        234,
+        643,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        311,
+        652,
+        376
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        397,
+        658,
+        513
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1220,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        373,
+        1236,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Báo tiến độ vượt mốc công việc",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        570,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Giờ tự khai từng người cần gom đúng tuần trước khi so ngưỡng. Giờ dự kiến nằm ở cột riêng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        83,
+        1046,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chốt tuần",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        179,
+        127,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính H",
+      "x": 319,
+      "baseline_y": 194,
+      "bbox": [
+        318,
+        180,
+        375,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lọc",
+      "x": 600,
+      "baseline_y": 194,
+      "bbox": [
+        601,
+        181,
+        630,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng nhóm 39, 40, 41 h, đánh dấu hàng đúng",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        234,
+        612,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mốc và nêu ảnh hưởng nếu gom sang tuần khác.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        264,
+        643,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        33,
+        311,
+        271,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn nhóm vào báo cáo nếu giờ đã ghi H ",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        32,
+        351,
+        545,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 40 h.",
+      "x": 582,
+      "baseline_y": 371,
+      "bbox": [
+        591,
+        352,
+        652,
+        371
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Các giờ là tổng giờ đã ghi trong cùng tuần theo",
+      "x": 31,
+      "baseline_y": 418,
+      "bbox": [
+        32,
+        397,
+        623,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một đơn vị. Giờ dự kiến nằm ở cột riêng. Khi có",
+      "x": 31,
+      "baseline_y": 448,
+      "bbox": [
+        33,
+        427,
+        618,
+        453
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "người thuộc hai nhóm, phải chốt quy tắc phân giờ",
+      "x": 31,
+      "baseline_y": 478,
+      "bbox": [
+        33,
+        457,
+        658,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi áp dụng mốc cho tổng nhóm.",
+      "x": 31,
+      "baseline_y": 508,
+      "bbox": [
+        31,
+        487,
+        516,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhóm",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        759,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giờ đã ghi",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        988,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Duyệt",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1133,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "39",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        912,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        172,
+        1136,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        887,
+        211,
+        912,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1073,
+        209,
+        1175,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "41",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        887,
+        249,
+        911,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1072,
+        248,
+        1136,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chốt tuần → Tính H",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1220,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Lọc.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        329,
+        773,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Liệt kê nhóm được chọn và kiểm riêng B tại",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        697,
+        373,
+        1236,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng 40. Thử dịch một bản ghi cuối tuần",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        696,
+        404,
+        1205,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sang tuần sau, rồi tính lại H của hai tuần.",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        696,
+        434,
+        1211,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi rõ mốc tuần và thời điểm chốt để một",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        696,
+        463,
+        1219,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "người khác lặp lại phân loại.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        697,
+        494,
+        1044,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5023838975694445,
+    "coverage_70_80": false,
+    "M_pixels": 240,
+    "R_pixels": 1599,
+    "visible_word_count": 195,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      396,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chốt tuần",
+      "Tính H",
+      "Lọc"
+    ],
+    "table": {
+      "headers": [
+        "Nhóm",
+        "Giờ đã ghi",
+        "Duyệt"
+      ],
+      "rows": [
+        [
+          "A",
+          "39",
+          "Tự xét"
+        ],
+        [
+          "B",
+          "40",
+          "Đúng mốc"
+        ],
+        [
+          "C",
+          "41",
+          "Tự xét"
+        ]
+      ]
+    },
+    "analysis": "Các giờ là tổng giờ đã ghi trong cùng tuần theo một đơn vị. Giờ dự kiến nằm ở cột riêng. Khi có người thuộc hai nhóm, phải chốt quy tắc phân giờ trước khi áp dụng mốc cho tổng nhóm.",
+    "detail": "Liệt kê nhóm được chọn và kiểm riêng B tại đúng 40. Thử dịch một bản ghi cuối tuần sang tuần sau, rồi tính lại H của hai tuần. Ghi rõ mốc tuần và thời điểm chốt để một người khác lặp lại phân loại.",
+    "intro": "Giờ tự khai từng người cần gom đúng tuần trước khi so ngưỡng. Giờ dự kiến nằm ở cột riêng.",
+    "figure": "sequence",
+    "concept": "Dùng nhóm 39, 40, 41 h, đánh dấu hàng đúng mốc và nêu ảnh hưởng nếu gom sang tuần khác.",
+    "task": "Chọn nhóm vào báo cáo nếu giờ đã ghi H {target} 40 h.",
+    "practice": "Trình bày thứ tự kiểm: Chốt tuần → Tính H → Lọc."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "43ab7ab63609e2eb0f8d37434a220ca7a4b13b87a9388c987bae12695353c2fc",
+    "v1.png": "34fe180c0af19addbaa9389db97d8a1b2a4a363fb4e54bd819bf1c2b4b2dbd4a",
+    "R.png": "b358a97ece05ef717b518f8f7b43611615a61a396f24b07e70fa0aaf14f3a040",
+    "M.png": "4c1076b05529f627a992bd9aa3f6d7f84eb889ea7e6c8277f9cfe480b4cb3175",
+    "common_canvas.png": "0f741cbc6db81c9ae73d69a2594d5db06da52404ac201fd9ea648cc30bd4e581",
+    "target_alpha_v0.png": "a06fa8ae7a3704d84672970ecdf4f5f42d4d41721b67a0352fb5de7551bdfc16",
+    "target_alpha_v1.png": "bdf2daa087ae0ee98b183144c4f1c5a07e0ae34da117e16bc3c39168e35d0753",
+    "transcript_v0.txt": "1b827c8dd2e6caea6b6c281592dc03df25286c72609dd3583190dd3c8a1e404a",
+    "transcript_v1.txt": "1e6ce6dab42ff53ca4b2b4e2366d23dead68d4bb687264cddb6b4018fb4a400b"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F078",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    376,
+    169,
+    760,
+    553
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

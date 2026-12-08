@@ -1,0 +1,674 @@
+{
+  "pair_id": "P125",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 1053,
+    "baseline_y": 459,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1055,
+      444,
+      1073,
+      458
+    ],
+    [
+      1055,
+      444,
+      1073,
+      459
+    ]
+  ],
+  "allowed_target_bbox": [
+    1055,
+    444,
+    1073,
+    459
+  ],
+  "roi_bbox": [
+    1045,
+    434,
+    1083,
+    469
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLọc xung lỗi theo độ dài\nĐoạn xung được xác định từ những mẫu liên tiếp thỏa quy tắc nhị phân.\nĐọc cờ mẫu\nGộp đoạn\nSo chiều dài\nMột đoạn gồm các mẫu kề nhau cùng mang cờ\nlỗi. Hai đầu mút đều thuộc đoạn, vì vậy chiều\ndài bằng hiệu chỉ số cộng một. Dùng điều kiện\nđã cho để xử lý từng đoạn và ghi riêng kết quả\nB.\nThử thêm một chuỗi có một mẫu tốt chen giữa\nhai nhóm mẫu lỗi. Tách chuỗi đó thành hai\nđoạn độc lập trước khi tính độ dài. Lưu cả điểm\nđầu và điểm cuối của đoạn được chọn để\nngười rà có thể đối chiếu lại chuỗi mẫu gốc.\nĐoạn\nDãy chỉ số\nChiều dài\nA\n12–15\n4 mẫu\nB\n21–25\n5 mẫu\nC\n33–38\n6 mẫu\nDùng dãy độ dài 4, 5, 6 để tạo danh sách cờ\nvà phân tích trường hợp một khoảng bị tách\nđôi.\nDữ kiện cần phân tích\nGắn cờ đoạn xung nếu độ dài L {target} 5 mẫu.\nTrình bày thứ tự kiểm: Đọc cờ mẫu → Gộp đoạn\n→ So chiều dài.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        822,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        157,
+        615,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        232,
+        620,
+        374
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        399,
+        620,
+        546
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        296,
+        1211,
+        377
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        404,
+        1168,
+        464
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        483,
+        1244,
+        535
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Lọc xung lỗi theo độ dài",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        440,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Đoạn xung được xác định từ những mẫu liên tiếp thỏa quy tắc nhị phân.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        83,
+        822,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc cờ mẫu",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        40,
+        178,
+        147,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gộp đoạn",
+      "x": 285,
+      "baseline_y": 194,
+      "bbox": [
+        286,
+        180,
+        370,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So chiều dài",
+      "x": 507,
+      "baseline_y": 194,
+      "bbox": [
+        508,
+        179,
+        615,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Một đoạn gồm các mẫu kề nhau cùng mang cờ",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        232,
+        620,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lỗi. Hai đầu mút đều thuộc đoạn, vì vậy chiều",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        262,
+        599,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dài bằng hiệu chỉ số cộng một. Dùng điều kiện",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        32,
+        293,
+        612,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đã cho để xử lý từng đoạn và ghi riêng kết quả",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        32,
+        323,
+        617,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "B.",
+      "x": 31,
+      "baseline_y": 374,
+      "bbox": [
+        33,
+        356,
+        54,
+        374
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thử thêm một chuỗi có một mẫu tốt chen giữa",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        30,
+        399,
+        614,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai nhóm mẫu lỗi. Tách chuỗi đó thành hai",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        429,
+        564,
+        451
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoạn độc lập trước khi tính độ dài. Lưu cả điểm",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        32,
+        460,
+        620,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đầu và điểm cuối của đoạn được chọn để",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        32,
+        490,
+        547,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "người rà có thể đối chiếu lại chuỗi mẫu gốc.",
+      "x": 31,
+      "baseline_y": 541,
+      "bbox": [
+        33,
+        519,
+        577,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đoạn",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        661,
+        135,
+        712,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dãy chỉ số",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        133,
+        950,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chiều dài",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        133,
+        1144,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12–15",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        907,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 mẫu",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1051,
+        172,
+        1112,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "21–25",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        907,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 mẫu",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1112,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33–38",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        908,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 mẫu",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1112,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng dãy độ dài 4, 5, 6 để tạo danh sách cờ",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        296,
+        1211,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và phân tích trường hợp một khoảng bị tách",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        655,
+        327,
+        1206,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đôi.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        656,
+        357,
+        699,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 423,
+      "bbox": [
+        657,
+        404,
+        895,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gắn cờ đoạn xung nếu độ dài L ",
+      "x": 655,
+      "baseline_y": 459,
+      "bbox": [
+        656,
+        438,
+        1045,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 5 mẫu.",
+      "x": 1075,
+      "baseline_y": 459,
+      "bbox": [
+        1084,
+        437,
+        1168,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc cờ mẫu → Gộp đoạn",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        654,
+        483,
+        1244,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ So chiều dài.",
+      "x": 655,
+      "baseline_y": 535,
+      "bbox": [
+        656,
+        515,
+        843,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5079904513888889,
+    "coverage_70_80": false,
+    "M_pixels": 175,
+    "R_pixels": 1330,
+    "visible_word_count": 202,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      429,
+      423
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc cờ mẫu",
+      "Gộp đoạn",
+      "So chiều dài"
+    ],
+    "table": {
+      "headers": [
+        "Đoạn",
+        "Dãy chỉ số",
+        "Chiều dài"
+      ],
+      "rows": [
+        [
+          "A",
+          "12–15",
+          "4 mẫu"
+        ],
+        [
+          "B",
+          "21–25",
+          "5 mẫu"
+        ],
+        [
+          "C",
+          "33–38",
+          "6 mẫu"
+        ]
+      ]
+    },
+    "analysis": "Một đoạn gồm các mẫu kề nhau cùng mang cờ lỗi. Hai đầu mút đều thuộc đoạn, vì vậy chiều dài bằng hiệu chỉ số cộng một. Dùng điều kiện đã cho để xử lý từng đoạn và ghi riêng kết quả B.",
+    "detail": "Thử thêm một chuỗi có một mẫu tốt chen giữa hai nhóm mẫu lỗi. Tách chuỗi đó thành hai đoạn độc lập trước khi tính độ dài. Lưu cả điểm đầu và điểm cuối của đoạn được chọn để người rà có thể đối chiếu lại chuỗi mẫu gốc.",
+    "intro": "Đoạn xung được xác định từ những mẫu liên tiếp thỏa quy tắc nhị phân.",
+    "figure": "sequence",
+    "concept": "Dùng dãy độ dài 4, 5, 6 để tạo danh sách cờ và phân tích trường hợp một khoảng bị tách đôi.",
+    "task": "Gắn cờ đoạn xung nếu độ dài L {target} 5 mẫu.",
+    "practice": "Trình bày thứ tự kiểm: Đọc cờ mẫu → Gộp đoạn → So chiều dài."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "abaf35bddcbf6134df52c51d05a21ff21829df780ecdcd00ec7ae80ee9b1a641",
+    "v1.png": "aacc973137dcda214387f1b8ea80ce66e855ab97e520211413a7faba6b257074",
+    "R.png": "2c7eea1f4da8d9b3a74795fff6798eea48907c2145e86d5a875c1a1076d93d68",
+    "M.png": "47ed12677db659ceec383cc25b1be0bb4fe043cd8d4a2fcce976a66966c9d175",
+    "common_canvas.png": "af6b527a4164eaaec053e6371057166102eaa11f63d714185a001c0ff05fff90",
+    "target_alpha_v0.png": "f1dea389b8e3e096385b7e8e4eebab1573ad887315fad042023b20f33d53465a",
+    "target_alpha_v1.png": "afc217af70ef320170184ddf4328cae40efde1506592459c100b5813fafc354b",
+    "transcript_v0.txt": "0e1938d20cf71ad69bd1c576d699435fe90bf6784b5a442408cf59ce4efa2d1d",
+    "transcript_v1.txt": "493777d4d677760765756d285d4974af38a03da0b9e9c07a3a5caeba69864cf7"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F125",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    872,
+    259,
+    1256,
+    643
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

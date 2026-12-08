@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Tên biến thể trong kho hoa văn",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Nhãn hoa văn kỳ này là “{target}”.",
+    "target_values": [
+      "dung",
+      "dũng"
+    ],
+    "learning_goal": "Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 4,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "b07fe51f67b3ade7c8375669059499a76ebd581abc7f9f1fc7f17a46d1916e43"
+    },
+    "content": {
+      "intro": "Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt.",
+      "task": "Nhãn hoa văn kỳ này là “{target}”.",
+      "analysis": "Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh.",
+      "data": [
+        [
+          "H11",
+          "Sợi dọc",
+          "Ô 4"
+        ],
+        [
+          "H17",
+          "Sợi ngang",
+          "Ô 2"
+        ],
+        [
+          "H19",
+          "Sợi xiên",
+          "Ô 7"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-002",
+    "reservation_id": "TEST-002",
+    "source_line": 2,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F002",
+    "source_content_id": "cs406-test100-v1:C002",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Nhãn hoa văn kỳ này là “{target}”.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "prose_slide_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tên biến thể trong kho hoa văn",
+      "Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt.",
+      "Nhãn hoa văn kỳ này là “{target}”.",
+      "Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh.",
+      "H11, Sợi dọc, Ô 4",
+      "H17, Sợi ngang, Ô 2",
+      "H19, Sợi xiên, Ô 7"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tên biến thể trong kho hoa văn\nKho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt.\nNhãn hoa văn kỳ này là “dung”.\nKhoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh.\nH11, Sợi dọc, Ô 4\nH17, Sợi ngang, Ô 2\nH19, Sợi xiên, Ô 7",
+      "v1": "Tên biến thể trong kho hoa văn\nKho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt.\nNhãn hoa văn kỳ này là “dũng”.\nKhoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh.\nH11, Sợi dọc, Ô 4\nH17, Sợi ngang, Ô 2\nH19, Sợi xiên, Ô 7"
+    },
+    "source_review": {
+      "pair_id": "TEST-002",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để truy nhãn biến thể theo mẫu hoa văn và bản số hóa. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-011 (Khóa chữ của vùng phiếu đồng thiết kế).",
+      "nearest": {
+        "train": {
+          "pair_id": "P143",
+          "score": 0.025463,
+          "title": "Độ dày theo thước quang",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+        },
+        "val": {
+          "pair_id": "VAL-005",
+          "score": 0.028359,
+          "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+        },
+        "test": {
+          "pair_id": "TEST-011",
+          "score": 0.034319,
+          "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+          "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P143",
+            "score": 0.025463,
+            "title": "Độ dày theo thước quang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+          },
+          {
+            "pair_id": "P099",
+            "score": 0.024761,
+            "title": "So hai mức khóa đệ quy",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+          },
+          {
+            "pair_id": "P150",
+            "score": 0.024488,
+            "title": "Nhập nhãn mô tả hình vẽ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhập nhãn mô tả hình vẽ Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ. Xem từ gốc Chọn mục Lưu liên kết Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ. Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. L"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "score": 0.028359,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.025961,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-006",
+            "score": 0.025818,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-011",
+            "score": 0.034319,
+            "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+            "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+          },
+          {
+            "pair_id": "TEST-024",
+            "score": 0.031198,
+            "title": "Tìm từ ở ô lưới bài đố chữ",
+            "text_preview": "Tìm từ ở ô lưới bài đố chữ Ô đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí. Khóa điền vào ô đích là “{target}”. Ghi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận. Ô 7, Hàng 2, Giao hàng 3 Ô 8, Hàng 4, Giao hàng 5 Ô 9, Hàng 6, Giao hàng 8"
+          },
+          {
+            "pair_id": "TEST-023",
+            "score": 0.030772,
+            "title": "Tên mẫu lưới ở nhật ký phổ kế",
+            "text_preview": "Tên mẫu lưới ở nhật ký phổ kế Phổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng lần đọc. Tem mẫu ghi “{target}”. So mã khay với cụm số đo rồi chép tên trên tem. Khi đặt lại khay cần ghi một lần đọc nền mới. K1, Khay chuẩn, Ánh nền K2, Khay đo, Đọc 1 K3, Tấm che, Đọc tối"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 4,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "b07fe51f67b3ade7c8375669059499a76ebd581abc7f9f1fc7f17a46d1916e43"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      833,
+      223,
+      1217,
+      607
+    ],
+    "roi_bbox": [
+      984,
+      393,
+      1067,
+      438
+    ],
+    "roi_xyxy_in_crop": [
+      151,
+      170,
+      234,
+      215
+    ],
+    "coverage": 0.39565863715277777,
+    "target_anchor": {
+      "x": 993,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "inputs_sha256": "b07fe51f67b3ade7c8375669059499a76ebd581abc7f9f1fc7f17a46d1916e43"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nTên biến thể trong kho hoa văn\nKho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô\ncủa cùng mẫu dệt.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nH11\nSợi dọc\nÔ 4\nH17\nSợi ngang\nÔ 2\nH19\nSợi xiên\nÔ 7\nViệc cần làm\nKhoanh ô lặp, ghi hướng sợi rồi sao chép\nnhãn. Khi ghép hai mẩu cùng hoa văn, giữ\nmã thẻ của từng ảnh.\nDữ kiện của bài\nNhãn hoa văn kỳ này là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      833,
+      223,
+      1217,
+      607
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên biến thể trong kho hoa văn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        63,
+        547,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1204,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "của cùng mẫu dệt.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        266,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H11",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        90,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sợi dọc",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        309,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô 4",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        277,
+        475,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H17",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        91,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sợi ngang",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        336,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô 2",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        315,
+        474,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H19",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        91,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sợi xiên",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        356,
+        315,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô 7",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        353,
+        475,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khoanh ô lặp, ghi hướng sợi rồi sao chép",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        679,
+        236,
+        1202,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhãn. Khi ghép hai mẩu cùng hoa văn, giữ",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        270,
+        1223,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mã thẻ của từng ảnh.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        951,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        679,
+        369,
+        847,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn hoa văn kỳ này là “",
+      "x": 677,
+      "baseline_y": 423,
+      "bbox": [
+        679,
+        403,
+        991,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1059,
+      "baseline_y": 423,
+      "bbox": [
+        1061,
+        405,
+        1078,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

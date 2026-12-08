@@ -1,0 +1,743 @@
+{
+  "pair_id": "P038",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F038",
+  "source_content_id": "cs406-pilot40-contextual:C038",
+  "title": "Động năng và tốc độ ban đầu",
+  "topic": "Dùng E_k = m v²/2, kiểm đơn vị SI; chưa tính năng lượng của biến thể.",
+  "context_type": "table",
+  "edit_type": "decimal",
+  "target_ref": "dec_125",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "compact_table",
+  "style_id": "light_warm",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 212,
+    "baseline_y": 391,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐộng năng và tốc độ ban đầu\nĐộng năng tịnh tiến trong mô hình cơ học cổ điển phụ thuộc khối lượng và bình phương độ lớn vận tốc. Bảng\nlà dữ kiện bài tập, không phải phép đo một vật thật. Mũi tên trong hình chỉ hướng chuyển động, không có độ\ndài tỉ lệ với tốc độ.\nm\nDữ kiện cần phân tích\nTốc độ đề bài v = {target} m/s. Hãy chọn một khối lượng\ndương để lập biểu thức động năng cho phiên bản được\ngiao. Chưa in một năng lượng hoặc một cột kết quả tính từ\ntốc độ này. Không dùng độ dài mũi tên trên sơ đồ làm\nphép đo tốc độ.\nKiểm thứ nguyên cho thấy kilogram nhân mét bình\nphương trên giây bình phương cho đơn vị joule. Khi chỉ\nthay v trong một phép so sánh có cùng m, cần giữ cả phép\nbình phương trước khi diễn giải xu hướng. Bảng ký hiệu\ntách dữ kiện và lượng cần tìm; một thao tác đổi đơn vị sai\ncó thể làm kết quả sai nhiều lần dù công thức đã được nhớ\nđúng.\nĐại lượng\nKý hiệu\nĐơn vị SI\nKhối lượng\nm\nkg\nTốc độ\nv\nm/s\nĐộng năng\nE_k\nJ\nVới một chất điểm khối lượng m dương và tốc độ v, dùng\nE_k = m v²/2 trong miền áp dụng cổ điển. Động năng là\nđại lượng vô hướng không âm trong mô hình này. Chọn\ncùng hệ quy chiếu khi so sánh các vận tốc và động năng.\nNếu đổi hệ quy chiếu, không mặc định giá trị động năng\ngiữ nguyên chỉ vì vật vẫn là cùng một vật.\nBài tập: đặt một khối lượng cụ thể, đổi mọi đại lượng sang\nSI rồi tính năng lượng bằng tay. Thử đổi cùng tốc độ sang\nmột đơn vị khác và tính lại sau chuyển đổi để kiểm tính\nnhất quán. Nêu rõ vật được coi là chất điểm hay còn cần\nxét chuyển động quay. Không trình bày một kết quả từ\ncông thức cổ điển như phép đo đã xác nhận cho mọi miền\ntốc độ.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P038/v0.png",
+      "transcript_path": "pairs/P038/transcript_v0.txt",
+      "target_text": "12.5",
+      "target_ink_bbox": [
+        215,
+        368,
+        280,
+        391
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P038/v1.png",
+      "transcript_path": "pairs/P038/transcript_v1.txt",
+      "target_text": "125",
+      "target_ink_bbox": [
+        215,
+        368,
+        270,
+        391
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    215,
+    368,
+    280,
+    391
+  ],
+  "roi_bbox": [
+    205,
+    358,
+    290,
+    401
+  ],
+  "roi_path": "pairs/P038/R.png",
+  "delta_mask_path": "pairs/P038/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Động năng và tốc độ ban đầu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        539,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Động năng tịnh tiến trong mô hình cơ học cổ điển phụ thuộc khối lượng và bình phương độ lớn vận tốc. Bảng",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1225,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "là dữ kiện bài tập, không phải phép đo một vật thật. Mũi tên trong hình chỉ hướng chuyển động, không có độ",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1230,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dài tỉ lệ với tốc độ.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        138,
+        232,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "m",
+      "x": 94,
+      "baseline_y": 269,
+      "bbox": [
+        96,
+        256,
+        116,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        33,
+        331,
+        271,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tốc độ đề bài v = ",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        30,
+        374,
+        204,
+        395
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giao. Chưa in một năng lượng hoặc một cột kết quả tính từ",
+      "x": 31,
+      "baseline_y": 441,
+      "bbox": [
+        32,
+        424,
+        620,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tốc độ này. Không dùng độ dài mũi tên trên sơ đồ làm",
+      "x": 31,
+      "baseline_y": 466,
+      "bbox": [
+        31,
+        449,
+        569,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép đo tốc độ.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        32,
+        474,
+        186,
+        495
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm thứ nguyên cho thấy kilogram nhân mét bình",
+      "x": 31,
+      "baseline_y": 525,
+      "bbox": [
+        32,
+        508,
+        541,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phương trên giây bình phương cho đơn vị joule. Khi chỉ",
+      "x": 31,
+      "baseline_y": 550,
+      "bbox": [
+        32,
+        534,
+        582,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thay v trong một phép so sánh có cùng m, cần giữ cả phép",
+      "x": 31,
+      "baseline_y": 575,
+      "bbox": [
+        31,
+        558,
+        619,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bình phương trước khi diễn giải xu hướng. Bảng ký hiệu",
+      "x": 31,
+      "baseline_y": 600,
+      "bbox": [
+        32,
+        584,
+        590,
+        604
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tách dữ kiện và lượng cần tìm; một thao tác đổi đơn vị sai",
+      "x": 31,
+      "baseline_y": 625,
+      "bbox": [
+        31,
+        608,
+        607,
+        629
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "có thể làm kết quả sai nhiều lần dù công thức đã được nhớ",
+      "x": 31,
+      "baseline_y": 650,
+      "bbox": [
+        32,
+        633,
+        621,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đúng.",
+      "x": 31,
+      "baseline_y": 675,
+      "bbox": [
+        32,
+        659,
+        88,
+        679
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại lượng",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        661,
+        189,
+        756,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        188,
+        920,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị SI",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1051,
+        189,
+        1139,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khối lượng",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        662,
+        225,
+        766,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        848,
+        231,
+        865,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kg",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1052,
+        227,
+        1074,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tốc độ",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        660,
+        263,
+        727,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "v",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        847,
+        269,
+        859,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m/s",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        265,
+        1087,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Động năng",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        661,
+        302,
+        770,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "E_k",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        848,
+        303,
+        882,
+        323
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "J",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1049,
+        303,
+        1055,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Với một chất điểm khối lượng m dương và tốc độ v, dùng",
+      "x": 655,
+      "baseline_y": 358,
+      "bbox": [
+        655,
+        341,
+        1223,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "E_k = m v²/2 trong miền áp dụng cổ điển. Động năng là",
+      "x": 655,
+      "baseline_y": 383,
+      "bbox": [
+        656,
+        366,
+        1214,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đại lượng vô hướng không âm trong mô hình này. Chọn",
+      "x": 655,
+      "baseline_y": 408,
+      "bbox": [
+        656,
+        392,
+        1208,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cùng hệ quy chiếu khi so sánh các vận tốc và động năng.",
+      "x": 655,
+      "baseline_y": 433,
+      "bbox": [
+        656,
+        416,
+        1229,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nếu đổi hệ quy chiếu, không mặc định giá trị động năng",
+      "x": 655,
+      "baseline_y": 458,
+      "bbox": [
+        656,
+        441,
+        1219,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giữ nguyên chỉ vì vật vẫn là cùng một vật.",
+      "x": 655,
+      "baseline_y": 483,
+      "bbox": [
+        656,
+        467,
+        1078,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: đặt một khối lượng cụ thể, đổi mọi đại lượng sang",
+      "x": 655,
+      "baseline_y": 517,
+      "bbox": [
+        656,
+        500,
+        1236,
+        521
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "SI rồi tính năng lượng bằng tay. Thử đổi cùng tốc độ sang",
+      "x": 655,
+      "baseline_y": 542,
+      "bbox": [
+        656,
+        524,
+        1230,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một đơn vị khác và tính lại sau chuyển đổi để kiểm tính",
+      "x": 655,
+      "baseline_y": 567,
+      "bbox": [
+        656,
+        550,
+        1210,
+        571
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhất quán. Nêu rõ vật được coi là chất điểm hay còn cần",
+      "x": 655,
+      "baseline_y": 592,
+      "bbox": [
+        656,
+        575,
+        1219,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xét chuyển động quay. Không trình bày một kết quả từ",
+      "x": 655,
+      "baseline_y": 617,
+      "bbox": [
+        655,
+        600,
+        1208,
+        621
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "công thức cổ điển như phép đo đã xác nhận cho mọi miền",
+      "x": 655,
+      "baseline_y": 642,
+      "bbox": [
+        656,
+        625,
+        1235,
+        646
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tốc độ.",
+      "x": 655,
+      "baseline_y": 667,
+      "bbox": [
+        655,
+        650,
+        722,
+        671
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1230,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        53,
+        228,
+        595,
+        294
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        331,
+        620,
+        495
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        508,
+        621,
+        679
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        341,
+        1229,
+        487
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        500,
+        1236,
+        671
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P038/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P038/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P038/target_alpha_v0.png",
+        "sources/P038/target_alpha_v1.png"
+      ],
+      "target_color": "#3b342b"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7474240451388889,
+        "coverage_70_80": true,
+        "M_pixels": 355,
+        "R_pixels": 3655,
+        "visible_word_count": 372,
+        "drawn_text_runs": 45,
+        "table_cells": 12,
+        "column_heights": [
+          509,
+          501
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Động năng và tốc độ ban đầu",
+      "actual_layout_template": "formula_diagram"
+    }
+  }
+}

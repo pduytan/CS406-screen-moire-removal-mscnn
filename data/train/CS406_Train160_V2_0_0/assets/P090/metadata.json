@@ -1,0 +1,674 @@
+{
+  "pair_id": "P090",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 475,
+    "baseline_y": 365,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      477,
+      353,
+      490,
+      364
+    ],
+    [
+      477,
+      353,
+      490,
+      365
+    ]
+  ],
+  "allowed_target_bbox": [
+    477,
+    353,
+    490,
+    365
+  ],
+  "roi_bbox": [
+    467,
+    343,
+    500,
+    375
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐiều kiện điểm hòa vốn mô hình\nDoanh thu tăng theo số đơn vị đã bán trong mô hình. Chi phí và lợi nhuận là hai đại lượng riêng.\nĐọc doanh thu\nSo mốc\nXem chi phí\nDùng các mức 49, 50, 51 và chỉ ra giá trị nào\nkhớp quy tắc, không dự đoán từ đường vẽ.\nDữ kiện cần phân tích\nXét thời điểm n khi doanh thu D(n) {target} 50 triệu\nđồng.\nTheo dõi doanh thu D theo kỳ trước khi ghép bảng\nchi phí. Dòng đề đang lọc theo doanh thu, dùng\nchung đơn vị triệu đồng. Đánh dấu rõ trường hợp\nđúng 50 theo điều kiện đang quan sát.\nKỳ\nD (triệu đồng)\nRà\nA\n49\nDưới mốc\nB\n50\nĐúng mốc\nC\n51\nTrên mốc\nTrình bày thứ tự kiểm: Đọc doanh thu → So\nmốc → Xem chi phí.\nNếu tổng chi phí của kỳ cũng bằng 50 triệu\nđồng, có thể tính lợi nhuận bằng doanh thu\ntrừ chi phí để kiểm riêng điểm hòa vốn. Thử\nđổi chi phí ở kỳ B để thấy việc đi qua mốc\ndoanh thu vẫn có thể giữ nguyên trong khi\nkết quả lợi nhuận đổi.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1083,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        157,
+        657,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        234,
+        597,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        311,
+        596,
+        400
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        422,
+        660,
+        537
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1232,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        373,
+        1244,
+        549
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Điều kiện điểm hòa vốn mô hình",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        39,
+        585,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Doanh thu tăng theo số đơn vị đã bán trong mô hình. Chi phí và lợi nhuận là hai đại lượng riêng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1083,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc doanh thu",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        40,
+        180,
+        170,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So mốc",
+      "x": 315,
+      "baseline_y": 194,
+      "bbox": [
+        316,
+        179,
+        381,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xem chi phí",
+      "x": 550,
+      "baseline_y": 194,
+      "bbox": [
+        550,
+        180,
+        657,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng các mức 49, 50, 51 và chỉ ra giá trị nào",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        234,
+        597,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khớp quy tắc, không dự đoán từ đường vẽ.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        263,
+        562,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        33,
+        311,
+        271,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét thời điểm n khi doanh thu D(n) ",
+      "x": 31,
+      "baseline_y": 365,
+      "bbox": [
+        31,
+        344,
+        465,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 50 triệu",
+      "x": 492,
+      "baseline_y": 365,
+      "bbox": [
+        501,
+        345,
+        596,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đồng.",
+      "x": 31,
+      "baseline_y": 395,
+      "bbox": [
+        32,
+        375,
+        100,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Theo dõi doanh thu D theo kỳ trước khi ghép bảng",
+      "x": 31,
+      "baseline_y": 442,
+      "bbox": [
+        30,
+        422,
+        660,
+        447
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chi phí. Dòng đề đang lọc theo doanh thu, dùng",
+      "x": 31,
+      "baseline_y": 472,
+      "bbox": [
+        32,
+        452,
+        629,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chung đơn vị triệu đồng. Đánh dấu rõ trường hợp",
+      "x": 31,
+      "baseline_y": 502,
+      "bbox": [
+        32,
+        482,
+        646,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng 50 theo điều kiện đang quan sát.",
+      "x": 31,
+      "baseline_y": 532,
+      "bbox": [
+        32,
+        512,
+        515,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kỳ",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        726,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D (triệu đồng)",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        1027,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rà",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1098,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "49",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        887,
+        173,
+        912,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dưới mốc",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        171,
+        1166,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "50",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        912,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1073,
+        209,
+        1175,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "51",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        911,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trên mốc",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1072,
+        247,
+        1165,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc doanh thu → So",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1232,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mốc → Xem chi phí.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        327,
+        939,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu tổng chi phí của kỳ cũng bằng 50 triệu",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        697,
+        373,
+        1237,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đồng, có thể tính lợi nhuận bằng doanh thu",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        696,
+        403,
+        1238,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trừ chi phí để kiểm riêng điểm hòa vốn. Thử",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        695,
+        433,
+        1244,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi chi phí ở kỳ B để thấy việc đi qua mốc",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        696,
+        463,
+        1218,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "doanh thu vẫn có thể giữ nguyên trong khi",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        696,
+        492,
+        1230,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết quả lợi nhuận đổi.",
+      "x": 695,
+      "baseline_y": 544,
+      "bbox": [
+        697,
+        523,
+        965,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5349045138888889,
+    "coverage_70_80": false,
+    "M_pixels": 111,
+    "R_pixels": 1056,
+    "visible_word_count": 211,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      420,
+      432
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc doanh thu",
+      "So mốc",
+      "Xem chi phí"
+    ],
+    "table": {
+      "headers": [
+        "Kỳ",
+        "D (triệu đồng)",
+        "Rà"
+      ],
+      "rows": [
+        [
+          "A",
+          "49",
+          "Dưới mốc"
+        ],
+        [
+          "B",
+          "50",
+          "Đúng mốc"
+        ],
+        [
+          "C",
+          "51",
+          "Trên mốc"
+        ]
+      ]
+    },
+    "analysis": "Theo dõi doanh thu D theo kỳ trước khi ghép bảng chi phí. Dòng đề đang lọc theo doanh thu, dùng chung đơn vị triệu đồng. Đánh dấu rõ trường hợp đúng 50 theo điều kiện đang quan sát.",
+    "detail": "Nếu tổng chi phí của kỳ cũng bằng 50 triệu đồng, có thể tính lợi nhuận bằng doanh thu trừ chi phí để kiểm riêng điểm hòa vốn. Thử đổi chi phí ở kỳ B để thấy việc đi qua mốc doanh thu vẫn có thể giữ nguyên trong khi kết quả lợi nhuận đổi.",
+    "intro": "Doanh thu tăng theo số đơn vị đã bán trong mô hình. Chi phí và lợi nhuận là hai đại lượng riêng.",
+    "figure": "sequence",
+    "concept": "Dùng các mức 49, 50, 51 và chỉ ra giá trị nào khớp quy tắc, không dự đoán từ đường vẽ.",
+    "task": "Xét thời điểm n khi doanh thu D(n) {target} 50 triệu đồng.",
+    "practice": "Trình bày thứ tự kiểm: Đọc doanh thu → So mốc → Xem chi phí."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "b1151092ea2e7d85ea4a7efa266b643bddb74d4a8a5df9c30dad300fde692344",
+    "v1.png": "b84f0ab3662d9e8e3300d3994fb0a84bcdd70e1bb233e01ebc550774544d13f1",
+    "R.png": "d8d4d148d55327ddfcc06dafd14c8b1411fdd5ac8547f835a948383640f131a6",
+    "M.png": "1b4801c6c3546bc148748c204d09575af355f056ea0e8b154392fa9a0797304f",
+    "common_canvas.png": "fd3221d122219a8128d25fc44f8bd2ca2783d66798e211d79148fb076fa16f9b",
+    "target_alpha_v0.png": "0c183328f7988607f350268c0c3cc72c8ae220208d0822a407c1ccd875f0c21e",
+    "target_alpha_v1.png": "d85a3388929d604c16b6bb4e186f10cb62f67993f7824b843df2fc40ec119d94",
+    "transcript_v0.txt": "3d28dc2f603946e20dd8f1a6fcb47ee94212ae04b41e0e80758481e5a7d4d317",
+    "transcript_v1.txt": "b0483327222d0f02988dc7a117717482e458d0ad9039b4370f6cefa52051def4"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F090",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    291,
+    167,
+    675,
+    551
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

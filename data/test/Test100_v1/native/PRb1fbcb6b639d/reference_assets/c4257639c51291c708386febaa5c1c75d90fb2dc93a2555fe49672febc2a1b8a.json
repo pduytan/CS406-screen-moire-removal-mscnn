@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Nhãn bảng ghép thăm dò nhiệt bề mặt",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Mục quan sát ghi “{target}”.",
+    "target_values": [
+      "ban",
+      "bạn"
+    ],
+    "learning_goal": "Chép nhãn đọc được rồi dùng mã để nối ba dòng. Giải thích vì sao khóa tên có thể trùng giữa hai người đọc.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 24,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "310ffe39fb246825fabe3a04b6f937976d9182a1ecb61bda84faa565500b2c86"
+    },
+    "content": {
+      "intro": "Mỗi người quan sát ba tấm ở các thời điểm khác nhau. Bảng ghép dùng mã báo cáo để nối kết quả của cùng lượt.",
+      "task": "Mục quan sát ghi “{target}”.",
+      "analysis": "Chép nhãn đọc được rồi dùng mã để nối ba dòng. Giải thích vì sao khóa tên có thể trùng giữa hai người đọc.",
+      "data": [
+        [
+          "A01",
+          "Lượt sáng",
+          "Tấm đồng"
+        ],
+        [
+          "A04",
+          "Lượt trưa",
+          "Tấm gỗ"
+        ],
+        [
+          "A08",
+          "Lượt chiều",
+          "Tấm kính"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-004",
+    "reservation_id": "TEST-004",
+    "source_line": 4,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F004",
+    "source_content_id": "cs406-test100-v1:C004",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Mục quan sát ghi “{target}”.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Nhãn bảng ghép thăm dò nhiệt bề mặt",
+      "Mỗi người quan sát ba tấm ở các thời điểm khác nhau. Bảng ghép dùng mã báo cáo để nối kết quả của cùng lượt.",
+      "Mục quan sát ghi “{target}”.",
+      "Chép nhãn đọc được rồi dùng mã để nối ba dòng. Giải thích vì sao khóa tên có thể trùng giữa hai người đọc.",
+      "A01, Lượt sáng, Tấm đồng",
+      "A04, Lượt trưa, Tấm gỗ",
+      "A08, Lượt chiều, Tấm kính"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Nhãn bảng ghép thăm dò nhiệt bề mặt\nMỗi người quan sát ba tấm ở các thời điểm khác nhau. Bảng ghép dùng mã báo cáo để nối kết quả của cùng lượt.\nMục quan sát ghi “ban”.\nChép nhãn đọc được rồi dùng mã để nối ba dòng. Giải thích vì sao khóa tên có thể trùng giữa hai người đọc.\nA01, Lượt sáng, Tấm đồng\nA04, Lượt trưa, Tấm gỗ\nA08, Lượt chiều, Tấm kính",
+      "v1": "Nhãn bảng ghép thăm dò nhiệt bề mặt\nMỗi người quan sát ba tấm ở các thời điểm khác nhau. Bảng ghép dùng mã báo cáo để nối kết quả của cùng lượt.\nMục quan sát ghi “bạn”.\nChép nhãn đọc được rồi dùng mã để nối ba dòng. Giải thích vì sao khóa tên có thể trùng giữa hai người đọc.\nA01, Lượt sáng, Tấm đồng\nA04, Lượt trưa, Tấm gỗ\nA08, Lượt chiều, Tấm kính"
+    },
+    "source_review": {
+      "pair_id": "TEST-004",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để truy ô ghép từ tọa độ trong phép khảo sát nhiệt. Đã đối chiếu với P120 (So hai số dư trước khóa sổ), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-019 (Ghi từ chỉ hoạt động trong mục lục phỏng vấn).",
+      "nearest": {
+        "train": {
+          "pair_id": "P120",
+          "score": 0.041686,
+          "title": "So hai số dư trước khóa sổ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số dư trước khóa sổ Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng. Chốt số dư So hai ngăn Ghi quyết định Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số dư từng ngăn. Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn → Ghi quyết định. Ghi kết quả biểu thức theo từng hàng và giữ nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai số dư bằng nhau ở mứ"
+        },
+        "val": {
+          "pair_id": "VAL-003",
+          "score": 0.037979,
+          "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+        },
+        "test": {
+          "pair_id": "TEST-019",
+          "score": 0.032288,
+          "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+          "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P120",
+            "score": 0.041686,
+            "title": "So hai số dư trước khóa sổ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số dư trước khóa sổ Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng. Chốt số dư So hai ngăn Ghi quyết định Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số dư từng ngăn. Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn → Ghi quyết định. Ghi kết quả biểu thức theo từng hàng và giữ nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai số dư bằng nhau ở mứ"
+          },
+          {
+            "pair_id": "P124",
+            "score": 0.031972,
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+          },
+          {
+            "pair_id": "P139",
+            "score": 0.031831,
+            "title": "Đối chiếu số lần thử mạng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số lần thử mạng Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian. Gom báo lỗi Tách worker Kiểm quan hệ Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc. Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ. Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-003",
+            "score": 0.037979,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.032673,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-007",
+            "score": 0.032374,
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Tem đựng linh kiện thử truyền nhiệt Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H1 Nhôm 20 giây H2 Gốm 20 giây H3 Gỗ 20 giây Việc cần làm Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng. Ô cần đọc Nhãn của hộp thứ hai là “{target}”. Đối chiếu phép đo hoặc bản ghi Ha"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-019",
+            "score": 0.032288,
+            "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+          },
+          {
+            "pair_id": "TEST-012",
+            "score": 0.030995,
+            "title": "Nhãn đọc trên biển một làn ảnh pano",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Nhãn đọc trên biển một làn ảnh pano Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B I21 Lệch 18 px Ảnh trái I24 Lệch 43 px Ảnh giữa I28 Lệch 59 px Ảnh phải Dữ kiện của bài Nhãn trên vạch pano là “{target}”. Việc cần làm Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ"
+          },
+          {
+            "pair_id": "TEST-002",
+            "score": 0.03059,
+            "title": "Tên biến thể trong kho hoa văn",
+            "text_preview": "Tên biến thể trong kho hoa văn Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt. Nhãn hoa văn kỳ này là “{target}”. Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh. H11, Sợi dọc, Ô 4 H17, Sợi ngang, Ô 2 H19, Sợi xiên, Ô 7"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 24,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "310ffe39fb246825fabe3a04b6f937976d9182a1ecb61bda84faa565500b2c86"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      694,
+      66,
+      1078,
+      450
+    ],
+    "roi_bbox": [
+      859,
+      239,
+      914,
+      278
+    ],
+    "roi_xyxy_in_crop": [
+      165,
+      173,
+      220,
+      212
+    ],
+    "coverage": 0.38041015625,
+    "target_anchor": {
+      "x": 868,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "310ffe39fb246825fabe3a04b6f937976d9182a1ecb61bda84faa565500b2c86"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nNhãn bảng ghép thăm dò nhiệt bề mặt\nMỗi người quan sát ba tấm ở các thời điểm khác nhau. Bảng ghép dùng mã báo cáo để nối kết\nquả của cùng lượt.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA01\nLượt sáng\nTấm đồng\nA04\nLượt trưa\nTấm gỗ\nA08\nLượt chiều\nTấm kính\nDữ kiện của bài\nMục quan sát ghi “{target}”.\nViệc cần làm\nChép nhãn đọc được rồi dùng mã để nối ba\ndòng. Giải thích vì sao khóa tên có thể trùng\ngiữa hai người đọc.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      694,
+      66,
+      1078,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn bảng ghép thăm dò nhiệt bề mặt",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        666,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mỗi người quan sát ba tấm ở các thời điểm khác nhau. Bảng ghép dùng mã báo cáo để nối kết",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1186,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "quả của cùng lượt.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        265,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A01",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        89,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lượt sáng",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        280,
+        331,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tấm đồng",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        418,
+        279,
+        517,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A04",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        51,
+        319,
+        90,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lượt trưa",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        325,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tấm gỗ",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        418,
+        317,
+        493,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A08",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        51,
+        357,
+        90,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lượt chiều",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        355,
+        338,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tấm kính",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        418,
+        355,
+        510,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        633,
+        211,
+        801,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mục quan sát ghi “",
+      "x": 631,
+      "baseline_y": 264,
+      "bbox": [
+        633,
+        244,
+        866,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 906,
+      "baseline_y": 264,
+      "bbox": [
+        908,
+        246,
+        925,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép nhãn đọc được rồi dùng mã để nối ba",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        632,
+        340,
+        1188,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dòng. Giải thích vì sao khóa tên có thể trùng",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        632,
+        375,
+        1203,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giữa hai người đọc.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        632,
+        411,
+        875,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "pair_id": "P157",
+  "target_values": [
+    "8.9",
+    "89"
+  ],
+  "target_anchor": {
+    "x": 837,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      838,
+      337,
+      872,
+      351
+    ],
+    [
+      838,
+      337,
+      860,
+      351
+    ]
+  ],
+  "allowed_target_bbox": [
+    838,
+    337,
+    872,
+    351
+  ],
+  "roi_bbox": [
+    828,
+    327,
+    882,
+    361
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChi phí theo phút vận hành\nChi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng.\nĐọc đơn giá\nTính số phút\nNhân chi phí\nTính chi phí vận hành thiết bị trong 45 phút,\nrồi dựng hai hàng cùng tổng với thời lượng\nkhác để đối chiếu chi phí mỗi phút.\nNhân mức chi phí trong đề với thời lượng 45\nphút. Báo kết quả theo nghìn đồng và đổi sang\nđồng khi điền bảng hóa đơn. Ghi rõ bài toán\ngiả định đơn giá cố định cho toàn bộ khoảng\nvận hành.\nTrình bày thứ tự kiểm: Đọc đơn giá → Tính số\nphút → Nhân chi phí.\nMục\nGiá trị\nĐơn vị\nThời lượng\n45\nphút\nĐơn giá\nTheo đề\nnghìn đồng/phút\nChi phí\nCần tính\nnghìn đồng\nDữ kiện cần phân tích\nMức chi phí là {target} nghìn đồng/phút.\nNếu tách khoảng vận hành thành các đoạn có\nđơn giá khác nhau, tính chi phí từng đoạn\ntrước khi cộng. Dùng cùng đơn vị phút cho mọi\nđoạn. Bài tập mở rộng là dự trù cùng một công\nviệc theo hai lịch chạy và kiểm phần thời gian\nnào đang được tính tiền.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        995,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        157,
+        617,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        234,
+        586,
+        319
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        341,
+        618,
+        486
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        507,
+        593,
+        563
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        297,
+        1095,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        378,
+        1243,
+        553
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chi phí theo phút vận hành",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        42,
+        497,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Chi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        995,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc đơn giá",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        40,
+        180,
+        146,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính số phút",
+      "x": 273,
+      "baseline_y": 194,
+      "bbox": [
+        272,
+        179,
+        383,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhân chi phí",
+      "x": 505,
+      "baseline_y": 194,
+      "bbox": [
+        506,
+        180,
+        617,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính chi phí vận hành thiết bị trong 45 phút,",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        30,
+        234,
+        586,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rồi dựng hai hàng cùng tổng với thời lượng",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        263,
+        564,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác để đối chiếu chi phí mỗi phút.",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        33,
+        292,
+        469,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhân mức chi phí trong đề với thời lượng 45",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        33,
+        341,
+        582,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phút. Báo kết quả theo nghìn đồng và đổi sang",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        33,
+        370,
+        618,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đồng khi điền bảng hóa đơn. Ghi rõ bài toán",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        32,
+        401,
+        580,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giả định đơn giá cố định cho toàn bộ khoảng",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        32,
+        431,
+        587,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vận hành.",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        31,
+        461,
+        154,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc đơn giá → Tính số",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        30,
+        507,
+        593,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phút → Nhân chi phí.",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        33,
+        538,
+        290,
+        563
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mục",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        135,
+        701,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        907,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        135,
+        1114,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời lượng",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        660,
+        172,
+        765,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "45",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        847,
+        173,
+        871,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phút",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        172,
+        1098,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn giá",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        661,
+        210,
+        738,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        846,
+        209,
+        927,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nghìn đồng/phút",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        209,
+        1220,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chi phí",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        732,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        247,
+        930,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nghìn đồng",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        247,
+        1164,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 316,
+      "bbox": [
+        657,
+        297,
+        895,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mức chi phí là ",
+      "x": 655,
+      "baseline_y": 351,
+      "bbox": [
+        657,
+        331,
+        828,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " nghìn đồng/phút.",
+      "x": 873,
+      "baseline_y": 351,
+      "bbox": [
+        883,
+        331,
+        1095,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu tách khoảng vận hành thành các đoạn có",
+      "x": 655,
+      "baseline_y": 398,
+      "bbox": [
+        657,
+        378,
+        1231,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đơn giá khác nhau, tính chi phí từng đoạn",
+      "x": 655,
+      "baseline_y": 428,
+      "bbox": [
+        656,
+        408,
+        1177,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi cộng. Dùng cùng đơn vị phút cho mọi",
+      "x": 655,
+      "baseline_y": 458,
+      "bbox": [
+        655,
+        438,
+        1243,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoạn. Bài tập mở rộng là dự trù cùng một công",
+      "x": 655,
+      "baseline_y": 488,
+      "bbox": [
+        656,
+        468,
+        1241,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "việc theo hai lịch chạy và kiểm phần thời gian",
+      "x": 655,
+      "baseline_y": 518,
+      "bbox": [
+        655,
+        497,
+        1229,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nào đang được tính tiền.",
+      "x": 655,
+      "baseline_y": 548,
+      "bbox": [
+        657,
+        528,
+        960,
+        553
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.543525390625,
+    "coverage_70_80": false,
+    "M_pixels": 188,
+    "R_pixels": 1836,
+    "visible_word_count": 216,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      446,
+      436
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc đơn giá",
+      "Tính số phút",
+      "Nhân chi phí"
+    ],
+    "table": {
+      "headers": [
+        "Mục",
+        "Giá trị",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Thời lượng",
+          "45",
+          "phút"
+        ],
+        [
+          "Đơn giá",
+          "Theo đề",
+          "nghìn đồng/phút"
+        ],
+        [
+          "Chi phí",
+          "Cần tính",
+          "nghìn đồng"
+        ]
+      ]
+    },
+    "analysis": "Nhân mức chi phí trong đề với thời lượng 45 phút. Báo kết quả theo nghìn đồng và đổi sang đồng khi điền bảng hóa đơn. Ghi rõ bài toán giả định đơn giá cố định cho toàn bộ khoảng vận hành.",
+    "detail": "Nếu tách khoảng vận hành thành các đoạn có đơn giá khác nhau, tính chi phí từng đoạn trước khi cộng. Dùng cùng đơn vị phút cho mọi đoạn. Bài tập mở rộng là dự trù cùng một công việc theo hai lịch chạy và kiểm phần thời gian nào đang được tính tiền.",
+    "intro": "Chi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng.",
+    "figure": "sequence",
+    "concept": "Tính chi phí vận hành thiết bị trong 45 phút, rồi dựng hai hàng cùng tổng với thời lượng khác để đối chiếu chi phí mỗi phút.",
+    "task": "Mức chi phí là {target} nghìn đồng/phút.",
+    "practice": "Trình bày thứ tự kiểm: Đọc đơn giá → Tính số phút → Nhân chi phí."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "9beeada2031eab7ce5a685dc73a82e08e57c675a875721dc3fc5f7197fa4323f",
+    "v1.png": "34b78e3ded467834d1b927ab98882748fdc7a28e0b23b4347b2ea66f280665ff",
+    "R.png": "153963dccfd8624bc3ebc09eed07405d92816596b0b55787297a088fa3ec9bf3",
+    "M.png": "6eccc8afbe34b98999d8d00178d30a63613be59e16ebab01403010de91ede8aa",
+    "common_canvas.png": "d341fe87568ebc2f7293cefbe7082db73ea1b1a21f40aef2871800116d8ba92a",
+    "target_alpha_v0.png": "bf985e25de9da8799686ea838c78fa2ce5195966b18adab500a1e6c805025c8f",
+    "target_alpha_v1.png": "fea3192aa0d8bc508c25ff4b260556636ed2c2da1760f47561e31685c7ae35c3",
+    "transcript_v0.txt": "74c1cdab9f1dba51dd2abadf6dd57bc56ff7f736ca49b33472a7e12a7e871269",
+    "transcript_v1.txt": "72c742496dc25d0314a14f3dd8211b24d76be93ed1973d3f34770fc4cff3615a"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F157",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    663,
+    152,
+    1047,
+    536
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

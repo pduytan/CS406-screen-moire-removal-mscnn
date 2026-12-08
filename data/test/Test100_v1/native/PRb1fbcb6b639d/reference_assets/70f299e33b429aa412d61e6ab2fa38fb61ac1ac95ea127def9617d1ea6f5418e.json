@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Cột số bài dịch sang trái {target} px.",
+    "target_values": [
+      "3.56",
+      "356"
+    ],
+    "learning_goal": "Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 24,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "292230d80df6dc782394bf18079098737107a4e1be6343b21b9aa20aa1b51017"
+    },
+    "content": {
+      "intro": "Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy.",
+      "task": "Cột số bài dịch sang trái {target} px.",
+      "analysis": "Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải.",
+      "data": [
+        [
+          "Gốc",
+          "0 px",
+          "Mép trái"
+        ],
+        [
+          "Gáy",
+          "200 px",
+          "Biên an toàn"
+        ],
+        [
+          "Cột",
+          "620 px",
+          "Trước chỉnh"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-036",
+    "reservation_id": "TEST-036",
+    "source_line": 36,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F036",
+    "source_content_id": "cs406-test100-v1:C036",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Cột số bài dịch sang trái {target} px.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "table_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Độ xê dịch cột số bài trong sổ kho tư liệu",
+      "Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy.",
+      "Cột số bài dịch sang trái {target} px.",
+      "Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải.",
+      "Gốc, 0 px, Mép trái",
+      "Gáy, 200 px, Biên an toàn",
+      "Cột, 620 px, Trước chỉnh"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Độ xê dịch cột số bài trong sổ kho tư liệu\nBản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy.\nCột số bài dịch sang trái 3.56 px.\nTính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải.\nGốc, 0 px, Mép trái\nGáy, 200 px, Biên an toàn\nCột, 620 px, Trước chỉnh",
+      "v1": "Độ xê dịch cột số bài trong sổ kho tư liệu\nBản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy.\nCột số bài dịch sang trái 356 px.\nTính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải.\nGốc, 0 px, Mép trái\nGáy, 200 px, Biên an toàn\nCột, 620 px, Trước chỉnh"
+    },
+    "source_review": {
+      "pair_id": "TEST-036",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đối chiếu khoảng lệch cột số bài so đường gióng. Đã đối chiếu với P111 (Ngưỡng chiều rộng dấu khi căn bbox), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-028 (Hệ số giảm của đèn qua tấm lọc).",
+      "nearest": {
+        "train": {
+          "pair_id": "P111",
+          "score": 0.035753,
+          "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng chiều rộng dấu khi căn bbox BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel. from math import floor, ceil def cover_pixels(x, width): return floor(x), ceil(x + width) Đọc tọa độ thực Bao ngoài Đếm pixel Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi. Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải tr"
+        },
+        "val": {
+          "pair_id": "VAL-014",
+          "score": 0.037075,
+          "title": "Căn lề cho thẻ mục lục cỡ lớn",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+        },
+        "test": {
+          "pair_id": "TEST-028",
+          "score": 0.036406,
+          "title": "Hệ số giảm của đèn qua tấm lọc",
+          "text_preview": "Hệ số giảm của đèn qua tấm lọc Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản. Hệ số suy giảm là {target}. Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo. Không tấm, 484 lux, Tham chiếu Có tấm, Cần tính, Vị trí cũ Tối, 0 lux, Đối chứng"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P111",
+            "score": 0.035753,
+            "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng chiều rộng dấu khi căn bbox BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel. from math import floor, ceil def cover_pixels(x, width): return floor(x), ceil(x + width) Đọc tọa độ thực Bao ngoài Đếm pixel Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi. Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải tr"
+          },
+          {
+            "pair_id": "P052",
+            "score": 0.029554,
+            "title": "Kiểm cặp nghiệm trên hệ tọa độ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm cặp nghiệm trên hệ tọa độ Một điều kiện có thể chọn đường chéo hoặc chỉ chọn gốc tùy cách đọc dấu. Đặt u,v Xét điểm Ghi tập Vẽ vị trí (0,0), (1,1), (1,0), (−1,−1) và lập bảng tập điểm thỏa dòng điều kiện. Dữ kiện cần phân tích Điều kiện là u {target} v = 0 cho hai tọa độ đã đổi biến. Tên u và v mô tả hệ tọa độ sau khi đổi biến. Hãy dựng hai trục vuông góc, đặt từng điểm theo tọa độ"
+          },
+          {
+            "pair_id": "P073",
+            "score": 0.027486,
+            "title": "So độ lệch hai mốc baseline",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của tr"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "score": 0.037075,
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.0325,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.022683,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-028",
+            "score": 0.036406,
+            "title": "Hệ số giảm của đèn qua tấm lọc",
+            "text_preview": "Hệ số giảm của đèn qua tấm lọc Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản. Hệ số suy giảm là {target}. Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo. Không tấm, 484 lux, Tham chiếu Có tấm, Cần tính, Vị trí cũ Tối, 0 lux, Đối chứng"
+          },
+          {
+            "pair_id": "TEST-039",
+            "score": 0.033446,
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "text_preview": "Tính vị trí dịch tâm vệt huỳnh quang Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn. Vệt giữa dịch {target} µm. Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy. Gốc, 0 vạch, Mốc đọc Mẫu giữa, Theo đề, Dịch phải Đối chứng, 50 µm, Dịch trái"
+          },
+          {
+            "pair_id": "TEST-049",
+            "score": 0.033069,
+            "title": "Hệ số dịch con trỏ theo vòng núm mã hóa",
+            "text_preview": "Hệ số dịch con trỏ theo vòng núm mã hóa Bộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt đầu tại x = 100 trên dải rộng 2048 pixel. gain = {target} Tính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy. A, 0,25 vòng, Xoay chậm B, 1 vòng, Đủ một vòng C, 2 vòng, Lặp lại"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 24,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "292230d80df6dc782394bf18079098737107a4e1be6343b21b9aa20aa1b51017"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      782,
+      64,
+      1166,
+      448
+    ],
+    "roi_bbox": [
+      933,
+      237,
+      1015,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      151,
+      173,
+      233,
+      211
+    ],
+    "coverage": 0.3906781684027778,
+    "target_anchor": {
+      "x": 942,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "292230d80df6dc782394bf18079098737107a4e1be6343b21b9aa20aa1b51017"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nĐộ xê dịch cột số bài trong sổ kho tư liệu\nBản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần\nđóng gáy.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nGốc\n0 px\nMép trái\nGáy\n200 px\nBiên an toàn\nCột\n620 px\nTrước chỉnh\nÔ cần đọc\nCột số bài dịch sang trái {target} px.\nViệc cần làm\nTính vị trí x mới và khoảng cách tới x bằng\n200 px. Dùng hệ tọa độ theo chiều tăng sang\nphải.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      782,
+      64,
+      1166,
+      448
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        63,
+        702,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1175,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đóng gáy.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        144,
+        161,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gốc",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        279,
+        89,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 px",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        279,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mép trái",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        280,
+        499,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gáy",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        318,
+        91,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "200 px",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        305,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Biên an toàn",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        318,
+        544,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        356,
+        85,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "620 px",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        305,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trước chỉnh",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        418,
+        356,
+        535,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        632,
+        208,
+        739,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cột số bài dịch sang trái ",
+      "x": 631,
+      "baseline_y": 265,
+      "bbox": [
+        632,
+        245,
+        932,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " px.",
+      "x": 1006,
+      "baseline_y": 265,
+      "bbox": [
+        1016,
+        251,
+        1051,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính vị trí x mới và khoảng cách tới x bằng",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        630,
+        339,
+        1178,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "200 px. Dùng hệ tọa độ theo chiều tăng sang",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        632,
+        376,
+        1217,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "phải.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        411,
+        693,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

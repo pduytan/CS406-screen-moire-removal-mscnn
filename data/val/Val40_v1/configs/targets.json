@@ -1,0 +1,693 @@
+[
+  {
+    "id": "vi_ma",
+    "edit_type": "vi_tone",
+    "values": [
+      "ma",
+      "má"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ]
+  },
+  {
+    "id": "vi_ba",
+    "edit_type": "vi_tone",
+    "values": [
+      "ba",
+      "bà"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ]
+  },
+  {
+    "id": "vi_ban",
+    "edit_type": "vi_tone",
+    "values": [
+      "ban",
+      "bán"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ]
+  },
+  {
+    "id": "vi_me",
+    "edit_type": "vi_tone",
+    "values": [
+      "me",
+      "mẹ"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ]
+  },
+  {
+    "id": "vi_bo",
+    "edit_type": "vi_tone",
+    "values": [
+      "bo",
+      "bò"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ]
+  },
+  {
+    "id": "dec_12",
+    "edit_type": "decimal",
+    "values": [
+      "1.2",
+      "12"
+    ],
+    "contexts": [
+      "table",
+      "code",
+      "prose_slide"
+    ]
+  },
+  {
+    "id": "dec_25",
+    "edit_type": "decimal",
+    "values": [
+      "2.5",
+      "25"
+    ],
+    "contexts": [
+      "table",
+      "code",
+      "prose_slide"
+    ]
+  },
+  {
+    "id": "dec_48",
+    "edit_type": "decimal",
+    "values": [
+      "4.8",
+      "48"
+    ],
+    "contexts": [
+      "table",
+      "code",
+      "prose_slide"
+    ]
+  },
+  {
+    "id": "dec_125",
+    "edit_type": "decimal",
+    "values": [
+      "12.5",
+      "125"
+    ],
+    "contexts": [
+      "table",
+      "code",
+      "prose_slide"
+    ]
+  },
+  {
+    "id": "dec_35",
+    "edit_type": "decimal",
+    "values": [
+      "3.5",
+      "35"
+    ],
+    "contexts": [
+      "table",
+      "code",
+      "prose_slide"
+    ]
+  },
+  {
+    "id": "compare",
+    "edit_type": "compare",
+    "values": [
+      "<",
+      "≤"
+    ],
+    "contexts": [
+      "math"
+    ]
+  },
+  {
+    "id": "operator",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "math",
+      "prose_slide"
+    ]
+  },
+  {
+    "id": "vi_nghi_hoi_nga",
+    "edit_type": "vi_tone",
+    "values": [
+      "nghỉ",
+      "nghĩ"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ],
+    "subtype": "replace_tone",
+    "coverage": {
+      "base": "i",
+      "tones": [
+        "hỏi",
+        "ngã"
+      ]
+    },
+    "status": "requires_content_review"
+  },
+  {
+    "id": "vi_co_hoi_nga",
+    "edit_type": "vi_tone",
+    "values": [
+      "cổ",
+      "cỗ"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ],
+    "subtype": "replace_tone",
+    "coverage": {
+      "base": "ô",
+      "tones": [
+        "hỏi",
+        "ngã"
+      ]
+    },
+    "status": "requires_content_review"
+  },
+  {
+    "id": "vi_no_hoi_nga",
+    "edit_type": "vi_tone",
+    "values": [
+      "nở",
+      "nỡ"
+    ],
+    "contexts": [
+      "prose_slide",
+      "code"
+    ],
+    "subtype": "replace_tone",
+    "coverage": {
+      "base": "ơ",
+      "tones": [
+        "hỏi",
+        "ngã"
+      ]
+    },
+    "status": "requires_content_review"
+  },
+  {
+    "id": "val40_001",
+    "edit_type": "vi_tone",
+    "values": [
+      "canh",
+      "cảnh"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_002",
+    "edit_type": "vi_tone",
+    "values": [
+      "ngon",
+      "ngọn"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_003",
+    "edit_type": "vi_tone",
+    "values": [
+      "chen",
+      "chèn"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_004",
+    "edit_type": "vi_tone",
+    "values": [
+      "bơ",
+      "bờ"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_005",
+    "edit_type": "vi_tone",
+    "values": [
+      "kem",
+      "kèm"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_006",
+    "edit_type": "vi_tone",
+    "values": [
+      "dao",
+      "dạo"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_007",
+    "edit_type": "vi_tone",
+    "values": [
+      "đong",
+      "đóng"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_008",
+    "edit_type": "vi_tone",
+    "values": [
+      "lai",
+      "lại"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_009",
+    "edit_type": "vi_tone",
+    "values": [
+      "rẻ",
+      "rẽ"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_010",
+    "edit_type": "vi_tone",
+    "values": [
+      "ru",
+      "rủ"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "vi_tone"
+  },
+  {
+    "id": "val40_011",
+    "edit_type": "decimal",
+    "values": [
+      "7.2",
+      "72"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_012",
+    "edit_type": "decimal",
+    "values": [
+      "2.7",
+      "27"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_013",
+    "edit_type": "decimal",
+    "values": [
+      "4.6",
+      "46"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_014",
+    "edit_type": "decimal",
+    "values": [
+      "1.8",
+      "18"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_015",
+    "edit_type": "decimal",
+    "values": [
+      "5.9",
+      "59"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_016",
+    "edit_type": "decimal",
+    "values": [
+      "2.8",
+      "28"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_017",
+    "edit_type": "decimal",
+    "values": [
+      "9.2",
+      "92"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_018",
+    "edit_type": "decimal",
+    "values": [
+      "3.8",
+      "38"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_019",
+    "edit_type": "decimal",
+    "values": [
+      "8.4",
+      "84"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_020",
+    "edit_type": "decimal",
+    "values": [
+      "6.3",
+      "63"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "decimal"
+  },
+  {
+    "id": "val40_021",
+    "edit_type": "compare",
+    "values": [
+      "<",
+      "≤"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "lt_le"
+  },
+  {
+    "id": "val40_022",
+    "edit_type": "compare",
+    "values": [
+      "<",
+      "≤"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "lt_le"
+  },
+  {
+    "id": "val40_023",
+    "edit_type": "compare",
+    "values": [
+      "<",
+      "≤"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "lt_le"
+  },
+  {
+    "id": "val40_024",
+    "edit_type": "compare",
+    "values": [
+      "<",
+      "≤"
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "lt_le"
+  },
+  {
+    "id": "val40_025",
+    "edit_type": "compare",
+    "values": [
+      "<",
+      "≤"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "lt_le"
+  },
+  {
+    "id": "val40_026",
+    "edit_type": "compare",
+    "values": [
+      ">",
+      "≥"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "gt_ge"
+  },
+  {
+    "id": "val40_027",
+    "edit_type": "compare",
+    "values": [
+      ">",
+      "≥"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "gt_ge"
+  },
+  {
+    "id": "val40_028",
+    "edit_type": "compare",
+    "values": [
+      ">",
+      "≥"
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "gt_ge"
+  },
+  {
+    "id": "val40_029",
+    "edit_type": "compare",
+    "values": [
+      ">",
+      "≥"
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "gt_ge"
+  },
+  {
+    "id": "val40_030",
+    "edit_type": "compare",
+    "values": [
+      ">",
+      "≥"
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "gt_ge"
+  },
+  {
+    "id": "val40_031",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_032",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_033",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_034",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_035",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_036",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_037",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "prose_slide"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_038",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "table"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_039",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "math"
+    ],
+    "subtype": "operator"
+  },
+  {
+    "id": "val40_040",
+    "edit_type": "operator",
+    "values": [
+      "-",
+      "="
+    ],
+    "contexts": [
+      "code"
+    ],
+    "subtype": "operator"
+  }
+]

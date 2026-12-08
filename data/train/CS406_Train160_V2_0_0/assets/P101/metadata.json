@@ -1,0 +1,661 @@
+{
+  "pair_id": "P101",
+  "target_values": [
+    "mở",
+    "mỡ"
+  ],
+  "target_anchor": {
+    "x": 1014,
+    "baseline_y": 464,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1016,
+      438,
+      1065,
+      464
+    ],
+    [
+      1016,
+      439,
+      1065,
+      464
+    ]
+  ],
+  "allowed_target_bbox": [
+    1016,
+    438,
+    1065,
+    464
+  ],
+  "roi_bbox": [
+    1006,
+    428,
+    1075,
+    474
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMã nhóm cuộn dây kiểm nghiệm\nNhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn.\nGán nhãn\nGhi thiết lập\nĐo cuộn\nNhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn.\nSố vòng, chiều quấn và tần số đo phải giữ trường\nriêng. Khi đối chiếu cảm kháng giữa các phiếu,\nchọn cùng tần số thử và ghi điều kiện mạch đo.\nLập một bảng ghi thêm giá trị cảm kháng với đơn\nvị Ω. Thử tìm cùng phiếu bằng nhãn viết nguyên\ndấu và bằng mã L. Nếu đổi cách hiển thị, đối\nchiếu lại ID cuộn trước khi gộp kết quả đọc để\ntránh trộn hai thiết lập khác nhau.\nPhiếu\nSố vòng\nChiều quấn\nL1\n80\nThuận\nL2\n120\nThuận\nL3\n120\nNgược\nLập phiếu có nhãn, số vòng, chiều quấn và\nđo cảm kháng. Kiểm nhập chính xác nhãn\ntrước khi tính.\nDữ kiện cần phân tích\nNhãn nhóm cuộn dây là “{target}”.\nTrình bày thứ tự kiểm: Gán nhãn → Ghi thiết\nlập → Đo cuộn.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1096,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        651,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        232,
+        647,
+        349
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        371,
+        649,
+        516
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        1232,
+        377
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        404,
+        1084,
+        469
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        490,
+        1247,
+        546
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Mã nhóm cuộn dây kiểm nghiệm",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        591,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Nhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1096,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gán nhãn",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        180,
+        125,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi thiết lập",
+      "x": 293,
+      "baseline_y": 194,
+      "bbox": [
+        294,
+        179,
+        403,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đo cuộn",
+      "x": 578,
+      "baseline_y": 194,
+      "bbox": [
+        578,
+        180,
+        651,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn.",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        232,
+        623,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Số vòng, chiều quấn và tần số đo phải giữ trường",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        264,
+        647,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "riêng. Khi đối chiếu cảm kháng giữa các phiếu,",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        33,
+        294,
+        615,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chọn cùng tần số thử và ghi điều kiện mạch đo.",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        32,
+        324,
+        626,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lập một bảng ghi thêm giá trị cảm kháng với đơn",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        33,
+        371,
+        649,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vị Ω. Thử tìm cùng phiếu bằng nhãn viết nguyên",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        31,
+        400,
+        637,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu và bằng mã L. Nếu đổi cách hiển thị, đối",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        32,
+        430,
+        590,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu lại ID cuộn trước khi gộp kết quả đọc để",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        32,
+        460,
+        607,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tránh trộn hai thiết lập khác nhau.",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        31,
+        491,
+        459,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phiếu",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        133,
+        755,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Số vòng",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        966,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chiều quấn",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1186,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L1",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        723,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "80",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        912,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thuận",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        172,
+        1134,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L2",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        723,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "120",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        889,
+        211,
+        925,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thuận",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1072,
+        210,
+        1134,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L3",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        724,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "120",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        925,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngược",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1136,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lập phiếu có nhãn, số vòng, chiều quấn và",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        697,
+        297,
+        1232,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đo cảm kháng. Kiểm nhập chính xác nhãn",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        326,
+        1219,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi tính.",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        695,
+        357,
+        868,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 423,
+      "bbox": [
+        697,
+        404,
+        935,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn nhóm cuộn dây là “",
+      "x": 695,
+      "baseline_y": 464,
+      "bbox": [
+        697,
+        444,
+        1012,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1065,
+      "baseline_y": 464,
+      "bbox": [
+        1067,
+        446,
+        1084,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Gán nhãn → Ghi thiết",
+      "x": 695,
+      "baseline_y": 511,
+      "bbox": [
+        694,
+        490,
+        1247,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lập → Đo cuộn.",
+      "x": 695,
+      "baseline_y": 541,
+      "bbox": [
+        697,
+        521,
+        879,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5143077256944445,
+    "coverage_70_80": false,
+    "M_pixels": 50,
+    "R_pixels": 3174,
+    "visible_word_count": 196,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      399,
+      429
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Gán nhãn",
+      "Ghi thiết lập",
+      "Đo cuộn"
+    ],
+    "table": {
+      "headers": [
+        "Phiếu",
+        "Số vòng",
+        "Chiều quấn"
+      ],
+      "rows": [
+        [
+          "L1",
+          "80",
+          "Thuận"
+        ],
+        [
+          "L2",
+          "120",
+          "Thuận"
+        ],
+        [
+          "L3",
+          "120",
+          "Ngược"
+        ]
+      ]
+    },
+    "analysis": "Nhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn. Số vòng, chiều quấn và tần số đo phải giữ trường riêng. Khi đối chiếu cảm kháng giữa các phiếu, chọn cùng tần số thử và ghi điều kiện mạch đo.",
+    "detail": "Lập một bảng ghi thêm giá trị cảm kháng với đơn vị Ω. Thử tìm cùng phiếu bằng nhãn viết nguyên dấu và bằng mã L. Nếu đổi cách hiển thị, đối chiếu lại ID cuộn trước khi gộp kết quả đọc để tránh trộn hai thiết lập khác nhau.",
+    "intro": "Nhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn.",
+    "figure": "sequence",
+    "concept": "Lập phiếu có nhãn, số vòng, chiều quấn và đo cảm kháng. Kiểm nhập chính xác nhãn trước khi tính.",
+    "task": "Nhãn nhóm cuộn dây là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Gán nhãn → Ghi thiết lập → Đo cuộn."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "45900d2953609471a60bb2aa735add474696faed9a24e4c62e5cafd97bca3993",
+    "v1.png": "3a620a87928aeae4e1ff228eec8e350a00e01ebe41dafaa8383678c5a517993e",
+    "R.png": "81fffd9f0f8dc2890af5d831bfe6beb54b53c5999759d94cfd4177f6344ac363",
+    "M.png": "4990fc702fb053727b0ce9b29d6fa4626afa017bf9868b63dab231c1fb1ceee5",
+    "common_canvas.png": "1527efcc24ad508d30ac1838774dcd1b812ec4167550b059010fe7d7c80a8bc0",
+    "target_alpha_v0.png": "0947a858c9cd005b85936a450d0e2589e6764bf7037f20c194c0f294e9e88da4",
+    "target_alpha_v1.png": "876bd3ad9e810eb9ad9ad68b3f97608477a525d0c57ba27637d1c910039a5a2e",
+    "transcript_v0.txt": "2a4231a00a406b536b7ec3d971555f517b773878e8f50a84aee07b7e27db323d",
+    "transcript_v1.txt": "6ccbe5bf6388393f5966387102ff25356de217e4577ae61a4c9493bd675d429f"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F101",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    848,
+    259,
+    1232,
+    643
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

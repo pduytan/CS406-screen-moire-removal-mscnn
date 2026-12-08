@@ -1,0 +1,674 @@
+{
+  "pair_id": "P082",
+  "target_values": [
+    "1.6",
+    "16"
+  ],
+  "target_anchor": {
+    "x": 968,
+    "baseline_y": 352,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      970,
+      333,
+      1008,
+      352
+    ],
+    [
+      970,
+      333,
+      1000,
+      352
+    ]
+  ],
+  "allowed_target_bbox": [
+    970,
+    333,
+    1008,
+    352
+  ],
+  "roi_bbox": [
+    960,
+    323,
+    1018,
+    362
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKhoảng cách lấy mẫu theo trục\nCác mẫu rời rạc giữ thứ tự không gian nhưng không giữ được dao động nhỏ hơn khả năng phân giải.\nChọn đoạn\nĐặt điểm mẫu\nSo cấu trúc\nTính số khoảng lấy mẫu trên đoạn dài 80\nmm và chỉ ra ảnh hưởng lên việc quan sát\ncấu trúc tuần hoàn.\nChia chiều dài đoạn cho bước để đếm số\nkhoảng. Nếu lấy cả hai đầu đoạn và bước\nchia hết, số điểm mẫu nhiều hơn số khoảng\nđúng một. Cần ghi quy ước này khi lập\nbảng kết quả.\nTrình bày thứ tự kiểm: Chọn đoạn → Đặt\nđiểm mẫu → So cấu trúc.\nThông số\nDữ kiện\nĐơn vị\nTrục đo\nx\n—\nChiều dài đoạn\n80\nmm\nThí dụ chu kỳ\n12\nmm\nDữ kiện cần phân tích\nBước lấy mẫu theo trục x là {target} mm.\nSo bước lấy mẫu với nửa chu kỳ minh họa để dự\nđoán khả năng biểu diễn một cấu trúc tuần hoàn.\nGhi trường hợp có nhiều điểm trên một chu kỳ và\ntrường hợp có thể nhìn nhầm thành dao động\nkhác. Giữ nguyên điểm gốc khi so hai lưới mẫu.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1126,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        191,
+        559,
+        273
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        299,
+        576,
+        445
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        466,
+        532,
+        517
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        617,
+        297,
+        1072,
+        357
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        376,
+        1234,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Khoảng cách lấy mẫu theo trục",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        566,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Các mẫu rời rạc giữ thứ tự không gian nhưng không giữ được dao động nhỏ hơn khả năng phân giải.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        1126,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn đoạn",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        130,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đặt điểm mẫu",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        232,
+        133,
+        360,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So cấu trúc",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        134,
+        529,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính số khoảng lấy mẫu trên đoạn dài 80",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        191,
+        543,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mm và chỉ ra ảnh hưởng lên việc quan sát",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        223,
+        559,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cấu trúc tuần hoàn.",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        32,
+        253,
+        275,
+        273
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chia chiều dài đoạn cho bước để đếm số",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        32,
+        299,
+        538,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khoảng. Nếu lấy cả hai đầu đoạn và bước",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        33,
+        330,
+        548,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chia hết, số điểm mẫu nhiều hơn số khoảng",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        32,
+        358,
+        576,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng một. Cần ghi quy ước này khi lập",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        32,
+        390,
+        515,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bảng kết quả.",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        33,
+        420,
+        202,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn đoạn → Đặt",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        30,
+        466,
+        532,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm mẫu → So cấu trúc.",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        32,
+        495,
+        341,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thông số",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        620,
+        133,
+        712,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        894,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1036,
+        135,
+        1099,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trục đo",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        620,
+        173,
+        696,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        819,
+        177,
+        831,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "—",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1036,
+        182,
+        1056,
+        184
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chiều dài đoạn",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        209,
+        770,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "80",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        844,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        215,
+        1073,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thí dụ chu kỳ",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        620,
+        248,
+        757,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        821,
+        249,
+        843,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        253,
+        1073,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 615,
+      "baseline_y": 316,
+      "bbox": [
+        617,
+        297,
+        855,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bước lấy mẫu theo trục x là ",
+      "x": 615,
+      "baseline_y": 352,
+      "bbox": [
+        617,
+        330,
+        959,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mm.",
+      "x": 1010,
+      "baseline_y": 352,
+      "bbox": [
+        1020,
+        338,
+        1072,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "So bước lấy mẫu với nửa chu kỳ minh họa để dự",
+      "x": 615,
+      "baseline_y": 398,
+      "bbox": [
+        616,
+        376,
+        1219,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoán khả năng biểu diễn một cấu trúc tuần hoàn.",
+      "x": 615,
+      "baseline_y": 428,
+      "bbox": [
+        616,
+        406,
+        1234,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi trường hợp có nhiều điểm trên một chu kỳ và",
+      "x": 615,
+      "baseline_y": 458,
+      "bbox": [
+        616,
+        437,
+        1232,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trường hợp có thể nhìn nhầm thành dao động",
+      "x": 615,
+      "baseline_y": 488,
+      "bbox": [
+        615,
+        467,
+        1185,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác. Giữ nguyên điểm gốc khi so hai lưới mẫu.",
+      "x": 615,
+      "baseline_y": 518,
+      "bbox": [
+        617,
+        496,
+        1206,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5325282118055555,
+    "coverage_70_80": false,
+    "M_pixels": 279,
+    "R_pixels": 2262,
+    "visible_word_count": 209,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      405,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn đoạn",
+      "Đặt điểm mẫu",
+      "So cấu trúc"
+    ],
+    "table": {
+      "headers": [
+        "Thông số",
+        "Dữ kiện",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Trục đo",
+          "x",
+          "—"
+        ],
+        [
+          "Chiều dài đoạn",
+          "80",
+          "mm"
+        ],
+        [
+          "Thí dụ chu kỳ",
+          "12",
+          "mm"
+        ]
+      ]
+    },
+    "analysis": "Chia chiều dài đoạn cho bước để đếm số khoảng. Nếu lấy cả hai đầu đoạn và bước chia hết, số điểm mẫu nhiều hơn số khoảng đúng một. Cần ghi quy ước này khi lập bảng kết quả.",
+    "detail": "So bước lấy mẫu với nửa chu kỳ minh họa để dự đoán khả năng biểu diễn một cấu trúc tuần hoàn. Ghi trường hợp có nhiều điểm trên một chu kỳ và trường hợp có thể nhìn nhầm thành dao động khác. Giữ nguyên điểm gốc khi so hai lưới mẫu.",
+    "intro": "Các mẫu rời rạc giữ thứ tự không gian nhưng không giữ được dao động nhỏ hơn khả năng phân giải.",
+    "figure": "mapping",
+    "concept": "Tính số khoảng lấy mẫu trên đoạn dài 80 mm và chỉ ra ảnh hưởng lên việc quan sát cấu trúc tuần hoàn.",
+    "task": "Bước lấy mẫu theo trục x là {target} mm.",
+    "practice": "Trình bày thứ tự kiểm: Chọn đoạn → Đặt điểm mẫu → So cấu trúc."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "64679a41996c918b0178cc377f95effa8e30a43efe3ca203771228e89094d6db",
+    "v1.png": "44204f0d13c11f3880d791388a0e96fcf4f2a1c0a009a7d5491117aaa6887b38",
+    "R.png": "652bf72db056d287b695724c1f16a53a6ea90ade69685d41d266ce13ddc04215",
+    "M.png": "049977eba181f1dc9215f954cdd18ad91f22fad92c66b31b481373f5276d3c8a",
+    "common_canvas.png": "5bd3777fabb43f6bc4926af4a5bfb5c084ddf7f61863d1624f92a72e1f82321a",
+    "target_alpha_v0.png": "e73e5a389e20e634a535518cb175f5f76a5cb383c771615fbc0176a6f8a87103",
+    "target_alpha_v1.png": "431939348d01b6f7d732a2019ef626a78cfbeead21de72dd61f1ca7d9973299e",
+    "transcript_v0.txt": "1284aaf7de0b7f1e413f78d9e8d9a6d4669f61f01d6c9c55fd72a8feb83679e5",
+    "transcript_v1.txt": "c85801971f87658b21fa3042f8d2f91d2f035275603fec2fdd42cb39e1d91064"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F082",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    797,
+    150,
+    1181,
+    534
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

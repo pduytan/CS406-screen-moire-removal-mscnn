@@ -1,0 +1,23 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Đếm cạnh đồng hồ khi lấy ảnh trạng thái
+Công cụ kiểm nhúng đọc số cạnh đồng hồ quan sát được. Dòng cấu hình quy định khi nào lấy ảnh
+trạng thái. Mốc cạnh thứ nhất có số 1.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+Ca A
+29 cạnh
+Gốc 1
+Ca B
+30 cạnh
+Gốc 1
+Ca C
+31 cạnh
+Gốc 1
+Đoạn cấu hình
+rule = "clock_edges ≥ 30"
+Việc cần làm
+Phân tích ba cửa quan sát dài 29, 30, 31
+cạnh. Tránh dùng số chu kỳ hoàn chỉnh khi
+cấu hình yêu cầu số cạnh.

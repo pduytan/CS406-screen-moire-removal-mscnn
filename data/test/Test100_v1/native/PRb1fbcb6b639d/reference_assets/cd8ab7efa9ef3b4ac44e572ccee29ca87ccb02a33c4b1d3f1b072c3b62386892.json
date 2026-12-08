@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Mức truyền công suất để thử tầng khuếch đại",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Nhận mẫu nếu công suất P {target} 18 mW.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Xác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 5,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "fdd48564f8d165173a0740df550563cadd2cc6cd63bfb5c744e0fc1316eeb545"
+    },
+    "content": {
+      "intro": "Thiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải.",
+      "task": "note = \"Nhận mẫu nếu công suất P {target} 18 mW.\"",
+      "analysis": "Xác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn.",
+      "data": [
+        [
+          "Mẫu 1",
+          "17 mW",
+          "Dây ngắn"
+        ],
+        [
+          "Mẫu 2",
+          "18 mW",
+          "Dây vừa"
+        ],
+        [
+          "Mẫu 3",
+          "19 mW",
+          "Dây dài"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-073",
+    "reservation_id": "TEST-073",
+    "source_line": 73,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F073",
+    "source_content_id": "cs406-test100-v1:C073",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "note = \"Nhận mẫu nếu công suất P {target} 18 mW.\"",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Mức truyền công suất để thử tầng khuếch đại",
+      "Thiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải.",
+      "note = \"Nhận mẫu nếu công suất P {target} 18 mW.\"",
+      "Xác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn.",
+      "Mẫu 1, 17 mW, Dây ngắn",
+      "Mẫu 2, 18 mW, Dây vừa",
+      "Mẫu 3, 19 mW, Dây dài"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Mức truyền công suất để thử tầng khuếch đại\nThiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải.\nnote = \"Nhận mẫu nếu công suất P > 18 mW.\"\nXác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn.\nMẫu 1, 17 mW, Dây ngắn\nMẫu 2, 18 mW, Dây vừa\nMẫu 3, 19 mW, Dây dài",
+      "v1": "Mức truyền công suất để thử tầng khuếch đại\nThiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải.\nnote = \"Nhận mẫu nếu công suất P ≥ 18 mW.\"\nXác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn.\nMẫu 1, 17 mW, Dây ngắn\nMẫu 2, 18 mW, Dây vừa\nMẫu 3, 19 mW, Dây dài"
+    },
+    "source_review": {
+      "pair_id": "TEST-073",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để kiểm mức truyền công suất của một tầng khuếch đại. Đã đối chiếu với P124 (Chọn ô phổ có tín hiệu nổi), VAL-020 (Cấu hình phí dung lượng lưu nhật ký), TEST-072 (Điều kiện nâng mức bảo hành theo số lần dùng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P124",
+          "score": 0.034062,
+          "title": "Chọn ô phổ có tín hiệu nổi",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+        },
+        "val": {
+          "pair_id": "VAL-020",
+          "score": 0.034627,
+          "title": "Cấu hình phí dung lượng lưu nhật ký",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Cấu hình phí dung lượng lưu nhật ký Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 2 GB Nhật ký đọc L2 3 GB Nhật ký ghi L3 3 GB Nhật ký dò Đoạn cấu hình unit_cost = {target} Việc cần làm Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng. Đối chiếu phép đo hoặc bản"
+        },
+        "test": {
+          "pair_id": "TEST-072",
+          "score": 0.0423,
+          "title": "Điều kiện nâng mức bảo hành theo số lần dùng",
+          "text_preview": "Điều kiện nâng mức bảo hành theo số lần dùng Một nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát. Xét nâng mức khi số lượt n {target} 16. Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử. A, 15 lượt, Đã dừng B, 16 lượt, Đã dừng C, 19 lượt, Đã dừng"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P124",
+            "score": 0.034062,
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+          },
+          {
+            "pair_id": "P144",
+            "score": 0.029606,
+            "title": "Dung sai sai số đồng hồ áp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+          },
+          {
+            "pair_id": "P062",
+            "score": 0.028216,
+            "title": "Công suất trên tải điện trở",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Công suất trên tải điện trở Công suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian. Đo công suất Ghi thời lượng Tính năng lượng Tính năng lượng sau 60 s và đổi sang Wh. Nêu giả định công suất không đổi. Dữ kiện cần phân tích Công suất tải là {target} W. Với tải được cấp ổn định, công suất trung bình nhân thời gian cho năng lượng. Nhân W với "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-020",
+            "score": 0.034627,
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Cấu hình phí dung lượng lưu nhật ký Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 2 GB Nhật ký đọc L2 3 GB Nhật ký ghi L3 3 GB Nhật ký dò Đoạn cấu hình unit_cost = {target} Việc cần làm Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng. Đối chiếu phép đo hoặc bản"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.024469,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-030",
+            "score": 0.020967,
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Đưa dòng log đủ thời lượng vào nhật ký kiểm Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 249 ms Tác vụ đọc L2 250 ms Tác vụ ghi L3 251 ms Tác vụ sao Việc cần làm Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại. Đoạn cấu hình rule = \"duration_ms {target} 250\" Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-072",
+            "score": 0.0423,
+            "title": "Điều kiện nâng mức bảo hành theo số lần dùng",
+            "text_preview": "Điều kiện nâng mức bảo hành theo số lần dùng Một nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát. Xét nâng mức khi số lượt n {target} 16. Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử. A, 15 lượt, Đã dừng B, 16 lượt, Đã dừng C, 19 lượt, Đã dừng"
+          },
+          {
+            "pair_id": "TEST-035",
+            "score": 0.02972,
+            "title": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+            "text_preview": "Thời gian tích lũy phiếu nhận nhiệt tự ghi Tấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W. Thiết bị tích lũy trong {target} s. Tính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định. Mức A, 1 W, Đối chứng Mức B, 2 W, Tính chính Mức C, 3 W, Thử nhạy"
+          },
+          {
+            "pair_id": "TEST-045",
+            "score": 0.026221,
+            "title": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+            "text_preview": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy Mẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu theo phút. note = \"Thời lượng giữ mẫu là {target} phút.\" Đổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm. S1, Phút 42, Mẫu giấy S2, Phút 42, Mẫu vải C1, Phút 42, Đối chứng"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 5,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "fdd48564f8d165173a0740df550563cadd2cc6cd63bfb5c744e0fc1316eeb545"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      226,
+      41,
+      610,
+      425
+    ],
+    "roi_bbox": [
+      400,
+      213,
+      436,
+      253
+    ],
+    "roi_xyxy_in_crop": [
+      174,
+      172,
+      210,
+      212
+    ],
+    "coverage": 0.3458962673611111,
+    "target_anchor": {
+      "x": 408,
+      "baseline_y": 243,
+      "align": "left"
+    },
+    "inputs_sha256": "fdd48564f8d165173a0740df550563cadd2cc6cd63bfb5c744e0fc1316eeb545"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nMức truyền công suất để thử tầng khuếch đại\nThiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nMẫu 1\n17 mW\nDây ngắn\nMẫu 2\n18 mW\nDây vừa\nMẫu 3\n19 mW\nDây dài\nĐoạn cấu hình\nnote = \"Nhận mẫu nếu công suất P {target} 18 mW.\"\nViệc cần làm\nXác định bản đo nằm ở ngưỡng. Giải thích\ncách xử lý khi đồng hồ làm tròn đến mW\ntrước khi chọn.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      226,
+      41,
+      610,
+      425
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mức truyền công suất để thử tầng khuếch đại",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        771,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Thiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1067,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu 1",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        248,
+        696,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "17 mW",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        825,
+        249,
+        894,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dây ngắn",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        246,
+        1121,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu 2",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        286,
+        696,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 mW",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        825,
+        287,
+        894,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dây vừa",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        286,
+        1108,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu 3",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        324,
+        697,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 mW",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        825,
+        325,
+        894,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dây dài",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        324,
+        1101,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        45,
+        178,
+        202,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "note = \"Nhận mẫu nếu công suất P ",
+      "x": 45,
+      "baseline_y": 243,
+      "bbox": [
+        46,
+        225,
+        396,
+        247
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " 18 mW.\"",
+      "x": 427,
+      "baseline_y": 243,
+      "bbox": [
+        439,
+        230,
+        512,
+        243
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        45,
+        273,
+        184,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xác định bản đo nằm ở ngưỡng. Giải thích",
+      "x": 45,
+      "baseline_y": 328,
+      "bbox": [
+        45,
+        305,
+        586,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cách xử lý khi đồng hồ làm tròn đến mW",
+      "x": 45,
+      "baseline_y": 363,
+      "bbox": [
+        46,
+        342,
+        566,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trước khi chọn.",
+      "x": 45,
+      "baseline_y": 398,
+      "bbox": [
+        45,
+        377,
+        234,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

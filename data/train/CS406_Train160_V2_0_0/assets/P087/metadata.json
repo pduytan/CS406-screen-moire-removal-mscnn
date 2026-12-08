@@ -1,0 +1,661 @@
+{
+  "pair_id": "P087",
+  "target_values": [
+    "lẻ",
+    "lẽ"
+  ],
+  "target_anchor": {
+    "x": 965,
+    "baseline_y": 434,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      968,
+      408,
+      992,
+      434
+    ],
+    [
+      968,
+      409,
+      992,
+      434
+    ]
+  ],
+  "allowed_target_bbox": [
+    968,
+    408,
+    992,
+    434
+  ],
+  "roi_bbox": [
+    958,
+    398,
+    1002,
+    444
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKý hiệu hạng mục của mẫu phân tầng\nTên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa.\nTạo tầng\nLấy mẫu\nTổng hợp\nTên tầng là mã phân loại. Kích thước tầng và\ncỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy.\nBảng mã giúp tách hai nhóm ngay cả khi một\ntên nhóm được đổi cách trình bày.\nTính tỷ lệ lấy của A và B theo quy mô từng\ntầng. Nếu cần gộp một đại lượng đo, ghi trọng\nsố theo quy mô thiết kế và điều kiện sử dụng.\nThử thay mã nhóm bằng nhãn tiếng Việt khác\ndấu rồi kiểm số đếm và nhóm gốc vẫn truy lại\nđược.\nTầng\nQuy mô\nCỡ lấy\nNhóm A\n120\n12\nNhóm B\n80\n16\nToàn bộ\n200\n28\nThiết kế bảng lấy mẫu hai tầng và giải thích vì\nsao không được lấy trung bình mã tầng.\nDữ kiện cần phân tích\nMã phân tầng được ghi “{target}”.\nTrình bày thứ tự kiểm: Tạo tầng → Lấy mẫu →\nTổng hợp.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1021,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        193,
+        616,
+        308
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        330,
+        610,
+        505
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        295,
+        1236,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        374,
+        1013,
+        439
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        459,
+        1223,
+        516
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Ký hiệu hạng mục của mẫu phân tầng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        685,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1021,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tạo tầng",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        34,
+        134,
+        113,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lấy mẫu",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        246,
+        133,
+        322,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tổng hợp",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        454,
+        134,
+        538,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên tầng là mã phân loại. Kích thước tầng và",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        193,
+        592,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        221,
+        616,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bảng mã giúp tách hai nhóm ngay cả khi một",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        253,
+        602,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tên nhóm được đổi cách trình bày.",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        31,
+        282,
+        460,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tính tỷ lệ lấy của A và B theo quy mô từng",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        30,
+        330,
+        564,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tầng. Nếu cần gộp một đại lượng đo, ghi trọng",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        31,
+        360,
+        610,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số theo quy mô thiết kế và điều kiện sử dụng.",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        32,
+        390,
+        603,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thử thay mã nhóm bằng nhãn tiếng Việt khác",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        30,
+        419,
+        605,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu rồi kiểm số đếm và nhóm gốc vẫn truy lại",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        32,
+        448,
+        603,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được.",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        32,
+        481,
+        98,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tầng",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        133,
+        709,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy mô",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        925,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cỡ lấy",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        133,
+        1113,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhóm A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        172,
+        740,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "120",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        885,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1053,
+        173,
+        1075,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhóm B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        210,
+        739,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "80",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        872,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1053,
+        211,
+        1076,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Toàn bộ",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        660,
+        248,
+        741,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "200",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        885,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1076,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thiết kế bảng lấy mẫu hai tầng và giải thích vì",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        295,
+        1236,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sao không được lấy trung bình mã tầng.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        327,
+        1154,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 393,
+      "bbox": [
+        657,
+        374,
+        895,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã phân tầng được ghi “",
+      "x": 655,
+      "baseline_y": 434,
+      "bbox": [
+        657,
+        414,
+        963,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 994,
+      "baseline_y": 434,
+      "bbox": [
+        996,
+        416,
+        1013,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tạo tầng → Lấy mẫu →",
+      "x": 655,
+      "baseline_y": 481,
+      "bbox": [
+        654,
+        459,
+        1223,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tổng hợp.",
+      "x": 655,
+      "baseline_y": 511,
+      "bbox": [
+        654,
+        490,
+        778,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5068250868055556,
+    "coverage_70_80": false,
+    "M_pixels": 50,
+    "R_pixels": 2024,
+    "visible_word_count": 197,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      388,
+      399
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tạo tầng",
+      "Lấy mẫu",
+      "Tổng hợp"
+    ],
+    "table": {
+      "headers": [
+        "Tầng",
+        "Quy mô",
+        "Cỡ lấy"
+      ],
+      "rows": [
+        [
+          "Nhóm A",
+          "120",
+          "12"
+        ],
+        [
+          "Nhóm B",
+          "80",
+          "16"
+        ],
+        [
+          "Toàn bộ",
+          "200",
+          "28"
+        ]
+      ]
+    },
+    "analysis": "Tên tầng là mã phân loại. Kích thước tầng và cỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy. Bảng mã giúp tách hai nhóm ngay cả khi một tên nhóm được đổi cách trình bày.",
+    "detail": "Tính tỷ lệ lấy của A và B theo quy mô từng tầng. Nếu cần gộp một đại lượng đo, ghi trọng số theo quy mô thiết kế và điều kiện sử dụng. Thử thay mã nhóm bằng nhãn tiếng Việt khác dấu rồi kiểm số đếm và nhóm gốc vẫn truy lại được.",
+    "intro": "Tên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa.",
+    "figure": "mapping",
+    "concept": "Thiết kế bảng lấy mẫu hai tầng và giải thích vì sao không được lấy trung bình mã tầng.",
+    "task": "Mã phân tầng được ghi “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Tạo tầng → Lấy mẫu → Tổng hợp."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "47d36334f4b5a0e5a6f4b4c74555ab93549032ad990bee9a19f975e638bcdb16",
+    "v1.png": "7b31b3443a0f65bf5345c9fa47754ca005a3597d8a684f3592dc861bc20399bf",
+    "R.png": "d8967c9e0f952f7e3e9a1f2f00aa63d20c0ed9902c395a90970791216e0a81cd",
+    "M.png": "5c5cfa58984f150acd9a71242cdf9bb7505ad0f4dcb71267c8172bc31143c076",
+    "common_canvas.png": "35f0749f1d01b4a97365a56974d68443489482940bee2c0f429556f8c5354fc3",
+    "target_alpha_v0.png": "2ed30fa07fb2c7531f0c492da4e9bc4603bc3dc89cea94d5cf3f82387b5b7578",
+    "target_alpha_v1.png": "a553d7f18529b0e747f666a329bf923e1b068245f9150534ac622a3297659487",
+    "transcript_v0.txt": "0950c565ea46f911e86df6f96ef715dd917dbd14cfaf4b63ca3d3d706cd75b5f",
+    "transcript_v1.txt": "a845bfc156a358073fb93bd89d0e86e99bdd418c016e6275fbdedf5e2502d03f"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F087",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    788,
+    229,
+    1172,
+    613
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

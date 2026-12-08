@@ -1,0 +1,687 @@
+{
+  "pair_id": "P148",
+  "target_values": [
+    "mở",
+    "mỡ"
+  ],
+  "target_anchor": {
+    "x": 221,
+    "baseline_y": 330,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      222,
+      303,
+      259,
+      330
+    ],
+    [
+      222,
+      305,
+      259,
+      330
+    ]
+  ],
+  "allowed_target_bbox": [
+    222,
+    303,
+    259,
+    330
+  ],
+  "roi_bbox": [
+    212,
+    293,
+    269,
+    340
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nGõ nhãn có dấu sau khi quét\nBàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ.\nĐọc bản quét\nGõ nhãn\nKiểm Unicode\nTạo hai dạng biểu diễn tương đương của chuỗi\nđược giao, chuẩn hóa và so với chữ thay dấu thật.\nDữ kiện cần phân tích\nChuỗi kiểm là “{target}”.\nPhóng vùng chữ để định vị phần dấu trên và dấu\ndưới nếu có. Gõ lại nhãn theo ảnh nguồn rồi\nchuẩn hóa NFC trước khi lưu khóa so sánh. Hãy\ngiữ liên kết với ảnh quét để có căn cứ xem lại\ntrường hợp khó đọc.\nTrường\nDữ liệu\nKiểm gì\nẢnh gốc\nVùng nhãn\nVị trí dấu\nRaw\nChuỗi nhận\ndạng\nSo hình chữ\nNFC\nChuỗi chuẩn\nhóa\nSo mã khi lưu\nTrình bày thứ tự kiểm: Đọc bản quét → Gõ\nnhãn → Kiểm Unicode.\nHai biểu diễn Unicode có thể cùng hình\nchữ. Bảng kiểm từng mã Unicode giúp xác\nnhận bước chuẩn hóa. Với cặp nhãn có dấu\nkhác nhau, lưu riêng mỗi nhãn và ghi vùng\nảnh cụ thể để người thứ hai kiểm độc lập.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1084,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        191,
+        657,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        270,
+        278,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        356,
+        642,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        324
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        344,
+        1219,
+        395
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        420,
+        1235,
+        567
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Gõ nhãn có dấu sau khi quét",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        526,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1084,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc bản quét",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        135,
+        155,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gõ nhãn",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        135,
+        333,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm Unicode",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        134,
+        607,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo hai dạng biểu diễn tương đương của chuỗi",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        191,
+        612,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được giao, chuẩn hóa và so với chữ thay dấu thật.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        222,
+        657,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chuỗi kiểm là “",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        308,
+        219,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 259,
+      "baseline_y": 330,
+      "bbox": [
+        261,
+        312,
+        278,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phóng vùng chữ để định vị phần dấu trên và dấu",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        33,
+        356,
+        642,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồi",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        32,
+        387,
+        579,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuẩn hóa NFC trước khi lưu khóa so sánh. Hãy",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        32,
+        416,
+        621,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữ liên kết với ảnh quét để có căn cứ xem lại",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        32,
+        446,
+        599,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trường hợp khó đọc.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        31,
+        477,
+        281,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        700,
+        134,
+        770,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        956,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm gì",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1147,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh gốc",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        168,
+        782,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vùng nhãn",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        887,
+        172,
+        995,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vị trí dấu",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1073,
+        171,
+        1163,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Raw",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        743,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi nhận",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        210,
+        1000,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dạng",
+      "x": 887,
+      "baseline_y": 251,
+      "bbox": [
+        888,
+        236,
+        936,
+        255
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So hình chữ",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1193,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "NFC",
+      "x": 701,
+      "baseline_y": 288,
+      "bbox": [
+        702,
+        273,
+        741,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi chuẩn",
+      "x": 887,
+      "baseline_y": 288,
+      "bbox": [
+        888,
+        271,
+        1011,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hóa",
+      "x": 887,
+      "baseline_y": 313,
+      "bbox": [
+        888,
+        297,
+        923,
+        313
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So mã khi lưu",
+      "x": 1073,
+      "baseline_y": 288,
+      "bbox": [
+        1074,
+        272,
+        1208,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc bản quét → Gõ",
+      "x": 695,
+      "baseline_y": 365,
+      "bbox": [
+        694,
+        344,
+        1219,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhãn → Kiểm Unicode.",
+      "x": 695,
+      "baseline_y": 395,
+      "bbox": [
+        697,
+        374,
+        972,
+        395
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai biểu diễn Unicode có thể cùng hình",
+      "x": 695,
+      "baseline_y": 442,
+      "bbox": [
+        697,
+        420,
+        1186,
+        447
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chữ. Bảng kiểm từng mã Unicode giúp xác",
+      "x": 695,
+      "baseline_y": 472,
+      "bbox": [
+        696,
+        451,
+        1225,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhận bước chuẩn hóa. Với cặp nhãn có dấu",
+      "x": 695,
+      "baseline_y": 502,
+      "bbox": [
+        697,
+        481,
+        1235,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác nhau, lưu riêng mỗi nhãn và ghi vùng",
+      "x": 695,
+      "baseline_y": 532,
+      "bbox": [
+        697,
+        510,
+        1231,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ảnh cụ thể để người thứ hai kiểm độc lập.",
+      "x": 695,
+      "baseline_y": 562,
+      "bbox": [
+        696,
+        541,
+        1215,
+        567
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5245627170138889,
+    "coverage_70_80": false,
+    "M_pixels": 66,
+    "R_pixels": 2679,
+    "visible_word_count": 206,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      385,
+      450
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc bản quét",
+      "Gõ nhãn",
+      "Kiểm Unicode"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Dữ liệu",
+        "Kiểm gì"
+      ],
+      "rows": [
+        [
+          "Ảnh gốc",
+          "Vùng nhãn",
+          "Vị trí dấu"
+        ],
+        [
+          "Raw",
+          "Chuỗi nhận dạng",
+          "So hình chữ"
+        ],
+        [
+          "NFC",
+          "Chuỗi chuẩn hóa",
+          "So mã khi lưu"
+        ]
+      ]
+    },
+    "analysis": "Phóng vùng chữ để định vị phần dấu trên và dấu dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồi chuẩn hóa NFC trước khi lưu khóa so sánh. Hãy giữ liên kết với ảnh quét để có căn cứ xem lại trường hợp khó đọc.",
+    "detail": "Hai biểu diễn Unicode có thể cùng hình chữ. Bảng kiểm từng mã Unicode giúp xác nhận bước chuẩn hóa. Với cặp nhãn có dấu khác nhau, lưu riêng mỗi nhãn và ghi vùng ảnh cụ thể để người thứ hai kiểm độc lập.",
+    "intro": "Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ.",
+    "figure": "mapping",
+    "concept": "Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật.",
+    "task": "Chuỗi kiểm là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đọc bản quét → Gõ nhãn → Kiểm Unicode."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "0d38ddcbb25018549ea3c62f86d5878773199a87514bdc21adf8e8cfe24e803f",
+    "v1.png": "92bc7fa6b1db4b875e1acdf3aa5f3866d3a18cf435116a50a07db70325ed9a90",
+    "R.png": "3153f2ef5ee0a23341179325137512b44c8222c7c3b19e50f8a5dd4c554f43e8",
+    "M.png": "86c4e5fd26f03ae40ee983f7bdd81261c589fb184d6440bd67d697e158583157",
+    "common_canvas.png": "e0e5be9cbb2a0b0ecb65932c930f5b1d104a607e7f643416bd27f885e0cc8fe4",
+    "target_alpha_v0.png": "c71462fea4027239e15386784d601c9782991242dab1b194396611d05416c04e",
+    "target_alpha_v1.png": "c976335bdedd2373f6f0ab7a9cb0da7a22122d69b64f26421673f3c77251e0ec",
+    "transcript_v0.txt": "7809ccc1b6e35000867360baf8cd00115e89ab8bafc8909dd3aed909658e49b4",
+    "transcript_v1.txt": "4dd72968f491105da62877d1444cf23e43aced52ebcedc5a30bac8b6a4e7a50f"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F148",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    48,
+    124,
+    432,
+    508
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

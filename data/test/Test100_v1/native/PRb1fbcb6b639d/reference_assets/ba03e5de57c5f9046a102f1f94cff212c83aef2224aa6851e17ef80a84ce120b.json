@@ -1,0 +1,569 @@
+{
+  "design": {
+    "title": "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Chiều cao đã ghi là {target} mm.",
+    "target_values": [
+      "1.92",
+      "192"
+    ],
+    "learning_goal": "Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằm trong khung minh họa.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 25,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2"
+    },
+    "content": {
+      "intro": "Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và chú giải ở tỉ lệ khác.",
+      "task": "Chiều cao đã ghi là {target} mm.",
+      "analysis": "Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằm trong khung minh họa. Đổi cm của trang về cùng đơn vị với ký hiệu. Đọc kích thước khung minh họa từ bảng để xác định tỉ lệ theo hai toàn phần.",
+      "data": [
+        [
+          "Trang",
+          "42 cm",
+          "Khổ lớn"
+        ],
+        [
+          "Khung",
+          "24 cm",
+          "Minh họa"
+        ],
+        [
+          "Dấu",
+          "Theo đề",
+          "Ghi chú"
+        ]
+      ],
+      "detail": "Tỉ lệ là đại lượng không có đơn vị. Khi ghi bằng phần trăm, lưu cả mẫu số để phân biệt tỉ lệ theo trang và theo khung."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-034",
+    "reservation_id": "TEST-034",
+    "source_line": 34,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F034",
+    "source_content_id": "cs406-test100-v1:C034",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Chiều cao đã ghi là {target} mm.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+      "Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và chú giải ở tỉ lệ khác.",
+      "Chiều cao đã ghi là {target} mm.",
+      "Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằm trong khung minh họa. Đổi cm của trang về cùng đơn vị với ký hiệu. Đọc kích thước khung minh họa từ bảng để xác định tỉ lệ theo hai toàn phần.",
+      "Tỉ lệ là đại lượng không có đơn vị. Khi ghi bằng phần trăm, lưu cả mẫu số để phân biệt tỉ lệ theo trang và theo khung.",
+      "Trang, 42 cm, Khổ lớn",
+      "Khung, 24 cm, Minh họa",
+      "Dấu, Theo đề, Ghi chú"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      767,
+      329,
+      1151,
+      713
+    ],
+    "roi_bbox": [
+      917,
+      500,
+      1002,
+      543
+    ],
+    "roi_xyxy_in_crop": [
+      150,
+      171,
+      235,
+      214
+    ],
+    "coverage": 0.6664789496527778,
+    "target_anchor": {
+      "x": 924,
+      "baseline_y": 533,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nKích cỡ mẫu hình dấu kiểm trong bản chú thích\nBản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và\nchú giải ở tỉ lệ khác.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nTrang\n42 cm\nKhổ lớn\nKhung\n24 cm\nMinh họa\nDấu\nTheo đề\nGhi chú\nĐọc các mốc trong bảng\nTrang\nKhung\nDấu\nViệc cần làm\nQuy đổi ra cm. Tính tỷ lệ so với chiều cao\ntrang 42 cm và kiểm ký hiệu vẫn nằm\ntrong khung minh họa. Đổi cm của trang\nvề cùng đơn vị với ký hiệu. Đọc kích thước\nkhung minh họa từ bảng để xác định tỉ lệ\ntheo hai toàn phần.\nĐiều kiện hoặc biểu thức\nChiều cao đã ghi là {target} mm.\nĐối chiếu phép đo hoặc bản ghi\nTỉ lệ là đại lượng không có đơn vị. Khi ghi bằng phần trăm, lưu cả mẫu số để phân biệt tỉ lệ\ntheo trang và theo khung.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      767,
+      329,
+      1151,
+      713
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        800,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1222,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "chú giải ở tỉ lệ khác.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        286,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        50,
+        281,
+        107,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "42 cm",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        281,
+        298,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khổ lớn",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        279,
+        514,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        114,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24 cm",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        298,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Minh họa",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        319,
+        532,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dấu",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        355,
+        89,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        355,
+        317,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        356,
+        517,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Trang",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        76,
+        451,
+        132,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Khung",
+      "x": 317,
+      "baseline_y": 531,
+      "bbox": [
+        318,
+        517,
+        376,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Dấu",
+      "x": 557,
+      "baseline_y": 554,
+      "bbox": [
+        558,
+        538,
+        595,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Quy đổi ra cm. Tính tỷ lệ so với chiều cao",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        235,
+        1207,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trang 42 cm và kiểm ký hiệu vẫn nằm",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        677,
+        269,
+        1166,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trong khung minh họa. Đổi cm của trang",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        677,
+        305,
+        1199,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "về cùng đơn vị với ký hiệu. Đọc kích thước",
+      "x": 677,
+      "baseline_y": 362,
+      "bbox": [
+        677,
+        341,
+        1218,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khung minh họa từ bảng để xác định tỉ lệ",
+      "x": 677,
+      "baseline_y": 397,
+      "bbox": [
+        679,
+        375,
+        1206,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "theo hai toàn phần.",
+      "x": 677,
+      "baseline_y": 432,
+      "bbox": [
+        677,
+        411,
+        927,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 492,
+      "bbox": [
+        677,
+        473,
+        951,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chiều cao đã ghi là ",
+      "x": 677,
+      "baseline_y": 533,
+      "bbox": [
+        678,
+        513,
+        915,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mm.",
+      "x": 994,
+      "baseline_y": 533,
+      "bbox": [
+        1004,
+        519,
+        1056,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 601,
+      "bbox": [
+        45,
+        582,
+        392,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tỉ lệ là đại lượng không có đơn vị. Khi ghi bằng phần trăm, lưu cả mẫu số để phân biệt tỉ lệ",
+      "x": 45,
+      "baseline_y": 636,
+      "bbox": [
+        44,
+        614,
+        1181,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "theo trang và theo khung.",
+      "x": 45,
+      "baseline_y": 670,
+      "bbox": [
+        45,
+        650,
+        370,
+        675
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

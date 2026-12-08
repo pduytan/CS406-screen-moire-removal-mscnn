@@ -1,0 +1,517 @@
+{
+  "design": {
+    "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Chấp nhận nếu độ lệch sắc độ d {target} 11.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 11,
+      "file_sha256": "8eb3e0d3ad4a94327daf38ca285bf780960f5378b0617401f0cd3d9b06983e44"
+    },
+    "content": {
+      "intro": "Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải.",
+      "task": "Chấp nhận nếu độ lệch sắc độ d {target} 11.",
+      "analysis": "Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ lệch được giữ trên cùng thang để có thể so dải sáng và dải tối.",
+      "data": [
+        [
+          "A",
+          "10",
+          "Dải sáng"
+        ],
+        [
+          "B",
+          "11",
+          "Dải giữa"
+        ],
+        [
+          "C",
+          "12",
+          "Dải tối"
+        ]
+      ],
+      "detail": "Nếu thay nguồn chiếu, hoàn thành lại đọc tham chiếu trước. Ghi độ lệch gốc để người kiểm có thể áp lại điều kiện trên bảng."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-062",
+    "reservation_id": "TEST-062",
+    "source_line": 62,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F062",
+    "source_content_id": "cs406-test100-v1:C062",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Chấp nhận nếu độ lệch sắc độ d {target} 11.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Giữ màu mực trong ranh dải hiệu chỉnh",
+      "Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải.",
+      "Chấp nhận nếu độ lệch sắc độ d {target} 11.",
+      "Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ lệch được giữ trên cùng thang để có thể so dải sáng và dải tối.",
+      "Nếu thay nguồn chiếu, hoàn thành lại đọc tham chiếu trước. Ghi độ lệch gốc để người kiểm có thể áp lại điều kiện trên bảng.",
+      "A, 10, Dải sáng",
+      "B, 11, Dải giữa",
+      "C, 12, Dải tối"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      896,
+      328,
+      1280,
+      712
+    ],
+    "roi_bbox": [
+      1079,
+      503,
+      1117,
+      538
+    ],
+    "roi_xyxy_in_crop": [
+      183,
+      175,
+      221,
+      210
+    ],
+    "coverage": 0.5733148871527778,
+    "target_anchor": {
+      "x": 1087,
+      "baseline_y": 528,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nGiữ màu mực trong ranh dải hiệu chỉnh\nMáy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so\nba dải.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n10\nDải sáng\nB\n11\nDải giữa\nC\n12\nDải tối\nViệc cần làm\nRà mức 10, 11, 12 rồi xác định có phải\nhiệu chỉnh dải đúng biên. Giữ điều kiện\nchiếu trắng trong báo cáo. Lấy miếng\ngiấy chuẩn ở đầu mỗi ca. Chỉ số độ lệch\nđược giữ trên cùng thang để có thể so dải\nsáng và dải tối.\nÔ cần đọc\nChấp nhận nếu độ lệch sắc độ d {target} 11.\nĐối chiếu phép đo hoặc bản ghi\nNếu thay nguồn chiếu, hoàn thành lại đọc tham chiếu trước. Ghi độ lệch gốc để người kiểm có\nthể áp lại điều kiện trên bảng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      896,
+      328,
+      1280,
+      712
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giữ màu mực trong ranh dải hiệu chỉnh",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        65,
+        669,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1200,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "ba dải.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        143,
+        124,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        239,
+        281,
+        262,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dải sáng",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        280,
+        526,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        239,
+        319,
+        261,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dải giữa",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        318,
+        523,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        239,
+        357,
+        261,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dải tối",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        355,
+        504,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Rà mức 10, 11, 12 rồi xác định có phải",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        679,
+        236,
+        1175,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiệu chỉnh dải đúng biên. Giữ điều kiện",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        271,
+        1179,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chiếu trắng trong báo cáo. Lấy miếng",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        678,
+        304,
+        1161,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giấy chuẩn ở đầu mỗi ca. Chỉ số độ lệch",
+      "x": 677,
+      "baseline_y": 362,
+      "bbox": [
+        678,
+        340,
+        1189,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "được giữ trên cùng thang để có thể so dải",
+      "x": 677,
+      "baseline_y": 397,
+      "bbox": [
+        678,
+        375,
+        1216,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "sáng và dải tối.",
+      "x": 677,
+      "baseline_y": 432,
+      "bbox": [
+        678,
+        411,
+        874,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 492,
+      "bbox": [
+        678,
+        471,
+        785,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chấp nhận nếu độ lệch sắc độ d ",
+      "x": 677,
+      "baseline_y": 528,
+      "bbox": [
+        678,
+        507,
+        1077,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 11.",
+      "x": 1109,
+      "baseline_y": 528,
+      "bbox": [
+        1119,
+        510,
+        1155,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 583,
+      "bbox": [
+        45,
+        564,
+        392,
+        588
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu thay nguồn chiếu, hoàn thành lại đọc tham chiếu trước. Ghi độ lệch gốc để người kiểm có",
+      "x": 45,
+      "baseline_y": 618,
+      "bbox": [
+        47,
+        597,
+        1224,
+        623
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thể áp lại điều kiện trên bảng.",
+      "x": 45,
+      "baseline_y": 652,
+      "bbox": [
+        45,
+        631,
+        420,
+        657
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

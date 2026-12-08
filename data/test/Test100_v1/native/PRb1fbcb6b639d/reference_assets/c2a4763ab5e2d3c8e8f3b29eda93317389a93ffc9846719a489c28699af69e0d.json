@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "label = \"segments_a {target} segments_b\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 17,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "02ac02d8acb78db9d98cfa35dbe5052a28d659912b262353ca4bf8b402dca9ce"
+    },
+    "content": {
+      "intro": "Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên.",
+      "task": "label = \"segments_a {target} segments_b\"",
+      "analysis": "Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất.",
+      "data": [
+        [
+          "A",
+          "4",
+          "5"
+        ],
+        [
+          "B",
+          "6",
+          "6"
+        ],
+        [
+          "C",
+          "8",
+          "3"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-080",
+    "reservation_id": "TEST-080",
+    "source_line": 80,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F080",
+    "source_content_id": "cs406-test100-v1:C080",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "label = \"segments_a {target} segments_b\"",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "code_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Dòng hiển thị so hai chiều dài đường dẫn giả",
+      "Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên.",
+      "label = \"segments_a {target} segments_b\"",
+      "Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất.",
+      "A, 4, 5",
+      "B, 6, 6",
+      "C, 8, 3"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Dòng hiển thị so hai chiều dài đường dẫn giả\nHai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên.\nlabel = \"segments_a - segments_b\"\nGiải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất.\nA, 4, 5\nB, 6, 6\nC, 8, 3",
+      "v1": "Dòng hiển thị so hai chiều dài đường dẫn giả\nHai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên.\nlabel = \"segments_a = segments_b\"\nGiải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất.\nA, 4, 5\nB, 6, 6\nC, 8, 3"
+    },
+    "source_review": {
+      "pair_id": "TEST-080",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc quan hệ giữa hai chiều dài đường dẫn trong môi trường giả lập. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-100 (Đối chiếu số đoạn có chuyển giọng trong bản đọc).",
+      "nearest": {
+        "train": {
+          "pair_id": "P140",
+          "score": 0.043068,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+        },
+        "val": {
+          "pair_id": "VAL-033",
+          "score": 0.045776,
+          "title": "Cân đối hai tải đặt trên cầu cân",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+        },
+        "test": {
+          "pair_id": "TEST-100",
+          "score": 0.064413,
+          "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+          "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P140",
+            "score": 0.043068,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.041969,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P154",
+            "score": 0.041344,
+            "title": "Độ dài còn lại hai dòng OCR",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "score": 0.045776,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.042248,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-009",
+            "score": 0.038645,
+            "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Tên điểm chứa mẫu cho nhật ký vườn ươm Trạm vườn ươm đưa một nhãn chữ vào phiếu lấy mẫu, đi cùng mã luống và số khay. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L04 Khay 3 Húng L08 Khay 3 Cải L19 Khay 6 Mùi Đoạn cấu hình tag = \"{target}\" Việc cần làm Tìm bản ghi theo cả mã luống và khay. Ghi lại nhãn dưới dạng chuỗi Unicode để tìm lại sau mùa gieo. Đối chiếu phép đo hoặc bản ghi Số khay trùng giữa hai"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-100",
+            "score": 0.064413,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          },
+          {
+            "pair_id": "TEST-077",
+            "score": 0.046908,
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "text_preview": "Kiểm hai số người đổi chỗ trong bàn tròn Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên. Dòng kiểm là m_A {target} m_B. Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau. A, 9, 8 B, 6, 6 C, 4, 7"
+          },
+          {
+            "pair_id": "TEST-070",
+            "score": 0.044895,
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 17,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "02ac02d8acb78db9d98cfa35dbe5052a28d659912b262353ca4bf8b402dca9ce"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      666,
+      66,
+      1050,
+      450
+    ],
+    "roi_bbox": [
+      842,
+      245,
+      875,
+      272
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      179,
+      209,
+      206
+    ],
+    "coverage": 0.38522786458333336,
+    "target_anchor": {
+      "x": 851,
+      "baseline_y": 268,
+      "align": "left"
+    },
+    "inputs_sha256": "02ac02d8acb78db9d98cfa35dbe5052a28d659912b262353ca4bf8b402dca9ce"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nDòng hiển thị so hai chiều dài đường dẫn giả\nHai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có\ntên.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n4\n5\nB\n6\n6\nC\n8\n3\nĐoạn cấu hình\nlabel = \"segments_a {target} segments_b\"\nViệc cần làm\nGiải thích ký hiệu trong dòng cho ba ca. Khi\nhai đường dẫn có cùng số đoạn, kiểm đoạn\nkhác nhau trước khi hợp nhất.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      666,
+      66,
+      1050,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        757,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1231,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "tên.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        144,
+        88,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        235,
+        281,
+        247,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        281,
+        430,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        247,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        319,
+        431,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        247,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        357,
+        431,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        788,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"segments_a ",
+      "x": 631,
+      "baseline_y": 268,
+      "bbox": [
+        632,
+        254,
+        839,
+        272
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " segments_b\"",
+      "x": 867,
+      "baseline_y": 268,
+      "bbox": [
+        879,
+        254,
+        996,
+        272
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 318,
+      "bbox": [
+        631,
+        299,
+        770,
+        323
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giải thích ký hiệu trong dòng cho ba ca. Khi",
+      "x": 631,
+      "baseline_y": 354,
+      "bbox": [
+        632,
+        333,
+        1192,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hai đường dẫn có cùng số đoạn, kiểm đoạn",
+      "x": 631,
+      "baseline_y": 389,
+      "bbox": [
+        633,
+        367,
+        1188,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khác nhau trước khi hợp nhất.",
+      "x": 631,
+      "baseline_y": 424,
+      "bbox": [
+        633,
+        403,
+        1014,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

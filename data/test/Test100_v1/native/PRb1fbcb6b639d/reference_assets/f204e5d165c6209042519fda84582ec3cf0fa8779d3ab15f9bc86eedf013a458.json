@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Dòng cần đọc là d_A {target} d_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 24,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "825679deaca6798b67b20f09ff96f7163f4a39a4b9fda0f99ed635325a955cbe"
+    },
+    "content": {
+      "intro": "Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai.",
+      "task": "Dòng cần đọc là d_A {target} d_B.",
+      "analysis": "Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng.",
+      "data": [
+        [
+          "A",
+          "5 đoạn",
+          "4 đoạn"
+        ],
+        [
+          "B",
+          "7 đoạn",
+          "7 đoạn"
+        ],
+        [
+          "C",
+          "8 đoạn",
+          "9 đoạn"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-100",
+    "reservation_id": "TEST-100",
+    "source_line": 100,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F100",
+    "source_content_id": "cs406-test100-v1:C100",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Dòng cần đọc là d_A {target} d_B.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+      "Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai.",
+      "Dòng cần đọc là d_A {target} d_B.",
+      "Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng.",
+      "A, 5 đoạn, 4 đoạn",
+      "B, 7 đoạn, 7 đoạn",
+      "C, 8 đoạn, 9 đoạn"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đối chiếu số đoạn có chuyển giọng trong bản đọc\nHai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai.\nDòng cần đọc là d_A - d_B.\nGiải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng.\nA, 5 đoạn, 4 đoạn\nB, 7 đoạn, 7 đoạn\nC, 8 đoạn, 9 đoạn",
+      "v1": "Đối chiếu số đoạn có chuyển giọng trong bản đọc\nHai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai.\nDòng cần đọc là d_A = d_B.\nGiải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng.\nA, 5 đoạn, 4 đoạn\nB, 7 đoạn, 7 đoạn\nC, 8 đoạn, 9 đoạn"
+    },
+    "source_review": {
+      "pair_id": "TEST-100",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so số đoạn chuyển giọng giữa hai bản đọc. Đã đối chiếu với P080 (Đối chiếu số phiếu treo hai ca), VAL-039 (Biểu thức đối chiếu hai mức nước mưa theo ngày), TEST-080 (Dòng hiển thị so hai chiều dài đường dẫn giả).",
+      "nearest": {
+        "train": {
+          "pair_id": "P080",
+          "score": 0.045637,
+          "title": "Đối chiếu số phiếu treo hai ca",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển "
+        },
+        "val": {
+          "pair_id": "VAL-039",
+          "score": 0.039728,
+          "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+        },
+        "test": {
+          "pair_id": "TEST-080",
+          "score": 0.064413,
+          "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+          "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P080",
+            "score": 0.045637,
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển "
+          },
+          {
+            "pair_id": "P154",
+            "score": 0.043967,
+            "title": "Độ dài còn lại hai dòng OCR",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.041392,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-039",
+            "score": 0.039728,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.038635,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.037005,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "score": 0.064413,
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+          },
+          {
+            "pair_id": "TEST-091",
+            "score": 0.056759,
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+          },
+          {
+            "pair_id": "TEST-090",
+            "score": 0.049178,
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 24,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "825679deaca6798b67b20f09ff96f7163f4a39a4b9fda0f99ed635325a955cbe"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      713,
+      64,
+      1097,
+      448
+    ],
+    "roi_bbox": [
+      886,
+      243,
+      925,
+      270
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.3886176215277778,
+    "target_anchor": {
+      "x": 895,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "825679deaca6798b67b20f09ff96f7163f4a39a4b9fda0f99ed635325a955cbe"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nĐối chiếu số đoạn có chuyển giọng trong bản đọc\nHai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc\ngiọng cho cả hai.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n5 đoạn\n4 đoạn\nB\n7 đoạn\n7 đoạn\nC\n8 đoạn\n9 đoạn\nDữ kiện của bài\nDòng cần đọc là d_A {target} d_B.\nViệc cần làm\nGiải biểu thức theo ký hiệu. Khi hai tổng\ntrùng, ghi chỉ số đoạn khác nhau về thời điểm\nđổi giọng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      713,
+      64,
+      1097,
+      448
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        63,
+        837,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1196,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "giọng cho cả hai.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        248,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 đoạn",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        302,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 đoạn",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        419,
+        281,
+        486,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 đoạn",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        302,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 đoạn",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        319,
+        486,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 đoạn",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        302,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 đoạn",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        357,
+        486,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        633,
+        211,
+        801,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dòng cần đọc là d_A ",
+      "x": 631,
+      "baseline_y": 265,
+      "bbox": [
+        633,
+        245,
+        887,
+        271
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " d_B.",
+      "x": 917,
+      "baseline_y": 265,
+      "bbox": [
+        926,
+        246,
+        977,
+        271
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giải biểu thức theo ký hiệu. Khi hai tổng",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        632,
+        340,
+        1144,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trùng, ghi chỉ số đoạn khác nhau về thời điểm",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        631,
+        375,
+        1222,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đổi giọng.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        632,
+        410,
+        758,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

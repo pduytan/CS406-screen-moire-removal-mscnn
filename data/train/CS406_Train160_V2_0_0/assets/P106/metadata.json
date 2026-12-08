@@ -1,0 +1,674 @@
+{
+  "pair_id": "P106",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 738,
+    "baseline_y": 456,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      739,
+      448,
+      747,
+      450
+    ],
+    [
+      740,
+      444,
+      758,
+      451
+    ]
+  ],
+  "allowed_target_bbox": [
+    739,
+    444,
+    758,
+    451
+  ],
+  "roi_bbox": [
+    729,
+    434,
+    768,
+    461
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSo dịch chuyển hai đầu đo\nDịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí\nngoài gốc.\nChọn mốc\nĐọc hai đầu\nSo chuyển vị\nCả hai đầu đo dùng cùng gốc và chiều dương.\nĐộ dịch chung có thể khác không trong khi\nhiệu bằng không. Ghi các số đọc trước rồi mới\nđánh giá biểu thức để thấy mỗi đầu đã di\nchuyển bao nhiêu.\nVẽ một cơ cấu trong đó cả hai đầu cùng tịnh\ntiến và một cơ cấu giữ cả hai đầu ở vị trí 0.\nDùng thêm hàng C để kiểm tình huống chỉ một\nđầu đổi. Khi đo lại, xác nhận gốc của hai cảm\nbiến vẫn cùng mốc.\nCa\nx₁ (mm)\nx₂ (mm)\nA\n3\n3\nB\n0\n0\nC\n3\n0\nCho x₁,x₂ bằng 3,3 rồi 0,0 mm. Mô tả cơ cấu\ndịch chung trong mỗi trường hợp.\nDữ kiện cần phân tích\nXét x₁ {target} x₂ = 0.\nTrình bày thứ tự kiểm: Chọn mốc → Đọc hai\nđầu → So chuyển vị.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1205,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        151,
+        626,
+        188
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        220,
+        605,
+        365
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        387,
+        620,
+        532
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        323,
+        1206,
+        379
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        401,
+        895,
+        456
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        481,
+        1195,
+        537
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "So dịch chuyển hai đầu đo",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        39,
+        485,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1205,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ngoài gốc.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        142,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn mốc",
+      "x": 35,
+      "baseline_y": 176,
+      "bbox": [
+        36,
+        161,
+        125,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc hai đầu",
+      "x": 245,
+      "baseline_y": 176,
+      "bbox": [
+        245,
+        161,
+        351,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So chuyển vị",
+      "x": 455,
+      "baseline_y": 176,
+      "bbox": [
+        456,
+        161,
+        569,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cả hai đầu đo dùng cùng gốc và chiều dương.",
+      "x": 31,
+      "baseline_y": 240,
+      "bbox": [
+        32,
+        220,
+        605,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Độ dịch chung có thể khác không trong khi",
+      "x": 31,
+      "baseline_y": 270,
+      "bbox": [
+        31,
+        249,
+        568,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hiệu bằng không. Ghi các số đọc trước rồi mới",
+      "x": 31,
+      "baseline_y": 300,
+      "bbox": [
+        33,
+        279,
+        604,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đánh giá biểu thức để thấy mỗi đầu đã di",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        308,
+        546,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuyển bao nhiêu.",
+      "x": 31,
+      "baseline_y": 360,
+      "bbox": [
+        32,
+        339,
+        261,
+        365
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Vẽ một cơ cấu trong đó cả hai đầu cùng tịnh",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        31,
+        387,
+        587,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tiến và một cơ cấu giữ cả hai đầu ở vị trí 0.",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        31,
+        417,
+        567,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng thêm hàng C để kiểm tình huống chỉ một",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        33,
+        446,
+        620,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đầu đổi. Khi đo lại, xác nhận gốc của hai cảm",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        32,
+        476,
+        598,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "biến vẫn cùng mốc.",
+      "x": 31,
+      "baseline_y": 527,
+      "bbox": [
+        33,
+        505,
+        276,
+        532
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 661,
+      "baseline_y": 177,
+      "bbox": [
+        662,
+        162,
+        686,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x₁ (mm)",
+      "x": 847,
+      "baseline_y": 177,
+      "bbox": [
+        847,
+        162,
+        926,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x₂ (mm)",
+      "x": 1051,
+      "baseline_y": 177,
+      "bbox": [
+        1051,
+        162,
+        1130,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 215,
+      "bbox": [
+        661,
+        200,
+        675,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 215,
+      "bbox": [
+        848,
+        200,
+        859,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 1051,
+      "baseline_y": 215,
+      "bbox": [
+        1052,
+        200,
+        1063,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 253,
+      "bbox": [
+        662,
+        238,
+        674,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 253,
+      "bbox": [
+        848,
+        238,
+        859,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 253,
+      "bbox": [
+        1052,
+        238,
+        1063,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 291,
+      "bbox": [
+        662,
+        276,
+        674,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 291,
+      "bbox": [
+        848,
+        276,
+        859,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 291,
+      "bbox": [
+        1052,
+        276,
+        1063,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cho x₁,x₂ bằng 3,3 rồi 0,0 mm. Mô tả cơ cấu",
+      "x": 655,
+      "baseline_y": 344,
+      "bbox": [
+        656,
+        323,
+        1206,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dịch chung trong mỗi trường hợp.",
+      "x": 655,
+      "baseline_y": 374,
+      "bbox": [
+        656,
+        352,
+        1075,
+        379
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 420,
+      "bbox": [
+        657,
+        401,
+        895,
+        425
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét x₁ ",
+      "x": 655,
+      "baseline_y": 456,
+      "bbox": [
+        655,
+        436,
+        729,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " x₂ = 0.",
+      "x": 760,
+      "baseline_y": 456,
+      "bbox": [
+        768,
+        438,
+        852,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn mốc → Đọc hai",
+      "x": 655,
+      "baseline_y": 502,
+      "bbox": [
+        654,
+        481,
+        1195,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đầu → So chuyển vị.",
+      "x": 655,
+      "baseline_y": 532,
+      "bbox": [
+        656,
+        511,
+        906,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5443891059027778,
+    "coverage_70_80": false,
+    "M_pixels": 76,
+    "R_pixels": 1053,
+    "visible_word_count": 196,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      388,
+      393
+    ],
+    "body_start": 151
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn mốc",
+      "Đọc hai đầu",
+      "So chuyển vị"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "x₁ (mm)",
+        "x₂ (mm)"
+      ],
+      "rows": [
+        [
+          "A",
+          "3",
+          "3"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "3",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Cả hai đầu đo dùng cùng gốc và chiều dương. Độ dịch chung có thể khác không trong khi hiệu bằng không. Ghi các số đọc trước rồi mới đánh giá biểu thức để thấy mỗi đầu đã di chuyển bao nhiêu.",
+    "detail": "Vẽ một cơ cấu trong đó cả hai đầu cùng tịnh tiến và một cơ cấu giữ cả hai đầu ở vị trí 0. Dùng thêm hàng C để kiểm tình huống chỉ một đầu đổi. Khi đo lại, xác nhận gốc của hai cảm biến vẫn cùng mốc.",
+    "intro": "Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí ngoài gốc.",
+    "figure": "mapping",
+    "concept": "Cho x₁,x₂ bằng 3,3 rồi 0,0 mm. Mô tả cơ cấu dịch chung trong mỗi trường hợp.",
+    "task": "Xét x₁ {target} x₂ = 0.",
+    "practice": "Trình bày thứ tự kiểm: Chọn mốc → Đọc hai đầu → So chuyển vị."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "7d09d504e234b5bba3a79c745aa69c95dc808685e1266bef892f07fb6b92e8fd",
+    "v1.png": "7b2940c0fd764ec176ee2840f92ddb9e6fed3f43c995d2ab0fd40bedbeab7f89",
+    "R.png": "d3fbed1ae8f8ed0619b86e36599f9b9ee9c53a84e6ca16fdeeac53688a238889",
+    "M.png": "42b25d49d7afd06b4a68d4fafd1a2f2d1059bb3c04e6ede08cdccce8e6822b12",
+    "common_canvas.png": "f5d185cf68befb7551b7cc6e44495e92028d6a20061182e2028b1c61bef92517",
+    "target_alpha_v0.png": "0e36aec35f5a991719da84d6ebdc7401c9f443d89e8334ae3947f6cede581fdf",
+    "target_alpha_v1.png": "046981c3f812030acec3aa5c1a49451df4f0c58f1e5c559a03c64c87e7f85feb",
+    "transcript_v0.txt": "6e7368f0885aceac5342b1d64c81f62c9d7eb0227e40248538a07cecd232f50c",
+    "transcript_v1.txt": "a59d7c86caff1dd60b5d59c565151d8f2e358510b886596e3af5e5b808e62a5f"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F106",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    556,
+    255,
+    940,
+    639
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

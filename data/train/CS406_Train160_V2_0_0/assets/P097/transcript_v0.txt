@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Ngưỡng dùng tìm kiếm chỉ mục
+Ước lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn.
+Ước lượng
+Chọn nhánh
+Đo thời gian
+Lập bảng lựa chọn với n bằng 499, 500,
+501 và gợi ý cách đo chi phí hai nhánh.
+Trình bày thứ tự kiểm: Ước lượng → Chọn
+nhánh → Đo thời gian.
+Thử lặp lại phép đo trên cùng dữ liệu và
+tách trường hợp cache nóng, cache lạnh.
+Với đúng 500 hàng ước lượng, đọc ký hiệu
+đề trước khi chọn nhánh. Đổi ngưỡng và
+xem ảnh hưởng lên thời gian trung vị thay
+vì rút kết luận từ một truy vấn.
+Truy vấn
+n ước lượng
+Kết quả
+Q1
+499
+Tự chọn
+Q2
+500
+Đúng mốc
+Q3
+501
+Tự chọn
+Dữ kiện cần phân tích
+Dùng nhánh chỉ mục nếu ước lượng số bản ghi n
+> 500.
+Quy tắc này là giả định của bài để so hai nhánh.
+Thực thi chỉ mục hay quét đều cần trả cùng tập
+kết quả nếu triển khai đúng. Sau khi chọn, ghi cả
+số hàng ước lượng lẫn số hàng thực tế.

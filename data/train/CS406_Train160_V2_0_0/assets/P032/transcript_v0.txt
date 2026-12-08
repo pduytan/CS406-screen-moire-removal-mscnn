@@ -1,0 +1,47 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đồng dư và đại diện phần dư
+Đồng dư mô tả quan hệ giữa các số nguyên theo một mô đun, còn đẳng thức giữa các đại diện là quan hệ trên
+những số đã chọn. Cần giữ hai mức biểu diễn này riêng khi làm phép toán và kiểm điều kiện.
+0
+1
+2
+3
+4
+Cho m là số nguyên dương. Hai số nguyên a và b đồng dư
+theo m khi hiệu của chúng chia hết cho m. Mỗi lớp đồng
+dư có nhiều đại diện; một cách chọn thường dùng là phần
+dư trong khoảng từ 0 đến m-1. Sau khi đã chọn các đại
+diện chuẩn, có thể hỏi chúng bằng nhau như số nguyên
+hoặc có bằng không hay không.
+Dữ kiện cần phân tích
+Điều kiện kiểm tra: r - s = 0. Ở đây r và s là các đại diện
+phần dư chuẩn theo cùng mô đun m. Hãy phân tích các
+quan hệ số nguyên của dòng này. Không thay dấu bằng
+của điều kiện bằng ký hiệu đồng dư chỉ vì chủ đề đang nói
+về mô đun.
+a ≡ b (mod m) khi m chia hết a - b
+Số nguyên phụ
+Đại diện mod 5
+Quan sát
+7
+2
+Cùng lớp với 2
+-1
+4
+Đại diện không âm
+10
+0
+Chia hết cho 5
+Bảng đưa ví dụ phụ theo mô đun năm, không gán giá trị
+cho r hoặc s. Các đại diện khác nhau của cùng một lớp
+không nhất thiết bằng nhau như số nguyên. Khi cài đặt
+phép lấy phần dư với số âm, cần đọc quy tắc của ngôn ngữ
+hoặc thư viện đã dùng; không mặc định mọi phép chia
+nguyên đều chọn cùng một cặp thương và dư.
+Bài tập: chọn một mô đun nhỏ và lập bảng một số số
+nguyên với đại diện chuẩn của chúng. Dùng bảng ấy để
+phân biệt bằng nhau theo lớp và bằng nhau về giá trị. Sau
+đó tự chọn r, s để kiểm dòng điều kiện được giao. Ghi rõ
+miền của các đại diện và không dùng một kết luận đúng
+trên lớp tương đương thay cho một đẳng thức số nguyên
+chưa được chứng minh.

@@ -1,0 +1,46 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Chỉ mục đảo và truy vấn văn bản
+Chỉ mục đảo tổ chức dữ liệu từ mục từ đến những tài liệu chứa nó. Cấu trúc này hỗ trợ truy vấn mà không
+phải quét lại toàn bộ văn bản ở mỗi lần tìm. Bảng dùng các từ phụ độc lập; chưa có danh sách kết quả cho
+truy vấn của biến thể.
+Văn bản
+Tách và chuẩn hóa
+Khóa từ
+Danh sách tài liệu
+Mỗi mục từ có thể gắn với một danh sách định danh tài liệu,
+thường gọi là postings. Tùy mục đích, danh sách còn giữ số lần
+xuất hiện hoặc vị trí. Quy trình tạo chỉ mục phải nêu cách tách
+từ và chuẩn hóa. Truy vấn cần đi qua quy tắc tương thích với
+dữ liệu đã lập chỉ mục, nếu không cùng một chữ có thể bị tìm
+như hai khóa khác nhau.
+Bảng chỉ ra một khóa có thể xuất hiện ở nhiều tài liệu và hai
+khóa có thể cùng trỏ đến một tài liệu. Với truy vấn nhiều từ,
+phép giao hoặc hợp postings phải theo nghĩa truy vấn đã
+chọn. Một chỉ mục dùng mã tài liệu không tự cho biết đoạn
+văn phù hợp; muốn hiển thị ngữ cảnh, hệ thống cần giữ thêm
+vị trí hoặc truy cập lại tài liệu nguồn.
+Mục từ phụ
+Postings minh
+họa
+Ý nghĩa
+sông
+D01, D03
+Hai tài liệu
+núi
+D02
+Một tài liệu
+mây
+D01, D02
+Có tài liệu chung
+Dữ kiện cần phân tích
+Từ truy vấn q = “cỗ”. Hãy mô tả các bước biến q thành
+khóa tra cứu và những dữ liệu cần đọc khi trả lời.
+Không có kết quả postings của q trên trang. Giữ
+nguyên dấu của từ khi chưa có một chính sách tìm
+kiếm cho phép phép biến đổi khác.
+Bài tập: lập chỉ mục cho ba văn bản, thêm một văn
+bản mới rồi cập nhật các mục chịu ảnh hưởng. Kiểm
+khóa không có trong chỉ mục và khóa xuất hiện nhiều
+lần. Khi đổi chuẩn hóa, ghi phiên bản và tái lập chỉ
+mục; không sửa riêng kết quả tìm kiếm để che một
+quy tắc đã thay đổi.

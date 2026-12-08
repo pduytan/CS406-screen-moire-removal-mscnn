@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Từ khóa bài đọc trên thẻ trò chơi",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ khóa in ở góc thẻ là “{target}”.",
+    "target_values": [
+      "cua",
+      "của"
+    ],
+    "learning_goal": "Ghi số mặt thẻ và tập hợp chủ đề trước khi thống kê. Khi hai thẻ trùng từ, ghi hai khóa thẻ riêng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 7,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "7f146e7394689965b6f272a1ff28f1ce4f902755c5f0ca8dd73e7082d22fbfbb"
+    },
+    "content": {
+      "intro": "Bộ thẻ tự biên soạn có lối chia chủ đề, số mặt và một từ dẫn. Người đọc trả mục từ trước khi đối chiếu mặt sau.",
+      "task": "Từ khóa in ở góc thẻ là “{target}”.",
+      "analysis": "Ghi số mặt thẻ và tập hợp chủ đề trước khi thống kê. Khi hai thẻ trùng từ, ghi hai khóa thẻ riêng.",
+      "data": [
+        [
+          "C01",
+          "Mặt trước",
+          "Chim"
+        ],
+        [
+          "C04",
+          "Mặt sau",
+          "Cây"
+        ],
+        [
+          "C19",
+          "Mặt trước",
+          "Đồ gỗ"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-010",
+    "reservation_id": "TEST-010",
+    "source_line": 10,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F010",
+    "source_content_id": "cs406-test100-v1:C010",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Từ khóa in ở góc thẻ là “{target}”.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Từ khóa bài đọc trên thẻ trò chơi",
+      "Bộ thẻ tự biên soạn có lối chia chủ đề, số mặt và một từ dẫn. Người đọc trả mục từ trước khi đối chiếu mặt sau.",
+      "Từ khóa in ở góc thẻ là “{target}”.",
+      "Ghi số mặt thẻ và tập hợp chủ đề trước khi thống kê. Khi hai thẻ trùng từ, ghi hai khóa thẻ riêng.",
+      "C01, Mặt trước, Chim",
+      "C04, Mặt sau, Cây",
+      "C19, Mặt trước, Đồ gỗ"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Từ khóa bài đọc trên thẻ trò chơi\nBộ thẻ tự biên soạn có lối chia chủ đề, số mặt và một từ dẫn. Người đọc trả mục từ trước khi đối chiếu mặt sau.\nTừ khóa in ở góc thẻ là “cua”.\nGhi số mặt thẻ và tập hợp chủ đề trước khi thống kê. Khi hai thẻ trùng từ, ghi hai khóa thẻ riêng.\nC01, Mặt trước, Chim\nC04, Mặt sau, Cây\nC19, Mặt trước, Đồ gỗ",
+      "v1": "Từ khóa bài đọc trên thẻ trò chơi\nBộ thẻ tự biên soạn có lối chia chủ đề, số mặt và một từ dẫn. Người đọc trả mục từ trước khi đối chiếu mặt sau.\nTừ khóa in ở góc thẻ là “của”.\nGhi số mặt thẻ và tập hợp chủ đề trước khi thống kê. Khi hai thẻ trùng từ, ghi hai khóa thẻ riêng.\nC01, Mặt trước, Chim\nC04, Mặt sau, Cây\nC19, Mặt trước, Đồ gỗ"
+    },
+    "source_review": {
+      "pair_id": "TEST-010",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để ghép từ khóa bài đọc với thẻ trong trò chơi. Đã đối chiếu với P075 (Đồng bộ nhãn hai bảng theo dõi), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-099 (Đọc hai áp suất khi test máy nén mô phỏng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P075",
+          "score": 0.031973,
+          "title": "Đồng bộ nhãn hai bảng theo dõi",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đồng bộ nhãn hai bảng theo dõi Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join. Đọc hai bảng Nối khóa Đếm hàng Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột. Dữ kiện cần phân tích Khóa đối chiếu là “{target}”. Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng "
+        },
+        "val": {
+          "pair_id": "VAL-003",
+          "score": 0.030316,
+          "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+        },
+        "test": {
+          "pair_id": "TEST-099",
+          "score": 0.033322,
+          "title": "Đọc hai áp suất khi test máy nén mô phỏng",
+          "text_preview": "Đọc hai áp suất khi test máy nén mô phỏng Cùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị trước khi đối chiếu. note = \"Hiển thị p_mở {target} p_đóng.\" Ở mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất. Ca 1, 26 kPa, 29 kPa Ca 2, 30 kPa, 30 kPa Ca 3, 35 kPa, 34 kPa"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P075",
+            "score": 0.031973,
+            "title": "Đồng bộ nhãn hai bảng theo dõi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đồng bộ nhãn hai bảng theo dõi Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join. Đọc hai bảng Nối khóa Đếm hàng Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột. Dữ kiện cần phân tích Khóa đối chiếu là “{target}”. Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng "
+          },
+          {
+            "pair_id": "P115",
+            "score": 0.031916,
+            "title": "Từ khóa lọc phản hồi kho tư liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Từ khóa lọc phản hồi kho tư liệu Bộ lọc chính xác kiểm từ khóa nhập, cần ghi thao tác chuẩn hóa riêng để truy vết. Lưu truy vấn Lọc phản hồi Đếm hàng Đối chiếu hai truy vấn khác dấu trên tập phản hồi tự tạo rồi ghi số hàng và truy vấn gốc. Dữ kiện cần phân tích Từ khóa lưu ở bộ lọc là “{target}”. Bộ lọc tìm nguyên dạng trên trường nhãn của phiếu. Chuẩn hóa dạng Unicode trước phép so để "
+          },
+          {
+            "pair_id": "P042",
+            "score": 0.031255,
+            "title": "Từ khóa ảnh siêu dữ liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Từ khóa ảnh siêu dữ liệu Từ khóa được lưu độc lập với tên file và có thể dùng để lọc ảnh trước khi mở ảnh. Đọc EXIF Lập chỉ mục Tra từ Bảng minh họa danh mục ảnh có từ khóa do người dùng gán. Tìm kiếm chính xác giữ từng dấu. Phép tìm bỏ dấu tạo khóa phụ, nên cần dùng khóa gốc khi hiện kết quả và ghi thao tác tra cứu. Thêm một ảnh có từ khóa được nhập bằng ký tự kết hợp. Chuẩn hóa về NFC"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-003",
+            "score": 0.030316,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.028963,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          },
+          {
+            "pair_id": "VAL-022",
+            "score": 0.026346,
+            "title": "Bảng tuổi của các thư được xử lý trong ngày",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng tuổi của các thư được xử lý trong ngày Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H01 7 giờ Thư tay H06 8 giờ Bản sao H09 9 giờ Phiếu kèm Việc cần làm Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu. Ô cần đọc Tuổi thư a"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-099",
+            "score": 0.033322,
+            "title": "Đọc hai áp suất khi test máy nén mô phỏng",
+            "text_preview": "Đọc hai áp suất khi test máy nén mô phỏng Cùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị trước khi đối chiếu. note = \"Hiển thị p_mở {target} p_đóng.\" Ở mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất. Ca 1, 26 kPa, 29 kPa Ca 2, 30 kPa, 30 kPa Ca 3, 35 kPa, 34 kPa"
+          },
+          {
+            "pair_id": "TEST-003",
+            "score": 0.032134,
+            "title": "Chú giải màu trên bản đồ đường ẩm",
+            "text_preview": "Chú giải màu trên bản đồ đường ẩm Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu. Tên mục chú giải là “{target}”. Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu. D01, Xanh nhạt, Mức 1 D08, Xanh vừa, Mức 2 D11, Xanh đậm, Mức 3"
+          },
+          {
+            "pair_id": "TEST-024",
+            "score": 0.028436,
+            "title": "Tìm từ ở ô lưới bài đố chữ",
+            "text_preview": "Tìm từ ở ô lưới bài đố chữ Ô đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí. Khóa điền vào ô đích là “{target}”. Ghi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận. Ô 7, Hàng 2, Giao hàng 3 Ô 8, Hàng 4, Giao hàng 5 Ô 9, Hàng 6, Giao hàng 8"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 7,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "7f146e7394689965b6f272a1ff28f1ce4f902755c5f0ca8dd73e7082d22fbfbb"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      819,
+      223,
+      1203,
+      607
+    ],
+    "roi_bbox": [
+      974,
+      392,
+      1048,
+      438
+    ],
+    "roi_xyxy_in_crop": [
+      155,
+      169,
+      229,
+      215
+    ],
+    "coverage": 0.48532552083333336,
+    "target_anchor": {
+      "x": 983,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "inputs_sha256": "7f146e7394689965b6f272a1ff28f1ce4f902755c5f0ca8dd73e7082d22fbfbb"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nTừ khóa bài đọc trên thẻ trò chơi\nBộ thẻ tự biên soạn có lối chia chủ đề, số mặt và một từ dẫn. Người đọc trả mục từ trước khi đối\nchiếu mặt sau.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nC01\nMặt trước\nChim\nC04\nMặt sau\nCây\nC19\nMặt trước\nĐồ gỗ\nĐọc các mốc trong bảng\nC01\nC04\nC19\nViệc cần làm\nGhi số mặt thẻ và tập hợp chủ đề trước\nkhi thống kê. Khi hai thẻ trùng từ, ghi hai\nkhóa thẻ riêng.\nĐiều kiện hoặc biểu thức\nTừ khóa in ở góc thẻ là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      819,
+      223,
+      1203,
+      607
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Từ khóa bài đọc trên thẻ trò chơi",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        65,
+        568,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ thẻ tự biên soạn có lối chia chủ đề, số mặt và một từ dẫn. Người đọc trả mục từ trước khi đối",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1202,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "chiếu mặt sau.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        220,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C01",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        89,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt trước",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        280,
+        331,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chim",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        281,
+        492,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C04",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        90,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt sau",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        318,
+        313,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cây",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        318,
+        479,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C19",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        90,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt trước",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        356,
+        331,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đồ gỗ",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        441,
+        355,
+        500,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "C01",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        78,
+        451,
+        113,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C04",
+      "x": 317,
+      "baseline_y": 531,
+      "bbox": [
+        318,
+        517,
+        354,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C19",
+      "x": 557,
+      "baseline_y": 554,
+      "bbox": [
+        558,
+        540,
+        593,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi số mặt thẻ và tập hợp chủ đề trước",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        236,
+        1183,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khi thống kê. Khi hai thẻ trùng từ, ghi hai",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        271,
+        1203,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khóa thẻ riêng.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        871,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        677,
+        368,
+        951,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ khóa in ở góc thẻ là “",
+      "x": 677,
+      "baseline_y": 428,
+      "bbox": [
+        676,
+        408,
+        981,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1041,
+      "baseline_y": 428,
+      "bbox": [
+        1043,
+        410,
+        1060,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

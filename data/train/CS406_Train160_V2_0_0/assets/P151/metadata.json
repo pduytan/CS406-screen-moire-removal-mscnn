@@ -1,0 +1,687 @@
+{
+  "pair_id": "P151",
+  "target_values": [
+    "sửa",
+    "sữa"
+  ],
+  "target_anchor": {
+    "x": 895,
+    "baseline_y": 357,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      896,
+      331,
+      949,
+      357
+    ],
+    [
+      896,
+      332,
+      949,
+      357
+    ]
+  ],
+  "allowed_target_bbox": [
+    896,
+    331,
+    949,
+    357
+  ],
+  "roi_bbox": [
+    886,
+    321,
+    959,
+    367
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nPhiếu từ điển cho dạng gần âm\nTra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode.\nQuan sát\nChép nguyên\nTra nghĩa\nViết một câu mới dùng từ được giao. Lưu chuỗi\nnguyên và ghi từ loại sau khi tra.\nTrình bày thứ tự kiểm: Quan sát → Chép nguyên →\nTra nghĩa.\nTổ chức phiếu như hai lớp thông tin. Lớp quan sát\nlưu đúng mục từ xuất hiện trên ảnh. Lớp biên tập\nghi từ loại, ngữ nghĩa và ví dụ sử dụng. Khi nhóm\nthống nhất một mục từ khác cho bài luyện đọc,\ntạo phiếu mới để giữ được đường dẫn tới lần quan\nsát đầu tiên. Khi chấm, kiểm hai lớp theo hai tiêu\nchí riêng.\nTrường\nNguồn\nChức năng\nChuỗi\nÔ nhập\nGiữ dấu\nTừ loại\nTra cứu\nGhi riêng\nCâu ví dụ\nTự viết\nKiểm cách dùng\nDữ kiện cần phân tích\nMục tra cứu là “{target}”.\nTách phần chép chuỗi và phần tra nghĩa\ntrong phiếu. Chỉ dùng ngữ cảnh tự viết sau\nkhi đã ghi chính xác mục từ. Khi tải lại\nphiếu, kiểm chuỗi đã lưu, dấu hiện trên\nmàn hình và chuỗi được dùng để tra cứu.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        877,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        191,
+        616,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        269,
+        661,
+        325
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        346,
+        655,
+        552
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        297,
+        971,
+        362
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        382,
+        1232,
+        529
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Phiếu từ điển cho dạng gần âm",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        567,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        877,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Quan sát",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        115,
+        151
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chép nguyên",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        135,
+        376,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tra nghĩa",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        482,
+        135,
+        566,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Viết một câu mới dùng từ được giao. Lưu chuỗi",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        191,
+        616,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nguyên và ghi từ loại sau khi tra.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        223,
+        442,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Quan sát → Chép nguyên →",
+      "x": 31,
+      "baseline_y": 290,
+      "bbox": [
+        30,
+        269,
+        661,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tra nghĩa.",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        30,
+        301,
+        155,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tổ chức phiếu như hai lớp thông tin. Lớp quan sát",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        30,
+        346,
+        655,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lưu đúng mục từ xuất hiện trên ảnh. Lớp biên tập",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        33,
+        377,
+        649,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ghi từ loại, ngữ nghĩa và ví dụ sử dụng. Khi nhóm",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        32,
+        407,
+        648,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thống nhất một mục từ khác cho bài luyện đọc,",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        31,
+        437,
+        624,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tạo phiếu mới để giữ được đường dẫn tới lần quan",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        31,
+        465,
+        655,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sát đầu tiên. Khi chấm, kiểm hai lớp theo hai tiêu",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        32,
+        496,
+        644,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chí riêng.",
+      "x": 31,
+      "baseline_y": 547,
+      "bbox": [
+        32,
+        527,
+        146,
+        552
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        700,
+        134,
+        770,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nguồn",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        951,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chức năng",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1179,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        172,
+        757,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô nhập",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        169,
+        959,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ dấu",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        171,
+        1150,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ loại",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        700,
+        210,
+        766,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tra cứu",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        886,
+        210,
+        960,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi riêng",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1164,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu ví dụ",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        248,
+        794,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự viết",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        886,
+        247,
+        956,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm cách dùng",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        247,
+        1232,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mục tra cứu là “",
+      "x": 695,
+      "baseline_y": 357,
+      "bbox": [
+        697,
+        337,
+        893,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 952,
+      "baseline_y": 357,
+      "bbox": [
+        954,
+        339,
+        971,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tách phần chép chuỗi và phần tra nghĩa",
+      "x": 695,
+      "baseline_y": 404,
+      "bbox": [
+        694,
+        382,
+        1200,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong phiếu. Chỉ dùng ngữ cảnh tự viết sau",
+      "x": 695,
+      "baseline_y": 434,
+      "bbox": [
+        695,
+        414,
+        1232,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi đã ghi chính xác mục từ. Khi tải lại",
+      "x": 695,
+      "baseline_y": 464,
+      "bbox": [
+        697,
+        444,
+        1173,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phiếu, kiểm chuỗi đã lưu, dấu hiện trên",
+      "x": 695,
+      "baseline_y": 494,
+      "bbox": [
+        697,
+        472,
+        1185,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "màn hình và chuỗi được dùng để tra cứu.",
+      "x": 695,
+      "baseline_y": 524,
+      "bbox": [
+        697,
+        502,
+        1210,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5265690104166667,
+    "coverage_70_80": false,
+    "M_pixels": 50,
+    "R_pixels": 3358,
+    "visible_word_count": 215,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      435,
+      412
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Quan sát",
+      "Chép nguyên",
+      "Tra nghĩa"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Nguồn",
+        "Chức năng"
+      ],
+      "rows": [
+        [
+          "Chuỗi",
+          "Ô nhập",
+          "Giữ dấu"
+        ],
+        [
+          "Từ loại",
+          "Tra cứu",
+          "Ghi riêng"
+        ],
+        [
+          "Câu ví dụ",
+          "Tự viết",
+          "Kiểm cách dùng"
+        ]
+      ]
+    },
+    "analysis": "Tách phần chép chuỗi và phần tra nghĩa trong phiếu. Chỉ dùng ngữ cảnh tự viết sau khi đã ghi chính xác mục từ. Khi tải lại phiếu, kiểm chuỗi đã lưu, dấu hiện trên màn hình và chuỗi được dùng để tra cứu.",
+    "detail": "Tổ chức phiếu như hai lớp thông tin. Lớp quan sát lưu đúng mục từ xuất hiện trên ảnh. Lớp biên tập ghi từ loại, ngữ nghĩa và ví dụ sử dụng. Khi nhóm thống nhất một mục từ khác cho bài luyện đọc, tạo phiếu mới để giữ được đường dẫn tới lần quan sát đầu tiên. Khi chấm, kiểm hai lớp theo hai tiêu chí riêng.",
+    "intro": "Tra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode.",
+    "figure": "mapping",
+    "concept": "Viết một câu mới dùng từ được giao. Lưu chuỗi nguyên và ghi từ loại sau khi tra.",
+    "task": "Mục tra cứu là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Quan sát → Chép nguyên → Tra nghĩa."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "ac332a670204ae87be47b95b87cd0db2116791df3968c7f9214e281779790785",
+    "v1.png": "20a985ed175208dcd931ea15895dbd9d5abc1f55e6d08ffc5b207b5fbe2edfca",
+    "R.png": "1a354a37f7d10428a07d17f3f06b0e7d94e08c8ffee6c12d326b07c94b034d46",
+    "M.png": "1a2471cf63e95f25990efd4e2834e7d35726feb07885f54ca8f094021de71cbc",
+    "common_canvas.png": "ea3e107c37bdfc6cb7ec2438a8ee98c2b22dab17e15a8ff4da903e1e1368f740",
+    "target_alpha_v0.png": "eef548d836029709d7d64b82afcde3fee0f11a438b0627219336ebf8d97825cd",
+    "target_alpha_v1.png": "c8be1013358676f92fcc2a66bc21b35bc623d8132e079240cbee8097a0955b66",
+    "transcript_v0.txt": "ff4f8d28e9ab69c4fc1ae812fcb12a011983d9d4778a892a06513db86998d7d2",
+    "transcript_v1.txt": "6ef58b2562f5c14215cb059b50f15362817dc5a23812a02ed1ffd87f1d8a839d"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F151",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    730,
+    152,
+    1114,
+    536
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

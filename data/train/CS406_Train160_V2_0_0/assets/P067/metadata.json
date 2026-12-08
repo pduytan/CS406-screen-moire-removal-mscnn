@@ -1,0 +1,710 @@
+{
+  "pair_id": "P067",
+  "target_values": [
+    "bo",
+    "bỏ"
+  ],
+  "target_anchor": {
+    "x": 328,
+    "baseline_y": 306,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      330,
+      287,
+      359,
+      306
+    ],
+    [
+      330,
+      284,
+      359,
+      306
+    ]
+  ],
+  "allowed_target_bbox": [
+    330,
+    284,
+    359,
+    306
+  ],
+  "roi_bbox": [
+    320,
+    274,
+    369,
+    316
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChép tên mục trong bảng từ nguyên\nTên mục được ghi nguyên theo tài liệu. Các phần giải thích từ nguyên nằm ở trường riêng.\nfrom unicodedata import normalize\ndef make_key(word):\n    return normalize('NFC', word)\nChép mục từ\nGhi nguồn\nTra cứu\nTên mục được chép là “{target}”.\nTên mục được chép theo ảnh và chuẩn hóa\nNFC để lưu. Ghi tên bộ từ điển và vị trí trang\ntrong trường dành riêng cho nguồn. Tựa phiếu\ncó thể mang tên nhóm bài và đứng ngoài thao\ntác so khớp mục từ.\nTrình bày thứ tự kiểm: Chép mục từ → Ghi\nnguồn → Tra cứu.\nTrường\nDữ liệu\nMục đích\nMục từ\nTheo đề\nKhóa chính xác\nNguồn\nTrang 12\nTruy ảnh\nGiải nghĩa\nTheo từ điển\nMô tả\nLập phiếu có từ, nguồn và giải nghĩa. Chỉ ra\nthay dấu ảnh hưởng khóa tra dù tiêu đề phiếu\nkhông đổi.\nLập hai bản ghi khác dấu có cùng tiêu đề\nphiếu để thử truy vấn. Kiểm cả tên hiển thị và\nkhóa tìm. Nếu cần đối chiếu hai nguồn định\nnghĩa, thêm hàng nguồn thứ hai trong cùng\nphiếu và giữ nguyên chữ đã chép.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1024,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        393,
+        197
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        216,
+        626,
+        253
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        284,
+        379,
+        311
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        331,
+        612,
+        477
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        498,
+        554,
+        554
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        297,
+        1230,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        404,
+        1231,
+        549
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chép tên mục trong bảng từ nguyên",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        41,
+        656,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tên mục được ghi nguyên theo tài liệu. Các phần giải thích từ nguyên nằm ở trường riêng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        83,
+        1024,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "from unicodedata import normalize",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        393,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "def make_key(word):",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        32,
+        155,
+        236,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return normalize('NFC', word)",
+      "x": 31,
+      "baseline_y": 194,
+      "bbox": [
+        76,
+        180,
+        391,
+        197
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Chép mục từ",
+      "x": 35,
+      "baseline_y": 241,
+      "bbox": [
+        36,
+        227,
+        152,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi nguồn",
+      "x": 245,
+      "baseline_y": 241,
+      "bbox": [
+        246,
+        226,
+        335,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tra cứu",
+      "x": 455,
+      "baseline_y": 241,
+      "bbox": [
+        454,
+        227,
+        521,
+        241
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên mục được chép là “",
+      "x": 31,
+      "baseline_y": 306,
+      "bbox": [
+        30,
+        286,
+        326,
+        311
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 360,
+      "baseline_y": 306,
+      "bbox": [
+        362,
+        288,
+        379,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tên mục được chép theo ảnh và chuẩn hóa",
+      "x": 31,
+      "baseline_y": 352,
+      "bbox": [
+        30,
+        331,
+        572,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "NFC để lưu. Ghi tên bộ từ điển và vị trí trang",
+      "x": 31,
+      "baseline_y": 382,
+      "bbox": [
+        33,
+        361,
+        585,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong trường dành riêng cho nguồn. Tựa phiếu",
+      "x": 31,
+      "baseline_y": 412,
+      "bbox": [
+        31,
+        392,
+        610,
+        417
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có thể mang tên nhóm bài và đứng ngoài thao",
+      "x": 31,
+      "baseline_y": 442,
+      "bbox": [
+        32,
+        421,
+        612,
+        447
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tác so khớp mục từ.",
+      "x": 31,
+      "baseline_y": 472,
+      "bbox": [
+        31,
+        452,
+        277,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chép mục từ → Ghi",
+      "x": 31,
+      "baseline_y": 519,
+      "bbox": [
+        30,
+        498,
+        554,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nguồn → Tra cứu.",
+      "x": 31,
+      "baseline_y": 549,
+      "bbox": [
+        33,
+        529,
+        247,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        134,
+        730,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        916,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục đích",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1139,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục từ",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        172,
+        730,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        846,
+        171,
+        927,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khóa chính xác",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        172,
+        1203,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nguồn",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        209,
+        725,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 12",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        846,
+        211,
+        935,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Truy ảnh",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1050,
+        210,
+        1138,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giải nghĩa",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        763,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo từ điển",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        846,
+        247,
+        971,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mô tả",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1105,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lập phiếu có từ, nguồn và giải nghĩa. Chỉ ra",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        297,
+        1201,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thay dấu ảnh hưởng khóa tra dù tiêu đề phiếu",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        655,
+        327,
+        1230,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "không đổi.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        657,
+        356,
+        784,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lập hai bản ghi khác dấu có cùng tiêu đề",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        404,
+        1172,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phiếu để thử truy vấn. Kiểm cả tên hiển thị và",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        657,
+        433,
+        1231,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khóa tìm. Nếu cần đối chiếu hai nguồn định",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        657,
+        464,
+        1199,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nghĩa, thêm hàng nguồn thứ hai trong cùng",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        494,
+        1203,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phiếu và giữ nguyên chữ đã chép.",
+      "x": 655,
+      "baseline_y": 544,
+      "bbox": [
+        657,
+        524,
+        1080,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5314398871527778,
+    "coverage_70_80": false,
+    "M_pixels": 28,
+    "R_pixels": 2058,
+    "visible_word_count": 206,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      437,
+      432
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chép mục từ",
+      "Ghi nguồn",
+      "Tra cứu"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Dữ liệu",
+        "Mục đích"
+      ],
+      "rows": [
+        [
+          "Mục từ",
+          "Theo đề",
+          "Khóa chính xác"
+        ],
+        [
+          "Nguồn",
+          "Trang 12",
+          "Truy ảnh"
+        ],
+        [
+          "Giải nghĩa",
+          "Theo từ điển",
+          "Mô tả"
+        ]
+      ]
+    },
+    "analysis": "Tên mục được chép theo ảnh và chuẩn hóa NFC để lưu. Ghi tên bộ từ điển và vị trí trang trong trường dành riêng cho nguồn. Tựa phiếu có thể mang tên nhóm bài và đứng ngoài thao tác so khớp mục từ.",
+    "detail": "Lập hai bản ghi khác dấu có cùng tiêu đề phiếu để thử truy vấn. Kiểm cả tên hiển thị và khóa tìm. Nếu cần đối chiếu hai nguồn định nghĩa, thêm hàng nguồn thứ hai trong cùng phiếu và giữ nguyên chữ đã chép.",
+    "intro": "Tên mục được ghi nguyên theo tài liệu. Các phần giải thích từ nguyên nằm ở trường riêng.",
+    "figure": "mapping",
+    "concept": "Lập phiếu có từ, nguồn và giải nghĩa. Chỉ ra thay dấu ảnh hưởng khóa tra dù tiêu đề phiếu không đổi.",
+    "task": "Tên mục được chép là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Chép mục từ → Ghi nguồn → Tra cứu.",
+    "code": "from unicodedata import normalize\ndef make_key(word):\n    return normalize('NFC', word)\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4b7173dd810ea6f18d3e1a3f7d6995f47b6d7629f8e4218535a7cc98f303df4b",
+    "v1.png": "f4ba210025764556b88b3c29e9a21106707e8285b19379d915a617ebc1f9a40b",
+    "R.png": "4af0ea71dd8a69be2f8badfb352c1b442544eadf22a9dca046ee882416cae669",
+    "M.png": "3baa338c32434f5564c83059058ce8be748266bfd6fd38daaca111cdfbc16dc2",
+    "common_canvas.png": "4e9936666aeb152681d86cb5fc196b63485238027c502b7d2d88e64ff65eed68",
+    "target_alpha_v0.png": "4aa28eb0a46118e3417b35d43568f3b0c5d4227d1721ba2b8894f0943ee8e65e",
+    "target_alpha_v1.png": "8f02e90293b4b46ca2f3cf8e4874f277bc52027590bd99fff66674a18133569d",
+    "transcript_v0.txt": "f28708815835280dad527dcd2ba6a374e5c4df3cb90ebc6147b4fc33322be99b",
+    "transcript_v1.txt": "2ec659f34901104ffd06765af9bc754a12b14067a6645a391b8923c54b19d51c"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F067",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    152,
+    103,
+    536,
+    487
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

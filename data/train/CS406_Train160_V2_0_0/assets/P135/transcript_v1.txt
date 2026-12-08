@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Sắp xếp khóa hiển thị tiếng Việt
+Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau.
+Nhập chuỗi
+Chuẩn hóa
+Xếp khóa
+Dữ kiện cần phân tích
+Nhãn cần đưa vào danh sách là “vẽ”.
+Ví dụ lưu nguyên nhãn hiển thị cùng với
+khóa dùng để sắp xếp. Chuẩn hóa NFC
+trước khi tạo khóa. Ghi cấu hình ngôn ngữ
+và phiên bản bộ đối chiếu nếu cần tái lập
+chính xác thứ tự trên máy khác.
+Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn
+hóa → Xếp khóa.
+Mục
+Trường lưu
+Trường xếp
+Nhãn gốc
+Chuỗi đã nhập
+Chưa tính
+Nhãn NFC
+Chuỗi chuẩn hóa
+Dữ liệu cho bộ so
+Khóa hiển thị
+Không ghi đè
+Quy tắc ngôn ngữ
+Đưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và
+ghi một phép kiểm tránh làm mất dấu.
+Thêm hai nhãn có chung chữ cơ sở và khác dấu
+vào một danh sách kiểm. Đọc lại giá trị từng mục
+sau khi sắp và dùng ID riêng cho mỗi mục. Nếu
+cần tìm gần đúng, tạo chỉ mục phụ cho tìm kiếm
+và giữ nguyên chuỗi chính trong dữ liệu hiển thị.

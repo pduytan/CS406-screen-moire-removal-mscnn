@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Mỗi vòng đi quanh cọc dài {target} m.",
+    "target_values": [
+      "5.7",
+      "57"
+    ],
+    "learning_goal": "Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 1,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "8e1816fd6a13a0536c371ee4dbfbffd4d9978b1ea0700da229b6b1e8bb77cb7c"
+    },
+    "content": {
+      "intro": "Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau.",
+      "task": "note = \"Mỗi vòng đi quanh cọc dài {target} m.\"",
+      "analysis": "Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét.",
+      "data": [
+        [
+          "A",
+          "3 vòng",
+          "Khởi hành sớm"
+        ],
+        [
+          "B",
+          "7 vòng",
+          "Giữa buổi"
+        ],
+        [
+          "C",
+          "4 vòng",
+          "Cuối buổi"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-026",
+    "reservation_id": "TEST-026",
+    "source_line": 26,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F026",
+    "source_content_id": "cs406-test100-v1:C026",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "note = \"Mỗi vòng đi quanh cọc dài {target} m.\"",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "code_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+      "Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau.",
+      "note = \"Mỗi vòng đi quanh cọc dài {target} m.\"",
+      "Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét.",
+      "A, 3 vòng, Khởi hành sớm",
+      "B, 7 vòng, Giữa buổi",
+      "C, 4 vòng, Cuối buổi"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chu vi mỗi vòng trong biểu đồ cọc đánh số\nBảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau.\nnote = \"Mỗi vòng đi quanh cọc dài 5.7 m.\"\nTính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét.\nA, 3 vòng, Khởi hành sớm\nB, 7 vòng, Giữa buổi\nC, 4 vòng, Cuối buổi",
+      "v1": "Chu vi mỗi vòng trong biểu đồ cọc đánh số\nBảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau.\nnote = \"Mỗi vòng đi quanh cọc dài 57 m.\"\nTính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét.\nA, 3 vòng, Khởi hành sớm\nB, 7 vòng, Giữa buổi\nC, 4 vòng, Cuối buổi"
+    },
+    "source_review": {
+      "pair_id": "TEST-026",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính chu vi theo vạch đánh số của vòng cọc. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-042 (Độ giãn dòng trong bản chép cổ khổ lớn).",
+      "nearest": {
+        "train": {
+          "pair_id": "P140",
+          "score": 0.033118,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+        },
+        "val": {
+          "pair_id": "VAL-017",
+          "score": 0.034245,
+          "title": "Chu kỳ bánh quay chụp stroboscope",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+        },
+        "test": {
+          "pair_id": "TEST-042",
+          "score": 0.040697,
+          "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+          "text_preview": "Độ giãn dòng trong bản chép cổ khổ lớn Bản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng. Khoảng tăng của dòng là {target} pt. Tính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng. A, 4 dòng, Cột trái B, 7 dòng, Cột phải C, 12 dòng, Dải dưới"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P140",
+            "score": 0.033118,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P139",
+            "score": 0.028714,
+            "title": "Đối chiếu số lần thử mạng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số lần thử mạng Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian. Gom báo lỗi Tách worker Kiểm quan hệ Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc. Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ. Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa "
+          },
+          {
+            "pair_id": "P050",
+            "score": 0.028501,
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lấy mẫu trong khoảng cách rời rạc Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục. Chọn gốc Đếm bước So bán kính Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để phân loại và nêu lý do đối với điểm trên biên. Dữ kiện cần phân tích Chọn điểm có khoảng cách Manhattan d {target} 4. Lập bảng khoảng cách cho ba điểm. Nếu đi theo trục khác trước, quãng đường tối thiểu vẫn bằng cùn"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "score": 0.034245,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-004",
+            "score": 0.024897,
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Sơ đồ cọc mốc đường ven đầm Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 Bến 0 m K2 Cạnh cỏ 45 m K3 Đầm 90 m Đọc các mốc trong bảng K1 K2 K3 Điều kiện hoặc biểu thức Tên trên cọc giữa là “{target}”. Việc cần làm Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.024597,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-042",
+            "score": 0.040697,
+            "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+            "text_preview": "Độ giãn dòng trong bản chép cổ khổ lớn Bản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng. Khoảng tăng của dòng là {target} pt. Tính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng. A, 4 dòng, Cột trái B, 7 dòng, Cột phải C, 12 dòng, Dải dưới"
+          },
+          {
+            "pair_id": "TEST-052",
+            "score": 0.039934,
+            "title": "Chọn tỷ lệ bản đồ cho atlas",
+            "text_preview": "Chọn tỷ lệ bản đồ cho atlas Mỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy. Dùng mẫu khi thang r {target} 1200. Phân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét. A, 1:1190, Đường đê B, 1:1200, Đường rừng C, 1:1210, Đường thôn"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.036048,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 1,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "8e1816fd6a13a0536c371ee4dbfbffd4d9978b1ea0700da229b6b1e8bb77cb7c"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      888,
+      210,
+      1272,
+      594
+    ],
+    "roi_bbox": [
+      1043,
+      380,
+      1117,
+      424
+    ],
+    "roi_xyxy_in_crop": [
+      155,
+      170,
+      229,
+      214
+    ],
+    "coverage": 0.35678602430555556,
+    "target_anchor": {
+      "x": 1051,
+      "baseline_y": 414,
+      "align": "left"
+    },
+    "inputs_sha256": "8e1816fd6a13a0536c371ee4dbfbffd4d9978b1ea0700da229b6b1e8bb77cb7c"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nChu vi mỗi vòng trong biểu đồ cọc đánh số\nBảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n3 vòng\nKhởi hành sớm\nB\n7 vòng\nGiữa buổi\nC\n4 vòng\nCuối buổi\nViệc cần làm\nTính quãng đường cho từng lượt rồi tìm\ntổng. Phân biệt số vòng đếm và khoảng\ncách báo bằng mét.\nĐoạn cấu hình\nnote = \"Mỗi vòng đi quanh cọc dài {target} m.\"\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      888,
+      210,
+      1272,
+      594
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        730,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1170,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 vòng",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        248,
+        304,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khởi hành sớm",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        248,
+        588,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 vòng",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        286,
+        304,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữa buổi",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        285,
+        536,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 vòng",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        324,
+        304,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối buổi",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        323,
+        534,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính quãng đường cho từng lượt rồi tìm",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        676,
+        204,
+        1181,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tổng. Phân biệt số vòng đếm và khoảng",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        677,
+        238,
+        1191,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cách báo bằng mét.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        678,
+        272,
+        933,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        834,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "note = \"Mỗi vòng đi quanh cọc dài ",
+      "x": 677,
+      "baseline_y": 414,
+      "bbox": [
+        678,
+        396,
+        1039,
+        418
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " m.\"",
+      "x": 1108,
+      "baseline_y": 414,
+      "bbox": [
+        1119,
+        401,
+        1149,
+        414
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    }
+  ]
+}

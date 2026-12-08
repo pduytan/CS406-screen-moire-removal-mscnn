@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tần số cắt của bộ lọc thấp
+Bộ lọc thông thấp làm suy giảm thành phần phổ cao. Giá trị cắt chỉ có nghĩa khi đặt cạnh tốc độ lấy mẫu.
+t
+s(t)
+Dữ kiện cần phân tích
+Tần số cắt đặt ở 1.25 Hz.
+So vị trí của hai thành phần với tần số cắt.
+Mức suy giảm cụ thể còn phụ thuộc bậc lọc
+và đáp ứng chuyển tiếp. Thực hiện ở trạng
+thái ổn định và ghi riêng đoạn quá độ đầu
+tín hiệu. Sơ đồ sóng dùng để minh họa tín
+hiệu theo thời gian.
+Đại lượng
+Dữ kiện
+Đơn vị
+Tốc độ mẫu
+1000
+Hz
+Thành phần A
+1
+Hz
+Thành phần B
+200
+Hz
+Dùng tốc độ 1000 Hz để tính tần số chuẩn hóa,
+rồi mô tả tác động lên hai sin ở 1 Hz và 200 Hz.
+Tần số Nyquist là một nửa tốc độ mẫu. Nếu quy
+ước Nyquist là 1 thì tần số cắt chuẩn hóa bằng hai
+lần tần số cắt chia cho tốc độ mẫu. Dùng cùng
+quy ước khi ghi tham số và khi đọc đồ thị đáp
+ứng.
+Trình bày thứ tự kiểm: Tín hiệu → Lọc thấp → So
+phổ.

@@ -1,0 +1,756 @@
+{
+  "pair_id": "P012",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F012",
+  "source_content_id": "cs406-pilot40-contextual:C012",
+  "title": "Cây cú pháp của điều kiện đại số",
+  "topic": "Phân biệt cấu trúc phép trừ với chuỗi quan hệ bằng nhau trước khi phân tích cú pháp.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "dark_plum",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 201,
+    "baseline_y": 566,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nCây cú pháp của điều kiện đại số\nCây cú pháp biểu diễn cách các thành phần được kết hợp trong một biểu thức. Thứ tự ưu tiên toán tử và cấu\ntrúc quan hệ phải được xác định trước khi đánh giá giá trị. Ví dụ cây ở đây độc lập với dòng đầu vào cần phân\ntích.\n+\nm\n*\nn\nk\nỞ một cây biểu thức, lá thường biểu diễn tên hoặc literal,\ncòn nút trong biểu diễn phép toán. Một chuỗi quan hệ cần\nmột cấu trúc biểu diễn phù hợp thay vì mặc định là một\nphép toán nhị phân. Trình phân tích phải dựa trên ngữ\npháp đã chọn. Ký hiệu toán học trên trang chưa tự động là\nmột câu lệnh hợp lệ trong một ngôn ngữ lập trình bất kỳ.\nDữ kiện cần phân tích\nDòng đầu vào: a {target} b = c. Hãy phân tích cấu trúc toán học\ncủa dòng này rồi đề xuất cách lưu các phép toán và quan\nhệ. Mọi biến là đại lượng thực chưa gán giá trị. Chưa vẽ\ncây đáp án hoặc công bố giá trị cho dòng đầu vào.\nLoại nút\nDữ liệu cần giữ\nCâu hỏi kiểm\nTên biến\nTên chính xác\nCó mất ký tự?\nPhép toán\nToán tử, con\nĐúng thứ tự?\nQuan hệ\nCác vế liên hệ\nĐủ ràng buộc?\nCây minh họa cho biểu thức m + n*k có nút cộng ở gốc và\nphép nhân ở một nhánh. Nó giúp thảo luận vai trò của cấu\ntrúc, không cung cấp cây cho điều kiện đang khảo sát. Khi\nlàm bộ phân tích, cần kiểm việc giữ tên biến, loại nút và\nthứ tự toán hạng. Hai cây có cùng số nút vẫn có thể biểu\ndiễn hai phép tính khác nhau.\nBài tập: viết một cấu trúc dữ liệu cho nút lá, nút phép toán\nvà danh sách quan hệ. Duyệt cấu trúc để in lại biểu thức\ncó ngoặc, rồi đối chiếu với cách hiểu ban đầu. Dùng một\nbiểu thức phụ có cả cộng và nhân để kiểm thứ tự ưu tiên.\nKhông chạy một chuỗi bằng eval chỉ để thay cho bước xác\nđịnh ngữ pháp và kiểm đầu vào.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P012/v0.png",
+      "transcript_path": "pairs/P012/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        202,
+        558,
+        210,
+        560
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P012/v1.png",
+      "transcript_path": "pairs/P012/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        203,
+        554,
+        221,
+        561
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    202,
+    554,
+    221,
+    561
+  ],
+  "roi_bbox": [
+    192,
+    544,
+    231,
+    571
+  ],
+  "roi_path": "pairs/P012/R.png",
+  "delta_mask_path": "pairs/P012/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Cây cú pháp của điều kiện đại số",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        600,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Cây cú pháp biểu diễn cách các thành phần được kết hợp trong một biểu thức. Thứ tự ưu tiên toán tử và cấu",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        1223,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trúc quan hệ phải được xác định trước khi đánh giá giá trị. Ví dụ cây ở đây độc lập với dòng đầu vào cần phân",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        31,
+        111,
+        1233,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tích.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        31,
+        139,
+        77,
+        157
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "+",
+      "x": 322,
+      "baseline_y": 207,
+      "bbox": [
+        324,
+        195,
+        337,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m",
+      "x": 172,
+      "baseline_y": 264,
+      "bbox": [
+        173,
+        253,
+        190,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "*",
+      "x": 472,
+      "baseline_y": 264,
+      "bbox": [
+        472,
+        249,
+        482,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "n",
+      "x": 397,
+      "baseline_y": 322,
+      "bbox": [
+        398,
+        311,
+        408,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "k",
+      "x": 547,
+      "baseline_y": 322,
+      "bbox": [
+        548,
+        307,
+        559,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ở một cây biểu thức, lá thường biểu diễn tên hoặc literal,",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        32,
+        348,
+        606,
+        371
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "còn nút trong biểu diễn phép toán. Một chuỗi quan hệ cần",
+      "x": 31,
+      "baseline_y": 392,
+      "bbox": [
+        32,
+        375,
+        613,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một cấu trúc biểu diễn phù hợp thay vì mặc định là một",
+      "x": 31,
+      "baseline_y": 417,
+      "bbox": [
+        32,
+        400,
+        590,
+        421
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép toán nhị phân. Trình phân tích phải dựa trên ngữ",
+      "x": 31,
+      "baseline_y": 442,
+      "bbox": [
+        32,
+        426,
+        580,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "pháp đã chọn. Ký hiệu toán học trên trang chưa tự động là",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        32,
+        451,
+        617,
+        471
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một câu lệnh hợp lệ trong một ngôn ngữ lập trình bất kỳ.",
+      "x": 31,
+      "baseline_y": 492,
+      "bbox": [
+        32,
+        475,
+        602,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 530,
+      "bbox": [
+        33,
+        511,
+        271,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "của dòng này rồi đề xuất cách lưu các phép toán và quan",
+      "x": 31,
+      "baseline_y": 590,
+      "bbox": [
+        32,
+        573,
+        605,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hệ. Mọi biến là đại lượng thực chưa gán giá trị. Chưa vẽ",
+      "x": 31,
+      "baseline_y": 615,
+      "bbox": [
+        32,
+        598,
+        586,
+        619
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cây đáp án hoặc công bố giá trị cho dòng đầu vào.",
+      "x": 31,
+      "baseline_y": 640,
+      "bbox": [
+        32,
+        623,
+        536,
+        644
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Loại nút",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        662,
+        188,
+        742,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu cần giữ",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        187,
+        999,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu hỏi kiểm",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        187,
+        1181,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tên biến",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        660,
+        225,
+        746,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tên chính xác",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        846,
+        226,
+        986,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có mất ký tự?",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1052,
+        225,
+        1189,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phép toán",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        264,
+        760,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Toán tử, con",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        846,
+        264,
+        969,
+        283
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng thứ tự?",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1051,
+        264,
+        1183,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quan hệ",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        662,
+        302,
+        746,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Các vế liên hệ",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        848,
+        301,
+        988,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đủ ràng buộc?",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1051,
+        302,
+        1197,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cây minh họa cho biểu thức m + n*k có nút cộng ở gốc và",
+      "x": 655,
+      "baseline_y": 358,
+      "bbox": [
+        656,
+        341,
+        1238,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép nhân ở một nhánh. Nó giúp thảo luận vai trò của cấu",
+      "x": 655,
+      "baseline_y": 383,
+      "bbox": [
+        656,
+        366,
+        1239,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trúc, không cung cấp cây cho điều kiện đang khảo sát. Khi",
+      "x": 655,
+      "baseline_y": 408,
+      "bbox": [
+        655,
+        391,
+        1240,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "làm bộ phân tích, cần kiểm việc giữ tên biến, loại nút và",
+      "x": 655,
+      "baseline_y": 433,
+      "bbox": [
+        656,
+        416,
+        1218,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thứ tự toán hạng. Hai cây có cùng số nút vẫn có thể biểu",
+      "x": 655,
+      "baseline_y": 458,
+      "bbox": [
+        655,
+        441,
+        1222,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "diễn hai phép tính khác nhau.",
+      "x": 655,
+      "baseline_y": 483,
+      "bbox": [
+        656,
+        467,
+        955,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: viết một cấu trúc dữ liệu cho nút lá, nút phép toán",
+      "x": 655,
+      "baseline_y": 517,
+      "bbox": [
+        656,
+        500,
+        1243,
+        521
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và danh sách quan hệ. Duyệt cấu trúc để in lại biểu thức",
+      "x": 655,
+      "baseline_y": 542,
+      "bbox": [
+        655,
+        525,
+        1222,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "có ngoặc, rồi đối chiếu với cách hiểu ban đầu. Dùng một",
+      "x": 655,
+      "baseline_y": 567,
+      "bbox": [
+        656,
+        550,
+        1219,
+        571
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biểu thức phụ có cả cộng và nhân để kiểm thứ tự ưu tiên.",
+      "x": 655,
+      "baseline_y": 592,
+      "bbox": [
+        656,
+        575,
+        1230,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không chạy một chuỗi bằng eval chỉ để thay cho bước xác",
+      "x": 655,
+      "baseline_y": 617,
+      "bbox": [
+        656,
+        599,
+        1239,
+        621
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "định ngữ pháp và kiểm đầu vào.",
+      "x": 655,
+      "baseline_y": 642,
+      "bbox": [
+        656,
+        625,
+        978,
+        646
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1233,
+        157
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        173,
+        195,
+        559,
+        322
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        348,
+        617,
+        496
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        511,
+        614,
+        644
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        341,
+        1240,
+        487
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        500,
+        1243,
+        646
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://docs.python.org/3.12/library/ast.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P012/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P012/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P012/target_alpha_v0.png",
+        "sources/P012/target_alpha_v1.png"
+      ],
+      "target_color": "#f5f1fa"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7063346354166666,
+        "coverage_70_80": true,
+        "M_pixels": 76,
+        "R_pixels": 1053,
+        "visible_word_count": 386,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          474,
+          476
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Cây cú pháp của điều kiện đại số",
+      "actual_layout_template": "diagram_notes"
+    }
+  }
+}

@@ -1,0 +1,648 @@
+{
+  "pair_id": "P074",
+  "target_values": [
+    "cổ",
+    "cỗ"
+  ],
+  "target_anchor": {
+    "x": 923,
+    "baseline_y": 434,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      924,
+      406,
+      960,
+      434
+    ],
+    [
+      924,
+      406,
+      959,
+      434
+    ]
+  ],
+  "allowed_target_bbox": [
+    924,
+    406,
+    960,
+    434
+  ],
+  "roi_bbox": [
+    914,
+    396,
+    970,
+    444
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMã kệ mẫu trong dashboard\nMã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng.\nGhi ID\nLập bảng\nVề bản gốc\nA và C tình cờ có cùng số ô. Cần lưu mã định danh\nổn định khi sắp xếp, vì số thứ tự hàng có thể đổi.\nNhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn\nvề bản ghi lưu trữ.\nThử sắp xếp số ô tăng dần rồi bổ sung điều kiện\nthứ hai theo ID. Khi bấm vào hàng, đối chiếu\nnhãn, vị trí và ngày cập nhật trong bản ghi gốc.\nNêu cách phát hiện hai kệ bị nhập cùng nhãn hiển\nthị.\nHàng\nID kệ\nSố ô\nA\nK17\n5\nB\nK03\n8\nC\nK22\n5\nLập số đếm theo mã và kiểm truy vết đến\nbản ghi gốc sau khi sắp xếp.\nDữ kiện cần phân tích\nMã kệ hiển thị là “{target}”.\nTrình bày thứ tự kiểm: Ghi ID → Lập bảng →\nVề bản gốc.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        895,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        54,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        234,
+        661,
+        349
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        370,
+        661,
+        516
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        296,
+        1216,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        374,
+        980,
+        439
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        460,
+        1238,
+        516
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Mã kệ mẫu trong dashboard",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        514,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        895,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi ID",
+      "x": 54,
+      "baseline_y": 194,
+      "bbox": [
+        55,
+        180,
+        108,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lập bảng",
+      "x": 307,
+      "baseline_y": 194,
+      "bbox": [
+        308,
+        180,
+        388,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Về bản gốc",
+      "x": 556,
+      "baseline_y": 194,
+      "bbox": [
+        556,
+        179,
+        655,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "A và C tình cờ có cùng số ô. Cần lưu mã định danh",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        31,
+        234,
+        661,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        263,
+        643,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        33,
+        292,
+        654,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "về bản ghi lưu trữ.",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        31,
+        324,
+        260,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        30,
+        370,
+        631,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thứ hai theo ID. Khi bấm vào hàng, đối chiếu",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        31,
+        401,
+        587,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhãn, vị trí và ngày cập nhật trong bản ghi gốc.",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        431,
+        629,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nêu cách phát hiện hai kệ bị nhập cùng nhãn hiển",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        33,
+        460,
+        661,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thị.",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        31,
+        492,
+        70,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hàng",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        752,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ID kệ",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        938,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Số ô",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1116,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K17",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        925,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1084,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K03",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        925,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K22",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        924,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1084,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lập số đếm theo mã và kiểm truy vết đến",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        697,
+        296,
+        1216,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bản ghi gốc sau khi sắp xếp.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        326,
+        1051,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 393,
+      "bbox": [
+        697,
+        374,
+        935,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã kệ hiển thị là “",
+      "x": 695,
+      "baseline_y": 434,
+      "bbox": [
+        697,
+        413,
+        921,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 961,
+      "baseline_y": 434,
+      "bbox": [
+        963,
+        416,
+        980,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ghi ID → Lập bảng →",
+      "x": 695,
+      "baseline_y": 481,
+      "bbox": [
+        694,
+        460,
+        1238,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Về bản gốc.",
+      "x": 695,
+      "baseline_y": 511,
+      "bbox": [
+        695,
+        491,
+        841,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4730588107638889,
+    "coverage_70_80": false,
+    "M_pixels": 59,
+    "R_pixels": 2688,
+    "visible_word_count": 187,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      399,
+      399
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ghi ID",
+      "Lập bảng",
+      "Về bản gốc"
+    ],
+    "table": {
+      "headers": [
+        "Hàng",
+        "ID kệ",
+        "Số ô"
+      ],
+      "rows": [
+        [
+          "A",
+          "K17",
+          "5"
+        ],
+        [
+          "B",
+          "K03",
+          "8"
+        ],
+        [
+          "C",
+          "K22",
+          "5"
+        ]
+      ]
+    },
+    "analysis": "A và C tình cờ có cùng số ô. Cần lưu mã định danh ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi. Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn về bản ghi lưu trữ.",
+    "detail": "Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện thứ hai theo ID. Khi bấm vào hàng, đối chiếu nhãn, vị trí và ngày cập nhật trong bản ghi gốc. Nêu cách phát hiện hai kệ bị nhập cùng nhãn hiển thị.",
+    "intro": "Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng.",
+    "figure": "sequence",
+    "concept": "Lập số đếm theo mã và kiểm truy vết đến bản ghi gốc sau khi sắp xếp.",
+    "task": "Mã kệ hiển thị là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Ghi ID → Lập bảng → Về bản gốc."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "7084122c329940fdf237e2a85746a09dd57d03bd1eeecdf7fd3b08ba0cefaa13",
+    "v1.png": "0a9d39079dc2aa4f9c34448fe44d059f4066075849d509b3753c41c7c29c710e",
+    "R.png": "23110615e578211eeff67e6d72eb9af3e282063f6ee36b9fc56f602f8765ea03",
+    "M.png": "eedb52ddebb76985806fb51a73999e474bc1cef48040bad450ec34c79064e7f7",
+    "common_canvas.png": "4a3d034332693331a6f3a782333d3fd9a7270f5cc1f6e04f782c66050c9893f1",
+    "target_alpha_v0.png": "f2793eaceddf232ba9510be387c62cdb32b007fa4638fd93853b504da95aecc6",
+    "target_alpha_v1.png": "51a1196e121c00a7bc69eaa79e53877d25ab667baa121a0957f4d053deeba89e",
+    "transcript_v0.txt": "9596bdba0fe0868ea1a13c1117bb9a90f816c96ed5ed2cb08f2c29109a313750",
+    "transcript_v1.txt": "dd9ef406f45fbd4a845c871e55f7aa206528190af78d54a5dec447694c8b67d5"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F074",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    750,
+    228,
+    1134,
+    612
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

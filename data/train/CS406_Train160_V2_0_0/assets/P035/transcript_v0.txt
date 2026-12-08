@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Miền tròn và điều kiện biên
+Một miền trong mặt phẳng có thể được mô tả bằng điều kiện trên khoảng cách tới gốc tọa độ. Đường tròn
+giúp xác định vị trí biên nhưng chưa cho biết biên thuộc tập cần xét hay không. Hình chỉ vẽ đường chuẩn,
+không tô miền nghiệm.
+r
+x
+y
+Dữ kiện cần phân tích
+Miền khảo sát: x² + y² < r². Hãy mô tả tập điểm, phần
+trong và quan hệ với đường biên của hình. Không suy quy
+tắc nhận biên từ độ dày nét vẽ. Hình không đánh dấu một
+điểm cụ thể như đáp án của dòng điều kiện.
+Một biểu diễn raster của đường tròn chỉ xấp xỉ hình học
+liên tục. Pixel có diện tích còn điểm toán học không có
+diện tích, nên một thuật toán tô ảnh cần thêm quy ước lấy
+mẫu. Bài toán trên trang vẫn ở mức tập điểm thực; nếu
+chuyển sang mask ảnh, phải công bố cách đặt tâm pixel
+và cách áp điều kiện thay vì xem một màu trên màn hình
+là định nghĩa toán học.
+Đối tượng
+Biểu diễn
+Cách kiểm
+Điểm
+(x,y)
+Thay vào điều kiện
+Bán kính
+r > 0
+Cùng đơn vị tọa độ
+Biên chuẩn
+x² + y² = r²
+Chưa quyết định
+thuộc tập
+Cho r là một số thực dương và xét các điểm có tọa độ thực
+x, y. Bình phương khoảng cách Euclid tới gốc là x² + y².
+Phương trình đường tròn tâm gốc bán kính r là một cách
+mô tả biên. Khi định nghĩa một tập điểm bằng bất đẳng
+thức, việc nhận hoặc loại các điểm nằm đúng trên biên
+phải theo điều kiện đã cho.
+Bài tập: tự chọn r rồi kiểm vài tọa độ bằng phép thế, có cả
+trường hợp nằm đúng trên đường tròn. Sau đó mô tả cách
+tạo một mask trên lưới ảnh mà vẫn giữ rõ quy ước tọa độ.
+Ghi đơn vị hoặc tỉ lệ nếu hình biểu diễn một vật thật.
+Không dùng sai số do nét vẽ dày để thay đổi điều kiện
+biên của tập đang nghiên cứu.

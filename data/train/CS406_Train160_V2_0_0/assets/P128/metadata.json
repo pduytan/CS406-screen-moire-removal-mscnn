@@ -1,0 +1,726 @@
+{
+  "pair_id": "P128",
+  "target_values": [
+    "cổ",
+    "cỗ"
+  ],
+  "target_anchor": {
+    "x": 1010,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1011,
+      334,
+      1033,
+      351
+    ],
+    [
+      1011,
+      335,
+      1033,
+      351
+    ]
+  ],
+  "allowed_target_bbox": [
+    1011,
+    334,
+    1033,
+    351
+  ],
+  "roi_bbox": [
+    1001,
+    324,
+    1043,
+    361
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐổi nhãn đỉnh của đồ thị vô hướng\nĐổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác.\nA\nB\nC\nD\nĐường đi A – B – C – D · đổi nhãn đỉnh B\nTạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và\nkiểm bậc, cạnh, thành phần khi tra nhãn chính\nxác.\nMột phép đổi tên hợp lệ cập nhật cả khóa\ntrong danh sách đỉnh và từng đầu mút tương\nứng trong bảng cạnh. Nếu cập nhật một phần,\nviệc tìm láng giềng có thể trả về đỉnh thiếu.\nLiệt kê khóa trước và sau khi đổi rồi đối chiếu\nsố cạnh và số đầu mút. Sơ đồ biểu diễn thứ tự\ncác bước kiểm.\nCạnh\nĐầu 1\nĐầu 2\ne1\nA\nB\ne2\nB\nC\ne3\nC\nD\nDữ kiện cần phân tích\nĐặt nhãn đỉnh đánh dấu là “{target}”.\nTrong ví dụ A–B–C–D, hai đỉnh trong có hai\nláng giềng và hai đầu có một láng giềng. Sau\nđổi tên B, vết đường đi từ A tới D phải có cùng\nsố bước. Giữ cạnh vô hướng khi lập lại danh\nsách kề.\nTrình bày thứ tự kiểm: Đỉnh → Cạnh → Ánh xạ\ntên.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1198,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        64,
+        131,
+        603,
+        249
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        271,
+        615,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        378,
+        612,
+        579
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        297,
+        1052,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        378,
+        1234,
+        518
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        542,
+        1223,
+        595
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đổi nhãn đỉnh của đồ thị vô hướng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        39,
+        622,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Đổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1198,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 81,
+      "baseline_y": 193,
+      "bbox": [
+        81,
+        178,
+        95,
+        193
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 241,
+      "baseline_y": 193,
+      "bbox": [
+        242,
+        178,
+        254,
+        193
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 401,
+      "baseline_y": 193,
+      "bbox": [
+        402,
+        178,
+        414,
+        193
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D",
+      "x": 561,
+      "baseline_y": 193,
+      "bbox": [
+        562,
+        178,
+        576,
+        193
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đường đi A – B – C – D · đổi nhãn đỉnh B",
+      "x": 64,
+      "baseline_y": 243,
+      "bbox": [
+        64,
+        228,
+        421,
+        247
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và",
+      "x": 31,
+      "baseline_y": 292,
+      "bbox": [
+        30,
+        271,
+        566,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm bậc, cạnh, thành phần khi tra nhãn chính",
+      "x": 31,
+      "baseline_y": 322,
+      "bbox": [
+        33,
+        301,
+        615,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xác.",
+      "x": 31,
+      "baseline_y": 352,
+      "bbox": [
+        31,
+        332,
+        81,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một phép đổi tên hợp lệ cập nhật cả khóa",
+      "x": 31,
+      "baseline_y": 399,
+      "bbox": [
+        33,
+        378,
+        551,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong danh sách đỉnh và từng đầu mút tương",
+      "x": 31,
+      "baseline_y": 429,
+      "bbox": [
+        31,
+        409,
+        594,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ứng trong bảng cạnh. Nếu cập nhật một phần,",
+      "x": 31,
+      "baseline_y": 459,
+      "bbox": [
+        33,
+        439,
+        612,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "việc tìm láng giềng có thể trả về đỉnh thiếu.",
+      "x": 31,
+      "baseline_y": 489,
+      "bbox": [
+        31,
+        468,
+        579,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Liệt kê khóa trước và sau khi đổi rồi đối chiếu",
+      "x": 31,
+      "baseline_y": 519,
+      "bbox": [
+        33,
+        498,
+        596,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số cạnh và số đầu mút. Sơ đồ biểu diễn thứ tự",
+      "x": 31,
+      "baseline_y": 549,
+      "bbox": [
+        32,
+        527,
+        610,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "các bước kiểm.",
+      "x": 31,
+      "baseline_y": 579,
+      "bbox": [
+        32,
+        558,
+        217,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Cạnh",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        135,
+        711,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu 1",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        847,
+        133,
+        905,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu 2",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        133,
+        1109,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        173,
+        684,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        847,
+        173,
+        861,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1064,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        684,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        860,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1064,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e3",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        685,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        860,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1066,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 316,
+      "bbox": [
+        657,
+        297,
+        895,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đặt nhãn đỉnh đánh dấu là “",
+      "x": 655,
+      "baseline_y": 351,
+      "bbox": [
+        655,
+        331,
+        1008,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1033,
+      "baseline_y": 351,
+      "bbox": [
+        1035,
+        333,
+        1052,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trong ví dụ A–B–C–D, hai đỉnh trong có hai",
+      "x": 655,
+      "baseline_y": 398,
+      "bbox": [
+        654,
+        378,
+        1187,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "láng giềng và hai đầu có một láng giềng. Sau",
+      "x": 655,
+      "baseline_y": 428,
+      "bbox": [
+        657,
+        408,
+        1221,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi tên B, vết đường đi từ A tới D phải có cùng",
+      "x": 655,
+      "baseline_y": 458,
+      "bbox": [
+        656,
+        437,
+        1234,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số bước. Giữ cạnh vô hướng khi lập lại danh",
+      "x": 655,
+      "baseline_y": 488,
+      "bbox": [
+        656,
+        468,
+        1201,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sách kề.",
+      "x": 655,
+      "baseline_y": 518,
+      "bbox": [
+        656,
+        498,
+        756,
+        518
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đỉnh → Cạnh → Ánh xạ",
+      "x": 655,
+      "baseline_y": 565,
+      "bbox": [
+        654,
+        542,
+        1223,
+        570
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tên.",
+      "x": 655,
+      "baseline_y": 595,
+      "bbox": [
+        655,
+        575,
+        702,
+        595
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.6151768663194445,
+    "coverage_70_80": false,
+    "M_pixels": 26,
+    "R_pixels": 1554,
+    "visible_word_count": 226,
+    "drawn_text_runs": 40,
+    "table_cells": 12,
+    "column_heights": [
+      467,
+      483
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đỉnh",
+      "Cạnh",
+      "Ánh xạ tên"
+    ],
+    "table": {
+      "headers": [
+        "Cạnh",
+        "Đầu 1",
+        "Đầu 2"
+      ],
+      "rows": [
+        [
+          "e1",
+          "A",
+          "B"
+        ],
+        [
+          "e2",
+          "B",
+          "C"
+        ],
+        [
+          "e3",
+          "C",
+          "D"
+        ]
+      ]
+    },
+    "analysis": "Trong ví dụ A–B–C–D, hai đỉnh trong có hai láng giềng và hai đầu có một láng giềng. Sau đổi tên B, vết đường đi từ A tới D phải có cùng số bước. Giữ cạnh vô hướng khi lập lại danh sách kề.",
+    "detail": "Một phép đổi tên hợp lệ cập nhật cả khóa trong danh sách đỉnh và từng đầu mút tương ứng trong bảng cạnh. Nếu cập nhật một phần, việc tìm láng giềng có thể trả về đỉnh thiếu. Liệt kê khóa trước và sau khi đổi rồi đối chiếu số cạnh và số đầu mút. Sơ đồ biểu diễn thứ tự các bước kiểm.",
+    "intro": "Đổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác.",
+    "figure": "graph_path",
+    "concept": "Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và kiểm bậc, cạnh, thành phần khi tra nhãn chính xác.",
+    "task": "Đặt nhãn đỉnh đánh dấu là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đỉnh → Cạnh → Ánh xạ tên."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4d79a750f01222d5199b7a1ee3179d106a4d6848dbbdbfbe376c50243279186e",
+    "v1.png": "7c9f518f0f88b1e4ed7d5af1fe4e428e4855a2079e50c9a8d11a78f888b7927d",
+    "R.png": "7cc74b3a7b61f162961c3bf145c8f75ffe673973167297626ef2f2210b008f52",
+    "M.png": "7d1888be08c2a05d743cdfe74325fe7d038f1a145145dec8c0102ed403ab1332",
+    "common_canvas.png": "bf3eaa93261bf0eb24dd5b5b107da85c8c09c585c1efca742e9aea983d278c2b",
+    "target_alpha_v0.png": "82ccddca230d9fc533c7f3d9244eaad2c0d8da906f14834983972d59580d803f",
+    "target_alpha_v1.png": "e7d2b9b764ab049f07d44a3df3a7026f3f2f517313280ff12f4c73a1efe74e40",
+    "transcript_v0.txt": "a62f222a83da1718b2370150c936976459750bcc33d894628c49fa15807eece0",
+    "transcript_v1.txt": "de31fa72a86f72ef743289684030cc5a1ff025cb9cc8a135db38aa09f81c3254"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F128",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    830,
+    150,
+    1214,
+    534
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

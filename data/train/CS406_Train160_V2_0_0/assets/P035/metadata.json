@@ -1,0 +1,767 @@
+{
+  "pair_id": "P035",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F035",
+  "source_content_id": "cs406-pilot40-contextual:C035",
+  "title": "Miền tròn và điều kiện biên",
+  "topic": "Mô tả tập điểm, biên và sự khác nhau giữa điều kiện nghiêm ngặt với không nghiêm ngặt.",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "light_paper",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 258,
+    "baseline_y": 418,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMiền tròn và điều kiện biên\nMột miền trong mặt phẳng có thể được mô tả bằng điều kiện trên khoảng cách tới gốc tọa độ. Đường tròn\ngiúp xác định vị trí biên nhưng chưa cho biết biên thuộc tập cần xét hay không. Hình chỉ vẽ đường chuẩn,\nkhông tô miền nghiệm.\nr\nx\ny\nDữ kiện cần phân tích\nMiền khảo sát: x² + y² {target} r². Hãy mô tả tập điểm, phần\ntrong và quan hệ với đường biên của hình. Không suy quy\ntắc nhận biên từ độ dày nét vẽ. Hình không đánh dấu một\nđiểm cụ thể như đáp án của dòng điều kiện.\nMột biểu diễn raster của đường tròn chỉ xấp xỉ hình học\nliên tục. Pixel có diện tích còn điểm toán học không có\ndiện tích, nên một thuật toán tô ảnh cần thêm quy ước lấy\nmẫu. Bài toán trên trang vẫn ở mức tập điểm thực; nếu\nchuyển sang mask ảnh, phải công bố cách đặt tâm pixel\nvà cách áp điều kiện thay vì xem một màu trên màn hình\nlà định nghĩa toán học.\nĐối tượng\nBiểu diễn\nCách kiểm\nĐiểm\n(x,y)\nThay vào điều kiện\nBán kính\nr > 0\nCùng đơn vị tọa độ\nBiên chuẩn\nx² + y² = r²\nChưa quyết định\nthuộc tập\nCho r là một số thực dương và xét các điểm có tọa độ thực\nx, y. Bình phương khoảng cách Euclid tới gốc là x² + y².\nPhương trình đường tròn tâm gốc bán kính r là một cách\nmô tả biên. Khi định nghĩa một tập điểm bằng bất đẳng\nthức, việc nhận hoặc loại các điểm nằm đúng trên biên\nphải theo điều kiện đã cho.\nBài tập: tự chọn r rồi kiểm vài tọa độ bằng phép thế, có cả\ntrường hợp nằm đúng trên đường tròn. Sau đó mô tả cách\ntạo một mask trên lưới ảnh mà vẫn giữ rõ quy ước tọa độ.\nGhi đơn vị hoặc tỉ lệ nếu hình biểu diễn một vật thật.\nKhông dùng sai số do nét vẽ dày để thay đổi điều kiện\nbiên của tập đang nghiên cứu.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P035/v0.png",
+      "transcript_path": "pairs/P035/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        261,
+        399,
+        282,
+        416
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P035/v1.png",
+      "transcript_path": "pairs/P035/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        261,
+        399,
+        282,
+        418
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    261,
+    399,
+    282,
+    418
+  ],
+  "roi_bbox": [
+    251,
+    389,
+    292,
+    428
+  ],
+  "roi_path": "pairs/P035/R.png",
+  "delta_mask_path": "pairs/P035/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Miền tròn và điều kiện biên",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        495,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một miền trong mặt phẳng có thể được mô tả bằng điều kiện trên khoảng cách tới gốc tọa độ. Đường tròn",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1196,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giúp xác định vị trí biên nhưng chưa cho biết biên thuộc tập cần xét hay không. Hình chỉ vẽ đường chuẩn,",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1195,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không tô miền nghiệm.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        33,
+        138,
+        285,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "r",
+      "x": 348,
+      "baseline_y": 247,
+      "bbox": [
+        349,
+        237,
+        356,
+        247
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "x",
+      "x": 593,
+      "baseline_y": 278,
+      "bbox": [
+        593,
+        268,
+        603,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 31,
+      "baseline_y": 206,
+      "bbox": [
+        31,
+        196,
+        42,
+        210
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        33,
+        358,
+        271,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Miền khảo sát: x² + y² ",
+      "x": 31,
+      "baseline_y": 418,
+      "bbox": [
+        32,
+        401,
+        251,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": " r². Hãy mô tả tập điểm, phần",
+      "x": 285,
+      "baseline_y": 418,
+      "bbox": [
+        292,
+        401,
+        577,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tắc nhận biên từ độ dày nét vẽ. Hình không đánh dấu một",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        31,
+        450,
+        613,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "điểm cụ thể như đáp án của dòng điều kiện.",
+      "x": 31,
+      "baseline_y": 493,
+      "bbox": [
+        32,
+        476,
+        473,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một biểu diễn raster của đường tròn chỉ xấp xỉ hình học",
+      "x": 31,
+      "baseline_y": 527,
+      "bbox": [
+        32,
+        510,
+        586,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liên tục. Pixel có diện tích còn điểm toán học không có",
+      "x": 31,
+      "baseline_y": 552,
+      "bbox": [
+        32,
+        535,
+        578,
+        556
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "diện tích, nên một thuật toán tô ảnh cần thêm quy ước lấy",
+      "x": 31,
+      "baseline_y": 577,
+      "bbox": [
+        32,
+        560,
+        617,
+        581
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mẫu. Bài toán trên trang vẫn ở mức tập điểm thực; nếu",
+      "x": 31,
+      "baseline_y": 602,
+      "bbox": [
+        32,
+        585,
+        582,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chuyển sang mask ảnh, phải công bố cách đặt tâm pixel",
+      "x": 31,
+      "baseline_y": 627,
+      "bbox": [
+        32,
+        610,
+        594,
+        631
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và cách áp điều kiện thay vì xem một màu trên màn hình",
+      "x": 31,
+      "baseline_y": 652,
+      "bbox": [
+        31,
+        635,
+        603,
+        656
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "là định nghĩa toán học.",
+      "x": 31,
+      "baseline_y": 677,
+      "bbox": [
+        32,
+        661,
+        261,
+        681
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối tượng",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        661,
+        187,
+        758,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Biểu diễn",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        187,
+        940,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cách kiểm",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        187,
+        1155,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        661,
+        225,
+        713,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "(x,y)",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        848,
+        227,
+        892,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thay vào điều kiện",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1050,
+        225,
+        1239,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bán kính",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        264,
+        748,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "r > 0",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        848,
+        265,
+        896,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cùng đơn vị tọa độ",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        264,
+        1241,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Biên chuẩn",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        662,
+        301,
+        772,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x² + y² = r²",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        847,
+        303,
+        960,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chưa quyết định",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1052,
+        301,
+        1216,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thuộc tập",
+      "x": 1051,
+      "baseline_y": 343,
+      "bbox": [
+        1051,
+        327,
+        1146,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cho r là một số thực dương và xét các điểm có tọa độ thực",
+      "x": 655,
+      "baseline_y": 382,
+      "bbox": [
+        656,
+        365,
+        1238,
+        386
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x, y. Bình phương khoảng cách Euclid tới gốc là x² + y².",
+      "x": 655,
+      "baseline_y": 407,
+      "bbox": [
+        655,
+        390,
+        1212,
+        411
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phương trình đường tròn tâm gốc bán kính r là một cách",
+      "x": 655,
+      "baseline_y": 432,
+      "bbox": [
+        656,
+        415,
+        1217,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mô tả biên. Khi định nghĩa một tập điểm bằng bất đẳng",
+      "x": 655,
+      "baseline_y": 457,
+      "bbox": [
+        656,
+        439,
+        1211,
+        461
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thức, việc nhận hoặc loại các điểm nằm đúng trên biên",
+      "x": 655,
+      "baseline_y": 482,
+      "bbox": [
+        655,
+        464,
+        1205,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phải theo điều kiện đã cho.",
+      "x": 655,
+      "baseline_y": 507,
+      "bbox": [
+        656,
+        490,
+        927,
+        511
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: tự chọn r rồi kiểm vài tọa độ bằng phép thế, có cả",
+      "x": 655,
+      "baseline_y": 541,
+      "bbox": [
+        656,
+        523,
+        1237,
+        545
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trường hợp nằm đúng trên đường tròn. Sau đó mô tả cách",
+      "x": 655,
+      "baseline_y": 566,
+      "bbox": [
+        655,
+        548,
+        1233,
+        570
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tạo một mask trên lưới ảnh mà vẫn giữ rõ quy ước tọa độ.",
+      "x": 655,
+      "baseline_y": 591,
+      "bbox": [
+        655,
+        575,
+        1229,
+        595
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi đơn vị hoặc tỉ lệ nếu hình biểu diễn một vật thật.",
+      "x": 655,
+      "baseline_y": 616,
+      "bbox": [
+        656,
+        599,
+        1186,
+        620
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không dùng sai số do nét vẽ dày để thay đổi điều kiện",
+      "x": 655,
+      "baseline_y": 641,
+      "bbox": [
+        656,
+        624,
+        1198,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biên của tập đang nghiên cứu.",
+      "x": 655,
+      "baseline_y": 666,
+      "bbox": [
+        656,
+        650,
+        961,
+        670
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1196,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        187,
+        605,
+        319
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        358,
+        613,
+        497
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        510,
+        617,
+        681
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        365,
+        1238,
+        511
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        523,
+        1237,
+        670
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P035/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P035/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P035/target_alpha_v0.png",
+        "sources/P035/target_alpha_v1.png"
+      ],
+      "target_color": "#213448"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7692144097222222,
+        "coverage_70_80": true,
+        "M_pixels": 239,
+        "R_pixels": 1599,
+        "visible_word_count": 375,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          511,
+          500
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Miền tròn và điều kiện biên",
+      "actual_layout_template": "geometry_notes"
+    }
+  }
+}

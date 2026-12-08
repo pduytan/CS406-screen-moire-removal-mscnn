@@ -1,0 +1,609 @@
+{
+  "design": {
+    "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "rule = \"lines_wrap {target} 8\"",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 10,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "47043500bb58089326183b9bf5caeb61e70c03986130a7aa25099106a92b2139"
+    },
+    "content": {
+      "intro": "Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình.",
+      "task": "rule = \"lines_wrap {target} 8\"",
+      "analysis": "Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nhau khi thay đổi bề rộng khung.",
+      "data": [
+        [
+          "A",
+          "7 dòng",
+          "Mẫu dọc"
+        ],
+        [
+          "B",
+          "8 dòng",
+          "Mẫu dọc"
+        ],
+        [
+          "C",
+          "9 dòng",
+          "Mẫu dọc"
+        ]
+      ],
+      "detail": "Ghi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu hình."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-070",
+    "reservation_id": "TEST-070",
+    "source_line": 70,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F070",
+    "source_content_id": "cs406-test100-v1:C070",
+    "split": "test",
+    "revision": 2,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "rule = \"lines_wrap {target} 8\"",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "one_column_code_full_width_table",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "Điều kiện dùng dạng đóng khung cho thông báo",
+      "Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo",
+      "biểu thức trong cấu hình.",
+      "Dữ liệu minh họa",
+      "Mã / mốc",
+      "Dữ kiện A",
+      "Dữ kiện B",
+      "A",
+      "7 dòng",
+      "Mẫu dọc",
+      "B",
+      "8 dòng",
+      "Mẫu dọc",
+      "C",
+      "9 dòng",
+      "Mẫu dọc",
+      "Việc cần làm",
+      "Áp biểu thức cho ba ca rồi xác định ca 8",
+      "dòng dùng khung cuộn hay thẻ cố định.",
+      "Cùng một văn bản có thể cho số dòng",
+      "khác nhau khi thay đổi bề rộng khung.",
+      "Đoạn cấu hình",
+      "rule = \"lines_wrap {target} 8\"",
+      "Đối chiếu phép đo hoặc bản ghi",
+      "Ghi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu",
+      "hình."
+    ],
+    "preview_source_revision": 2,
+    "crop_xyxy": [
+      84,
+      336,
+      468,
+      720
+    ],
+    "roi_bbox": [
+      260,
+      532,
+      293,
+      568
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      196,
+      209,
+      232
+    ],
+    "coverage": 0.598447265625,
+    "target_anchor": {
+      "x": 269,
+      "baseline_y": 558,
+      "align": "left"
+    },
+    "render_status": "preview_validated",
+    "variant_transcripts": {
+      "v0": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nĐiều kiện dùng dạng đóng khung cho thông báo\nBộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo\nbiểu thức trong cấu hình.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n7 dòng\nMẫu dọc\nB\n8 dòng\nMẫu dọc\nC\n9 dòng\nMẫu dọc\nViệc cần làm\nÁp biểu thức cho ba ca rồi xác định ca 8\ndòng dùng khung cuộn hay thẻ cố định.\nCùng một văn bản có thể cho số dòng\nkhác nhau khi thay đổi bề rộng khung.\nĐoạn cấu hình\nrule = \"lines_wrap > 8\"\nĐối chiếu phép đo hoặc bản ghi\nGhi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu\nhình.\n",
+      "v1": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nĐiều kiện dùng dạng đóng khung cho thông báo\nBộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo\nbiểu thức trong cấu hình.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n7 dòng\nMẫu dọc\nB\n8 dòng\nMẫu dọc\nC\n9 dòng\nMẫu dọc\nViệc cần làm\nÁp biểu thức cho ba ca rồi xác định ca 8\ndòng dùng khung cuộn hay thẻ cố định.\nCùng một văn bản có thể cho số dòng\nkhác nhau khi thay đổi bề rộng khung.\nĐoạn cấu hình\nrule = \"lines_wrap ≥ 8\"\nĐối chiếu phép đo hoặc bản ghi\nGhi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu\nhình.\n"
+    },
+    "preview_assets": {
+      "clean_preview/pairs/TEST-070/v0.png": "37fc83b28d0b7cb74a8ba54e69b6e5845eccd7b32a150d2773e6095d8bdf03f9",
+      "clean_preview/pairs/TEST-070/v1.png": "96056b914d6f515643bfdc17e4a8dbe78849dd076a736e0f454f559c27afd609",
+      "clean_preview/pairs/TEST-070/R.png": "d27c2d4f58ea808a4ba55a317efdc1719b57b3501d3bc9a96101a2ff62550a91",
+      "clean_preview/pairs/TEST-070/M.png": "22a7438b5c8097e9e14d90acb231b74310ef9f300528df97c8270a2e2b272c90",
+      "clean_preview/pairs/TEST-070/scene.json": "9e0505fda8e19c8fd43d3f2137af9ba1a6b6a8fd82294c6bfc9c73215476a4f9",
+      "clean_preview/pairs/TEST-070/transcript_v0.txt": "1315b68f6a087c900a68f1b20959ac2bc6fe8e70cbe010c5c33d9533da86e000",
+      "clean_preview/pairs/TEST-070/transcript_v1.txt": "2ad81676908a269c5e9b5b1625773cef6fba9c07b52ad054f3ba24b6a746dee2",
+      "crops/TEST-070/v0.png": "d4c2714f579aa8c0ec60f90a10a21399b9d02dd3a3e05e413a199bd4b2e553fb",
+      "crops/TEST-070/v1.png": "10ff325cd3d062cb332158ec664367e73ce2512408bf3671cc55a13290551510",
+      "crops/TEST-070/R.png": "a558aff7c77cdee63781cd524a97eab87d950f56b3440c7b7ecd838bcf0e6a33",
+      "crops/TEST-070/M.png": "a90b75072329e5f27091ece5c3bf4532f44860daffd693e9a2cae523a1887e16"
+    },
+    "source_review": {
+      "pair_id": "TEST-070",
+      "revision": 2,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chuyển sang thông báo đóng khung theo số dòng sau ngắt. Đã đối chiếu với P154 (Độ dài còn lại hai dòng OCR), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-051 (Rà số cửa sổ đang mở khi đổi bàn làm việc).",
+      "nearest": {
+        "train": {
+          "pair_id": "P154",
+          "score": 0.051766,
+          "title": "Độ dài còn lại hai dòng OCR",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+        },
+        "val": {
+          "pair_id": "VAL-005",
+          "score": 0.086427,
+          "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+        },
+        "test": {
+          "pair_id": "TEST-051",
+          "score": 0.094481,
+          "title": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+          "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Rà số cửa sổ đang mở khi đổi bàn làm việc Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B C1 8 cửa sổ Bàn X C2 9 cửa sổ Bàn Y C3 10 cửa sổ Bàn Z Việc cần làm Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc t"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P154",
+            "score": 0.051766,
+            "title": "Độ dài còn lại hai dòng OCR",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.047799,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P127",
+            "score": 0.045805,
+            "title": "Đối chiếu hai giá trị sau khử nền",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai giá trị sau khử nền Hiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau. Lấy B và F Kiểm biểu thức Ghi mask Hai mức đều lấy tại cùng một tọa độ nên trường hợp ảnh lệch không thuộc giả định. Dùng bảng để phân loại từng mẫu theo biểu thức đã cho. Nếu làm với ảnh thực, kiểm cưỡng bức kiểu số trước khi trừ để tránh hiệu âm bị cuộn vòng. Giả sử giá trị B l"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "score": 0.086427,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-027",
+            "score": 0.083927,
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+          },
+          {
+            "pair_id": "VAL-040",
+            "score": 0.076227,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-051",
+            "score": 0.094481,
+            "title": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Rà số cửa sổ đang mở khi đổi bàn làm việc Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B C1 8 cửa sổ Bàn X C2 9 cửa sổ Bàn Y C3 10 cửa sổ Bàn Z Việc cần làm Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc t"
+          },
+          {
+            "pair_id": "TEST-062",
+            "score": 0.06684,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          },
+          {
+            "pair_id": "TEST-089",
+            "score": 0.061764,
+            "title": "Hai số phần tử của phân hoạch theo cỡ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Hai số phần tử của phân hoạch theo cỡ Tập nhãn cho ba phân hoạch. Các khối cùng số phần tử có thể chứa các phần tử hoàn toàn khác nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B P1 7 5 P2 8 8 P3 6 9 Ô cần đọc Xét số phần tử n_A {target} n_B. Việc cần làm Tính hiệu hoặc xét bằng nhau. Chọn thêm hai danh sách có cùng kích thước rồi kiểm giao giữa chúng. Khối A và khối B dùng nhãn phần tử ri"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 10,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "47043500bb58089326183b9bf5caeb61e70c03986130a7aa25099106a92b2139"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "approved_one_column",
+    "render_revision": 3,
+    "approved_layout": true
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nĐiều kiện dùng dạng đóng khung cho thông báo\nBộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo\nbiểu thức trong cấu hình.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n7 dòng\nMẫu dọc\nB\n8 dòng\nMẫu dọc\nC\n9 dòng\nMẫu dọc\nViệc cần làm\nÁp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản\ncó thể cho số dòng khác nhau khi thay đổi bề rộng khung.\nĐoạn cấu hình\nrule = \"lines_wrap {target} 8\"\nĐối chiếu phép đo hoặc bản ghi\nGhi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu hình.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      84,
+      336,
+      468,
+      720
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 47,
+      "baseline_y": 46,
+      "bbox": [
+        48,
+        28,
+        403,
+        50
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Điều kiện dùng dạng đóng khung cho thông báo",
+      "x": 47,
+      "baseline_y": 88,
+      "bbox": [
+        47,
+        61,
+        817,
+        95
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo",
+      "x": 47,
+      "baseline_y": 125,
+      "bbox": [
+        49,
+        103,
+        1215,
+        130
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "biểu thức trong cấu hình.",
+      "x": 47,
+      "baseline_y": 156,
+      "bbox": [
+        49,
+        134,
+        348,
+        161
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 47,
+      "baseline_y": 202,
+      "bbox": [
+        49,
+        184,
+        233,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 53,
+      "baseline_y": 239,
+      "bbox": [
+        54,
+        222,
+        142,
+        240
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 422,
+      "baseline_y": 239,
+      "bbox": [
+        423,
+        223,
+        519,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 827,
+      "baseline_y": 239,
+      "bbox": [
+        828,
+        223,
+        923,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 53,
+      "baseline_y": 277,
+      "bbox": [
+        53,
+        262,
+        67,
+        277
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 dòng",
+      "x": 422,
+      "baseline_y": 277,
+      "bbox": [
+        423,
+        261,
+        490,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu dọc",
+      "x": 827,
+      "baseline_y": 277,
+      "bbox": [
+        828,
+        261,
+        910,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 53,
+      "baseline_y": 315,
+      "bbox": [
+        54,
+        300,
+        66,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 dòng",
+      "x": 422,
+      "baseline_y": 315,
+      "bbox": [
+        423,
+        299,
+        490,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu dọc",
+      "x": 827,
+      "baseline_y": 315,
+      "bbox": [
+        828,
+        299,
+        910,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 53,
+      "baseline_y": 353,
+      "bbox": [
+        54,
+        338,
+        66,
+        353
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 dòng",
+      "x": 422,
+      "baseline_y": 353,
+      "bbox": [
+        423,
+        337,
+        490,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu dọc",
+      "x": 827,
+      "baseline_y": 353,
+      "bbox": [
+        828,
+        337,
+        910,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 47,
+      "baseline_y": 404,
+      "bbox": [
+        47,
+        385,
+        186,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản",
+      "x": 47,
+      "baseline_y": 437,
+      "bbox": [
+        47,
+        416,
+        1201,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 23
+    },
+    {
+      "text": "có thể cho số dòng khác nhau khi thay đổi bề rộng khung.",
+      "x": 47,
+      "baseline_y": 466,
+      "bbox": [
+        48,
+        446,
+        718,
+        471
+      ],
+      "font_id": "sans",
+      "font_px": 23
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 60,
+      "baseline_y": 519,
+      "bbox": [
+        60,
+        500,
+        217,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rule = \"lines_wrap ",
+      "x": 60,
+      "baseline_y": 558,
+      "bbox": [
+        61,
+        544,
+        257,
+        562
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " 8\"",
+      "x": 285,
+      "baseline_y": 558,
+      "bbox": [
+        297,
+        545,
+        315,
+        558
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 47,
+      "baseline_y": 608,
+      "bbox": [
+        47,
+        589,
+        394,
+        613
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu hình.",
+      "x": 47,
+      "baseline_y": 641,
+      "bbox": [
+        48,
+        621,
+        1194,
+        646
+      ],
+      "font_id": "sans",
+      "font_px": 23
+    }
+  ],
+  "approved_layout_evidence": {
+    "revision": 2,
+    "builder_sha256": "d0ac72b5694cf4580b4394c29f5220a3633f5d2ad0f448e03b8c8c2178b2b075",
+    "assets": {
+      "layout_options/TEST-070_code_one_column/crop/M.png": "d93c702bc2e3bb0eb43d88bee159ca4c085965489f8260f7063a52eeed619cda",
+      "layout_options/TEST-070_code_one_column/crop/R.png": "9ea0eddb4391e7d8323fb075ba888399af52fc09c151f27f2fe963bd4b213693",
+      "layout_options/TEST-070_code_one_column/crop/v0.png": "44a3063d6edab0018ab11d38fb268ee851d0dcd455de696f842ebeac970de3f0",
+      "layout_options/TEST-070_code_one_column/crop/v1.png": "53c1a47084ee64f51fa81110a927d6f1340df2b370010f8a5d071b9e911f2ab3",
+      "layout_options/TEST-070_code_one_column/M.png": "522acd69f921f0864f1a8d6e5da2b466af6c4a8129e3c99383c9eb83602ac785",
+      "layout_options/TEST-070_code_one_column/R.png": "640623e3f4bc9f19720b83a9bbb8594e7c848d90a1361ea7cc31c941d8ea6457",
+      "layout_options/TEST-070_code_one_column/transcript_v0.txt": "1a4f6abf3bf6e57d5bc291830ecb0cdd76ade0b7d5dd4ed45f4b96807f85855d",
+      "layout_options/TEST-070_code_one_column/transcript_v1.txt": "740e3a56bf34648e05ac4855451d3214a2589f06f2165452f5e0eb103f1f8b79",
+      "layout_options/TEST-070_code_one_column/v0.png": "b180a9851267e585c3ddcd455a45ba844e115f6516e01a3947d9a1c896df56c1",
+      "layout_options/TEST-070_code_one_column/v1.png": "2c47d135ced3b82256033bb2da1cd814379420bf0459c75f041f10d7f0066e2c"
+    },
+    "choice": "code_one_column_full_width_table"
+  }
+}

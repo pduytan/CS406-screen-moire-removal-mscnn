@@ -1,0 +1,52 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Khoảng cách chỉnh sửa chuỗi
+Khoảng cách chỉnh sửa đo số phép thêm, xóa hoặc thay ký tự cần để biến một chuỗi thành chuỗi khác theo
+mô hình chi phí đã chọn. Cần xác định đơn vị ký tự trước khi lập bảng quy hoạch động cho văn bản Unicode.
+D(0,0)
+D(0,1)
+D(0,2)
+D(0,3)
+D(1,0)
+D(1,1)
+D(1,2)
+D(1,3)
+D(2,0)
+D(2,1)
+D(2,2)
+D(2,3)
+Đặt D(i,j) là chi phí nhỏ nhất để biến i đơn vị đầu của
+chuỗi thứ nhất thành j đơn vị đầu của chuỗi thứ hai. Với
+chi phí đơn vị, ta xét ba khả năng cuối: xóa, thêm hoặc
+khớp/thay. Khởi tạo hàng và cột biên theo độ dài tiền tố.
+Đơn vị có thể là code point hoặc cụm ký tự; hai quy ước
+không được trộn trong cùng một phép so sánh.
+Dữ kiện cần phân tích
+Chuỗi đầu vào s = “bà”. Hãy tự chọn chuỗi đích t rồi lập
+bảng D cho đúng cặp chuỗi. Không có kết quả khoảng
+cách được in sẵn cho s. Trước khi tính, ghi rõ có chuẩn hóa
+NFC hay không và phép thêm, xóa, thay có cùng chi phí
+hay không.
+Phép cuối
+Ô tham chiếu
+Chi phí thêm
+Xóa
+D(i-1,j)
+1
+Thêm
+D(i,j-1)
+1
+Khớp / thay
+D(i-1,j-1)
+0 hoặc 1
+Bảng trên trang chỉ mô tả ba phép chuyển, không phải ma
+trận đáp án chứa mục từ đầu vào. Trong tính toán, mỗi ô
+phụ thuộc các tiền tố ngắn hơn nên cần duyệt theo thứ tự
+hợp lệ. Lưu đường truy vết nếu muốn giải thích một chuỗi
+thao tác tối ưu; chỉ lưu giá trị cuối chưa cho biết cách biến
+đổi cụ thể và có thể có nhiều đường cùng chi phí.
+Bài tập: kiểm hai chuỗi giống nhau, một chuỗi rỗng và
+trường hợp chỉ cần một thao tác. Đối chiếu phép truy vết
+với chi phí tổng. Khi gặp chữ có dấu kết hợp, dùng biểu
+diễn mã ký tự để xem khác biệt nằm ở dữ liệu hay ở thuật
+toán. Không bỏ dấu để làm kết quả có vẻ gần nhau hơn
+nếu đó không phải quy tắc của bài toán.

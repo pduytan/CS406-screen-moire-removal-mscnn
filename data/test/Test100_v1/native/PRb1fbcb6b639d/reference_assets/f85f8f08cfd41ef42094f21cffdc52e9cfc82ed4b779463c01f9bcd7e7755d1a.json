@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Tên cờ trong bản ghi bàn phím trợ năng",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "label = \"{target}\"",
+    "target_values": [
+      "băng",
+      "bằng"
+    ],
+    "learning_goal": "Thử ba mã phím giả lập. Ghép theo mã scan để đối chiếu trình tự, rồi ghi nhãn thực đã in ra cho người đọc.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 13,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "96de3fa75d148f8744f051f8354aa82a0852d5ea40a087fcbc1d7db7f0623be0"
+    },
+    "content": {
+      "intro": "Phần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng đổi sơ đồ gõ.",
+      "task": "label = \"{target}\"",
+      "analysis": "Thử ba mã phím giả lập. Ghép theo mã scan để đối chiếu trình tự, rồi ghi nhãn thực đã in ra cho người đọc.",
+      "data": [
+        [
+          "K1",
+          "Mã 42",
+          "Bấm"
+        ],
+        [
+          "K2",
+          "Mã 54",
+          "Nhả"
+        ],
+        [
+          "K3",
+          "Mã 29",
+          "Bấm"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-016",
+    "reservation_id": "TEST-016",
+    "source_line": 16,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F016",
+    "source_content_id": "cs406-test100-v1:C016",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "label = \"{target}\"",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "code_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tên cờ trong bản ghi bàn phím trợ năng",
+      "Phần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng đổi sơ đồ gõ.",
+      "label = \"{target}\"",
+      "Thử ba mã phím giả lập. Ghép theo mã scan để đối chiếu trình tự, rồi ghi nhãn thực đã in ra cho người đọc.",
+      "K1, Mã 42, Bấm",
+      "K2, Mã 54, Nhả",
+      "K3, Mã 29, Bấm"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tên cờ trong bản ghi bàn phím trợ năng\nPhần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng đổi sơ đồ gõ.\nlabel = \"băng\"\nThử ba mã phím giả lập. Ghép theo mã scan để đối chiếu trình tự, rồi ghi nhãn thực đã in ra cho người đọc.\nK1, Mã 42, Bấm\nK2, Mã 54, Nhả\nK3, Mã 29, Bấm",
+      "v1": "Tên cờ trong bản ghi bàn phím trợ năng\nPhần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng đổi sơ đồ gõ.\nlabel = \"bằng\"\nThử ba mã phím giả lập. Ghép theo mã scan để đối chiếu trình tự, rồi ghi nhãn thực đã in ra cho người đọc.\nK1, Mã 42, Bấm\nK2, Mã 54, Nhả\nK3, Mã 29, Bấm"
+    },
+    "source_review": {
+      "pair_id": "TEST-016",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tìm cờ trợ năng theo sự kiện bàn phím đã ghi. Đã đối chiếu với P074 (Mã kệ mẫu trong dashboard), VAL-005 (Chuỗi nhãn trong mẫu in thẻ thư viện), TEST-017 (Tên giọng đọc trong kịch bản lồng tiếng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P074",
+          "score": 0.046995,
+          "title": "Mã kệ mẫu trong dashboard",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã kệ mẫu trong dashboard Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng. Ghi ID Lập bảng Về bản gốc A và C tình cờ có cùng số ô. Cần lưu mã định danh ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi. Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn về bản ghi lưu trữ. Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện thứ hai theo ID. Khi bấm vào hàng, "
+        },
+        "val": {
+          "pair_id": "VAL-005",
+          "score": 0.042337,
+          "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+        },
+        "test": {
+          "pair_id": "TEST-017",
+          "score": 0.046701,
+          "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+          "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P074",
+            "score": 0.046995,
+            "title": "Mã kệ mẫu trong dashboard",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã kệ mẫu trong dashboard Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng. Ghi ID Lập bảng Về bản gốc A và C tình cờ có cùng số ô. Cần lưu mã định danh ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi. Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn về bản ghi lưu trữ. Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện thứ hai theo ID. Khi bấm vào hàng, "
+          },
+          {
+            "pair_id": "P114",
+            "score": 0.035298,
+            "title": "Nhãn chú giải bảng ghi hoạt động",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhãn chú giải bảng ghi hoạt động Nhãn dùng để mở chi tiết. Bộ đếm hoạt động dựa trên sự kiện và không nên suy theo cách đọc nhãn. Gom sự kiện Ghi nhãn Đối chiếu Lập hai hàng có lượng sự kiện khác nhau và kiểm cột số lượng không đổi khi đổi cách hiển thị nhãn. Dữ kiện cần phân tích Nhãn hàng trong báo cáo là “{target}”. ID ổn định trỏ về tập sự kiện. Nhãn dùng để người đọc nhận diện nhan"
+          },
+          {
+            "pair_id": "P041",
+            "score": 0.033767,
+            "title": "Bản ghi chú âm thanh phổ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bản ghi chú âm thanh phổ Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ. Nghe Đặt mốc Lưu nhãn Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên. Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đo"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-005",
+            "score": 0.042337,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-007",
+            "score": 0.036108,
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Tem đựng linh kiện thử truyền nhiệt Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H1 Nhôm 20 giây H2 Gốm 20 giây H3 Gỗ 20 giây Việc cần làm Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng. Ô cần đọc Nhãn của hộp thứ hai là “{target}”. Đối chiếu phép đo hoặc bản ghi Ha"
+          },
+          {
+            "pair_id": "VAL-004",
+            "score": 0.02907,
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Sơ đồ cọc mốc đường ven đầm Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 Bến 0 m K2 Cạnh cỏ 45 m K3 Đầm 90 m Đọc các mốc trong bảng K1 K2 K3 Điều kiện hoặc biểu thức Tên trên cọc giữa là “{target}”. Việc cần làm Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến. Đối chiếu phép đo "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-017",
+            "score": 0.046701,
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.035126,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          },
+          {
+            "pair_id": "TEST-003",
+            "score": 0.031795,
+            "title": "Chú giải màu trên bản đồ đường ẩm",
+            "text_preview": "Chú giải màu trên bản đồ đường ẩm Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu. Tên mục chú giải là “{target}”. Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu. D01, Xanh nhạt, Mức 1 D08, Xanh vừa, Mức 2 D11, Xanh đậm, Mức 3"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 13,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "96de3fa75d148f8744f051f8354aa82a0852d5ea40a087fcbc1d7db7f0623be0"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      570,
+      66,
+      954,
+      450
+    ],
+    "roi_bbox": [
+      722,
+      233,
+      802,
+      284
+    ],
+    "roi_xyxy_in_crop": [
+      152,
+      167,
+      232,
+      218
+    ],
+    "coverage": 0.37704644097222223,
+    "target_anchor": {
+      "x": 730,
+      "baseline_y": 268,
+      "align": "left"
+    },
+    "inputs_sha256": "96de3fa75d148f8744f051f8354aa82a0852d5ea40a087fcbc1d7db7f0623be0"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nTên cờ trong bản ghi bàn phím trợ năng\nPhần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng\nđổi sơ đồ gõ.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK1\nMã 42\nBấm\nK2\nMã 54\nNhả\nK3\nMã 29\nBấm\nĐoạn cấu hình\nlabel = \"{target}\"\nViệc cần làm\nThử ba mã phím giả lập. Ghép theo mã scan\nđể đối chiếu trình tự, rồi ghi nhãn thực đã in\nra cho người đọc.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      570,
+      66,
+      954,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên cờ trong bản ghi bàn phím trợ năng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        65,
+        680,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1204,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đổi sơ đồ gõ.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        141,
+        198,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K1",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        75,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã 42",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        280,
+        294,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bấm",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        279,
+        463,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K2",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        75,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã 54",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        318,
+        295,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhả",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        318,
+        458,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K3",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        76,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã 29",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        356,
+        295,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bấm",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        355,
+        463,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        788,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"",
+      "x": 631,
+      "baseline_y": 268,
+      "bbox": [
+        632,
+        254,
+        727,
+        268
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 794,
+      "baseline_y": 268,
+      "bbox": [
+        796,
+        255,
+        802,
+        260
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 318,
+      "bbox": [
+        631,
+        299,
+        770,
+        323
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thử ba mã phím giả lập. Ghép theo mã scan",
+      "x": 631,
+      "baseline_y": 354,
+      "bbox": [
+        630,
+        333,
+        1205,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "để đối chiếu trình tự, rồi ghi nhãn thực đã in",
+      "x": 631,
+      "baseline_y": 389,
+      "bbox": [
+        632,
+        367,
+        1196,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ra cho người đọc.",
+      "x": 631,
+      "baseline_y": 424,
+      "bbox": [
+        633,
+        403,
+        853,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

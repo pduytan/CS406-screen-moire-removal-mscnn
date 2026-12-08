@@ -1,0 +1,743 @@
+{
+  "pair_id": "P027",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F027",
+  "source_content_id": "cs406-pilot40-contextual:C027",
+  "title": "Hết hạn dữ liệu trong bộ nhớ đệm",
+  "topic": "Phân tích tuổi bản ghi, thời hạn và quyết định tại đúng thời điểm hết hạn.",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "dark_plum",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 917,
+    "baseline_y": 403,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nHết hạn dữ liệu trong bộ nhớ đệm\nMột bộ nhớ đệm cần quy tắc quyết định khi nào dữ liệu còn được dùng. Tuổi bản ghi được tính từ mốc lưu đến\nthời điểm xét. Hình trục thời gian và bảng chưa gán hit hoặc miss cho các thời điểm; quyết định phải theo\nđúng điều kiện.\nThời gian tăng\nt_saved\nt_now\nĐặt t_saved là thời điểm lưu và t_now là thời điểm đang xét\ntrên cùng một hệ đồng hồ. Trong mô hình này age = t_now -\nt_saved, thời hạn T dương và tuổi không âm. Khi triển khai,\ncần nêu cách xử lý đồng hồ quay lui hoặc thay đổi. Đồng hồ\nđơn điệu thường phù hợp đo khoảng thời gian hơn một đồng\nhồ lịch có thể được hiệu chỉnh.\nViệc bản ghi còn trong bộ nhớ khác với việc bản ghi được\nphép phục vụ một yêu cầu. Một hệ thống có thể xóa chậm\nnhưng vẫn từ chối dùng dữ liệu hết hạn. Bảng thời điểm chỉ là\ncác đầu vào kiểm thử. Khi đổi đơn vị giây sang mili giây, cần\nđổi nhất quán cả tuổi lẫn ngưỡng; sai đơn vị có thể trông\ngiống lỗi ở phép so sánh.\nThời điểm kiểm\nTuổi biểu diễn\nTrạng thái\nNgay khi lưu\n0\nTự xét\nSau một khoảng\nT/2\nTự xét\nTại mốc thời hạn\nT\nTự xét\nDữ kiện cần phân tích\nDùng bản ghi khi age {target} T. Hãy xét một truy cập có\ntuổi đúng bằng T và giải thích quyết định theo ký hiệu\nđang có. Không đọc trạng thái từ màu của trục thời\ngian. Quy tắc thời hạn là một phần của chính sách bộ\nnhớ đệm, không suy ra từ tên biến.\nBài tập: viết một hàm kiểm tính hợp lệ nhận age và T;\nkiểm các giá trị ở dưới, bằng và trên ngưỡng. Lưu\nchính sách đã chọn trong cấu hình có phiên bản. Thử\nmột trường hợp thời điểm truy cập bằng thời điểm lưu\nvà một trường hợp đầu vào tuổi âm để quyết định\ncách báo lỗi. Không dùng kết quả từ một thư viện khác\nlàm đáp án khi chưa đọc chính sách của nó.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P027/v0.png",
+      "transcript_path": "pairs/P027/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        919,
+        383,
+        934,
+        400
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P027/v1.png",
+      "transcript_path": "pairs/P027/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        919,
+        383,
+        935,
+        403
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    919,
+    383,
+    935,
+    403
+  ],
+  "roi_bbox": [
+    909,
+    373,
+    945,
+    413
+  ],
+  "roi_path": "pairs/P027/R.png",
+  "delta_mask_path": "pairs/P027/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Hết hạn dữ liệu trong bộ nhớ đệm",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        612,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một bộ nhớ đệm cần quy tắc quyết định khi nào dữ liệu còn được dùng. Tuổi bản ghi được tính từ mốc lưu đến",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1240,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thời điểm xét. Hình trục thời gian và bảng chưa gán hit hoặc miss cho các thời điểm; quyết định phải theo",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        31,
+        111,
+        1196,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đúng điều kiện.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        138,
+        201,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thời gian tăng",
+      "x": 283,
+      "baseline_y": 202,
+      "bbox": [
+        282,
+        188,
+        410,
+        206
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "t_saved",
+      "x": 56,
+      "baseline_y": 270,
+      "bbox": [
+        56,
+        256,
+        124,
+        274
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "t_now",
+      "x": 596,
+      "baseline_y": 270,
+      "bbox": [
+        596,
+        257,
+        648,
+        274
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đặt t_saved là thời điểm lưu và t_now là thời điểm đang xét",
+      "x": 31,
+      "baseline_y": 326,
+      "bbox": [
+        31,
+        309,
+        628,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trên cùng một hệ đồng hồ. Trong mô hình này age = t_now -",
+      "x": 31,
+      "baseline_y": 351,
+      "bbox": [
+        31,
+        334,
+        637,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "t_saved, thời hạn T dương và tuổi không âm. Khi triển khai,",
+      "x": 31,
+      "baseline_y": 376,
+      "bbox": [
+        31,
+        359,
+        623,
+        381
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cần nêu cách xử lý đồng hồ quay lui hoặc thay đổi. Đồng hồ",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        32,
+        384,
+        633,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đơn điệu thường phù hợp đo khoảng thời gian hơn một đồng",
+      "x": 31,
+      "baseline_y": 426,
+      "bbox": [
+        32,
+        409,
+        637,
+        430
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hồ lịch có thể được hiệu chỉnh.",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        32,
+        434,
+        338,
+        455
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc bản ghi còn trong bộ nhớ khác với việc bản ghi được",
+      "x": 31,
+      "baseline_y": 485,
+      "bbox": [
+        31,
+        469,
+        606,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép phục vụ một yêu cầu. Một hệ thống có thể xóa chậm",
+      "x": 31,
+      "baseline_y": 510,
+      "bbox": [
+        32,
+        493,
+        614,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhưng vẫn từ chối dùng dữ liệu hết hạn. Bảng thời điểm chỉ là",
+      "x": 31,
+      "baseline_y": 535,
+      "bbox": [
+        32,
+        518,
+        654,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các đầu vào kiểm thử. Khi đổi đơn vị giây sang mili giây, cần",
+      "x": 31,
+      "baseline_y": 560,
+      "bbox": [
+        32,
+        543,
+        636,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đổi nhất quán cả tuổi lẫn ngưỡng; sai đơn vị có thể trông",
+      "x": 31,
+      "baseline_y": 585,
+      "bbox": [
+        32,
+        568,
+        600,
+        589
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giống lỗi ở phép so sánh.",
+      "x": 31,
+      "baseline_y": 610,
+      "bbox": [
+        32,
+        593,
+        280,
+        614
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời điểm kiểm",
+      "x": 701,
+      "baseline_y": 204,
+      "bbox": [
+        700,
+        187,
+        854,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tuổi biểu diễn",
+      "x": 887,
+      "baseline_y": 204,
+      "bbox": [
+        886,
+        187,
+        1028,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trạng thái",
+      "x": 1073,
+      "baseline_y": 204,
+      "bbox": [
+        1072,
+        188,
+        1174,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngay khi lưu",
+      "x": 701,
+      "baseline_y": 242,
+      "bbox": [
+        702,
+        227,
+        826,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 242,
+      "bbox": [
+        888,
+        227,
+        899,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 242,
+      "bbox": [
+        1072,
+        226,
+        1136,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau một khoảng",
+      "x": 701,
+      "baseline_y": 280,
+      "bbox": [
+        702,
+        264,
+        863,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T/2",
+      "x": 887,
+      "baseline_y": 280,
+      "bbox": [
+        886,
+        265,
+        917,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 280,
+      "bbox": [
+        1072,
+        264,
+        1136,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tại mốc thời hạn",
+      "x": 701,
+      "baseline_y": 318,
+      "bbox": [
+        700,
+        301,
+        866,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T",
+      "x": 887,
+      "baseline_y": 318,
+      "bbox": [
+        886,
+        303,
+        900,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 318,
+      "bbox": [
+        1072,
+        302,
+        1136,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 362,
+      "bbox": [
+        697,
+        343,
+        935,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đang có. Không đọc trạng thái từ màu của trục thời",
+      "x": 695,
+      "baseline_y": 453,
+      "bbox": [
+        696,
+        437,
+        1206,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "gian. Quy tắc thời hạn là một phần của chính sách bộ",
+      "x": 695,
+      "baseline_y": 478,
+      "bbox": [
+        696,
+        460,
+        1231,
+        482
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhớ đệm, không suy ra từ tên biến.",
+      "x": 695,
+      "baseline_y": 503,
+      "bbox": [
+        696,
+        486,
+        1046,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: viết một hàm kiểm tính hợp lệ nhận age và T;",
+      "x": 695,
+      "baseline_y": 537,
+      "bbox": [
+        696,
+        520,
+        1234,
+        541
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kiểm các giá trị ở dưới, bằng và trên ngưỡng. Lưu",
+      "x": 695,
+      "baseline_y": 562,
+      "bbox": [
+        696,
+        544,
+        1187,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chính sách đã chọn trong cấu hình có phiên bản. Thử",
+      "x": 695,
+      "baseline_y": 587,
+      "bbox": [
+        696,
+        570,
+        1229,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một trường hợp thời điểm truy cập bằng thời điểm lưu",
+      "x": 695,
+      "baseline_y": 612,
+      "bbox": [
+        696,
+        594,
+        1235,
+        616
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và một trường hợp đầu vào tuổi âm để quyết định",
+      "x": 695,
+      "baseline_y": 637,
+      "bbox": [
+        695,
+        620,
+        1193,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cách báo lỗi. Không dùng kết quả từ một thư viện khác",
+      "x": 695,
+      "baseline_y": 662,
+      "bbox": [
+        696,
+        645,
+        1245,
+        666
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "làm đáp án khi chưa đọc chính sách của nó.",
+      "x": 695,
+      "baseline_y": 687,
+      "bbox": [
+        696,
+        671,
+        1133,
+        691
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1240,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        52,
+        188,
+        648,
+        274
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        309,
+        637,
+        455
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        469,
+        654,
+        614
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        343,
+        1241,
+        507
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        520,
+        1245,
+        691
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://docs.python.org/3.12/library/time.html#time.monotonic"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P027/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P027/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P027/target_alpha_v0.png",
+        "sources/P027/target_alpha_v1.png"
+      ],
+      "target_color": "#f5f1fa"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7393012152777778,
+        "coverage_70_80": true,
+        "M_pixels": 142,
+        "R_pixels": 1440,
+        "visible_word_count": 385,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          444,
+          521
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Hết hạn dữ liệu trong bộ nhớ đệm",
+      "actual_layout_template": "timeline_table"
+    }
+  }
+}

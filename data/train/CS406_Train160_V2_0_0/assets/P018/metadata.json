@@ -1,0 +1,756 @@
+{
+  "pair_id": "P018",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F018",
+  "source_content_id": "cs406-pilot40-contextual:C018",
+  "title": "Độ trễ và thông lượng mạng",
+  "topic": "Tách thời gian truyền và độ trễ; ghi rõ các số là bài tập minh họa.",
+  "context_type": "table",
+  "edit_type": "decimal",
+  "target_ref": "dec_125",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "compact_table",
+  "style_id": "dark_navy",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 865,
+    "baseline_y": 559,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐộ trễ và thông lượng mạng\nĐộ trễ và thông lượng mô tả hai khía cạnh khác nhau của một hệ truyền dữ liệu. Bảng là dữ liệu bài tập minh\nhọa, không phải đo một mạng thật. Cần ghi rõ mốc bắt đầu, mốc kết thúc và đơn vị của mỗi phép tính.\nGửi gói\nLiên kết\nNhận gói\nĐối chiếu mốc\nSơ đồ gửi, truyền và nhận chỉ biểu diễn thứ tự công việc,\nkhông có chiều dài tỉ lệ với số mili giây. Khi so thông lượng\nứng dụng với tốc độ liên kết, cần phân biệt dữ liệu hữu ích với\ncác byte tiêu đề và cơ chế truyền lại. Một giá trị trung bình cần\nđi kèm số mẫu và điều kiện lấy mẫu; một lần ghi không đủ mô\ntả biến thiên của hệ thống.\nBài tập: chọn kích thước gói theo byte rồi đổi sang bit trước\nkhi dùng công thức. Lập riêng bảng thời gian truyền và bảng\nđộ trễ quan sát để tránh cộng trùng một thành phần. Thử giải\nthích một trường hợp liên kết có tốc độ cao nhưng thời gian\nkhứ hồi lớn. Khi dùng số liệu thực sau này, lưu log thời gian và\ncách đồng bộ đồng hồ.\nĐại lượng minh\nhọa\nKý hiệu\nĐơn vị\nKích thước gói\nL\nbit\nTốc độ liên kết\nR\nbit/s\nThời gian truyền\nL/R\ns\nThời gian đưa toàn bộ L bit lên một liên kết tốc độ R\nbit mỗi giây trong mô hình lý tưởng là L/R. Thời gian\nlan truyền còn phụ thuộc chiều dài đường đi và tốc độ\ntruyền tín hiệu. Một gói có thể chịu thêm xử lý hoặc\nxếp hàng. Độ trễ một chiều và thời gian khứ hồi không\nthể thay cho nhau nếu chưa nêu cấu hình phép đo.\nDữ kiện cần phân tích\nĐộ trễ ghi nhận: {target} ms. Xem đây là một giá trị\nđầu vào của bài tập và giữ nguyên đơn vị. Hãy xác\nđịnh cần thêm thông tin gì trước khi dùng nó để suy ra\nkhoảng cách hoặc tốc độ liên kết. Không có đáp số\nthông lượng được gán sẵn theo giá trị này.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P018/v0.png",
+      "transcript_path": "pairs/P018/transcript_v0.txt",
+      "target_text": "12.5",
+      "target_ink_bbox": [
+        868,
+        536,
+        933,
+        559
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P018/v1.png",
+      "transcript_path": "pairs/P018/transcript_v1.txt",
+      "target_text": "125",
+      "target_ink_bbox": [
+        868,
+        536,
+        923,
+        559
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    868,
+    536,
+    933,
+    559
+  ],
+  "roi_bbox": [
+    858,
+    526,
+    943,
+    569
+  ],
+  "roi_path": "pairs/P018/R.png",
+  "delta_mask_path": "pairs/P018/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Độ trễ và thông lượng mạng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        39,
+        513,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Độ trễ và thông lượng mô tả hai khía cạnh khác nhau của một hệ truyền dữ liệu. Bảng là dữ liệu bài tập minh",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1231,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "họa, không phải đo một mạng thật. Cần ghi rõ mốc bắt đầu, mốc kết thúc và đơn vị của mỗi phép tính.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        110,
+        1159,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gửi gói",
+      "x": 35,
+      "baseline_y": 176,
+      "bbox": [
+        36,
+        162,
+        97,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Liên kết",
+      "x": 371,
+      "baseline_y": 176,
+      "bbox": [
+        372,
+        161,
+        442,
+        176
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhận gói",
+      "x": 35,
+      "baseline_y": 226,
+      "bbox": [
+        36,
+        212,
+        113,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu mốc",
+      "x": 371,
+      "baseline_y": 226,
+      "bbox": [
+        371,
+        211,
+        499,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Sơ đồ gửi, truyền và nhận chỉ biểu diễn thứ tự công việc,",
+      "x": 31,
+      "baseline_y": 277,
+      "bbox": [
+        32,
+        260,
+        600,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không có chiều dài tỉ lệ với số mili giây. Khi so thông lượng",
+      "x": 31,
+      "baseline_y": 302,
+      "bbox": [
+        32,
+        285,
+        619,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ứng dụng với tốc độ liên kết, cần phân biệt dữ liệu hữu ích với",
+      "x": 31,
+      "baseline_y": 327,
+      "bbox": [
+        32,
+        310,
+        653,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các byte tiêu đề và cơ chế truyền lại. Một giá trị trung bình cần",
+      "x": 31,
+      "baseline_y": 352,
+      "bbox": [
+        32,
+        335,
+        661,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đi kèm số mẫu và điều kiện lấy mẫu; một lần ghi không đủ mô",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        32,
+        360,
+        657,
+        381
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tả biến thiên của hệ thống.",
+      "x": 31,
+      "baseline_y": 402,
+      "bbox": [
+        31,
+        385,
+        302,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn kích thước gói theo byte rồi đổi sang bit trước",
+      "x": 31,
+      "baseline_y": 436,
+      "bbox": [
+        32,
+        419,
+        627,
+        440
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khi dùng công thức. Lập riêng bảng thời gian truyền và bảng",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        32,
+        444,
+        641,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "độ trễ quan sát để tránh cộng trùng một thành phần. Thử giải",
+      "x": 31,
+      "baseline_y": 486,
+      "bbox": [
+        32,
+        469,
+        648,
+        490
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thích một trường hợp liên kết có tốc độ cao nhưng thời gian",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        31,
+        494,
+        627,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khứ hồi lớn. Khi dùng số liệu thực sau này, lưu log thời gian và",
+      "x": 31,
+      "baseline_y": 536,
+      "bbox": [
+        32,
+        519,
+        656,
+        540
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cách đồng bộ đồng hồ.",
+      "x": 31,
+      "baseline_y": 561,
+      "bbox": [
+        32,
+        544,
+        259,
+        565
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại lượng minh",
+      "x": 701,
+      "baseline_y": 177,
+      "bbox": [
+        701,
+        162,
+        853,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "họa",
+      "x": 701,
+      "baseline_y": 202,
+      "bbox": [
+        702,
+        187,
+        737,
+        206
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 887,
+      "baseline_y": 177,
+      "bbox": [
+        888,
+        161,
+        960,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 177,
+      "bbox": [
+        1073,
+        162,
+        1136,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kích thước gói",
+      "x": 701,
+      "baseline_y": 239,
+      "bbox": [
+        702,
+        223,
+        842,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L",
+      "x": 887,
+      "baseline_y": 239,
+      "bbox": [
+        888,
+        224,
+        899,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bit",
+      "x": 1073,
+      "baseline_y": 239,
+      "bbox": [
+        1074,
+        224,
+        1100,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tốc độ liên kết",
+      "x": 701,
+      "baseline_y": 277,
+      "bbox": [
+        700,
+        260,
+        848,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "R",
+      "x": 887,
+      "baseline_y": 277,
+      "bbox": [
+        888,
+        262,
+        901,
+        277
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bit/s",
+      "x": 1073,
+      "baseline_y": 277,
+      "bbox": [
+        1074,
+        262,
+        1117,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời gian truyền",
+      "x": 701,
+      "baseline_y": 315,
+      "bbox": [
+        700,
+        298,
+        864,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L/R",
+      "x": 887,
+      "baseline_y": 315,
+      "bbox": [
+        888,
+        300,
+        919,
+        316
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "s",
+      "x": 1073,
+      "baseline_y": 315,
+      "bbox": [
+        1074,
+        304,
+        1083,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời gian đưa toàn bộ L bit lên một liên kết tốc độ R",
+      "x": 695,
+      "baseline_y": 355,
+      "bbox": [
+        694,
+        338,
+        1215,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bit mỗi giây trong mô hình lý tưởng là L/R. Thời gian",
+      "x": 695,
+      "baseline_y": 380,
+      "bbox": [
+        696,
+        364,
+        1216,
+        384
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lan truyền còn phụ thuộc chiều dài đường đi và tốc độ",
+      "x": 695,
+      "baseline_y": 405,
+      "bbox": [
+        696,
+        388,
+        1239,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "truyền tín hiệu. Một gói có thể chịu thêm xử lý hoặc",
+      "x": 695,
+      "baseline_y": 430,
+      "bbox": [
+        695,
+        413,
+        1213,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xếp hàng. Độ trễ một chiều và thời gian khứ hồi không",
+      "x": 695,
+      "baseline_y": 455,
+      "bbox": [
+        695,
+        438,
+        1242,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thể thay cho nhau nếu chưa nêu cấu hình phép đo.",
+      "x": 695,
+      "baseline_y": 480,
+      "bbox": [
+        695,
+        463,
+        1207,
+        484
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        697,
+        499,
+        935,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Độ trễ ghi nhận: ",
+      "x": 695,
+      "baseline_y": 559,
+      "bbox": [
+        695,
+        543,
+        857,
+        563
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "định cần thêm thông tin gì trước khi dùng nó để suy ra",
+      "x": 695,
+      "baseline_y": 609,
+      "bbox": [
+        696,
+        592,
+        1244,
+        613
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khoảng cách hoặc tốc độ liên kết. Không có đáp số",
+      "x": 695,
+      "baseline_y": 634,
+      "bbox": [
+        696,
+        617,
+        1203,
+        638
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thông lượng được gán sẵn theo giá trị này.",
+      "x": 695,
+      "baseline_y": 659,
+      "bbox": [
+        695,
+        642,
+        1121,
+        663
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1231,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        151,
+        668,
+        238
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        260,
+        661,
+        406
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        419,
+        656,
+        565
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        151,
+        1252,
+        327
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        338,
+        1242,
+        484
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        499,
+        1244,
+        663
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://www.rfc-editor.org/rfc/rfc7679.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P018/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P018/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P018/target_alpha_v0.png",
+        "sources/P018/target_alpha_v1.png"
+      ],
+      "target_color": "#eef3f9"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7121462673611111,
+        "coverage_70_80": true,
+        "M_pixels": 355,
+        "R_pixels": 3655,
+        "visible_word_count": 381,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          422,
+          520
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Độ trễ và thông lượng mạng",
+      "actual_layout_template": "table_flow"
+    }
+  }
+}

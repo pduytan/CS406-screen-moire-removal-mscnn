@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Nhãn vùng thủ công của bản ảnh phim",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Ảnh phim mang nhãn “{target}”.",
+    "target_values": [
+      "lưng",
+      "lừng"
+    ],
+    "learning_goal": "Tìm vùng theo mã khung và chép nhãn in ở lề. Khi số hóa, giữ hướng khung và thứ tự hộp đo.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 20,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "f615aa93c949a3a759ee5bbd21a5f32af003434b0258baaf61c050be48a44f54"
+    },
+    "content": {
+      "intro": "Một bản phim có dải gá và hai vùng bản ảnh. Các hộp tiêu cự được ghi theo thứ tự chạy khay để tránh đảo phía.",
+      "task": "Ảnh phim mang nhãn “{target}”.",
+      "analysis": "Tìm vùng theo mã khung và chép nhãn in ở lề. Khi số hóa, giữ hướng khung và thứ tự hộp đo.",
+      "data": [
+        [
+          "F10",
+          "Khung trái",
+          "Đủ sáng"
+        ],
+        [
+          "F16",
+          "Khung giữa",
+          "Mờ nhẹ"
+        ],
+        [
+          "F22",
+          "Khung phải",
+          "Tối"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-009",
+    "reservation_id": "TEST-009",
+    "source_line": 9,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F009",
+    "source_content_id": "cs406-test100-v1:C009",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Ảnh phim mang nhãn “{target}”.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "prose_slide_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Nhãn vùng thủ công của bản ảnh phim",
+      "Một bản phim có dải gá và hai vùng bản ảnh. Các hộp tiêu cự được ghi theo thứ tự chạy khay để tránh đảo phía.",
+      "Ảnh phim mang nhãn “{target}”.",
+      "Tìm vùng theo mã khung và chép nhãn in ở lề. Khi số hóa, giữ hướng khung và thứ tự hộp đo.",
+      "F10, Khung trái, Đủ sáng",
+      "F16, Khung giữa, Mờ nhẹ",
+      "F22, Khung phải, Tối"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Nhãn vùng thủ công của bản ảnh phim\nMột bản phim có dải gá và hai vùng bản ảnh. Các hộp tiêu cự được ghi theo thứ tự chạy khay để tránh đảo phía.\nẢnh phim mang nhãn “lưng”.\nTìm vùng theo mã khung và chép nhãn in ở lề. Khi số hóa, giữ hướng khung và thứ tự hộp đo.\nF10, Khung trái, Đủ sáng\nF16, Khung giữa, Mờ nhẹ\nF22, Khung phải, Tối",
+      "v1": "Nhãn vùng thủ công của bản ảnh phim\nMột bản phim có dải gá và hai vùng bản ảnh. Các hộp tiêu cự được ghi theo thứ tự chạy khay để tránh đảo phía.\nẢnh phim mang nhãn “lừng”.\nTìm vùng theo mã khung và chép nhãn in ở lề. Khi số hóa, giữ hướng khung và thứ tự hộp đo.\nF10, Khung trái, Đủ sáng\nF16, Khung giữa, Mờ nhẹ\nF22, Khung phải, Tối"
+    },
+    "source_review": {
+      "pair_id": "TEST-009",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để định danh vùng đánh dấu trực tiếp trên phim âm bản. Đã đối chiếu với P047 (Đo chênh lệch hai nền tối), VAL-004 (Sơ đồ cọc mốc đường ven đầm), TEST-012 (Nhãn đọc trên biển một làn ảnh pano).",
+      "nearest": {
+        "train": {
+          "pair_id": "P047",
+          "score": 0.027727,
+          "title": "Đo chênh lệch hai nền tối",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đo chênh lệch hai nền tối Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại. Chọn vùng Tính trung vị Đối chiếu Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không. Dữ kiện cần phân tích Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối. Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ"
+        },
+        "val": {
+          "pair_id": "VAL-004",
+          "score": 0.032634,
+          "title": "Sơ đồ cọc mốc đường ven đầm",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Sơ đồ cọc mốc đường ven đầm Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 Bến 0 m K2 Cạnh cỏ 45 m K3 Đầm 90 m Đọc các mốc trong bảng K1 K2 K3 Điều kiện hoặc biểu thức Tên trên cọc giữa là “{target}”. Việc cần làm Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-012",
+          "score": 0.029701,
+          "title": "Nhãn đọc trên biển một làn ảnh pano",
+          "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Nhãn đọc trên biển một làn ảnh pano Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B I21 Lệch 18 px Ảnh trái I24 Lệch 43 px Ảnh giữa I28 Lệch 59 px Ảnh phải Dữ kiện của bài Nhãn trên vạch pano là “{target}”. Việc cần làm Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P047",
+            "score": 0.027727,
+            "title": "Đo chênh lệch hai nền tối",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đo chênh lệch hai nền tối Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại. Chọn vùng Tính trung vị Đối chiếu Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không. Dữ kiện cần phân tích Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối. Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ"
+          },
+          {
+            "pair_id": "P101",
+            "score": 0.02708,
+            "title": "Mã nhóm cuộn dây kiểm nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã nhóm cuộn dây kiểm nghiệm Nhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn. Gán nhãn Ghi thiết lập Đo cuộn Nhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn. Số vòng, chiều quấn và tần số đo phải giữ trường riêng. Khi đối chiếu cảm kháng giữa các phiếu, chọn cùng tần số thử và ghi điều kiện mạch đo. Lập một bảng ghi thêm giá trị cảm kháng với "
+          },
+          {
+            "pair_id": "P054",
+            "score": 0.026762,
+            "title": "Mã hàng đợi công việc thủ công",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã hàng đợi công việc thủ công Hàng đợi công việc giữ mã tuyến ở metadata và xử lý theo thứ tự nạp khi cùng độ ưu tiên. Nhập mã Lọc đúng Lấy đầu Dữ kiện cần phân tích Mã tuyến công việc là “{target}”. Trình bày thứ tự kiểm: Nhập mã → Lọc đúng → Lấy đầu. Nếu có nhiều việc trùng tuyến và ưu tiên, dùng thời điểm nhận và ID để sắp thứ tự ổn định. Ghi số việc còn lại sau lọc rồi ghi phần tử "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-004",
+            "score": 0.032634,
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Sơ đồ cọc mốc đường ven đầm Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 Bến 0 m K2 Cạnh cỏ 45 m K3 Đầm 90 m Đọc các mốc trong bảng K1 K2 K3 Điều kiện hoặc biểu thức Tên trên cọc giữa là “{target}”. Việc cần làm Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-007",
+            "score": 0.031018,
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Tem đựng linh kiện thử truyền nhiệt Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H1 Nhôm 20 giây H2 Gốm 20 giây H3 Gỗ 20 giây Việc cần làm Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng. Ô cần đọc Nhãn của hộp thứ hai là “{target}”. Đối chiếu phép đo hoặc bản ghi Ha"
+          },
+          {
+            "pair_id": "VAL-006",
+            "score": 0.027274,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-012",
+            "score": 0.029701,
+            "title": "Nhãn đọc trên biển một làn ảnh pano",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Nhãn đọc trên biển một làn ảnh pano Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B I21 Lệch 18 px Ảnh trái I24 Lệch 43 px Ảnh giữa I28 Lệch 59 px Ảnh phải Dữ kiện của bài Nhãn trên vạch pano là “{target}”. Việc cần làm Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ"
+          },
+          {
+            "pair_id": "TEST-011",
+            "score": 0.025885,
+            "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+            "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+          },
+          {
+            "pair_id": "TEST-017",
+            "score": 0.025326,
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 20,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "f615aa93c949a3a759ee5bbd21a5f32af003434b0258baaf61c050be48a44f54"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      166,
+      66,
+      550,
+      450
+    ],
+    "roi_bbox": [
+      327,
+      238,
+      389,
+      278
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      172,
+      223,
+      212
+    ],
+    "coverage": 0.390234375,
+    "target_anchor": {
+      "x": 336,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "f615aa93c949a3a759ee5bbd21a5f32af003434b0258baaf61c050be48a44f54"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nNhãn vùng thủ công của bản ảnh phim\nMột bản phim có dải gá và hai vùng bản ảnh. Các hộp tiêu cự được ghi theo thứ tự chạy khay để\ntránh đảo phía.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nF10\nKhung trái\nĐủ sáng\nF16\nKhung giữa\nMờ nhẹ\nF22\nKhung phải\nTối\nDữ kiện của bài\nẢnh phim mang nhãn “{target}”.\nViệc cần làm\nTìm vùng theo mã khung và chép nhãn in\nở lề. Khi số hóa, giữ hướng khung và thứ\ntự hộp đo.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      166,
+      66,
+      550,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn vùng thủ công của bản ảnh phim",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        65,
+        663,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một bản phim có dải gá và hai vùng bản ảnh. Các hộp tiêu cự được ghi theo thứ tự chạy khay để",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1208,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "tránh đảo phía.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        143,
+        226,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F10",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        674,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung trái",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        280,
+        926,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đủ sáng",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        280,
+        1108,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F16",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        674,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung giữa",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        318,
+        937,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mờ nhẹ",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1100,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F22",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        673,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung phải",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        356,
+        936,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tối",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1026,
+        355,
+        1055,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        47,
+        211,
+        215,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ảnh phim mang nhãn “",
+      "x": 45,
+      "baseline_y": 264,
+      "bbox": [
+        45,
+        239,
+        334,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 381,
+      "baseline_y": 264,
+      "bbox": [
+        383,
+        246,
+        400,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tìm vùng theo mã khung và chép nhãn in",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        341,
+        580,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ở lề. Khi số hóa, giữ hướng khung và thứ",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        376,
+        566,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tự hộp đo.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        45,
+        411,
+        175,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

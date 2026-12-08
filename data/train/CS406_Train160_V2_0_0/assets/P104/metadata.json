@@ -1,0 +1,687 @@
+{
+  "pair_id": "P104",
+  "target_values": [
+    "2.4",
+    "24"
+  ],
+  "target_anchor": {
+    "x": 284,
+    "baseline_y": 397,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      285,
+      378,
+      325,
+      397
+    ],
+    [
+      285,
+      378,
+      317,
+      397
+    ]
+  ],
+  "allowed_target_bbox": [
+    285,
+    378,
+    325,
+    397
+  ],
+  "roi_bbox": [
+    275,
+    368,
+    335,
+    407
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nThời gian bay của xung siêu âm\nThời gian từ phát xung đến echo cho quãng đường đi và về, còn khoảng cách chỉ là một chiều.\nPhát xung\nPhản xạ\nNhận lại\nDùng vận tốc 340 m/s để tính khoảng cách.\nGiải thích cách kiểm đơn vị trước khi chia hai.\nDữ kiện cần phân tích\nThời gian khứ hồi là {target} ms.\nThời gian ở cột đo bắt đầu từ lúc phát và kết\nthúc khi nhận echo. Sơ đồ dùng một đường đi\nvà đường về có cùng độ dài. Nếu cảm biến có\nđộ trễ cố định đã biết, nêu vị trí phải trừ độ trễ\ntrước khi tính chiều dài.\nThông số\nGiá trị\nGhi chú\nVận tốc\n340 m/s\nGiả định cố định\nĐường đi\nHai chiều\nCùng đường\nĐầu ra\nm\nMột chiều\nTrình bày thứ tự kiểm: Phát xung → Phản xạ →\nNhận lại.\nVí dụ này dùng xung phản xạ từ một mặt\nphẳng đứng trước cảm biến. Máy ghi thời gian\nkể từ lần phát và lấy lần dội phù hợp với cửa\nsổ đo. Nếu hai mặt tạo hai lần dội, ghi cả hai\nthời điểm và kiểm xem lần đến trước có thực\nsự thuộc mục tiêu gần nhất hay do một đường\nphản xạ khác.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1067,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        52,
+        172,
+        627,
+        220
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        264,
+        600,
+        320
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        342,
+        377,
+        402
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        422,
+        616,
+        563
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1233,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        374,
+        1236,
+        579
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Thời gian bay của xung siêu âm",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        41,
+        577,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Thời gian từ phát xung đến echo cho quãng đường đi và về, còn khoảng cách chỉ là một chiều.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1067,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Phát xung",
+      "x": 56,
+      "baseline_y": 216,
+      "bbox": [
+        57,
+        202,
+        145,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Phản xạ",
+      "x": 306,
+      "baseline_y": 216,
+      "bbox": [
+        307,
+        202,
+        377,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhận lại",
+      "x": 555,
+      "baseline_y": 216,
+      "bbox": [
+        556,
+        202,
+        627,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng vận tốc 340 m/s để tính khoảng cách.",
+      "x": 31,
+      "baseline_y": 285,
+      "bbox": [
+        33,
+        264,
+        577,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giải thích cách kiểm đơn vị trước khi chia hai.",
+      "x": 31,
+      "baseline_y": 315,
+      "bbox": [
+        32,
+        294,
+        600,
+        320
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        33,
+        342,
+        271,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thời gian khứ hồi là ",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        30,
+        377,
+        275,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " ms.",
+      "x": 326,
+      "baseline_y": 397,
+      "bbox": [
+        336,
+        383,
+        377,
+        397
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thời gian ở cột đo bắt đầu từ lúc phát và kết",
+      "x": 31,
+      "baseline_y": 443,
+      "bbox": [
+        30,
+        422,
+        588,
+        448
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thúc khi nhận echo. Sơ đồ dùng một đường đi",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        31,
+        453,
+        602,
+        478
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và đường về có cùng độ dài. Nếu cảm biến có",
+      "x": 31,
+      "baseline_y": 503,
+      "bbox": [
+        31,
+        483,
+        603,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "độ trễ cố định đã biết, nêu vị trí phải trừ độ trễ",
+      "x": 31,
+      "baseline_y": 533,
+      "bbox": [
+        32,
+        511,
+        616,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi tính chiều dài.",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        31,
+        543,
+        326,
+        563
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thông số",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        133,
+        752,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        907,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1127,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vận tốc",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        171,
+        736,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "340 m/s",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        928,
+        189
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giả định cố định",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        171,
+        1214,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đường đi",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        661,
+        210,
+        751,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai chiều",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        209,
+        939,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cùng đường",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1172,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu ra",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        247,
+        727,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "m",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        253,
+        865,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một chiều",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        247,
+        1147,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Phát xung → Phản xạ →",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1233,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhận lại.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        657,
+        327,
+        764,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ví dụ này dùng xung phản xạ từ một mặt",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        655,
+        374,
+        1173,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phẳng đứng trước cảm biến. Máy ghi thời gian",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        402,
+        1233,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kể từ lần phát và lấy lần dội phù hợp với cửa",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        657,
+        433,
+        1212,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sổ đo. Nếu hai mặt tạo hai lần dội, ghi cả hai",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        656,
+        463,
+        1213,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thời điểm và kiểm xem lần đến trước có thực",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        655,
+        493,
+        1215,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sự thuộc mục tiêu gần nhất hay do một đường",
+      "x": 655,
+      "baseline_y": 544,
+      "bbox": [
+        656,
+        524,
+        1236,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phản xạ khác.",
+      "x": 655,
+      "baseline_y": 574,
+      "bbox": [
+        657,
+        554,
+        829,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5492317708333333,
+    "coverage_70_80": false,
+    "M_pixels": 240,
+    "R_pixels": 2340,
+    "visible_word_count": 229,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      451,
+      462
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Phát xung",
+      "Phản xạ",
+      "Nhận lại"
+    ],
+    "table": {
+      "headers": [
+        "Thông số",
+        "Giá trị",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "Vận tốc",
+          "340 m/s",
+          "Giả định cố định"
+        ],
+        [
+          "Đường đi",
+          "Hai chiều",
+          "Cùng đường"
+        ],
+        [
+          "Đầu ra",
+          "m",
+          "Một chiều"
+        ]
+      ]
+    },
+    "analysis": "Thời gian ở cột đo bắt đầu từ lúc phát và kết thúc khi nhận echo. Sơ đồ dùng một đường đi và đường về có cùng độ dài. Nếu cảm biến có độ trễ cố định đã biết, nêu vị trí phải trừ độ trễ trước khi tính chiều dài.",
+    "detail": "Ví dụ này dùng xung phản xạ từ một mặt phẳng đứng trước cảm biến. Máy ghi thời gian kể từ lần phát và lấy lần dội phù hợp với cửa sổ đo. Nếu hai mặt tạo hai lần dội, ghi cả hai thời điểm và kiểm xem lần đến trước có thực sự thuộc mục tiêu gần nhất hay do một đường phản xạ khác.",
+    "intro": "Thời gian từ phát xung đến echo cho quãng đường đi và về, còn khoảng cách chỉ là một chiều.",
+    "figure": "sequence",
+    "concept": "Dùng vận tốc 340 m/s để tính khoảng cách. Giải thích cách kiểm đơn vị trước khi chia hai.",
+    "task": "Thời gian khứ hồi là {target} ms.",
+    "practice": "Trình bày thứ tự kiểm: Phát xung → Phản xạ → Nhận lại."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d25df1d49b6f8c98374ebf7a8f56f2fc1def9682aa3b91ba53308e898cc733b0",
+    "v1.png": "a091a26d4ae1a809b9e739cb3cb7771b56ff467d998e24b807b92ca9e1274368",
+    "R.png": "06043427dccc3866b24940632a4be34e523029268bb9071d1a60007d3ea254e1",
+    "M.png": "0fe611f287340d972987e775a4028a9f217ba21dc2c2f76a008937a24ce8cbfe",
+    "common_canvas.png": "f3e4d08bf837a2ea0358730dab08244567247b2d6a92015d6701df2981620773",
+    "target_alpha_v0.png": "6951c7c6c11ba9446c7b49a75194011db050646cdee59aacc79ff30326347d20",
+    "target_alpha_v1.png": "0b1f2429df1a93d456f4230a0c69576075a52d73ba803a3c544d1039cbca6549",
+    "transcript_v0.txt": "433fefe5e071f95890f5b04450f2a280858576a5004fc0fc9a907e422878bd1d",
+    "transcript_v1.txt": "8a87adaabf1f09b03564a7b91ade4b239b7e72566cc6071938b0063ba745c8ec"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F104",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    113,
+    195,
+    497,
+    579
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

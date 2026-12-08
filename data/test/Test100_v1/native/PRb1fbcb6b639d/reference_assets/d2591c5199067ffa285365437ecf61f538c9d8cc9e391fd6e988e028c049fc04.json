@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Hệ số giảm của đèn qua tấm lọc",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Hệ số suy giảm là {target}.",
+    "target_values": [
+      "2.42",
+      "242"
+    ],
+    "learning_goal": "Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 9,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "5e0dbd4b7746f856dcd9edb98f4f7855830af6a336cf46e2dc3f3efe15a4aa16"
+    },
+    "content": {
+      "intro": "Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản.",
+      "task": "Hệ số suy giảm là {target}.",
+      "analysis": "Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo.",
+      "data": [
+        [
+          "Không tấm",
+          "484 lux",
+          "Tham chiếu"
+        ],
+        [
+          "Có tấm",
+          "Cần tính",
+          "Vị trí cũ"
+        ],
+        [
+          "Tối",
+          "0 lux",
+          "Đối chứng"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-028",
+    "reservation_id": "TEST-028",
+    "source_line": 28,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F028",
+    "source_content_id": "cs406-test100-v1:C028",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Hệ số suy giảm là {target}.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "math_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Hệ số giảm của đèn qua tấm lọc",
+      "Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản.",
+      "Hệ số suy giảm là {target}.",
+      "Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo.",
+      "Không tấm, 484 lux, Tham chiếu",
+      "Có tấm, Cần tính, Vị trí cũ",
+      "Tối, 0 lux, Đối chứng"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Hệ số giảm của đèn qua tấm lọc\nĐồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản.\nHệ số suy giảm là 2.42.\nTính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo.\nKhông tấm, 484 lux, Tham chiếu\nCó tấm, Cần tính, Vị trí cũ\nTối, 0 lux, Đối chứng",
+      "v1": "Hệ số giảm của đèn qua tấm lọc\nĐồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản.\nHệ số suy giảm là 242.\nTính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo.\nKhông tấm, 484 lux, Tham chiếu\nCó tấm, Cần tính, Vị trí cũ\nTối, 0 lux, Đối chứng"
+    },
+    "source_review": {
+      "pair_id": "TEST-028",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính mức ánh sáng sau khi đi qua tấm lọc. Đã đối chiếu với P103 (Li độ cực đại của lò xo), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-014 (Từ kích âm trong phép thử ống cộng hưởng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P103",
+          "score": 0.045499,
+          "title": "Li độ cực đại của lò xo",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Li độ cực đại của lò xo Biên độ đo từ vị trí cân bằng đến cực trị, bằng nửa khoảng cách đỉnh–đỉnh. t s(t) Dữ kiện cần phân tích Biên độ dao động là {target} mm. Sơ đồ sóng minh họa hai phía của vị trí cân bằng. Khoảng cách giữa hai cực trị bằng hai lần biên độ khi dao động đối xứng. Bài dùng lò xo lý tưởng trong miền tuyến tính. Trình bày thứ tự kiểm: Chọn cân bằng → Đo cực trị → Đổi đơ"
+        },
+        "val": {
+          "pair_id": "VAL-033",
+          "score": 0.032094,
+          "title": "Cân đối hai tải đặt trên cầu cân",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+        },
+        "test": {
+          "pair_id": "TEST-014",
+          "score": 0.039369,
+          "title": "Từ kích âm trong phép thử ống cộng hưởng",
+          "text_preview": "Từ kích âm trong phép thử ống cộng hưởng Micro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng. Từ đọc vào đầu ống là “{target}”. Giữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống. Gốc, Không qua ống, Mức tham chiếu Ống A, 12 cm, Micro cuối ống Ống B, 21 cm, Micro cuối ống"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P103",
+            "score": 0.045499,
+            "title": "Li độ cực đại của lò xo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Li độ cực đại của lò xo Biên độ đo từ vị trí cân bằng đến cực trị, bằng nửa khoảng cách đỉnh–đỉnh. t s(t) Dữ kiện cần phân tích Biên độ dao động là {target} mm. Sơ đồ sóng minh họa hai phía của vị trí cân bằng. Khoảng cách giữa hai cực trị bằng hai lần biên độ khi dao động đối xứng. Bài dùng lò xo lý tưởng trong miền tuyến tính. Trình bày thứ tự kiểm: Chọn cân bằng → Đo cực trị → Đổi đơ"
+          },
+          {
+            "pair_id": "P142",
+            "score": 0.032303,
+            "title": "Lưu lượng qua ống đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lưu lượng qua ống đo Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống. e₁ e₂ x y Dữ kiện cần phân tích Lưu lượng đo được là {target} L/min. Kết quả biểu diễn vận tốc trung bình theo mặt cắt. Tại từng điểm, vận tốc cục bộ có thể khác do hình dạng phân bố dòng. Khi so hai lần đo cần giữ cùng tiết diện và ghi vị trí đồng hồ để tránh trộn số liệu từ các đoạn ố"
+          },
+          {
+            "pair_id": "P083",
+            "score": 0.030779,
+            "title": "Năng lượng nhiễu lượng tử",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Năng lượng nhiễu lượng tử Phương sai đo độ phân tán quanh kỳ vọng, còn độ lệch chuẩn đưa kết quả trở lại đơn vị mức xám. Lấy mẫu nhiễu Tính mômen Đọc RMS Tính RMS khi kỳ vọng bằng không và nêu vì sao chưa thể suy chất lượng nếu thiếu biên độ tín hiệu. Dữ kiện cần phân tích Phương sai nhiễu ghi nhận là {target} mức xám². Dùng cùng miền mã hóa khi so hai vùng nhiễu. Nếu giá trị có thiên l"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "score": 0.032094,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.029655,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-030",
+            "score": 0.024815,
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Đưa dòng log đủ thời lượng vào nhật ký kiểm Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 249 ms Tác vụ đọc L2 250 ms Tác vụ ghi L3 251 ms Tác vụ sao Việc cần làm Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại. Đoạn cấu hình rule = \"duration_ms {target} 250\" Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-014",
+            "score": 0.039369,
+            "title": "Từ kích âm trong phép thử ống cộng hưởng",
+            "text_preview": "Từ kích âm trong phép thử ống cộng hưởng Micro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng. Từ đọc vào đầu ống là “{target}”. Giữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống. Gốc, Không qua ống, Mức tham chiếu Ống A, 12 cm, Micro cuối ống Ống B, 21 cm, Micro cuối ống"
+          },
+          {
+            "pair_id": "TEST-036",
+            "score": 0.036406,
+            "title": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+            "text_preview": "Độ xê dịch cột số bài trong sổ kho tư liệu Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy. Cột số bài dịch sang trái {target} px. Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải. Gốc, 0 px, Mép trái Gáy, 200 px, Biên an toàn Cột, 620 px, Trước chỉnh"
+          },
+          {
+            "pair_id": "TEST-039",
+            "score": 0.035545,
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "text_preview": "Tính vị trí dịch tâm vệt huỳnh quang Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn. Vệt giữa dịch {target} µm. Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy. Gốc, 0 vạch, Mốc đọc Mẫu giữa, Theo đề, Dịch phải Đối chứng, 50 µm, Dịch trái"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 9,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "5e0dbd4b7746f856dcd9edb98f4f7855830af6a336cf46e2dc3f3efe15a4aa16"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      697,
+      63,
+      1081,
+      447
+    ],
+    "roi_bbox": [
+      852,
+      236,
+      927,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      155,
+      173,
+      230,
+      212
+    ],
+    "coverage": 0.4638552517361111,
+    "target_anchor": {
+      "x": 861,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "5e0dbd4b7746f856dcd9edb98f4f7855830af6a336cf46e2dc3f3efe15a4aa16"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nHệ số giảm của đèn qua tấm lọc\nĐồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình\nđơn giản.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nKhông tấm\n484 lux\nTham chiếu\nCó tấm\nCần tính\nVị trí cũ\nTối\n0 lux\nĐối chứng\nĐọc các mốc trong bảng\nKhông tấm\nCó tấm\nTối\nĐiều kiện hoặc biểu thức\nHệ số suy giảm là {target}.\nViệc cần làm\nTính độ rọi sau tấm lọc và diễn giải hệ số lớn\nbiểu thị độ suy giảm thế nào. Giữ cùng\nkhoảng cách đo.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      697,
+      63,
+      1081,
+      447
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hệ số giảm của đèn qua tấm lọc",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        561,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        43,
+        110,
+        1188,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đơn giản.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        154,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không tấm",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        279,
+        159,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "484 lux",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        235,
+        281,
+        311,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tham chiếu",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        418,
+        279,
+        534,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có tấm",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        317,
+        121,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        317,
+        318,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vị trí cũ",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        419,
+        318,
+        495,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tối",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        50,
+        355,
+        79,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 lux",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        285,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chứng",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        419,
+        355,
+        520,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Không tấm",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        78,
+        449,
+        179,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Có tấm",
+      "x": 294,
+      "baseline_y": 531,
+      "bbox": [
+        295,
+        515,
+        361,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Tối",
+      "x": 511,
+      "baseline_y": 554,
+      "bbox": [
+        510,
+        538,
+        539,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        905,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hệ số suy giảm là ",
+      "x": 631,
+      "baseline_y": 265,
+      "bbox": [
+        633,
+        245,
+        852,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": ".",
+      "x": 920,
+      "baseline_y": 265,
+      "bbox": [
+        922,
+        262,
+        926,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính độ rọi sau tấm lọc và diễn giải hệ số lớn",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        630,
+        340,
+        1209,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "biểu thị độ suy giảm thế nào. Giữ cùng",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        633,
+        375,
+        1129,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khoảng cách đo.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        411,
+        842,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

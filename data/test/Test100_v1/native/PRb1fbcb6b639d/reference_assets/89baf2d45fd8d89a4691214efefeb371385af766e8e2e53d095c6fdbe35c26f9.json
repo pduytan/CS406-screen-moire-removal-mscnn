@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Kiểm diện tích S_A {target} S_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Diễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 3,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "5282a45dbec3f8e0e9400c6f748d7857172d78326e8deab1f0056f4bc7ba46b2"
+    },
+    "content": {
+      "intro": "Hai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích.",
+      "task": "Kiểm diện tích S_A {target} S_B.",
+      "analysis": "Diễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác.",
+      "data": [
+        [
+          "A",
+          "32 ô",
+          "30 ô"
+        ],
+        [
+          "B",
+          "28 ô",
+          "28 ô"
+        ],
+        [
+          "C",
+          "40 ô",
+          "43 ô"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-097",
+    "reservation_id": "TEST-097",
+    "source_line": 97,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F097",
+    "source_content_id": "cs406-test100-v1:C097",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Kiểm diện tích S_A {target} S_B.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Biểu thức cho hai diện tích miền tô trên lưới",
+      "Hai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích.",
+      "Kiểm diện tích S_A {target} S_B.",
+      "Diễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác.",
+      "A, 32 ô, 30 ô",
+      "B, 28 ô, 28 ô",
+      "C, 40 ô, 43 ô"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Biểu thức cho hai diện tích miền tô trên lưới\nHai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích.\nKiểm diện tích S_A - S_B.\nDiễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác.\nA, 32 ô, 30 ô\nB, 28 ô, 28 ô\nC, 40 ô, 43 ô",
+      "v1": "Biểu thức cho hai diện tích miền tô trên lưới\nHai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích.\nKiểm diện tích S_A = S_B.\nDiễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác.\nA, 32 ô, 30 ô\nB, 28 ô, 28 ô\nC, 40 ô, 43 ô"
+    },
+    "source_review": {
+      "pair_id": "TEST-097",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so diện tích miền tô qua số ô phủ. Đã đối chiếu với P126 (Hai mẫu của tín hiệu DC), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-082 (Hai thể tích bơm thử qua nhịp trễ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P126",
+          "score": 0.039481,
+          "title": "Hai mẫu của tín hiệu DC",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai mẫu của tín hiệu DC Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng. t s(t) Dữ kiện cần phân tích Điều kiện đối chiếu là s[0] {target} s[1] = 0. Hai mẫu liên tiếp giúp kiểm một điều kiện cục bộ. Để đánh giá thành phần một chiều của toàn cửa sổ, cần nhiều mẫu hơn và một phép tổng hợp phù hợp. Ghi đơn vị, chỉ số mẫu và cách chọn gốc"
+        },
+        "val": {
+          "pair_id": "VAL-040",
+          "score": 0.037436,
+          "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+        },
+        "test": {
+          "pair_id": "TEST-082",
+          "score": 0.036311,
+          "title": "Hai thể tích bơm thử qua nhịp trễ",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hai thể tích bơm thử qua nhịp trễ Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Lần 2 33 mL 30 mL Lần 8 41 mL 41 mL Lần 9 38 mL 42 mL Việc cần làm Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P126",
+            "score": 0.039481,
+            "title": "Hai mẫu của tín hiệu DC",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai mẫu của tín hiệu DC Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng. t s(t) Dữ kiện cần phân tích Điều kiện đối chiếu là s[0] {target} s[1] = 0. Hai mẫu liên tiếp giúp kiểm một điều kiện cục bộ. Để đánh giá thành phần một chiều của toàn cửa sổ, cần nhiều mẫu hơn và một phép tổng hợp phù hợp. Ghi đơn vị, chỉ số mẫu và cách chọn gốc"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.033964,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P134",
+            "score": 0.033812,
+            "title": "Đối chiếu phần dư của hai phép đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu phần dư của hai phép đo Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán. e₁ e₂ x y Dữ kiện cần phân tích Xét phần dư r₁ {target} r₂ = 0. Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm tha"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-040",
+            "score": 0.037436,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.035877,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.031474,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-082",
+            "score": 0.036311,
+            "title": "Hai thể tích bơm thử qua nhịp trễ",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hai thể tích bơm thử qua nhịp trễ Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Lần 2 33 mL 30 mL Lần 8 41 mL 41 mL Lần 9 38 mL 42 mL Việc cần làm Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để "
+          },
+          {
+            "pair_id": "TEST-034",
+            "score": 0.035143,
+            "title": "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Kích cỡ mẫu hình dấu kiểm trong bản chú thích Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và chú giải ở tỉ lệ khác. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 42 cm Khổ lớn Khung 24 cm Minh họa Dấu Theo đề Ghi chú Đọc các mốc trong bảng Trang Khung Dấu Việc cần làm Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằ"
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.034851,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 3,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "5282a45dbec3f8e0e9400c6f748d7857172d78326e8deab1f0056f4bc7ba46b2"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      106,
+      36,
+      490,
+      420
+    ],
+    "roi_bbox": [
+      277,
+      213,
+      320,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.32947916666666666,
+    "target_anchor": {
+      "x": 286,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "inputs_sha256": "5282a45dbec3f8e0e9400c6f748d7857172d78326e8deab1f0056f4bc7ba46b2"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nBiểu thức cho hai diện tích miền tô trên lưới\nHai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n32 ô\n30 ô\nB\n28 ô\n28 ô\nC\n40 ô\n43 ô\nÔ cần đọc\nKiểm diện tích S_A {target} S_B.\nViệc cần làm\nDiễn giải dấu trong công thức rồi tính\ntheo ô. Chứng minh bằng số ô rằng cùng\ndiện tích có thể có chu vi khác.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      106,
+      36,
+      490,
+      420
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Biểu thức cho hai diện tích miền tô trên lưới",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        745,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1018,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        637,
+        249,
+        651,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "32 ô",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        248,
+        867,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 ô",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        248,
+        1071,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        650,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28 ô",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        286,
+        867,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28 ô",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        286,
+        1071,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        650,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40 ô",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        823,
+        324,
+        867,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "43 ô",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1027,
+        324,
+        1071,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        46,
+        176,
+        153,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm diện tích S_A ",
+      "x": 45,
+      "baseline_y": 238,
+      "bbox": [
+        47,
+        217,
+        278,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " S_B.",
+      "x": 313,
+      "baseline_y": 238,
+      "bbox": [
+        322,
+        220,
+        373,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Diễn giải dấu trong công thức rồi tính",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        47,
+        308,
+        527,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "theo ô. Chứng minh bằng số ô rằng cùng",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        45,
+        342,
+        571,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "diện tích có thể có chu vi khác.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        46,
+        378,
+        441,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

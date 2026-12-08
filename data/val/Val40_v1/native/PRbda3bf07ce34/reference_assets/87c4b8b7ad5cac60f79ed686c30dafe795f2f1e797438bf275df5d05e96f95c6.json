@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-025",
+    "reservation_id": "VAL-025",
+    "source_family_id": "cs406-val40-v1:F025",
+    "source_content_id": "cs406-val40-v1:C025",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Mức sáng b {target} 164",
+    "presentation": "table",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 25,
+    "content": {
+      "intro": "Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc.",
+      "task": "Mức sáng b {target} 164",
+      "analysis": "Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ.",
+      "detail": "Nếu áp chuẩn theo từng khung, cố định thang số trước khi so mức hiệu chuẩn. Nhãn ô được ghi theo vị trí hàng và cột.",
+      "data": [
+        [
+          "A",
+          "163",
+          "Hàng 8"
+        ],
+        [
+          "B",
+          "164",
+          "Hàng 9"
+        ],
+        [
+          "C",
+          "165",
+          "Hàng 10"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      18,
+      36,
+      402,
+      420
+    ],
+    "roi_bbox": [
+      190,
+      209,
+      231,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.44057508680555557,
+    "target_anchor": {
+      "x": 197,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nBảng giữ ô nhiễu ngoài vùng chói\nSố đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n163\nHàng 8\nB\n164\nHàng 9\nC\n165\nHàng 10\nÔ cần đọc\nMức sáng b {target} 164\nViệc cần làm\nDùng ngưỡng trong hàng điều kiện để\nchọn ô. Nhìn giá trị đã lưu của ô B tại biên\ntrước khi vẽ mặt nạ.\nĐối chiếu phép đo hoặc bản ghi\nNếu áp chuẩn theo từng khung, cố định thang số trước khi so mức hiệu chuẩn. Nhãn ô được\nghi theo vị trí hàng và cột.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      18,
+      36,
+      402,
+      420
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng giữ ô nhiễu ngoài vùng chói",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        575,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1039,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        637,
+        249,
+        651,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "163",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        825,
+        249,
+        861,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hàng 8",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        248,
+        1098,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        650,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "164",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        825,
+        287,
+        861,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hàng 9",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        286,
+        1098,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        650,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "165",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        825,
+        325,
+        860,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hàng 10",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        324,
+        1111,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        46,
+        176,
+        153,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mức sáng b ",
+      "x": 45,
+      "baseline_y": 238,
+      "bbox": [
+        47,
+        218,
+        188,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 164",
+      "x": 224,
+      "baseline_y": 238,
+      "bbox": [
+        234,
+        220,
+        279,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng ngưỡng trong hàng điều kiện để",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        47,
+        308,
+        538,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chọn ô. Nhìn giá trị đã lưu của ô B tại biên",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        46,
+        344,
+        585,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trước khi vẽ mặt nạ.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        45,
+        379,
+        302,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu áp chuẩn theo từng khung, cố định thang số trước khi so mức hiệu chuẩn. Nhãn ô được",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        47,
+        466,
+        1196,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ghi theo vị trí hàng và cột.",
+      "x": 45,
+      "baseline_y": 521,
+      "bbox": [
+        46,
+        501,
+        375,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

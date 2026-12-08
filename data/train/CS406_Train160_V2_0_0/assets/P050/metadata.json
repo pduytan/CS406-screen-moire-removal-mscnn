@@ -1,0 +1,661 @@
+{
+  "pair_id": "P050",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 544,
+    "baseline_y": 330,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      547,
+      311,
+      568,
+      328
+    ],
+    [
+      547,
+      311,
+      568,
+      330
+    ]
+  ],
+  "allowed_target_bbox": [
+    547,
+    311,
+    568,
+    330
+  ],
+  "roi_bbox": [
+    537,
+    301,
+    578,
+    340
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLấy mẫu trong khoảng cách rời rạc\nKhoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục.\nChọn gốc\nĐếm bước\nSo bán kính\nDùng các điểm (3,0), (2,2), (1,4) quanh gốc để\nphân loại và nêu lý do đối với điểm trên biên.\nDữ kiện cần phân tích\nChọn điểm có khoảng cách Manhattan d {target} 4.\nLập bảng khoảng cách cho ba điểm. Nếu đi theo\ntrục khác trước, quãng đường tối thiểu vẫn bằng\ncùng tổng. Chỉ ra điểm trên biên và áp dụng đúng\nđiều kiện ở dòng đề để quyết định điểm đó có\nđược giữ.\nĐiểm\nx\ny\nA\n3\n0\nB\n2\n2\nC\n1\n4\nTrên lưới ô vuông, mỗi bước đổi một tọa độ\nmột đơn vị. Khoảng cách đến gốc bằng\nabs(x) + abs(y). Vẽ hình thoi của đường\nđồng mức d = 4 bằng cách nối bốn giao\nđiểm với các trục.\nTrình bày thứ tự kiểm: Chọn gốc → Đếm\nbước → So bán kính.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        725,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        192,
+        619,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        270,
+        601,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        356,
+        657,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        295,
+        1233,
+        442
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        463,
+        1192,
+        514
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Lấy mẫu trong khoảng cách rời rạc",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        630,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        725,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn gốc",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        118,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm bước",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        259,
+        134,
+        350,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So bán kính",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        135,
+        586,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        192,
+        619,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân loại và nêu lý do đối với điểm trên biên.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        222,
+        596,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn điểm có khoảng cách Manhattan d ",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        309,
+        534,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 4.",
+      "x": 571,
+      "baseline_y": 330,
+      "bbox": [
+        580,
+        312,
+        601,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lập bảng khoảng cách cho ba điểm. Nếu đi theo",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        33,
+        356,
+        636,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trục khác trước, quãng đường tối thiểu vẫn bằng",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        31,
+        385,
+        638,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng tổng. Chỉ ra điểm trên biên và áp dụng đúng",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        32,
+        416,
+        657,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện ở dòng đề để quyết định điểm đó có",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        32,
+        446,
+        605,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được giữ.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        32,
+        478,
+        145,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Điểm",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        701,
+        133,
+        753,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        887,
+        139,
+        899,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "y",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        139,
+        1085,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        899,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1085,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        898,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1084,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        898,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1073,
+        249,
+        1085,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trên lưới ô vuông, mỗi bước đổi một tọa độ",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        295,
+        1233,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một đơn vị. Khoảng cách đến gốc bằng",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        326,
+        1183,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "abs(x) + abs(y). Vẽ hình thoi của đường",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        696,
+        357,
+        1195,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đồng mức d = 4 bằng cách nối bốn giao",
+      "x": 695,
+      "baseline_y": 407,
+      "bbox": [
+        696,
+        386,
+        1196,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm với các trục.",
+      "x": 695,
+      "baseline_y": 437,
+      "bbox": [
+        696,
+        416,
+        917,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn gốc → Đếm",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        694,
+        463,
+        1192,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bước → So bán kính.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        697,
+        494,
+        946,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.47943684895833333,
+    "coverage_70_80": false,
+    "M_pixels": 239,
+    "R_pixels": 1599,
+    "visible_word_count": 179,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      385,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn gốc",
+      "Đếm bước",
+      "So bán kính"
+    ],
+    "table": {
+      "headers": [
+        "Điểm",
+        "x",
+        "y"
+      ],
+      "rows": [
+        [
+          "A",
+          "3",
+          "0"
+        ],
+        [
+          "B",
+          "2",
+          "2"
+        ],
+        [
+          "C",
+          "1",
+          "4"
+        ]
+      ]
+    },
+    "analysis": "Trên lưới ô vuông, mỗi bước đổi một tọa độ một đơn vị. Khoảng cách đến gốc bằng abs(x) + abs(y). Vẽ hình thoi của đường đồng mức d = 4 bằng cách nối bốn giao điểm với các trục.",
+    "detail": "Lập bảng khoảng cách cho ba điểm. Nếu đi theo trục khác trước, quãng đường tối thiểu vẫn bằng cùng tổng. Chỉ ra điểm trên biên và áp dụng đúng điều kiện ở dòng đề để quyết định điểm đó có được giữ.",
+    "intro": "Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục.",
+    "figure": "mapping",
+    "concept": "Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để phân loại và nêu lý do đối với điểm trên biên.",
+    "task": "Chọn điểm có khoảng cách Manhattan d {target} 4.",
+    "practice": "Trình bày thứ tự kiểm: Chọn gốc → Đếm bước → So bán kính."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "37c2601714ddbfb4c51db1ded1471772d32b86c27f0079df6f4ec0327463f079",
+    "v1.png": "5a102d158c19ada30d110010803209c76e9951ddbc18708eeb56a4db85541edc",
+    "R.png": "0d10be2ca2d6c117fc86297a6f58ecacb1f5a28e0331487493305b97fac51662",
+    "M.png": "30a5edf651c6894016de4f70ec937e20ac7a65f267fad5b899400b03207a30d5",
+    "common_canvas.png": "5d39605506722869e8b421e9e06891112229533223d8b7fa01635a21e1f99f97",
+    "target_alpha_v0.png": "58fb34f0087e44188c7cc14ea795f03f98844ceec24d4be384e1d9fbd1b7e102",
+    "target_alpha_v1.png": "b791ad8c298263c769fb6a83e9640a98152cc28273df7a37f4936aaaef721ec5",
+    "transcript_v0.txt": "9a078d24f856bbd1048dbdcd2fd902350766e193cf83e7f54d7ee6570ad78936",
+    "transcript_v1.txt": "d11847fdd35381ab2c77cfd23cc264b4061d4a755aa10748254109712c9ab77e"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F050",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    365,
+    128,
+    749,
+    512
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

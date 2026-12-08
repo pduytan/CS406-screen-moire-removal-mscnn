@@ -1,0 +1,25 @@
+LẬP TRÌNH VÀ HỆ THỐNG
+Dòng hiển thị số tác vụ đã lưu và đã gửi
+Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+09:00
+12
+10
+09:05
+16
+16
+09:10
+16
+18
+Việc cần làm
+Chọn cách diễn giải trên dòng và áp vào ba
+thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng
+một ảnh chụp trạng thái.
+Đoạn cấu hình
+message = "written - sent"
+Đối chiếu phép đo hoặc bản ghi
+Nếu việc gửi lại tạo nhiều sự kiện, sổ ghi bộ đếm theo ID tác vụ. Có thể rà ID cụ thể sau bước
+so sánh tổng.

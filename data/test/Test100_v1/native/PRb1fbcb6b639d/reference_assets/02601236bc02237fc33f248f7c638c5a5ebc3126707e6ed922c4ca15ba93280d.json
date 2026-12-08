@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Nhãn trang trong sổ danh mục món bánh",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Nhãn trong sổ là “{target}”.",
+    "target_values": [
+      "dan",
+      "dán"
+    ],
+    "learning_goal": "Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 12,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "04cca5a1108ff075105b016d3d99d7714eb5fc45f741a5dbbd4f9a4331a0df51"
+    },
+    "content": {
+      "intro": "Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh.",
+      "task": "Nhãn trong sổ là “{target}”.",
+      "analysis": "Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số.",
+      "data": [
+        [
+          "T02",
+          "Bột nếp",
+          "Ảnh 4"
+        ],
+        [
+          "T06",
+          "Bột mì",
+          "Ảnh 7"
+        ],
+        [
+          "T15",
+          "Bột gạo",
+          "Ảnh 9"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-005",
+    "reservation_id": "TEST-005",
+    "source_line": 5,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F005",
+    "source_content_id": "cs406-test100-v1:C005",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Nhãn trong sổ là “{target}”.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Nhãn trang trong sổ danh mục món bánh",
+      "Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh.",
+      "Nhãn trong sổ là “{target}”.",
+      "Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số.",
+      "T02, Bột nếp, Ảnh 4",
+      "T06, Bột mì, Ảnh 7",
+      "T15, Bột gạo, Ảnh 9"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Nhãn trang trong sổ danh mục món bánh\nDanh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh.\nNhãn trong sổ là “dan”.\nChép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số.\nT02, Bột nếp, Ảnh 4\nT06, Bột mì, Ảnh 7\nT15, Bột gạo, Ảnh 9",
+      "v1": "Nhãn trang trong sổ danh mục món bánh\nDanh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh.\nNhãn trong sổ là “dán”.\nChép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số.\nT02, Bột nếp, Ảnh 4\nT06, Bột mì, Ảnh 7\nT15, Bột gạo, Ảnh 9"
+    },
+    "source_review": {
+      "pair_id": "TEST-005",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tra tên bánh theo vị trí trong sổ danh mục. Đã đối chiếu với P155 (Danh mục nhãn cho bảng khảo sát), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-021 (Tên động tác trong sổ từ điệu múa).",
+      "nearest": {
+        "train": {
+          "pair_id": "P155",
+          "score": 0.031691,
+          "title": "Danh mục nhãn cho bảng khảo sát",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+        },
+        "val": {
+          "pair_id": "VAL-006",
+          "score": 0.033533,
+          "title": "Lời chú thích dưới bản đồ truyện dân gian",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+        },
+        "test": {
+          "pair_id": "TEST-021",
+          "score": 0.053781,
+          "title": "Tên động tác trong sổ từ điệu múa",
+          "text_preview": "Tên động tác trong sổ từ điệu múa Sổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn. Mục động tác trên phiếu là “{target}”. Chép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay. D3, Khung 18, Bắt đầu D8, Khung 30, Giữ D9, Khung 45, Kết"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P155",
+            "score": 0.031691,
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+          },
+          {
+            "pair_id": "P067",
+            "score": 0.026429,
+            "title": "Chép tên mục trong bảng từ nguyên",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chép tên mục trong bảng từ nguyên Tên mục được ghi nguyên theo tài liệu. Các phần giải thích từ nguyên nằm ở trường riêng. from unicodedata import normalize def make_key(word): return normalize('NFC', word) Chép mục từ Ghi nguồn Tra cứu Tên mục được chép là “{target}”. Tên mục được chép theo ảnh và chuẩn hóa NFC để lưu. Ghi tên bộ từ điển và vị trí trang trong trường dành riêng cho nguồ"
+          },
+          {
+            "pair_id": "P135",
+            "score": 0.025891,
+            "title": "Sắp xếp khóa hiển thị tiếng Việt",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Tr"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "score": 0.033533,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          },
+          {
+            "pair_id": "VAL-001",
+            "score": 0.030312,
+            "title": "Mục từ trong sổ tay sân khấu",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mục từ trong sổ tay sân khấu Cảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Màn 2 Trang 14 Từ bên lề Màn 3 Trang 21 Tên nhân vật Màn 4 Trang 29 Chỉ dẫn sân khấu Dữ kiện của bài Từ đã đánh dấu là “{target}”. Việc cần làm Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà v"
+          },
+          {
+            "pair_id": "VAL-024",
+            "score": 0.023182,
+            "title": "Giới hạn số dòng cho nhãn kệ sách",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Giới hạn số dòng cho nhãn kệ sách Phòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 3 dòng Kệ báo K2 4 dòng Kệ sách ảnh K3 5 dòng Kệ truyện Dữ kiện của bài In nhãn nếu số dòng n {target} 4. Việc cần làm Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn. Đối chiếu phép "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-021",
+            "score": 0.053781,
+            "title": "Tên động tác trong sổ từ điệu múa",
+            "text_preview": "Tên động tác trong sổ từ điệu múa Sổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn. Mục động tác trên phiếu là “{target}”. Chép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay. D3, Khung 18, Bắt đầu D8, Khung 30, Giữ D9, Khung 45, Kết"
+          },
+          {
+            "pair_id": "TEST-013",
+            "score": 0.034203,
+            "title": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard",
+            "text_preview": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard Mỗi sự kiện sao chép có số thứ tự và loại nội dung. Bộ lọc văn bản đối chiếu nhãn rồi trả về danh sách khóa. query = \"{target}\" Ghi chuỗi truy vấn và lưu cả số thứ tự khi hai mẫu cùng chính tả. Trường ảnh cần được ra khỏi phép so chuỗi. CB21, Text, Phiên X CB22, Ảnh, Phiên X CB25, Text, Phiên Y"
+          },
+          {
+            "pair_id": "TEST-007",
+            "score": 0.033094,
+            "title": "Từ gợi vần trong phiếu luyện vần",
+            "text_preview": "Từ gợi vần trong phiếu luyện vần Phiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh mục rời. Từ gợi vần được in là “{target}”. Chép từ, đánh dấu phần vần và ghi ứng viên đồng vần dù có thanh khác. Dùng cột ghi chú cho từ hiếm. F8, Vần an, Mục 3 F9, Vần ang, Mục 1 F12, Vần am, Mục 5"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 12,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "04cca5a1108ff075105b016d3d99d7714eb5fc45f741a5dbbd4f9a4331a0df51"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      110,
+      65,
+      494,
+      449
+    ],
+    "roi_bbox": [
+      264,
+      234,
+      341,
+      280
+    ],
+    "roi_xyxy_in_crop": [
+      154,
+      169,
+      231,
+      215
+    ],
+    "coverage": 0.38921875,
+    "target_anchor": {
+      "x": 273,
+      "baseline_y": 270,
+      "align": "left"
+    },
+    "inputs_sha256": "04cca5a1108ff075105b016d3d99d7714eb5fc45f741a5dbbd4f9a4331a0df51"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nNhãn trang trong sổ danh mục món bánh\nDanh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được\nlưu cạnh mã ảnh.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nT02\nBột nếp\nẢnh 4\nT06\nBột mì\nẢnh 7\nT15\nBột gạo\nẢnh 9\nÔ cần đọc\nNhãn trong sổ là “{target}”.\nViệc cần làm\nChép từ từ chính trang rồi tìm nhóm theo\nmã. Nếu ảnh cùng trang được chụp lại,\nghi lần chụp cùng bản số.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      110,
+      65,
+      494,
+      449
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn trang trong sổ danh mục món bánh",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        704,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1200,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "lưu cạnh mã ảnh.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        143,
+        251,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T02",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        636,
+        281,
+        673,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bột nếp",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        279,
+        900,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh 4",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        276,
+        1085,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T06",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        636,
+        319,
+        674,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bột mì",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        318,
+        887,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh 7",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1027,
+        314,
+        1085,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T15",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        636,
+        357,
+        673,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bột gạo",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        356,
+        900,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh 9",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1027,
+        352,
+        1085,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        46,
+        208,
+        153,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn trong sổ là “",
+      "x": 45,
+      "baseline_y": 270,
+      "bbox": [
+        47,
+        249,
+        271,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 333,
+      "baseline_y": 270,
+      "bbox": [
+        335,
+        252,
+        352,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép từ từ chính trang rồi tìm nhóm theo",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        46,
+        341,
+        573,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mã. Nếu ảnh cùng trang được chụp lại,",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        47,
+        376,
+        544,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ghi lần chụp cùng bản số.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        411,
+        375,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

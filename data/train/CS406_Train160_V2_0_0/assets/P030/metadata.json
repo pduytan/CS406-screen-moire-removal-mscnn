@@ -1,0 +1,717 @@
+{
+  "pair_id": "P030",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F030",
+  "source_content_id": "cs406-pilot40-contextual:C030",
+  "title": "Lấy mẫu tín hiệu và tần số lấy mẫu",
+  "topic": "Đổi đơn vị và so sánh tần số lấy mẫu với băng thông; chưa kết luận đạt/không đạt.",
+  "context_type": "prose_slide",
+  "edit_type": "decimal",
+  "target_ref": "dec_25",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "dark_plum",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 868,
+    "baseline_y": 392,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLấy mẫu tín hiệu và tần số lấy mẫu\nLấy mẫu biến một mô hình tín hiệu theo thời gian thành dãy giá trị tại những thời điểm đã chọn. Tần số lấy\nmẫu và tần số thành phần của tín hiệu là hai đại lượng khác nhau. Đường sóng minh họa không vẽ các điểm\nmẫu phụ thuộc dữ kiện.\nt\ns(t)\nVới lấy mẫu đều, chu kỳ T_s là khoảng thời gian giữa hai\nmẫu và f_s = 1/T_s. Nếu f_s tính theo hertz thì T_s tính\ntheo giây. Định lý lấy mẫu lý tưởng cần giả thiết tín hiệu\ngiới hạn băng thông và các điều kiện tái dựng thích hợp.\nTrong thiết bị thật, bộ lọc chống chồng phổ và đáp ứng\ncủa hệ đo cũng ảnh hưởng dữ liệu thu được.\nBài tập: chọn một thời lượng hữu hạn rồi lập danh sách\nthời điểm lấy mẫu theo T_s. Sau đó chọn một tín hiệu thử\ncó băng thông đã biết để thảo luận điều kiện lý tưởng. Ghi\nrõ đại lượng nào là tham số nguồn và đại lượng nào thuộc\nthiết bị thu. Không công bố kết quả tái dựng cho trường\nhợp chưa có tín hiệu đầu vào hoặc bộ lọc đã xác định.\nĐại lượng\nKý hiệu\nĐơn vị\nTần số lấy mẫu\nf_s\nHz hoặc kHz\nChu kỳ lấy mẫu\nT_s\ns\nBăng thông xét\nB\nHz\nDữ kiện cần phân tích\nTần số lấy mẫu f_s = {target} kHz. Hãy đổi sang hertz rồi lập\nbiểu thức chu kỳ lấy mẫu của phiên bản đang có. Chưa\ncho băng thông của tín hiệu cần tái dựng nên không kết\nluận cấu hình này đủ hay thiếu chỉ từ một số trên slide.\nHình là một đường liên tục định tính; mật độ điểm trên\nhình không biểu diễn tần số lấy mẫu đang khảo sát. Khi so\nvới băng thông B, cần dùng cùng đơn vị và nêu giả thiết lý\ntưởng trước. Dùng nhiều mẫu trong một khoảng thời gian\nkhông tự loại được nhiễu hoặc sửa lại thông tin đã mất do\naliasing. Thời lượng quan sát còn ảnh hưởng độ phân giải\ncủa các phân tích phổ.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P030/v0.png",
+      "transcript_path": "pairs/P030/transcript_v0.txt",
+      "target_text": "2.5",
+      "target_ink_bbox": [
+        869,
+        378,
+        903,
+        392
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P030/v1.png",
+      "transcript_path": "pairs/P030/transcript_v1.txt",
+      "target_text": "25",
+      "target_ink_bbox": [
+        869,
+        378,
+        891,
+        392
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    869,
+    378,
+    903,
+    392
+  ],
+  "roi_bbox": [
+    859,
+    368,
+    913,
+    402
+  ],
+  "roi_path": "pairs/P030/R.png",
+  "delta_mask_path": "pairs/P030/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Lấy mẫu tín hiệu và tần số lấy mẫu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        632,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Lấy mẫu biến một mô hình tín hiệu theo thời gian thành dãy giá trị tại những thời điểm đã chọn. Tần số lấy",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1206,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mẫu và tần số thành phần của tín hiệu là hai đại lượng khác nhau. Đường sóng minh họa không vẽ các điểm",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1219,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mẫu phụ thuộc dữ kiện.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        33,
+        138,
+        291,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "t",
+      "x": 593,
+      "baseline_y": 335,
+      "bbox": [
+        593,
+        322,
+        600,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "s(t)",
+      "x": 31,
+      "baseline_y": 206,
+      "bbox": [
+        31,
+        192,
+        60,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Với lấy mẫu đều, chu kỳ T_s là khoảng thời gian giữa hai",
+      "x": 31,
+      "baseline_y": 373,
+      "bbox": [
+        31,
+        356,
+        595,
+        378
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mẫu và f_s = 1/T_s. Nếu f_s tính theo hertz thì T_s tính",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        32,
+        381,
+        574,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "theo giây. Định lý lấy mẫu lý tưởng cần giả thiết tín hiệu",
+      "x": 31,
+      "baseline_y": 423,
+      "bbox": [
+        31,
+        406,
+        597,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giới hạn băng thông và các điều kiện tái dựng thích hợp.",
+      "x": 31,
+      "baseline_y": 448,
+      "bbox": [
+        32,
+        431,
+        599,
+        452
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trong thiết bị thật, bộ lọc chống chồng phổ và đáp ứng",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        30,
+        456,
+        583,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "của hệ đo cũng ảnh hưởng dữ liệu thu được.",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        32,
+        482,
+        474,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn một thời lượng hữu hạn rồi lập danh sách",
+      "x": 31,
+      "baseline_y": 532,
+      "bbox": [
+        32,
+        515,
+        582,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thời điểm lấy mẫu theo T_s. Sau đó chọn một tín hiệu thử",
+      "x": 31,
+      "baseline_y": 557,
+      "bbox": [
+        31,
+        540,
+        606,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "có băng thông đã biết để thảo luận điều kiện lý tưởng. Ghi",
+      "x": 31,
+      "baseline_y": 582,
+      "bbox": [
+        32,
+        565,
+        617,
+        586
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "rõ đại lượng nào là tham số nguồn và đại lượng nào thuộc",
+      "x": 31,
+      "baseline_y": 607,
+      "bbox": [
+        32,
+        590,
+        609,
+        611
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thiết bị thu. Không công bố kết quả tái dựng cho trường",
+      "x": 31,
+      "baseline_y": 632,
+      "bbox": [
+        31,
+        615,
+        590,
+        636
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hợp chưa có tín hiệu đầu vào hoặc bộ lọc đã xác định.",
+      "x": 31,
+      "baseline_y": 657,
+      "bbox": [
+        32,
+        640,
+        570,
+        661
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại lượng",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        661,
+        189,
+        756,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        188,
+        920,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1051,
+        189,
+        1114,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tần số lấy mẫu",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        660,
+        225,
+        810,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "f_s",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        847,
+        227,
+        874,
+        247
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hz hoặc kHz",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1052,
+        226,
+        1174,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chu kỳ lấy mẫu",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        263,
+        815,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T_s",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        846,
+        265,
+        879,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "s",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        269,
+        1061,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Băng thông xét",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        662,
+        302,
+        816,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        848,
+        303,
+        860,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hz",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1052,
+        303,
+        1076,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 362,
+      "bbox": [
+        657,
+        343,
+        895,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cho băng thông của tín hiệu cần tái dựng nên không kết",
+      "x": 655,
+      "baseline_y": 442,
+      "bbox": [
+        656,
+        425,
+        1221,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "luận cấu hình này đủ hay thiếu chỉ từ một số trên slide.",
+      "x": 655,
+      "baseline_y": 467,
+      "bbox": [
+        656,
+        450,
+        1209,
+        471
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hình là một đường liên tục định tính; mật độ điểm trên",
+      "x": 655,
+      "baseline_y": 501,
+      "bbox": [
+        656,
+        484,
+        1203,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hình không biểu diễn tần số lấy mẫu đang khảo sát. Khi so",
+      "x": 655,
+      "baseline_y": 526,
+      "bbox": [
+        656,
+        509,
+        1242,
+        530
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "với băng thông B, cần dùng cùng đơn vị và nêu giả thiết lý",
+      "x": 655,
+      "baseline_y": 551,
+      "bbox": [
+        655,
+        534,
+        1245,
+        555
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tưởng trước. Dùng nhiều mẫu trong một khoảng thời gian",
+      "x": 655,
+      "baseline_y": 576,
+      "bbox": [
+        655,
+        559,
+        1230,
+        580
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không tự loại được nhiễu hoặc sửa lại thông tin đã mất do",
+      "x": 655,
+      "baseline_y": 601,
+      "bbox": [
+        656,
+        584,
+        1235,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "aliasing. Thời lượng quan sát còn ảnh hưởng độ phân giải",
+      "x": 655,
+      "baseline_y": 626,
+      "bbox": [
+        656,
+        610,
+        1229,
+        630
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "của các phân tích phổ.",
+      "x": 655,
+      "baseline_y": 651,
+      "bbox": [
+        656,
+        634,
+        881,
+        655
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1219,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        187,
+        605,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        356,
+        599,
+        502
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        515,
+        617,
+        661
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        343,
+        1221,
+        471
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        484,
+        1245,
+        655
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P030/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P030/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P030/target_alpha_v0.png",
+        "sources/P030/target_alpha_v1.png"
+      ],
+      "target_color": "#f5f1fa"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7568196614583333,
+        "coverage_70_80": true,
+        "M_pixels": 159,
+        "R_pixels": 1836,
+        "visible_word_count": 381,
+        "drawn_text_runs": 44,
+        "table_cells": 12,
+        "column_heights": [
+          491,
+          485
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Lấy mẫu tín hiệu và tần số lấy mẫu",
+      "actual_layout_template": "wave_table"
+    }
+  }
+}

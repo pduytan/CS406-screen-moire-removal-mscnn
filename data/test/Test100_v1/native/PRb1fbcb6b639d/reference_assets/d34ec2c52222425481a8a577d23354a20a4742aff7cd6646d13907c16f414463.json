@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Mỗi mục được tính {target} điểm.",
+    "target_values": [
+      "2.16",
+      "216"
+    ],
+    "learning_goal": "Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 4,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "0a6fc7552f602b5231fb0c441c87f54af98bf671d5d9e174c2326a0c49b8eead"
+    },
+    "content": {
+      "intro": "Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản.",
+      "task": "Mỗi mục được tính {target} điểm.",
+      "analysis": "Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục.",
+      "data": [
+        [
+          "A",
+          "4 mục",
+          "Kỳ 2"
+        ],
+        [
+          "B",
+          "9 mục",
+          "Kỳ 2"
+        ],
+        [
+          "C",
+          "12 mục",
+          "Kỳ 2"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-033",
+    "reservation_id": "TEST-033",
+    "source_line": 33,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F033",
+    "source_content_id": "cs406-test100-v1:C033",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Mỗi mục được tính {target} điểm.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "prose_slide_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Suất thưởng theo số mục duyệt trong bảng chấm",
+      "Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản.",
+      "Mỗi mục được tính {target} điểm.",
+      "Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục.",
+      "A, 4 mục, Kỳ 2",
+      "B, 9 mục, Kỳ 2",
+      "C, 12 mục, Kỳ 2"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Suất thưởng theo số mục duyệt trong bảng chấm\nBảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản.\nMỗi mục được tính 2.16 điểm.\nTính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục.\nA, 4 mục, Kỳ 2\nB, 9 mục, Kỳ 2\nC, 12 mục, Kỳ 2",
+      "v1": "Suất thưởng theo số mục duyệt trong bảng chấm\nBảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản.\nMỗi mục được tính 216 điểm.\nTính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục.\nA, 4 mục, Kỳ 2\nB, 9 mục, Kỳ 2\nC, 12 mục, Kỳ 2"
+    },
+    "source_review": {
+      "pair_id": "TEST-033",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính suất thưởng theo các mục đã duyệt của bảng chấm. Đã đối chiếu với P131 (Xác định biến cố từ tổng hai thẻ), VAL-018 (Số điểm tích lũy trong khảo sát lối đi), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "nearest": {
+        "train": {
+          "pair_id": "P131",
+          "score": 0.030324,
+          "title": "Xác định biến cố từ tổng hai thẻ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Xác định biến cố từ tổng hai thẻ Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập. Rút một thẻ mỗi hộp Cộng điểm Đếm kết quả Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10. Dữ kiện cần phân tích Biến cố A xảy ra nếu tổng S {target} 10. Rút đều một thẻ từ mỗi hộp, với hai lượt rút độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp để c"
+        },
+        "val": {
+          "pair_id": "VAL-018",
+          "score": 0.058763,
+          "title": "Số điểm tích lũy trong khảo sát lối đi",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+        },
+        "test": {
+          "pair_id": "TEST-043",
+          "score": 0.051262,
+          "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+          "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P131",
+            "score": 0.030324,
+            "title": "Xác định biến cố từ tổng hai thẻ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Xác định biến cố từ tổng hai thẻ Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập. Rút một thẻ mỗi hộp Cộng điểm Đếm kết quả Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10. Dữ kiện cần phân tích Biến cố A xảy ra nếu tổng S {target} 10. Rút đều một thẻ từ mỗi hộp, với hai lượt rút độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp để c"
+          },
+          {
+            "pair_id": "P136",
+            "score": 0.030183,
+            "title": "Thời gian thử lại dịch vụ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thời gian thử lại dịch vụ Giãn cách thử lại theo hệ số hai giảm lần gọi dồn dập nhưng có thể tăng thời gian phục hồi. def wait_seconds(initial, attempt): return initial * (2 ** (attempt - 1)) Ghi lỗi Tính thời gian đợi Thử lần sau Tính ba khoảng chờ của tác vụ nền khi không áp dụng jitter hay mức trần. Ghi riêng thời gian thực hiện mỗi lần gọi. Trong ví dụ mỗi lần đợi gấp đôi trước lần "
+          },
+          {
+            "pair_id": "P077",
+            "score": 0.029924,
+            "title": "Tỷ lệ hoàn thành trên dashboard",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tỷ lệ hoàn thành trên dashboard Giá trị 0–100 biểu diễn phần trăm, không phải tỷ lệ 0–1. Cần giữ đơn vị ở schema và báo cáo. Đếm hoàn tất Chia tổng Hiển thị % Giữ cùng mẫu số khi so hai nhóm trong bài, sau đó lập thêm một trường hợp nhóm có tổng khác. Khi bảng hiển thị phần trăm, việc nhân tỷ lệ thô với một trăm chỉ dành cho lớp trình bày. Tách đó khỏi bước tính số tác vụ. Đặt một quy t"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "score": 0.058763,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.029167,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-036",
+            "score": 0.028832,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-043",
+            "score": 0.051262,
+            "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+            "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+          },
+          {
+            "pair_id": "TEST-054",
+            "score": 0.039982,
+            "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+            "text_preview": "Xét mức phạt trong bài bốc thăm vé đổi màu Một hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất. Đưa vé vào nhóm xét nếu điểm phạt f {target} 7. Tính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số. A, Điểm 5, 1 vé B, Điểm 7, 2 vé C, Điểm 9, 2 vé"
+          },
+          {
+            "pair_id": "TEST-042",
+            "score": 0.031772,
+            "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+            "text_preview": "Độ giãn dòng trong bản chép cổ khổ lớn Bản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng. Khoảng tăng của dòng là {target} pt. Tính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng. A, 4 dòng, Cột trái B, 7 dòng, Cột phải C, 12 dòng, Dải dưới"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 4,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "0a6fc7552f602b5231fb0c441c87f54af98bf671d5d9e174c2326a0c49b8eead"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      122,
+      63,
+      506,
+      447
+    ],
+    "roi_bbox": [
+      276,
+      236,
+      352,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      154,
+      173,
+      230,
+      212
+    ],
+    "coverage": 0.39458333333333334,
+    "target_anchor": {
+      "x": 285,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "0a6fc7552f602b5231fb0c441c87f54af98bf671d5d9e174c2326a0c49b8eead"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nSuất thưởng theo số mục duyệt trong bảng chấm\nBảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100\ntrong cách cơ bản.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n4 mục\nKỳ 2\nB\n9 mục\nKỳ 2\nC\n12 mục\nKỳ 2\nDữ kiện của bài\nMỗi mục được tính {target} điểm.\nViệc cần làm\nTính điểm của ba nhóm từ cùng trọng số.\nXem nhóm nào đạt mức gấp đôi nếu\nthêm đúng bấy nhiêu mục.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      122,
+      63,
+      506,
+      447
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Suất thưởng theo số mục duyệt trong bảng chấm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        64,
+        833,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1221,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "trong cách cơ bản.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        143,
+        266,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        651,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 mục",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        823,
+        281,
+        884,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ 2",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        280,
+        1069,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        650,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 mục",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        319,
+        884,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ 2",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1069,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        650,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12 mục",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        825,
+        357,
+        897,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ 2",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        356,
+        1069,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        47,
+        211,
+        215,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mỗi mục được tính ",
+      "x": 45,
+      "baseline_y": 265,
+      "bbox": [
+        47,
+        243,
+        275,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " điểm.",
+      "x": 344,
+      "baseline_y": 265,
+      "bbox": [
+        353,
+        244,
+        420,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính điểm của ba nhóm từ cùng trọng số.",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        340,
+        576,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Xem nhóm nào đạt mức gấp đôi nếu",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        45,
+        376,
+        516,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thêm đúng bấy nhiêu mục.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        45,
+        411,
+        390,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

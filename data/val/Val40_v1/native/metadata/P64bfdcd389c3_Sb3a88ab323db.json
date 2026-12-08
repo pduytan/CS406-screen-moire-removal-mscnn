@@ -1,0 +1,3150 @@
+{
+  "pair": {
+    "id": "P64bfdcd389c3",
+    "project": "PRbda3bf07ce34",
+    "group_id": "G33da89404c3b",
+    "edit_type": "vi_tone",
+    "created": "2026-11-21T10:46:52.552220+00:00",
+    "current": "RV62278d5e51af"
+  },
+  "render": {
+    "id": "RV62278d5e51af",
+    "project": "PRbda3bf07ce34",
+    "pair_id": "P64bfdcd389c3",
+    "label_version": 1,
+    "status": "locked",
+    "created": "2026-11-21T10:46:52.553308+00:00",
+    "info": {
+      "width": 1280,
+      "height": 720,
+      "scene": {
+        "width": 1280,
+        "height": 720,
+        "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+        "lines": [
+          "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+          "Phiếu mã hóa mẩu chuyện đi tàu",
+          "Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.",
+          "Dữ liệu minh họa",
+          "Mã / mốc",
+          "Dữ kiện A",
+          "Dữ kiện B",
+          "E04",
+          "Sân ga",
+          "4 dòng",
+          "E17",
+          "Bến đỗ",
+          "6 dòng",
+          "E28",
+          "Cửa toa",
+          "5 dòng",
+          "Việc cần làm",
+          "Hai người mã hóa cùng đoạn và giữ riêng câu",
+          "gốc. Khi họ chọn mã khác nhau, rà đoạn trích",
+          "trước khi hợp nhất.",
+          "Ô cần đọc",
+          "Từ khóa trong phiếu là “{target}”.",
+          "Đối chiếu phép đo hoặc bản ghi",
+          "Số lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều",
+          "phiên bản."
+        ],
+        "layout": "table",
+        "context_type": "table",
+        "source_content_id": "cs406-val40-v1:C003",
+        "source_family_id": "cs406-val40-v1:F003",
+        "font": "sans",
+        "font_px": 32,
+        "targets": [
+          "chen",
+          "chèn"
+        ],
+        "edit_type": "vi_tone",
+        "target_ref": "val40_003",
+        "target_id": "target",
+        "layout_policy": "token_box_natural",
+        "layout_variant": "compact_table",
+        "style_id": "soft_mint",
+        "template_id": "external_clean_reference",
+        "usage_role": "external_reference",
+        "bank_version": "not_applicable_external",
+        "plan_hash": "not_applicable_external",
+        "density": "not_measured_external",
+        "target_subtype": "vi_tone"
+      },
+      "transcript": [
+        "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nPhiếu mã hóa mẩu chuyện đi tàu\nBảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nE04\nSân ga\n4 dòng\nE17\nBến đỗ\n6 dòng\nE28\nCửa toa\n5 dòng\nViệc cần làm\nHai người mã hóa cùng đoạn và giữ riêng câu\ngốc. Khi họ chọn mã khác nhau, rà đoạn trích\ntrước khi hợp nhất.\nÔ cần đọc\nTừ khóa trong phiếu là “chen”.\nĐối chiếu phép đo hoặc bản ghi\nSố lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều\nphiên bản.\n",
+        "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nPhiếu mã hóa mẩu chuyện đi tàu\nBảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nE04\nSân ga\n4 dòng\nE17\nBến đỗ\n6 dòng\nE28\nCửa toa\n5 dòng\nViệc cần làm\nHai người mã hóa cùng đoạn và giữ riêng câu\ngốc. Khi họ chọn mã khác nhau, rà đoạn trích\ntrước khi hợp nhất.\nÔ cần đọc\nTừ khóa trong phiếu là “chèn”.\nĐối chiếu phép đo hoặc bản ghi\nSố lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều\nphiên bản.\n"
+      ],
+      "roi_bbox": [
+        339,
+        373,
+        434,
+        419
+      ],
+      "allowed_target_bbox": [
+        349,
+        383,
+        424,
+        409
+      ],
+      "ink_bboxes": [
+        [
+          349,
+          385,
+          424,
+          409
+        ],
+        [
+          349,
+          383,
+          424,
+          409
+        ]
+      ],
+      "common_runs": [
+        {
+          "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+          "x": 43,
+          "baseline_y": 47,
+          "bbox": [
+            42,
+            29,
+            409,
+            51
+          ],
+          "font_id": "sans",
+          "font_px": 18
+        },
+        {
+          "text": "Phiếu mã hóa mẩu chuyện đi tàu",
+          "x": 43,
+          "baseline_y": 91,
+          "bbox": [
+            46,
+            63,
+            570,
+            98
+          ],
+          "font_id": "sans",
+          "font_px": 32
+        },
+        {
+          "text": "Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.",
+          "x": 43,
+          "baseline_y": 131,
+          "bbox": [
+            45,
+            109,
+            892,
+            136
+          ],
+          "font_id": "sans",
+          "font_px": 24
+        },
+        {
+          "text": "Dữ liệu minh họa",
+          "x": 677,
+          "baseline_y": 189,
+          "bbox": [
+            679,
+            171,
+            863,
+            194
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Mã / mốc",
+          "x": 683,
+          "baseline_y": 226,
+          "bbox": [
+            684,
+            209,
+            772,
+            227
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Dữ kiện A",
+          "x": 867,
+          "baseline_y": 226,
+          "bbox": [
+            868,
+            210,
+            964,
+            230
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Dữ kiện B",
+          "x": 1051,
+          "baseline_y": 226,
+          "bbox": [
+            1052,
+            210,
+            1147,
+            230
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "E04",
+          "x": 683,
+          "baseline_y": 264,
+          "bbox": [
+            684,
+            249,
+            721,
+            264
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Sân ga",
+          "x": 867,
+          "baseline_y": 264,
+          "bbox": [
+            868,
+            248,
+            935,
+            268
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "4 dòng",
+          "x": 1051,
+          "baseline_y": 264,
+          "bbox": [
+            1051,
+            248,
+            1119,
+            268
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "E17",
+          "x": 683,
+          "baseline_y": 302,
+          "bbox": [
+            684,
+            287,
+            721,
+            302
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Bến đỗ",
+          "x": 867,
+          "baseline_y": 302,
+          "bbox": [
+            868,
+            285,
+            937,
+            302
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "6 dòng",
+          "x": 1051,
+          "baseline_y": 302,
+          "bbox": [
+            1052,
+            286,
+            1119,
+            306
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "E28",
+          "x": 683,
+          "baseline_y": 340,
+          "bbox": [
+            684,
+            325,
+            721,
+            340
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Cửa toa",
+          "x": 867,
+          "baseline_y": 340,
+          "bbox": [
+            868,
+            324,
+            943,
+            340
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "5 dòng",
+          "x": 1051,
+          "baseline_y": 340,
+          "bbox": [
+            1052,
+            324,
+            1119,
+            344
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Việc cần làm",
+          "x": 45,
+          "baseline_y": 189,
+          "bbox": [
+            45,
+            170,
+            184,
+            194
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Hai người mã hóa cùng đoạn và giữ riêng câu",
+          "x": 45,
+          "baseline_y": 225,
+          "bbox": [
+            47,
+            204,
+            632,
+            230
+          ],
+          "font_id": "sans",
+          "font_px": 26
+        },
+        {
+          "text": "gốc. Khi họ chọn mã khác nhau, rà đoạn trích",
+          "x": 45,
+          "baseline_y": 260,
+          "bbox": [
+            46,
+            239,
+            629,
+            265
+          ],
+          "font_id": "sans",
+          "font_px": 26
+        },
+        {
+          "text": "trước khi hợp nhất.",
+          "x": 45,
+          "baseline_y": 295,
+          "bbox": [
+            45,
+            274,
+            287,
+            300
+          ],
+          "font_id": "sans",
+          "font_px": 26
+        },
+        {
+          "text": "Ô cần đọc",
+          "x": 45,
+          "baseline_y": 368,
+          "bbox": [
+            46,
+            347,
+            153,
+            373
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Đối chiếu phép đo hoặc bản ghi",
+          "x": 45,
+          "baseline_y": 459,
+          "bbox": [
+            45,
+            440,
+            392,
+            464
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Số lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều",
+          "x": 45,
+          "baseline_y": 494,
+          "bbox": [
+            46,
+            473,
+            1186,
+            499
+          ],
+          "font_id": "sans",
+          "font_px": 25
+        },
+        {
+          "text": "phiên bản.",
+          "x": 45,
+          "baseline_y": 528,
+          "bbox": [
+            47,
+            508,
+            176,
+            533
+          ],
+          "font_id": "sans",
+          "font_px": 25
+        }
+      ],
+      "content_blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            42,
+            29,
+            892,
+            136
+          ]
+        },
+        {
+          "type": "table",
+          "bbox": [
+            674,
+            171,
+            1228,
+            352
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            45,
+            170,
+            632,
+            300
+          ]
+        },
+        {
+          "type": "table",
+          "bbox": [
+            44,
+            347,
+            445,
+            414
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            45,
+            440,
+            1186,
+            533
+          ]
+        }
+      ],
+      "renderer_version": "1.0.0",
+      "renderer_provenance": {
+        "name": "cs406_val40",
+        "version": "1.0.0",
+        "engine": "Pillow Dev40 Node",
+        "engine_version": "1.0.1"
+      },
+      "font_hash": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+      "delta_threshold": 0,
+      "delta_dilation": 0,
+      "mask_source": "exact_clean_rgb_diff",
+      "stroke_size_px": null,
+      "external_reference": {
+        "kind": "external_clean_reference",
+        "source_id": "RS75c7b5d8d1ae",
+        "fingerprint": "4dac53e8c6068b3a180c101a67d6381f4b04ee1a31bdbecd6960864670ec96ed",
+        "external_pair_id": "VAL-003",
+        "pair_revision": 1
+      },
+      "context_type": "table",
+      "source_family_id": "cs406-val40-v1:F003",
+      "template_id": "external_clean_reference",
+      "layout_policy": "token_box_natural",
+      "usage_role": "external_reference",
+      "style_id": "soft_mint",
+      "bank_version": "not_applicable_external",
+      "plan_hash": "not_applicable_external",
+      "target_ref": "val40_003",
+      "target_id": "target",
+      "target_subtype": "vi_tone",
+      "layout_variant": "compact_table",
+      "density": "not_measured_external",
+      "content_id": "cs406-val40-v1:C003",
+      "content_revision": 1
+    },
+    "clean": [
+      "PRbda3bf07ce34/reference_assets/17046be0aff1d4c66125bb7b263fb5c367c272ae482f00f66c0bc18331570690.png",
+      "PRbda3bf07ce34/reference_assets/a59a8e7da621e42af0abfd99c564aaaecd8595fbf20215abda1aa87d03f5f403.png"
+    ],
+    "roi": "PRbda3bf07ce34/reference_assets/4720c1fd63e315f6ed2d65781fb664b848c254fc571f2bd85513d5fe7c90d6e8.png",
+    "delta": "PRbda3bf07ce34/reference_assets/3c8bfadfcdd722aea31ba685a14c0a17248368a852aeb228e6d3be163d10ba62.png",
+    "hashes": {
+      "PRbda3bf07ce34/reference_assets/17046be0aff1d4c66125bb7b263fb5c367c272ae482f00f66c0bc18331570690.png": "17046be0aff1d4c66125bb7b263fb5c367c272ae482f00f66c0bc18331570690",
+      "PRbda3bf07ce34/reference_assets/a59a8e7da621e42af0abfd99c564aaaecd8595fbf20215abda1aa87d03f5f403.png": "a59a8e7da621e42af0abfd99c564aaaecd8595fbf20215abda1aa87d03f5f403",
+      "PRbda3bf07ce34/reference_assets/4720c1fd63e315f6ed2d65781fb664b848c254fc571f2bd85513d5fe7c90d6e8.png": "4720c1fd63e315f6ed2d65781fb664b848c254fc571f2bd85513d5fe7c90d6e8",
+      "PRbda3bf07ce34/reference_assets/3c8bfadfcdd722aea31ba685a14c0a17248368a852aeb228e6d3be163d10ba62.png": "3c8bfadfcdd722aea31ba685a14c0a17248368a852aeb228e6d3be163d10ba62"
+    },
+    "reviewer": "Sơn",
+    "time": "2026-11-21T13:40:42.404319+00:00",
+    "review": {
+      "reviewer": "Sơn",
+      "reason": "Sơn xác nhận trong chat đã duyệt B01. Đã đối chiếu hai ảnh sạch, nhãn và revision 1 với checklist Val40.",
+      "time": "2026-11-21T13:40:42.404319+00:00",
+      "scope": "clean+transcript+roi+delta",
+      "render": "RV62278d5e51af"
+    }
+  },
+  "group": {
+    "id": "G33da89404c3b",
+    "project": "PRbda3bf07ce34",
+    "family": "cs406-val40-v1:F003",
+    "phase": "pilot",
+    "split": "pilot",
+    "reviewed": true
+  },
+  "condition": {
+    "id": "Sb3a88ab323db",
+    "project": "PRbda3bf07ce34",
+    "name": "B01_Val40_Dev40_S01",
+    "camera": "iPhone 13 Pro Max",
+    "screen": "Màn hình tích hợp ASUS TUF Gaming A15 (NE156FHM-NX6)",
+    "notes": "Sơn xác nhận giữ điều kiện chụp Dev40 cho B01. Đèn phòng bật. Giữ vị trí, zoom và độ sáng ổn định trong từng cặp.",
+    "setup": {
+      "distance": "Khoảng 40 cm; người dùng xác nhận giữ điều kiện S01",
+      "angle": "Chính diện, trên giá",
+      "focus": "Tự động",
+      "exposure": "Tự động",
+      "white_balance": "Chưa đo / unknown",
+      "screen_mode": "1920×1080; 144 Hz; RGB 8-bit SDR; độ sáng 100%",
+      "lens": "Camera chính phía sau 1×"
+    }
+  },
+  "captures": [
+    {
+      "id": "CAPd7ad00e93237",
+      "project": "PRbda3bf07ce34",
+      "filename": "VAL-003_v0_take01.jpg",
+      "raw_hash": "d87fe23a4143499fe87019ded975e4cc93472ff815c2914697ab91418ebd6d74",
+      "source_type": "real_capture",
+      "raw": "PRbda3bf07ce34/raw/d87fe23a4143499fe87019ded975e4cc93472ff815c2914697ab91418ebd6d74.jpg",
+      "oriented": "PRbda3bf07ce34/oriented/4cd1589b33d0a72ebdd376048f6c696e1a92ce3a2f326496e3a9590824c95ab8.png",
+      "size": [
+        2568,
+        1926
+      ],
+      "frames": {
+        "raw": {
+          "id": "camera_file_px",
+          "size": [
+            2568,
+            1926
+          ],
+          "format": "JPEG",
+          "orientation_tag": null
+        },
+        "oriented": {
+          "id": "camera_oriented_px",
+          "size": [
+            2568,
+            1926
+          ],
+          "mode": "RGB"
+        },
+        "raw_to_oriented": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "method": "Pillow ImageOps.exif_transpose once; matrix maps pixel centers",
+        "exif": {}
+      },
+      "identity": "verified",
+      "item": "IT6de2c8cf8d1b",
+      "alignment": "AL35439e47b474",
+      "selected": true,
+      "created": "2026-11-21T14:48:23.012774+00:00",
+      "orientation": "EXIF applied once; RGB",
+      "qr_binding": "IT6de2c8cf8d1b",
+      "attempt": 1,
+      "attempt_binding": [
+        "P64bfdcd389c3",
+        0,
+        "RV62278d5e51af",
+        "Sb3a88ab323db"
+      ],
+      "identity_review": {
+        "reviewer": "Sơn",
+        "reason": "Đã đối chiếu mã và nội dung ảnh",
+        "time": "2026-11-21T14:49:31.878045+00:00",
+        "scope": "pair+variant+render+condition",
+        "item": "IT6de2c8cf8d1b"
+      }
+    },
+    {
+      "id": "CAPab075a25f8a2",
+      "project": "PRbda3bf07ce34",
+      "filename": "VAL-003_v1_take01.jpg",
+      "raw_hash": "1792943b2bc9949c7bb21606ca7fa2fe9753569ba321d85fa59f80d2979ecf22",
+      "source_type": "real_capture",
+      "raw": "PRbda3bf07ce34/raw/1792943b2bc9949c7bb21606ca7fa2fe9753569ba321d85fa59f80d2979ecf22.jpg",
+      "oriented": "PRbda3bf07ce34/oriented/b8e4bc63de623ce9cf973874df26963c6bb0d0c17c68441ea0d9d4f4da479cb7.png",
+      "size": [
+        2568,
+        1926
+      ],
+      "frames": {
+        "raw": {
+          "id": "camera_file_px",
+          "size": [
+            2568,
+            1926
+          ],
+          "format": "JPEG",
+          "orientation_tag": null
+        },
+        "oriented": {
+          "id": "camera_oriented_px",
+          "size": [
+            2568,
+            1926
+          ],
+          "mode": "RGB"
+        },
+        "raw_to_oriented": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "method": "Pillow ImageOps.exif_transpose once; matrix maps pixel centers",
+        "exif": {}
+      },
+      "identity": "verified",
+      "item": "IT359c2232b2f0",
+      "alignment": "ALe301ebb1e7a3",
+      "selected": true,
+      "created": "2026-11-21T14:48:23.898796+00:00",
+      "orientation": "EXIF applied once; RGB",
+      "qr_binding": "IT359c2232b2f0",
+      "attempt": 1,
+      "attempt_binding": [
+        "P64bfdcd389c3",
+        1,
+        "RV62278d5e51af",
+        "Sb3a88ab323db"
+      ],
+      "identity_review": {
+        "reviewer": "Sơn",
+        "reason": "Đã đối chiếu mã và nội dung ảnh",
+        "time": "2026-11-21T14:49:33.926537+00:00",
+        "scope": "pair+variant+render+condition",
+        "item": "IT359c2232b2f0"
+      }
+    }
+  ],
+  "alignments": [
+    {
+      "id": "AL35439e47b474",
+      "project": "PRbda3bf07ce34",
+      "capture": "CAPd7ad00e93237",
+      "item": "IT6de2c8cf8d1b",
+      "render": "RV62278d5e51af",
+      "raw_hash": "d87fe23a4143499fe87019ded975e4cc93472ff815c2914697ab91418ebd6d74",
+      "variant": 0,
+      "condition": "Sb3a88ab323db",
+      "oriented": "PRbda3bf07ce34/oriented/4cd1589b33d0a72ebdd376048f6c696e1a92ce3a2f326496e3a9590824c95ab8.png",
+      "image": "PRbda3bf07ce34/aligned/03a04a3c4a883b6e14334dcffe9a95a90cb4c06e268a9003de6b55eb4bd6dd08.png",
+      "valid": "PRbda3bf07ce34/valid/30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449.png",
+      "meta": {
+        "H": [
+          [
+            0.6741528669959779,
+            -0.01069698024023913,
+            17.765160167205515
+          ],
+          [
+            -0.015551623952593168,
+            0.6689980472590864,
+            -125.02541150652121
+          ],
+          [
+            -7.9789513336504e-06,
+            -2.4479182400609127e-05,
+            1.0
+          ]
+        ],
+        "direction": "camera_exif_oriented_to_plate",
+        "source_points": [
+          [
+            23.0,
+            232.0
+          ],
+          [
+            138.0,
+            234.0
+          ],
+          [
+            138.0,
+            352.0
+          ],
+          [
+            23.0,
+            349.0
+          ],
+          [
+            2420.0,
+            286.0
+          ],
+          [
+            2530.0,
+            290.0
+          ],
+          [
+            2525.0,
+            404.0
+          ],
+          [
+            2414.0,
+            401.0
+          ],
+          [
+            40.0,
+            1470.0
+          ],
+          [
+            152.0,
+            1471.0
+          ],
+          [
+            154.0,
+            1581.0
+          ],
+          [
+            42.0,
+            1580.0
+          ],
+          [
+            2365.0,
+            1498.0
+          ],
+          [
+            2474.0,
+            1500.0
+          ],
+          [
+            2468.0,
+            1607.0
+          ],
+          [
+            2360.0,
+            1606.0
+          ]
+        ],
+        "plate_points": [
+          [
+            30.0,
+            30.0
+          ],
+          [
+            109.0,
+            30.0
+          ],
+          [
+            109.0,
+            109.0
+          ],
+          [
+            30.0,
+            109.0
+          ],
+          [
+            1690.0,
+            30.0
+          ],
+          [
+            1769.0,
+            30.0
+          ],
+          [
+            1769.0,
+            109.0
+          ],
+          [
+            1690.0,
+            109.0
+          ],
+          [
+            30.0,
+            890.0
+          ],
+          [
+            109.0,
+            890.0
+          ],
+          [
+            109.0,
+            969.0
+          ],
+          [
+            30.0,
+            969.0
+          ],
+          [
+            1690.0,
+            890.0
+          ],
+          [
+            1769.0,
+            890.0
+          ],
+          [
+            1769.0,
+            969.0
+          ],
+          [
+            1690.0,
+            969.0
+          ]
+        ],
+        "method": "aruco_ransac",
+        "marker_ids": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "reprojection_fit_mean": 0.4259323477745056,
+        "fit_is_not_independent_QC": true,
+        "interpolation": "INTER_LINEAR",
+        "source_size": [
+          2568,
+          1926
+        ],
+        "geometry": {
+          "width": 1800,
+          "height": 1000,
+          "crop": [
+            380,
+            140,
+            1660,
+            860
+          ],
+          "markers": {
+            "0": [
+              [
+                30,
+                30
+              ],
+              [
+                109,
+                30
+              ],
+              [
+                109,
+                109
+              ],
+              [
+                30,
+                109
+              ]
+            ],
+            "1": [
+              [
+                1690,
+                30
+              ],
+              [
+                1769,
+                30
+              ],
+              [
+                1769,
+                109
+              ],
+              [
+                1690,
+                109
+              ]
+            ],
+            "2": [
+              [
+                1690,
+                890
+              ],
+              [
+                1769,
+                890
+              ],
+              [
+                1769,
+                969
+              ],
+              [
+                1690,
+                969
+              ]
+            ],
+            "3": [
+              [
+                30,
+                890
+              ],
+              [
+                109,
+                890
+              ],
+              [
+                109,
+                969
+              ],
+              [
+                30,
+                969
+              ]
+            ]
+          },
+          "dictionary": "DICT_4X4_50",
+          "marker_px": 80,
+          "qr_box": [
+            18,
+            368,
+            283,
+            632
+          ],
+          "quiet_zone_modules": 4
+        },
+        "valid_margin_source_px": 2,
+        "source_frame": "camera_oriented_px",
+        "homography_target_frame": "plate_px",
+        "output_frame": "clean_canvas_px",
+        "output_size": [
+          1280,
+          720
+        ],
+        "plate_to_clean": [
+          [
+            1,
+            0,
+            -380
+          ],
+          [
+            0,
+            1,
+            -140
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "local": {
+          "regions": [
+            {
+              "name": "target",
+              "clean_bbox": [
+                339,
+                373,
+                434,
+                419
+              ],
+              "clean_size": [
+                95,
+                46
+              ],
+              "valid_fraction": 1.0,
+              "projection": {
+                "frame": "camera_oriented_px",
+                "unit": "px",
+                "method": "inverse H after clean to plate offset; mean opposite edges",
+                "source_bbox": [
+                  1021,
+                  953,
+                  1157,
+                  1021
+                ],
+                "unclipped_bbox": [
+                  1021,
+                  953,
+                  1157,
+                  1021
+                ],
+                "clipped": false,
+                "quad": [
+                  [
+                    1021.7151324966575,
+                    953.3079902066145
+                  ],
+                  [
+                    1156.8623261110185,
+                    955.580105580596
+                  ],
+                  [
+                    1155.9786857334996,
+                    1020.7489193578458
+                  ],
+                  [
+                    1021.0526006957018,
+                    1018.5568034849682
+                  ]
+                ],
+                "footprint_px": [
+                  135.05509156402456,
+                  65.21349054763382
+                ]
+              }
+            },
+            {
+              "name": "center_control",
+              "clean_bbox": [
+                678,
+                319,
+                727,
+                346
+              ],
+              "clean_size": [
+                49,
+                27
+              ],
+              "valid_fraction": 1.0,
+              "projection": {
+                "frame": "camera_oriented_px",
+                "unit": "px",
+                "method": "inverse H after clean to plate offset; mean opposite edges",
+                "source_bbox": [
+                  1503,
+                  884,
+                  1574,
+                  925
+                ],
+                "unclipped_bbox": [
+                  1503,
+                  884,
+                  1574,
+                  925
+                ],
+                "clipped": false,
+                "quad": [
+                  [
+                    1504.2358298172574,
+                    884.8568397448951
+                  ],
+                  [
+                    1573.5354743199277,
+                    886.0680747812676
+                  ],
+                  [
+                    1572.616204386759,
+                    924.348053141754
+                  ],
+                  [
+                    1503.3827605440097,
+                    923.1610548951033
+                  ]
+                ],
+                "footprint_px": [
+                  69.27692368751424,
+                  38.302363950108045
+                ]
+              }
+            },
+            {
+              "name": "edge_control",
+              "clean_bbox": [
+                332,
+                23,
+                415,
+                57
+              ],
+              "clean_size": [
+                83,
+                34
+              ],
+              "valid_fraction": 1.0,
+              "projection": {
+                "frame": "camera_oriented_px",
+                "unit": "px",
+                "method": "inverse H after clean to plate offset; mean opposite edges",
+                "source_bbox": [
+                  1016,
+                  449,
+                  1137,
+                  502
+                ],
+                "unclipped_bbox": [
+                  1016,
+                  449,
+                  1137,
+                  502
+                ],
+                "clipped": false,
+                "quad": [
+                  [
+                    1016.73168932108,
+                    449.51000819382637
+                  ],
+                  [
+                    1136.337317694926,
+                    452.042751696708
+                  ],
+                  [
+                    1135.7007255072915,
+                    501.472237835277
+                  ],
+                  [
+                    1016.2416655170283,
+                    498.99381757212
+                  ]
+                ],
+                "footprint_px": [
+                  119.55860446913161,
+                  49.45991041956033
+                ]
+              }
+            }
+          ],
+          "footprint": {
+            "frame": "camera_oriented_px",
+            "unit": "px",
+            "method": "inverse H after clean to plate offset; mean opposite edges",
+            "source_bbox": [
+              1035,
+              970,
+              1143,
+              1007
+            ],
+            "unclipped_bbox": [
+              1035,
+              970,
+              1143,
+              1007
+            ],
+            "clipped": false,
+            "quad": [
+              [
+                1035.7769349597359,
+                970.5873409417303
+              ],
+              [
+                1142.4264816720367,
+                972.3646009901311
+              ],
+              [
+                1141.9776019956864,
+                1006.3676637214514
+              ],
+              [
+                1035.4191231912628,
+                1004.6233507583368
+              ]
+            ],
+            "footprint_px": [
+              106.61855444715383,
+              34.02195801155333
+            ],
+            "bbox_source": "target_ink",
+            "clean_bbox": [
+              349,
+              385,
+              424,
+              409
+            ]
+          },
+          "stroke_size_px": null
+        }
+      },
+      "status": "pixel",
+      "created": "2026-11-21T15:04:22.501387+00:00",
+      "hashes": {
+        "PRbda3bf07ce34/aligned/03a04a3c4a883b6e14334dcffe9a95a90cb4c06e268a9003de6b55eb4bd6dd08.png": "03a04a3c4a883b6e14334dcffe9a95a90cb4c06e268a9003de6b55eb4bd6dd08",
+        "PRbda3bf07ce34/valid/30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449.png": "30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449"
+      },
+      "review": {
+        "reviewer": "Sơn",
+        "reason": "Đã rà crop target và hai vùng đối chứng ở 3×, đối chiếu chồng lớp thấy hình học khớp. Các vùng valid 100%. Vân mạnh, có ảnh hưởng tại target; chen vẫn đọc rõ trên ảnh nguồn. Nét mờ nhẹ.",
+        "time": "2026-11-21T15:06:07.706649+00:00",
+        "scope": "identity+alignment+local_qc",
+        "alignment": "AL35439e47b474",
+        "capture": "CAPd7ad00e93237",
+        "item": "IT6de2c8cf8d1b",
+        "render": "RV62278d5e51af",
+        "condition": "Sb3a88ab323db"
+      },
+      "qc": {
+        "moire": "high",
+        "target_affected": "yes",
+        "readability": "clear",
+        "confidence": "medium",
+        "target_alignment": "good",
+        "control_alignment": "good",
+        "blur": "slight",
+        "issues": []
+      }
+    },
+    {
+      "id": "ALe301ebb1e7a3",
+      "project": "PRbda3bf07ce34",
+      "capture": "CAPab075a25f8a2",
+      "item": "IT359c2232b2f0",
+      "render": "RV62278d5e51af",
+      "raw_hash": "1792943b2bc9949c7bb21606ca7fa2fe9753569ba321d85fa59f80d2979ecf22",
+      "variant": 1,
+      "condition": "Sb3a88ab323db",
+      "oriented": "PRbda3bf07ce34/oriented/b8e4bc63de623ce9cf973874df26963c6bb0d0c17c68441ea0d9d4f4da479cb7.png",
+      "image": "PRbda3bf07ce34/aligned/acb64c26fae99d7ca1f55ddc3b2b4b789158cdaf698122ff2fba5dce55d2b26d.png",
+      "valid": "PRbda3bf07ce34/valid/30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449.png",
+      "meta": {
+        "H": [
+          [
+            0.6739233776143313,
+            -0.01059017763213664,
+            17.788409852158345
+          ],
+          [
+            -0.015632245620573144,
+            0.6688813142367854,
+            -124.82420698729594
+          ],
+          [
+            -8.156446427955597e-06,
+            -2.4335176189743008e-05,
+            1.0
+          ]
+        ],
+        "direction": "camera_exif_oriented_to_plate",
+        "source_points": [
+          [
+            22.0,
+            232.0
+          ],
+          [
+            138.0,
+            234.0
+          ],
+          [
+            139.0,
+            351.0
+          ],
+          [
+            23.0,
+            349.0
+          ],
+          [
+            2419.0,
+            286.0
+          ],
+          [
+            2530.0,
+            290.0
+          ],
+          [
+            2525.0,
+            404.0
+          ],
+          [
+            2414.0,
+            401.0
+          ],
+          [
+            39.0,
+            1471.0
+          ],
+          [
+            152.0,
+            1471.0
+          ],
+          [
+            154.0,
+            1581.0
+          ],
+          [
+            42.0,
+            1580.0
+          ],
+          [
+            2365.0,
+            1498.0
+          ],
+          [
+            2474.0,
+            1500.0
+          ],
+          [
+            2468.0,
+            1607.0
+          ],
+          [
+            2360.0,
+            1606.0
+          ]
+        ],
+        "plate_points": [
+          [
+            30.0,
+            30.0
+          ],
+          [
+            109.0,
+            30.0
+          ],
+          [
+            109.0,
+            109.0
+          ],
+          [
+            30.0,
+            109.0
+          ],
+          [
+            1690.0,
+            30.0
+          ],
+          [
+            1769.0,
+            30.0
+          ],
+          [
+            1769.0,
+            109.0
+          ],
+          [
+            1690.0,
+            109.0
+          ],
+          [
+            30.0,
+            890.0
+          ],
+          [
+            109.0,
+            890.0
+          ],
+          [
+            109.0,
+            969.0
+          ],
+          [
+            30.0,
+            969.0
+          ],
+          [
+            1690.0,
+            890.0
+          ],
+          [
+            1769.0,
+            890.0
+          ],
+          [
+            1769.0,
+            969.0
+          ],
+          [
+            1690.0,
+            969.0
+          ]
+        ],
+        "method": "aruco_ransac",
+        "marker_ids": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "reprojection_fit_mean": 0.37647461891174316,
+        "fit_is_not_independent_QC": true,
+        "interpolation": "INTER_LINEAR",
+        "source_size": [
+          2568,
+          1926
+        ],
+        "geometry": {
+          "width": 1800,
+          "height": 1000,
+          "crop": [
+            380,
+            140,
+            1660,
+            860
+          ],
+          "markers": {
+            "0": [
+              [
+                30,
+                30
+              ],
+              [
+                109,
+                30
+              ],
+              [
+                109,
+                109
+              ],
+              [
+                30,
+                109
+              ]
+            ],
+            "1": [
+              [
+                1690,
+                30
+              ],
+              [
+                1769,
+                30
+              ],
+              [
+                1769,
+                109
+              ],
+              [
+                1690,
+                109
+              ]
+            ],
+            "2": [
+              [
+                1690,
+                890
+              ],
+              [
+                1769,
+                890
+              ],
+              [
+                1769,
+                969
+              ],
+              [
+                1690,
+                969
+              ]
+            ],
+            "3": [
+              [
+                30,
+                890
+              ],
+              [
+                109,
+                890
+              ],
+              [
+                109,
+                969
+              ],
+              [
+                30,
+                969
+              ]
+            ]
+          },
+          "dictionary": "DICT_4X4_50",
+          "marker_px": 80,
+          "qr_box": [
+            18,
+            368,
+            283,
+            632
+          ],
+          "quiet_zone_modules": 4
+        },
+        "valid_margin_source_px": 2,
+        "source_frame": "camera_oriented_px",
+        "homography_target_frame": "plate_px",
+        "output_frame": "clean_canvas_px",
+        "output_size": [
+          1280,
+          720
+        ],
+        "plate_to_clean": [
+          [
+            1,
+            0,
+            -380
+          ],
+          [
+            0,
+            1,
+            -140
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "local": {
+          "regions": [
+            {
+              "name": "target",
+              "clean_bbox": [
+                339,
+                373,
+                434,
+                419
+              ],
+              "clean_size": [
+                95,
+                46
+              ],
+              "valid_fraction": 1.0,
+              "projection": {
+                "frame": "camera_oriented_px",
+                "unit": "px",
+                "method": "inverse H after clean to plate offset; mean opposite edges",
+                "source_bbox": [
+                  1021,
+                  953,
+                  1157,
+                  1021
+                ],
+                "unclipped_bbox": [
+                  1021,
+                  953,
+                  1157,
+                  1021
+                ],
+                "clipped": false,
+                "quad": [
+                  [
+                    1021.8298968181529,
+                    953.2656601255603
+                  ],
+                  [
+                    1156.9878850517666,
+                    955.5365230541536
+                  ],
+                  [
+                    1156.104938155886,
+                    1020.7196429607402
+                  ],
+                  [
+                    1021.1667910578576,
+                    1018.5303746979773
+                  ]
+                ],
+                "footprint_px": [
+                  135.06648471042678,
+                  65.22859140841238
+                ]
+              }
+            },
+            {
+              "name": "center_control",
+              "clean_bbox": [
+                678,
+                319,
+                727,
+                346
+              ],
+              "clean_size": [
+                49,
+                27
+              ],
+              "valid_fraction": 1.0,
+              "projection": {
+                "frame": "camera_oriented_px",
+                "unit": "px",
+                "method": "inverse H after clean to plate offset; mean opposite edges",
+                "source_bbox": [
+                  1503,
+                  884,
+                  1574,
+                  925
+                ],
+                "unclipped_bbox": [
+                  1503,
+                  884,
+                  1574,
+                  925
+                ],
+                "clipped": false,
+                "quad": [
+                  [
+                    1504.3540076300278,
+                    884.7990558551559
+                  ],
+                  [
+                    1573.647109211309,
+                    886.0104156776547
+                  ],
+                  [
+                    1572.7306346892958,
+                    924.2949524718656
+                  ],
+                  [
+                    1503.5033309564487,
+                    923.1083076071632
+                  ]
+                ],
+                "footprint_px": [
+                  69.27058118445127,
+                  38.30710009119704
+                ]
+              }
+            },
+            {
+              "name": "edge_control",
+              "clean_bbox": [
+                332,
+                23,
+                415,
+                57
+              ],
+              "clean_size": [
+                83,
+                34
+              ],
+              "valid_fraction": 1.0,
+              "projection": {
+                "frame": "camera_oriented_px",
+                "unit": "px",
+                "method": "inverse H after clean to plate offset; mean opposite edges",
+                "source_bbox": [
+                  1016,
+                  449,
+                  1137,
+                  502
+                ],
+                "unclipped_bbox": [
+                  1016,
+                  449,
+                  1137,
+                  502
+                ],
+                "clipped": false,
+                "quad": [
+                  [
+                    1016.8501321918422,
+                    449.38526735536715
+                  ],
+                  [
+                    1136.4573344532052,
+                    451.92776050214883
+                  ],
+                  [
+                    1135.821168639921,
+                    501.36105677975337
+                  ],
+                  [
+                    1016.3596748285426,
+                    498.8739562535952
+                  ]
+                ],
+                "footprint_px": [
+                  119.56080146870636,
+                  49.464254374584144
+                ]
+              }
+            }
+          ],
+          "footprint": {
+            "frame": "camera_oriented_px",
+            "unit": "px",
+            "method": "inverse H after clean to plate offset; mean opposite edges",
+            "source_bbox": [
+              1035,
+              967,
+              1143,
+              1007
+            ],
+            "unclipped_bbox": [
+              1035,
+              967,
+              1143,
+              1007
+            ],
+            "clipped": false,
+            "quad": [
+              [
+                1035.9229002636432,
+                967.7092322930151
+              ],
+              [
+                1142.5887825620757,
+                969.4879798602977
+              ],
+              [
+                1142.1027776232231,
+                1006.3354452965709
+              ],
+              [
+                1035.5349936880962,
+                1004.5931071948497
+              ]
+            ],
+            "footprint_px": [
+              106.63136929356102,
+              36.868292529526514
+            ],
+            "bbox_source": "target_ink",
+            "clean_bbox": [
+              349,
+              383,
+              424,
+              409
+            ]
+          },
+          "stroke_size_px": null
+        }
+      },
+      "status": "pixel",
+      "created": "2026-11-21T15:06:14.435184+00:00",
+      "hashes": {
+        "PRbda3bf07ce34/aligned/acb64c26fae99d7ca1f55ddc3b2b4b789158cdaf698122ff2fba5dce55d2b26d.png": "acb64c26fae99d7ca1f55ddc3b2b4b789158cdaf698122ff2fba5dce55d2b26d",
+        "PRbda3bf07ce34/valid/30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449.png": "30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449"
+      },
+      "review": {
+        "reviewer": "Sơn",
+        "reason": "Đã rà crop target và hai vùng đối chứng ở 3×, đối chiếu chồng lớp thấy hình học khớp. Các vùng valid 100%. Vân mạnh, có ảnh hưởng tại target; chèn vẫn đọc rõ trên ảnh nguồn. Nét mờ nhẹ.",
+        "time": "2026-11-21T15:06:37.329821+00:00",
+        "scope": "identity+alignment+local_qc",
+        "alignment": "ALe301ebb1e7a3",
+        "capture": "CAPab075a25f8a2",
+        "item": "IT359c2232b2f0",
+        "render": "RV62278d5e51af",
+        "condition": "Sb3a88ab323db"
+      },
+      "qc": {
+        "moire": "high",
+        "target_affected": "yes",
+        "readability": "clear",
+        "confidence": "medium",
+        "target_alignment": "good",
+        "control_alignment": "good",
+        "blur": "slight",
+        "issues": []
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "IT6de2c8cf8d1b",
+      "project": "PRbda3bf07ce34",
+      "session": "SSf168f0d00530",
+      "condition": "Sb3a88ab323db",
+      "pair": "P64bfdcd389c3",
+      "render": "RV62278d5e51af",
+      "variant": 0,
+      "clean_hash": "17046be0aff1d4c66125bb7b263fb5c367c272ae482f00f66c0bc18331570690",
+      "plate": "PRbda3bf07ce34/plates/44b1992c32a216ea25f65497c0aa5dfa53c9f3fea572fdefe8a1e20a9db78aab.png",
+      "geometry": {
+        "width": 1800,
+        "height": 1000,
+        "crop": [
+          380,
+          140,
+          1660,
+          860
+        ],
+        "markers": {
+          "0": [
+            [
+              30,
+              30
+            ],
+            [
+              109,
+              30
+            ],
+            [
+              109,
+              109
+            ],
+            [
+              30,
+              109
+            ]
+          ],
+          "1": [
+            [
+              1690,
+              30
+            ],
+            [
+              1769,
+              30
+            ],
+            [
+              1769,
+              109
+            ],
+            [
+              1690,
+              109
+            ]
+          ],
+          "2": [
+            [
+              1690,
+              890
+            ],
+            [
+              1769,
+              890
+            ],
+            [
+              1769,
+              969
+            ],
+            [
+              1690,
+              969
+            ]
+          ],
+          "3": [
+            [
+              30,
+              890
+            ],
+            [
+              109,
+              890
+            ],
+            [
+              109,
+              969
+            ],
+            [
+              30,
+              969
+            ]
+          ]
+        },
+        "dictionary": "DICT_4X4_50",
+        "marker_px": 80,
+        "qr_box": [
+          18,
+          368,
+          283,
+          632
+        ],
+        "quiet_zone_modules": 4
+      }
+    },
+    {
+      "id": "IT359c2232b2f0",
+      "project": "PRbda3bf07ce34",
+      "session": "SSf168f0d00530",
+      "condition": "Sb3a88ab323db",
+      "pair": "P64bfdcd389c3",
+      "render": "RV62278d5e51af",
+      "variant": 1,
+      "clean_hash": "a59a8e7da621e42af0abfd99c564aaaecd8595fbf20215abda1aa87d03f5f403",
+      "plate": "PRbda3bf07ce34/plates/a7c13ae630aa0d53f41119f075f6f1f533abe60ddaed41222d927f203277c300.png",
+      "geometry": {
+        "width": 1800,
+        "height": 1000,
+        "crop": [
+          380,
+          140,
+          1660,
+          860
+        ],
+        "markers": {
+          "0": [
+            [
+              30,
+              30
+            ],
+            [
+              109,
+              30
+            ],
+            [
+              109,
+              109
+            ],
+            [
+              30,
+              109
+            ]
+          ],
+          "1": [
+            [
+              1690,
+              30
+            ],
+            [
+              1769,
+              30
+            ],
+            [
+              1769,
+              109
+            ],
+            [
+              1690,
+              109
+            ]
+          ],
+          "2": [
+            [
+              1690,
+              890
+            ],
+            [
+              1769,
+              890
+            ],
+            [
+              1769,
+              969
+            ],
+            [
+              1690,
+              969
+            ]
+          ],
+          "3": [
+            [
+              30,
+              890
+            ],
+            [
+              109,
+              890
+            ],
+            [
+              109,
+              969
+            ],
+            [
+              30,
+              969
+            ]
+          ]
+        },
+        "dictionary": "DICT_4X4_50",
+        "marker_px": 80,
+        "qr_box": [
+          18,
+          368,
+          283,
+          632
+        ],
+        "quiet_zone_modules": 4
+      }
+    }
+  ],
+  "sessions": {
+    "SSf168f0d00530": {
+      "id": "SSf168f0d00530",
+      "project": "PRbda3bf07ce34",
+      "condition": "Sb3a88ab323db",
+      "items": [
+        "IT22ffe46bf88d",
+        "ITff0c4bc24a19",
+        "ITc7fd6bb687a5",
+        "ITb17e7484c8ff",
+        "IT6de2c8cf8d1b",
+        "IT359c2232b2f0",
+        "IT759e3e9090ba",
+        "IT36f7e1ff0c8d",
+        "IT21e83829db4f",
+        "ITed72323a0ec0",
+        "IT459bf03c6b25",
+        "IT2c1fe1af6064",
+        "ITec2cc3cb4219",
+        "IT79af8f59ec72",
+        "IT9e9c1d68e3c8",
+        "IT5d54f2d4e68a",
+        "IT5052277732e7",
+        "ITb4e6ebd185a2",
+        "IT93ce3327ff56",
+        "IT9cebb4c6f6ff",
+        "ITd0f6662e75b3",
+        "ITe6b2bf9de101",
+        "ITd64f19e3f5f6",
+        "IT48c5a97b9a01",
+        "IT49fd65378d9f",
+        "IT72066609c48a",
+        "IT9f53bd22a977",
+        "IT5cf2b2e42bea",
+        "IT4538f33ec127",
+        "IT0c32bdb56cd4",
+        "IT57f92e780b79",
+        "IT0316508870fc",
+        "ITa5732e4c800b",
+        "ITe54e78eee21e",
+        "IT189fb1597fd0",
+        "IT2d7d7ee4fb5a",
+        "ITb03fe8c72bb1",
+        "ITad742e628740",
+        "IT1ce9fb55db3a",
+        "IT40cce302da66"
+      ],
+      "cursor": 39,
+      "paused": false,
+      "seed": 42,
+      "display": {},
+      "created": "2026-11-21T13:40:55.466012+00:00",
+      "finished": true
+    }
+  },
+  "display_events": {
+    "IT6de2c8cf8d1b": [
+      {
+        "event": "presentation_shown",
+        "time": "2026-11-21T14:03:15.953814+00:00",
+        "display": {
+          "viewport": [
+            1536,
+            864
+          ],
+          "DPR": 1.25,
+          "screen": [
+            1536,
+            864
+          ],
+          "unit": "css_px",
+          "method": "browser getBoundingClientRect and devicePixelRatio",
+          "physical_pixels": null,
+          "scale": 0.7887986246744791,
+          "scale_xy": [
+            0.7887986246744791,
+            0.7887999877929688
+          ],
+          "plate_size": [
+            1800,
+            1000
+          ],
+          "plate_css_rect": [
+            58.07500076293945,
+            49.60000228881836,
+            1419.8375244140625,
+            788.7999877929688
+          ],
+          "content_css_rect": [
+            357.8184781392415,
+            160.032000579834,
+            1009.6622395833333,
+            567.9359912109376
+          ],
+          "item": "IT6de2c8cf8d1b",
+          "render": "RV62278d5e51af",
+          "fullscreen": true
+        }
+      },
+      {
+        "event": "presentation_captured",
+        "time": "2026-11-21T14:03:25.686248+00:00",
+        "display": {
+          "viewport": [
+            1536,
+            864
+          ],
+          "DPR": 1.25,
+          "screen": [
+            1536,
+            864
+          ],
+          "unit": "css_px",
+          "method": "browser getBoundingClientRect and devicePixelRatio",
+          "physical_pixels": null,
+          "scale": 0.7887986246744791,
+          "scale_xy": [
+            0.7887986246744791,
+            0.7887999877929688
+          ],
+          "plate_size": [
+            1800,
+            1000
+          ],
+          "plate_css_rect": [
+            58.07500076293945,
+            49.60000228881836,
+            1419.8375244140625,
+            788.7999877929688
+          ],
+          "content_css_rect": [
+            357.8184781392415,
+            160.032000579834,
+            1009.6622395833333,
+            567.9359912109376
+          ],
+          "item": "IT6de2c8cf8d1b",
+          "render": "RV62278d5e51af",
+          "fullscreen": true
+        }
+      }
+    ],
+    "IT359c2232b2f0": [
+      {
+        "event": "presentation_shown",
+        "time": "2026-11-21T14:03:25.762842+00:00",
+        "display": {
+          "viewport": [
+            1536,
+            864
+          ],
+          "DPR": 1.25,
+          "screen": [
+            1536,
+            864
+          ],
+          "unit": "css_px",
+          "method": "browser getBoundingClientRect and devicePixelRatio",
+          "physical_pixels": null,
+          "scale": 0.7887986246744791,
+          "scale_xy": [
+            0.7887986246744791,
+            0.7887999877929688
+          ],
+          "plate_size": [
+            1800,
+            1000
+          ],
+          "plate_css_rect": [
+            58.07500076293945,
+            49.60000228881836,
+            1419.8375244140625,
+            788.7999877929688
+          ],
+          "content_css_rect": [
+            357.8184781392415,
+            160.032000579834,
+            1009.6622395833333,
+            567.9359912109376
+          ],
+          "item": "IT359c2232b2f0",
+          "render": "RV62278d5e51af",
+          "fullscreen": true
+        }
+      },
+      {
+        "event": "presentation_captured",
+        "time": "2026-11-21T14:03:37.522361+00:00",
+        "display": {
+          "viewport": [
+            1536,
+            864
+          ],
+          "DPR": 1.25,
+          "screen": [
+            1536,
+            864
+          ],
+          "unit": "css_px",
+          "method": "browser getBoundingClientRect and devicePixelRatio",
+          "physical_pixels": null,
+          "scale": 0.7887986246744791,
+          "scale_xy": [
+            0.7887986246744791,
+            0.7887999877929688
+          ],
+          "plate_size": [
+            1800,
+            1000
+          ],
+          "plate_css_rect": [
+            58.07500076293945,
+            49.60000228881836,
+            1419.8375244140625,
+            788.7999877929688
+          ],
+          "content_css_rect": [
+            357.8184781392415,
+            160.032000579834,
+            1009.6622395833333,
+            567.9359912109376
+          ],
+          "item": "IT359c2232b2f0",
+          "render": "RV62278d5e51af",
+          "fullscreen": true
+        }
+      }
+    ]
+  },
+  "phase_decision": null,
+  "split_revision": 1,
+  "external_source": {
+    "id": "RS75c7b5d8d1ae",
+    "kind": "external_clean_reference",
+    "project": "PRbda3bf07ce34",
+    "bundle_id": "cs406-val40-v1",
+    "pair_revision": 1,
+    "external_pair_id": "VAL-003",
+    "metadata": {
+      "pair_id": "VAL-003",
+      "pair_revision": 1,
+      "source_family_id": "cs406-val40-v1:F003",
+      "source_content_id": "cs406-val40-v1:C003",
+      "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+      "topic": "Toán, thống kê và dữ liệu quan sát",
+      "context_type": "table",
+      "edit_type": "vi_tone",
+      "target_ref": "val40_003",
+      "target_id": "target",
+      "layout_policy": "token_box_natural",
+      "layout_variant": "compact_table",
+      "style_id": "soft_mint",
+      "target_font": {
+        "font_id": "sans",
+        "font_px": 32
+      },
+      "target_anchor": {
+        "x": 348,
+        "baseline_y": 409,
+        "align": "left"
+      },
+      "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nPhiếu mã hóa mẩu chuyện đi tàu\nBảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nE04\nSân ga\n4 dòng\nE17\nBến đỗ\n6 dòng\nE28\nCửa toa\n5 dòng\nViệc cần làm\nHai người mã hóa cùng đoạn và giữ riêng câu\ngốc. Khi họ chọn mã khác nhau, rà đoạn trích\ntrước khi hợp nhất.\nÔ cần đọc\nTừ khóa trong phiếu là “{target}”.\nĐối chiếu phép đo hoặc bản ghi\nSố lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều\nphiên bản.\n",
+      "variants": {
+        "v0": {
+          "clean_path": "pairs/VAL-003/v0.png",
+          "transcript_path": "pairs/VAL-003/transcript_v0.txt",
+          "target_text": "chen",
+          "target_ink_bbox": [
+            349,
+            385,
+            424,
+            409
+          ]
+        },
+        "v1": {
+          "clean_path": "pairs/VAL-003/v1.png",
+          "transcript_path": "pairs/VAL-003/transcript_v1.txt",
+          "target_text": "chèn",
+          "target_ink_bbox": [
+            349,
+            383,
+            424,
+            409
+          ]
+        }
+      },
+      "allowed_target_bbox": [
+        349,
+        383,
+        424,
+        409
+      ],
+      "roi_bbox": [
+        339,
+        373,
+        434,
+        419
+      ],
+      "roi_path": "pairs/VAL-003/R.png",
+      "delta_mask_path": "pairs/VAL-003/M.png",
+      "common_runs": [
+        {
+          "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+          "x": 43,
+          "baseline_y": 47,
+          "bbox": [
+            42,
+            29,
+            409,
+            51
+          ],
+          "font_id": "sans",
+          "font_px": 18
+        },
+        {
+          "text": "Phiếu mã hóa mẩu chuyện đi tàu",
+          "x": 43,
+          "baseline_y": 91,
+          "bbox": [
+            46,
+            63,
+            570,
+            98
+          ],
+          "font_id": "sans",
+          "font_px": 32
+        },
+        {
+          "text": "Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.",
+          "x": 43,
+          "baseline_y": 131,
+          "bbox": [
+            45,
+            109,
+            892,
+            136
+          ],
+          "font_id": "sans",
+          "font_px": 24
+        },
+        {
+          "text": "Dữ liệu minh họa",
+          "x": 677,
+          "baseline_y": 189,
+          "bbox": [
+            679,
+            171,
+            863,
+            194
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Mã / mốc",
+          "x": 683,
+          "baseline_y": 226,
+          "bbox": [
+            684,
+            209,
+            772,
+            227
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Dữ kiện A",
+          "x": 867,
+          "baseline_y": 226,
+          "bbox": [
+            868,
+            210,
+            964,
+            230
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Dữ kiện B",
+          "x": 1051,
+          "baseline_y": 226,
+          "bbox": [
+            1052,
+            210,
+            1147,
+            230
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "E04",
+          "x": 683,
+          "baseline_y": 264,
+          "bbox": [
+            684,
+            249,
+            721,
+            264
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Sân ga",
+          "x": 867,
+          "baseline_y": 264,
+          "bbox": [
+            868,
+            248,
+            935,
+            268
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "4 dòng",
+          "x": 1051,
+          "baseline_y": 264,
+          "bbox": [
+            1051,
+            248,
+            1119,
+            268
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "E17",
+          "x": 683,
+          "baseline_y": 302,
+          "bbox": [
+            684,
+            287,
+            721,
+            302
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Bến đỗ",
+          "x": 867,
+          "baseline_y": 302,
+          "bbox": [
+            868,
+            285,
+            937,
+            302
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "6 dòng",
+          "x": 1051,
+          "baseline_y": 302,
+          "bbox": [
+            1052,
+            286,
+            1119,
+            306
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "E28",
+          "x": 683,
+          "baseline_y": 340,
+          "bbox": [
+            684,
+            325,
+            721,
+            340
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Cửa toa",
+          "x": 867,
+          "baseline_y": 340,
+          "bbox": [
+            868,
+            324,
+            943,
+            340
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "5 dòng",
+          "x": 1051,
+          "baseline_y": 340,
+          "bbox": [
+            1052,
+            324,
+            1119,
+            344
+          ],
+          "font_id": "sans",
+          "font_px": 20
+        },
+        {
+          "text": "Việc cần làm",
+          "x": 45,
+          "baseline_y": 189,
+          "bbox": [
+            45,
+            170,
+            184,
+            194
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Hai người mã hóa cùng đoạn và giữ riêng câu",
+          "x": 45,
+          "baseline_y": 225,
+          "bbox": [
+            47,
+            204,
+            632,
+            230
+          ],
+          "font_id": "sans",
+          "font_px": 26
+        },
+        {
+          "text": "gốc. Khi họ chọn mã khác nhau, rà đoạn trích",
+          "x": 45,
+          "baseline_y": 260,
+          "bbox": [
+            46,
+            239,
+            629,
+            265
+          ],
+          "font_id": "sans",
+          "font_px": 26
+        },
+        {
+          "text": "trước khi hợp nhất.",
+          "x": 45,
+          "baseline_y": 295,
+          "bbox": [
+            45,
+            274,
+            287,
+            300
+          ],
+          "font_id": "sans",
+          "font_px": 26
+        },
+        {
+          "text": "Ô cần đọc",
+          "x": 45,
+          "baseline_y": 368,
+          "bbox": [
+            46,
+            347,
+            153,
+            373
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Đối chiếu phép đo hoặc bản ghi",
+          "x": 45,
+          "baseline_y": 459,
+          "bbox": [
+            45,
+            440,
+            392,
+            464
+          ],
+          "font_id": "sans",
+          "font_px": 22
+        },
+        {
+          "text": "Số lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều",
+          "x": 45,
+          "baseline_y": 494,
+          "bbox": [
+            46,
+            473,
+            1186,
+            499
+          ],
+          "font_id": "sans",
+          "font_px": 25
+        },
+        {
+          "text": "phiên bản.",
+          "x": 45,
+          "baseline_y": 528,
+          "bbox": [
+            47,
+            508,
+            176,
+            533
+          ],
+          "font_id": "sans",
+          "font_px": 25
+        }
+      ],
+      "content_blocks": [
+        {
+          "type": "text",
+          "bbox": [
+            42,
+            29,
+            892,
+            136
+          ]
+        },
+        {
+          "type": "table",
+          "bbox": [
+            674,
+            171,
+            1228,
+            352
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            45,
+            170,
+            632,
+            300
+          ]
+        },
+        {
+          "type": "table",
+          "bbox": [
+            44,
+            347,
+            445,
+            414
+          ]
+        },
+        {
+          "type": "text",
+          "bbox": [
+            45,
+            440,
+            1186,
+            533
+          ]
+        }
+      ],
+      "source": {
+        "origin_kind": "ai_assisted",
+        "generator_name": "Codex",
+        "generator_version": "Val40 1.0.0",
+        "references": [],
+        "related_family_ids": [],
+        "illustration_assets": [],
+        "source_path": "pairs/VAL-003/scene.json",
+        "notes": "Nội dung giáo dục biên soạn mới từ tình huống và số liệu minh họa."
+      },
+      "extensions": {
+        "cs406.sample": {
+          "common_canvas_path": "pairs/VAL-003/common_canvas.png",
+          "target_alpha_paths": [
+            "pairs/VAL-003/alpha_v0.png",
+            "pairs/VAL-003/alpha_v1.png"
+          ],
+          "target_color": "#253d35"
+        },
+        "cs406.val40": {
+          "role": "val",
+          "capture_batch": "B01",
+          "crop_xyxy": [
+            194,
+            204,
+            578,
+            588
+          ],
+          "bbox_convention": "xyxy_half_open",
+          "layout_coverage": 0.43458550347222225
+        }
+      }
+    },
+    "fingerprint": "4dac53e8c6068b3a180c101a67d6381f4b04ee1a31bdbecd6960864670ec96ed",
+    "pair": "P64bfdcd389c3",
+    "render": "RV62278d5e51af",
+    "group": "G33da89404c3b",
+    "receipt": "RBa5ffe4967f87",
+    "assets": {
+      "pairs.jsonl": "PRbda3bf07ce34/reference_assets/8e7b985b347e5e4620e9bc0a14b9e2a0968ecdc11a09d8b7b995d4ecb1532984.jsonl",
+      "assets/fonts/DejaVuSans.ttf": "PRbda3bf07ce34/reference_assets/3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22.ttf",
+      "assets/fonts/LICENSE_DejaVuSans.txt": "PRbda3bf07ce34/reference_assets/74cdc53c48d2c371d79d55503954482161753559360c4f92c867de743287d07c.txt",
+      "assets/fonts/LICENSE_NotoSansMono.txt": "PRbda3bf07ce34/reference_assets/075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125.txt",
+      "assets/fonts/NotoSansMono.ttf": "PRbda3bf07ce34/reference_assets/6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f.ttf",
+      "pairs/VAL-001/alpha_v0.png": "PRbda3bf07ce34/reference_assets/30d48469c1c7feb2b55bce2aa1d29e6c684c38e59a3930cd4a0a33ee74d3648b.png",
+      "pairs/VAL-001/alpha_v1.png": "PRbda3bf07ce34/reference_assets/4be43425cf114b9a3a3e3f00227f7b218ada150f72c164827bbf3e8cecacf452.png",
+      "pairs/VAL-001/common_canvas.png": "PRbda3bf07ce34/reference_assets/03e065f6936e982fe97c35bdc621f7c431e1376f3ef61e82ce89a35c1f797d08.png",
+      "pairs/VAL-001/M.png": "PRbda3bf07ce34/reference_assets/85672f3bf88c8bd8041c07a9c0567bc0b045acd0d14ef59adcfc30619b1b7649.png",
+      "pairs/VAL-001/R.png": "PRbda3bf07ce34/reference_assets/16d49e99fedba322f8b059002b04678e1d44b24585b350b3b5b9f86f0abba45d.png",
+      "pairs/VAL-001/scene.json": "PRbda3bf07ce34/reference_assets/79814ae21e2d22f03e355fc2ea9832d11ff8d8ce85780f64c07715278b79ffcc.json",
+      "pairs/VAL-001/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/603dd17b22b440afbef2d62192a5c1b6f667c67104665e2e0a7867f9cc0d1a00.txt",
+      "pairs/VAL-001/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/ba479cd5581cba8d12de02429ca5b61972c394f3d96a8ae0edf0a4a52a673fd8.txt",
+      "pairs/VAL-001/v0.png": "PRbda3bf07ce34/reference_assets/61336d8b14432faa9a27e57a641a3667369ed972e295331f7b3a2cdf56c81e0c.png",
+      "pairs/VAL-001/v1.png": "PRbda3bf07ce34/reference_assets/c7bd9e470d4b322fd99220fa1575097e8a503eb3e3138494b4709218f14b24ea.png",
+      "pairs/VAL-002/alpha_v0.png": "PRbda3bf07ce34/reference_assets/876546f17c17b26a62c0b51bb4bb64db02dc2b2e4d20d897c3a409e5f9549fbd.png",
+      "pairs/VAL-002/alpha_v1.png": "PRbda3bf07ce34/reference_assets/6a6770f370aa7a98a3a53bb34963e404ddbad170e57ffdd00048b362a8127134.png",
+      "pairs/VAL-002/common_canvas.png": "PRbda3bf07ce34/reference_assets/94289091ec0a0c5d63f5281e3af3f7d0d4a7d1d5ffc5d442715ff4d6a555b624.png",
+      "pairs/VAL-002/M.png": "PRbda3bf07ce34/reference_assets/feb75f4848c4fc943b2e531aa8fd7525ae8ece8b45996be1998905e014a8db10.png",
+      "pairs/VAL-002/R.png": "PRbda3bf07ce34/reference_assets/464ed2eca673796f5ac36d9f89d020c3de2c415d45cb53a359a209db8b16557d.png",
+      "pairs/VAL-002/scene.json": "PRbda3bf07ce34/reference_assets/9850fb4d2e61a029cc6d5c899105effbb64f942f9f1b1c18fea73aea6dc795bd.json",
+      "pairs/VAL-002/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/53a1465c6d7d25da235ee8abbc07251abefea107993fa81d531d6727a7d781f2.txt",
+      "pairs/VAL-002/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/09724c7ce80b7922ff549a14e792c9e4a1b083a9f906ec775796130075aab0e3.txt",
+      "pairs/VAL-002/v0.png": "PRbda3bf07ce34/reference_assets/c9afa1fa73ec3fb7b63d62387c6c028684ede1c58604f0860fb523db672397c7.png",
+      "pairs/VAL-002/v1.png": "PRbda3bf07ce34/reference_assets/278983b77c945c974d1cd2aa8f65115710965650dc32ea4058f94bfa081b53d3.png",
+      "pairs/VAL-003/alpha_v0.png": "PRbda3bf07ce34/reference_assets/aa4784e36d073bbb787c0ecb2238309f38959c3380045f8d47ac58c0ea2e9ef4.png",
+      "pairs/VAL-003/alpha_v1.png": "PRbda3bf07ce34/reference_assets/ec1ac979e75a1e56cb1542ce5838cad0934a03f564808d7b07885d783924fd8a.png",
+      "pairs/VAL-003/common_canvas.png": "PRbda3bf07ce34/reference_assets/c39654b94f1e5db305955719f414dc047e432f0e27d89af795618ef3d4eeb97a.png",
+      "pairs/VAL-003/M.png": "PRbda3bf07ce34/reference_assets/3c8bfadfcdd722aea31ba685a14c0a17248368a852aeb228e6d3be163d10ba62.png",
+      "pairs/VAL-003/R.png": "PRbda3bf07ce34/reference_assets/4720c1fd63e315f6ed2d65781fb664b848c254fc571f2bd85513d5fe7c90d6e8.png",
+      "pairs/VAL-003/scene.json": "PRbda3bf07ce34/reference_assets/1bb4901fb2eb4d301557dc91ea9ebf21d260049b8bd14a4a13d6fe83c58ef8fa.json",
+      "pairs/VAL-003/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/ebe5582cfe55d6abd7cc2cfe317f843e1daae75b3886ce97c09c9223a74cf1c5.txt",
+      "pairs/VAL-003/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/5fd01831cdda695c6582c9f0ef8771971fb8f6edb1f3c74d43f6f6f4c003a39f.txt",
+      "pairs/VAL-003/v0.png": "PRbda3bf07ce34/reference_assets/17046be0aff1d4c66125bb7b263fb5c367c272ae482f00f66c0bc18331570690.png",
+      "pairs/VAL-003/v1.png": "PRbda3bf07ce34/reference_assets/a59a8e7da621e42af0abfd99c564aaaecd8595fbf20215abda1aa87d03f5f403.png",
+      "pairs/VAL-004/alpha_v0.png": "PRbda3bf07ce34/reference_assets/45a8cfdaaef907d76f2ff81bd5c02d027bc293a999e9a98fe4537b5363b4609f.png",
+      "pairs/VAL-004/alpha_v1.png": "PRbda3bf07ce34/reference_assets/bf3d805e44417d3a8b4bd2ebb566651039b1db977ef37ec6eabd28c1b99d3da4.png",
+      "pairs/VAL-004/common_canvas.png": "PRbda3bf07ce34/reference_assets/bfa444803af5e0187fe8e92392f924458ffd12e9341d30ae40d64bd32900e764.png",
+      "pairs/VAL-004/M.png": "PRbda3bf07ce34/reference_assets/971628daf36149b0cf5047e23ecd124fca1c7185f284ee086b45f977f27a3c8c.png",
+      "pairs/VAL-004/R.png": "PRbda3bf07ce34/reference_assets/26ed760edec74d913e312fe5de040d76d96abaa1d115b24463f3f4384ee1bf8a.png",
+      "pairs/VAL-004/scene.json": "PRbda3bf07ce34/reference_assets/6c1aa4d0358345221305fa02fab153f341671b5cc6cfa6d397bbb4ee801aa6ad.json",
+      "pairs/VAL-004/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/27e9e22c4d883ab391d0af6c02d95673e6bd410325b31712625068a110993395.txt",
+      "pairs/VAL-004/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/f1e37514ed84be20d1abf0d3f96127107232f792e809ec85c03f07f5ea0a88a1.txt",
+      "pairs/VAL-004/v0.png": "PRbda3bf07ce34/reference_assets/ed7493015b8d0bb0fc17a4ec73952c7f1e27b1fee9d96906b1e3c4ab58f4e9ff.png",
+      "pairs/VAL-004/v1.png": "PRbda3bf07ce34/reference_assets/a25d4cfa8be70862693abc0acde7c510cb8cae96b61bac0994489b5d42dfde97.png",
+      "pairs/VAL-005/alpha_v0.png": "PRbda3bf07ce34/reference_assets/c920d587616cdcaa895d1113cd0bb617d7ea0d58dbe747c72c73906a833f2d64.png",
+      "pairs/VAL-005/alpha_v1.png": "PRbda3bf07ce34/reference_assets/62db797a4b7189ee20df063ff2fd355257f02c0c5a5d39fb97be42a9ae1e6408.png",
+      "pairs/VAL-005/common_canvas.png": "PRbda3bf07ce34/reference_assets/512c8e67504aa6281a0f6f0bb2c905b9e5984d59745d94a0c5ae9021a669a893.png",
+      "pairs/VAL-005/M.png": "PRbda3bf07ce34/reference_assets/2ab04d4bddfe27e7fdca3688db22d663c52f093716d64f537ef49f2dc9655767.png",
+      "pairs/VAL-005/R.png": "PRbda3bf07ce34/reference_assets/f41fd2df1a5c1b27713b50d87281909dbe8c85265b3fda9136a6978fc323fd4b.png",
+      "pairs/VAL-005/scene.json": "PRbda3bf07ce34/reference_assets/4c946dd47935da03a53a424f86cf65a131881158acf07cd19b9c3e52a6c1d873.json",
+      "pairs/VAL-005/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/c18de58c7d8ac264772e75b869b90bff052a30267eaaa027fbc778cc9d5314ae.txt",
+      "pairs/VAL-005/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/d7dc5344112b1571e5fd84549074f6404c033f8020d4577a526217e3850dc2e6.txt",
+      "pairs/VAL-005/v0.png": "PRbda3bf07ce34/reference_assets/1af21f50a3c0147a9c079e823418e4291db7ae6e72b4347de6bc7e5172043708.png",
+      "pairs/VAL-005/v1.png": "PRbda3bf07ce34/reference_assets/033d68f6c91f117080dadebaef00e9e3258f6c100e9e6c3d2deb768fe962b319.png",
+      "pairs/VAL-006/alpha_v0.png": "PRbda3bf07ce34/reference_assets/0b9beed76b8411cae12d60af7d9544844cfac0da5126224ac1fa7c2596cd693b.png",
+      "pairs/VAL-006/alpha_v1.png": "PRbda3bf07ce34/reference_assets/8e688b824325a7e86038045627aa1c1d18a538efd6ef41030ec4ade141e4413f.png",
+      "pairs/VAL-006/common_canvas.png": "PRbda3bf07ce34/reference_assets/a1f66e1a3ff1bb8cc95881cd855949f3263532a3c856803c2c45cc1cfa8dcc52.png",
+      "pairs/VAL-006/M.png": "PRbda3bf07ce34/reference_assets/b0ab6ed179021982b8e7187b81f5fef5bc32d23a5d64254a0863157d3810557a.png",
+      "pairs/VAL-006/R.png": "PRbda3bf07ce34/reference_assets/102815d087ab17abb73fe054cfaa751fd849ed567730c9c8f18aabac6e35428e.png",
+      "pairs/VAL-006/scene.json": "PRbda3bf07ce34/reference_assets/e593f74de0ccef0dd0a7785bf7eef1bce02646b8216520020703ee317be3cafe.json",
+      "pairs/VAL-006/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/56feb82bf1741e9d50b64a8d19c988c30a9054f9f5bd196e3a615d66cf4a18ef.txt",
+      "pairs/VAL-006/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/701ffc3439ecee077948cb9b8ed3f0e787dd20ff9053a588c85075667f48d05b.txt",
+      "pairs/VAL-006/v0.png": "PRbda3bf07ce34/reference_assets/df674748b934693ca4324049deb1f2acf7886e5d7e23fed37a50e57bb466d55d.png",
+      "pairs/VAL-006/v1.png": "PRbda3bf07ce34/reference_assets/b4e79f2d345c2b2f3532e9f24d05e079b488bca65615961f1a69b7fc7f9a2812.png",
+      "pairs/VAL-007/alpha_v0.png": "PRbda3bf07ce34/reference_assets/2d48d76ba9546920a628c1d8101819191c85b7a98efcec0afed13be43227a0f4.png",
+      "pairs/VAL-007/alpha_v1.png": "PRbda3bf07ce34/reference_assets/3387207e00504d247ea168c44095acbadfc7f9df64145936b540e5a0886c3b17.png",
+      "pairs/VAL-007/common_canvas.png": "PRbda3bf07ce34/reference_assets/74b5bdd495fe08dfefd7de55fb1046e54907c12bde05e24539cf26550f7f6e1f.png",
+      "pairs/VAL-007/M.png": "PRbda3bf07ce34/reference_assets/2465f53ae44b6e6b064f31a6db59a5c2d4a902bbea28854370ca4f7b20b79b56.png",
+      "pairs/VAL-007/R.png": "PRbda3bf07ce34/reference_assets/e95f661f74fd1e793ee57812a63c3c585068802412f7b3a5a1e3899d8f55fd57.png",
+      "pairs/VAL-007/scene.json": "PRbda3bf07ce34/reference_assets/d5cd1e53ba84532f78693d74ec64dffb96e8884ea3af34d6ccc639c0b49042b3.json",
+      "pairs/VAL-007/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/6747c856ccd9203bc032881f7b3edab47b8eeea9dd557d23966337fc918b075f.txt",
+      "pairs/VAL-007/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/410ce23e3673ec761776a91df935b2bdeb00c658629f5daca2abacc097b47a0f.txt",
+      "pairs/VAL-007/v0.png": "PRbda3bf07ce34/reference_assets/a4044a042ed90042640f2139e26bad2e4bfea7edaf7b3e3776f5740c4fd5217d.png",
+      "pairs/VAL-007/v1.png": "PRbda3bf07ce34/reference_assets/e486fa3bc18403069138f46a0a1630b0fb086ceeaca7187f7b743c2601aeb079.png",
+      "pairs/VAL-008/alpha_v0.png": "PRbda3bf07ce34/reference_assets/ed247696d5be7b55adeec43bf9c93beb40e0e35655ca4762cfae33d852db48ad.png",
+      "pairs/VAL-008/alpha_v1.png": "PRbda3bf07ce34/reference_assets/bda522a8de9522c6eeb575d8628a84d8b253e77f1d0b89e73bde9601a89897a7.png",
+      "pairs/VAL-008/common_canvas.png": "PRbda3bf07ce34/reference_assets/f0a58d64ea0ec3ef7d8e769dca6f4927ef5d61f581137279e6962f06b2b33648.png",
+      "pairs/VAL-008/M.png": "PRbda3bf07ce34/reference_assets/f7a2322b4bd037769225e7c9af862e1e9adef6c731832c64421cd60f637bd837.png",
+      "pairs/VAL-008/R.png": "PRbda3bf07ce34/reference_assets/9171647bb379de9e137017dcf9e46cad6af0251179e9865ffab1cc1c25ab14b1.png",
+      "pairs/VAL-008/scene.json": "PRbda3bf07ce34/reference_assets/7a05234f26376c8ab59cfae4ce949ac90770296a6ef2d9a7c15a6ea0516ef3e0.json",
+      "pairs/VAL-008/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/e33990ed8bf46f14be63730fcd0c1305547eb72ed11d16616e69a60f8efae3f6.txt",
+      "pairs/VAL-008/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/f937803f1376f1484e6470823f4bf5084310bb2028683fe40fb0b8201e511c02.txt",
+      "pairs/VAL-008/v0.png": "PRbda3bf07ce34/reference_assets/a78d4d2f128ae8d6b0023be0e7bcf331599873e67361c59128a6704d19c1edeb.png",
+      "pairs/VAL-008/v1.png": "PRbda3bf07ce34/reference_assets/9532d049f61e93afcdd79298d4106e60a763f0e1738fd49e785d8290153de8d9.png",
+      "pairs/VAL-009/alpha_v0.png": "PRbda3bf07ce34/reference_assets/7b73817e3fe4ef438a28e830b7aaf4b7428a83687d9def54bb448f511a31cde0.png",
+      "pairs/VAL-009/alpha_v1.png": "PRbda3bf07ce34/reference_assets/f0ef2b54cd6b468fcfdaa0ea880ac24cfc3be47810fddc2b0648419340697c84.png",
+      "pairs/VAL-009/common_canvas.png": "PRbda3bf07ce34/reference_assets/7f9167a2f756b596bfdcd0c0dd34735f42d066aca1fc95e674064bf80aebc59e.png",
+      "pairs/VAL-009/M.png": "PRbda3bf07ce34/reference_assets/88ea6d68c272efdd309384e919509ae1663078a4222c818c776d265542f7c4df.png",
+      "pairs/VAL-009/R.png": "PRbda3bf07ce34/reference_assets/2bc7684ab0574e3274c464e660a3fe2894b82504bf00555d9381620e68830311.png",
+      "pairs/VAL-009/scene.json": "PRbda3bf07ce34/reference_assets/2bcd8d335e99f0b81359090026903ce616c70e83cff32547bd84d2731c59a4bc.json",
+      "pairs/VAL-009/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/275644a83538568e75dac3edbd0677f77c20322299aa5da5c30626fcfd90c833.txt",
+      "pairs/VAL-009/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/c401e563e8fc71a21194c8bff39efd13f7b517d22eca9e8c4feaf2c0ba124533.txt",
+      "pairs/VAL-009/v0.png": "PRbda3bf07ce34/reference_assets/a7bb98156e9b223c51628883d0d89906f3e6b75729a833ff602a1721c24a933b.png",
+      "pairs/VAL-009/v1.png": "PRbda3bf07ce34/reference_assets/404252772447843ada2f85997a21defe0980dd79a60fa605563a638dc74a99f8.png",
+      "pairs/VAL-010/alpha_v0.png": "PRbda3bf07ce34/reference_assets/44482f2f7b488d8b4c7c5490340fd209dcd125d5566cba504719d965b9223b12.png",
+      "pairs/VAL-010/alpha_v1.png": "PRbda3bf07ce34/reference_assets/f28ed5381ebcf0f9e0f983a11cadcf224cdda0065114861d04f30baeb3497eb8.png",
+      "pairs/VAL-010/common_canvas.png": "PRbda3bf07ce34/reference_assets/5368607a2cbc689940a80a74a02c830293fcc1e459e4e56b6524f5fc9b6aa514.png",
+      "pairs/VAL-010/M.png": "PRbda3bf07ce34/reference_assets/3367331798112ee8778d6d2113b4c8081ebd138e5669b72d183b08bceeed1638.png",
+      "pairs/VAL-010/R.png": "PRbda3bf07ce34/reference_assets/1aca66719e19d474aa8cfce8c6e7e462cca364760084a5ec41afa2f1f1ee2282.png",
+      "pairs/VAL-010/scene.json": "PRbda3bf07ce34/reference_assets/5f04ad14ae9942c1190fdeac64cdf9f7c076c3c9f7beebc14c7535eef99a1e0b.json",
+      "pairs/VAL-010/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/8dcfde99e11262458bb9a1292be0f645e6431c29fd9ac7cb4c3d65b6fd9936e5.txt",
+      "pairs/VAL-010/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/3bff64a52b09f5b24ca77b15efc77cc15b97520e8ec24233c82c9cc6a15a9dd4.txt",
+      "pairs/VAL-010/v0.png": "PRbda3bf07ce34/reference_assets/13f843c6a86348f07642b6d124674b7a12918b60b2f65f9346e9595e0d8ad5d6.png",
+      "pairs/VAL-010/v1.png": "PRbda3bf07ce34/reference_assets/c76dec3e05e16bf3a9a3fea9948839f9a929b78c7c23b57bb63df9538cae29c0.png",
+      "pairs/VAL-011/alpha_v0.png": "PRbda3bf07ce34/reference_assets/449e6860e4d6c9acd6c60c129a3978c56e5e48a542ce29431b590473f7afb77a.png",
+      "pairs/VAL-011/alpha_v1.png": "PRbda3bf07ce34/reference_assets/54a29f336c7069ea0c6bcddb2524ae1b1472540fa230ad43d8af4f0dd5b35c3c.png",
+      "pairs/VAL-011/common_canvas.png": "PRbda3bf07ce34/reference_assets/44978a58122910beec138ce097e6cb2fbc666603381ed23d6bb6636e9d9508fc.png",
+      "pairs/VAL-011/M.png": "PRbda3bf07ce34/reference_assets/ebe17ce39638d99d39ab256941d35ccb68122949f882f8cb5811e7917e0bad5a.png",
+      "pairs/VAL-011/R.png": "PRbda3bf07ce34/reference_assets/6b035953c8414635a4a86d73df7e85e407c80ad65667308a049d9cc2b891f135.png",
+      "pairs/VAL-011/scene.json": "PRbda3bf07ce34/reference_assets/38b12c86abab1dd610b4331228a0f5063ac816bbaee1062e506c5dd63fe9bcf7.json",
+      "pairs/VAL-011/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/f771de41e785ac203f26ed362edb97cd02c74af47bd37eb01a2455831fcf8abe.txt",
+      "pairs/VAL-011/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/4b64e57b098d2508af97a96ebbcfc72ab7958900c4a6963b717cb54e9037fc38.txt",
+      "pairs/VAL-011/v0.png": "PRbda3bf07ce34/reference_assets/ddacf098f0eabc578d3c3846f8f583ab6b089a9a24ca93ef03eaced25c3e0a23.png",
+      "pairs/VAL-011/v1.png": "PRbda3bf07ce34/reference_assets/3116a36359a31d0fcdf32097c141e7c1b29bb3811cb2514dd4f61fafb6c9ac9d.png",
+      "pairs/VAL-012/alpha_v0.png": "PRbda3bf07ce34/reference_assets/b9af8eb55ca0c207c761ef13801e52b4aed8250a116e7356e8cbf8deb15c9c94.png",
+      "pairs/VAL-012/alpha_v1.png": "PRbda3bf07ce34/reference_assets/32b2002ba587022438f87f6a026fa0c15e88564bb0504a156b0d4fbe8b8d7c15.png",
+      "pairs/VAL-012/common_canvas.png": "PRbda3bf07ce34/reference_assets/94059fc7b24a5499435103a1063b6768fda2d9a6ca7adb9f595d1906db0dccd7.png",
+      "pairs/VAL-012/M.png": "PRbda3bf07ce34/reference_assets/95dcdd9c4d1905394df1dcbf1cbc558f1c46f64ce77b19d8a09e77f9410a4671.png",
+      "pairs/VAL-012/R.png": "PRbda3bf07ce34/reference_assets/ae1e0623468bcd9b101291f61eccb171a768ffc9448aa067e06b6cf099811cec.png",
+      "pairs/VAL-012/scene.json": "PRbda3bf07ce34/reference_assets/d8baa5fe11ed775ccfe8d14df71f200ac0a193dc3aaecf2038c870144e6d9cfc.json",
+      "pairs/VAL-012/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/dbd101774030730cf1e92d501102597333e2dbe6b18e8ad84bf1feb3d5dfc4bd.txt",
+      "pairs/VAL-012/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/fc96a6dd1e8bd900a39959b148ae4dc4c9b1e1ea002afdd6053defb48b8055d9.txt",
+      "pairs/VAL-012/v0.png": "PRbda3bf07ce34/reference_assets/dda0f5f821965a1a4c6262d0f21be36654aacd12c5fdb393bfd68ecbb64ab9ac.png",
+      "pairs/VAL-012/v1.png": "PRbda3bf07ce34/reference_assets/d0c9dae2d8fbabf485b8008ecd7fa356eeb7f56a03387b7c476ca31cd567a925.png",
+      "pairs/VAL-013/alpha_v0.png": "PRbda3bf07ce34/reference_assets/cc124891ea96218c2e890928acd88ee71d3300c85560e842bffd714eec96a4a0.png",
+      "pairs/VAL-013/alpha_v1.png": "PRbda3bf07ce34/reference_assets/e90f7dfc066b8cf6f84bad1b581ccd33898f2a6069dbcc1c625e657792598949.png",
+      "pairs/VAL-013/common_canvas.png": "PRbda3bf07ce34/reference_assets/680414f5bc9f1e6142c6436cf3ec60c2da6e7c37d2683bf846b745cc378b3775.png",
+      "pairs/VAL-013/M.png": "PRbda3bf07ce34/reference_assets/d5439a1ab4ff3a3ca854486f8b4039aa3e69d2d2822a48b558767189e7d8aa03.png",
+      "pairs/VAL-013/R.png": "PRbda3bf07ce34/reference_assets/3f02212c46e0f4b7c4330cb0f99ce84a0692241d7f6ec13bb8d0bdecc8af4073.png",
+      "pairs/VAL-013/scene.json": "PRbda3bf07ce34/reference_assets/f1c91db8cb08caae666cc73102f47de4cd05f720f892901d07a9032e935a2778.json",
+      "pairs/VAL-013/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/59de00fdadf902be460fba161ab91ea7d3cb5aa7340d0e2431ceb8c82a474cb1.txt",
+      "pairs/VAL-013/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/f5a2e1f78f3dbb9eebb4a9f887588650b597073aeac212ecc0c2c1c151bbb33b.txt",
+      "pairs/VAL-013/v0.png": "PRbda3bf07ce34/reference_assets/237878bd06805c3ec8a1e2e7f648456bf4a1a88746b6e87f79fc4ebbb1afce12.png",
+      "pairs/VAL-013/v1.png": "PRbda3bf07ce34/reference_assets/3de47f85b017ae64ab137957fd3e9166ea2b26b4e19aaae99a49260a039f8515.png",
+      "pairs/VAL-014/alpha_v0.png": "PRbda3bf07ce34/reference_assets/7769db96134590d1ff5b71ba69ea4d5001b4a11dedea60b9315804cda592a439.png",
+      "pairs/VAL-014/alpha_v1.png": "PRbda3bf07ce34/reference_assets/687f01ea557fa85b946cd19980108ab518b958e85fc28e8bf432ef4505885616.png",
+      "pairs/VAL-014/common_canvas.png": "PRbda3bf07ce34/reference_assets/62a09d13f40d87bd41112610352a64272ea9c13a8b9b2ab122235c566472c22e.png",
+      "pairs/VAL-014/M.png": "PRbda3bf07ce34/reference_assets/ccd1c1f20730f181480ee9f9c715c35b1c68002196d9ff87a458c4f3ac5e38e9.png",
+      "pairs/VAL-014/R.png": "PRbda3bf07ce34/reference_assets/3d4ddf4bc3359a7eddb083b8dc4fde79b1a231acc70f71fad2335eeb1dd2a1de.png",
+      "pairs/VAL-014/scene.json": "PRbda3bf07ce34/reference_assets/eb8118495c25fccac90b104478c228ff4fa0f61be4d4a32c54dc8bfc38ea42a5.json",
+      "pairs/VAL-014/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/da744f19ea1d86aa4593ba9079dd380a746567c291beffcef72c7dc314e3d602.txt",
+      "pairs/VAL-014/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/c7bd4bf6c6dca81c18f4c330a05dca0c9472206dcbaf784ae3d26dcc84b91bf6.txt",
+      "pairs/VAL-014/v0.png": "PRbda3bf07ce34/reference_assets/4f3a3e40f5d6977e5fcf11e27cc3a29362ab781b0a2a8656ed3ef51c7adba65d.png",
+      "pairs/VAL-014/v1.png": "PRbda3bf07ce34/reference_assets/c2fc8f1881fd719d64466409a28f6f038fbfc931c06bf5d692b5026649b931eb.png",
+      "pairs/VAL-015/alpha_v0.png": "PRbda3bf07ce34/reference_assets/5d6ca68f741f86a9ab14d26ae6d0f597c6d16ed44a5c43279d45291519cdfe9b.png",
+      "pairs/VAL-015/alpha_v1.png": "PRbda3bf07ce34/reference_assets/350aeb12cb6ae75b051b0f10f580f1ecb99951c04abcce95dc50c3f58df8183d.png",
+      "pairs/VAL-015/common_canvas.png": "PRbda3bf07ce34/reference_assets/ca0c1039d1494a1e12ffcbe7068a8cd6fbcc3b7bbcc59f3a9a244ed9f48fc7f9.png",
+      "pairs/VAL-015/M.png": "PRbda3bf07ce34/reference_assets/a65941c9f09317bcc6de24b1f5f5959b581e307ff24c2f0629c48f98378fc69e.png",
+      "pairs/VAL-015/R.png": "PRbda3bf07ce34/reference_assets/3c828302f51b9e3ea480739c9688791d268571378286a8066abe00715decf921.png",
+      "pairs/VAL-015/scene.json": "PRbda3bf07ce34/reference_assets/fd80bf0e3cc67921f31358667a66ab2483a513c73b4a2bcc95131bdf0fd7390c.json",
+      "pairs/VAL-015/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/1ba8add1edf3e377dd25ba1e7d13fa5369d63332acc15e15bdeee5c33d6fa75c.txt",
+      "pairs/VAL-015/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/e142f913bbc0801ff05d5cf76d15a98afa564e57d228fd5508df7ee4431f9459.txt",
+      "pairs/VAL-015/v0.png": "PRbda3bf07ce34/reference_assets/ee5c20b8ff7625bed5a380cac8f8a143e58b52df48abac83f29934e30839dffa.png",
+      "pairs/VAL-015/v1.png": "PRbda3bf07ce34/reference_assets/13fb3fb2e8829f1a284f1af8f34055893c0e404900ba192cc11dc473e1c30142.png",
+      "pairs/VAL-016/alpha_v0.png": "PRbda3bf07ce34/reference_assets/a7ef7ddcbcfab6f402a895f9882597fc4bfe7d08a4f9ce5be79a9f5e95def672.png",
+      "pairs/VAL-016/alpha_v1.png": "PRbda3bf07ce34/reference_assets/206b625356774577994c6c175e975b36fed1b551ad9d6d0cd14cfdebf380aede.png",
+      "pairs/VAL-016/common_canvas.png": "PRbda3bf07ce34/reference_assets/a460c4d7dd4e46ededa150bb40bc71b971f2f039d41d66ebc705d9383dc7f58e.png",
+      "pairs/VAL-016/M.png": "PRbda3bf07ce34/reference_assets/3b067420db542ed8c5ee14e05d5f944c251de2c2601fe16d90c59dcfa1a1209a.png",
+      "pairs/VAL-016/R.png": "PRbda3bf07ce34/reference_assets/67a3d4aa9334b8289381ef1c94d358f030ed9dd188a0e9b13657c2863bd81b4f.png",
+      "pairs/VAL-016/scene.json": "PRbda3bf07ce34/reference_assets/c164c7e078ffa438f1c6a0a19f1801860694489679f1fa85c8889feb99e7a4ee.json",
+      "pairs/VAL-016/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/617e29b20b31a9658612f4f55829e0ae70dee59f1909a860aefca544b03de29f.txt",
+      "pairs/VAL-016/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/4761370092e0abd3655c73ccb4033ed7c81134da53d4cd736550b22a63640404.txt",
+      "pairs/VAL-016/v0.png": "PRbda3bf07ce34/reference_assets/e9c296f0bf5e64a4677b111b0cf7531b6ac011b9715b2acd7a24e2c16fe4308d.png",
+      "pairs/VAL-016/v1.png": "PRbda3bf07ce34/reference_assets/d3aa39aa839049c15c7044efea3c4b197a807697332cf8a5fa72737d7b635424.png",
+      "pairs/VAL-017/alpha_v0.png": "PRbda3bf07ce34/reference_assets/1dff934a801fbbb68d83de90b2d1102abf02ad28febccffba727608aa1221375.png",
+      "pairs/VAL-017/alpha_v1.png": "PRbda3bf07ce34/reference_assets/ab4e68a95e5cfa287c4e0944b6bbfbac30f34505945511458fe1ab34d17f010b.png",
+      "pairs/VAL-017/common_canvas.png": "PRbda3bf07ce34/reference_assets/e58e6c31bdadbd25ce9a9f9069171761af51ab93be431f0412c11f16795861b7.png",
+      "pairs/VAL-017/M.png": "PRbda3bf07ce34/reference_assets/0f53a67d20287da3d7e36f754a877ed452730e99a74c99e4e48b93a594ab074c.png",
+      "pairs/VAL-017/R.png": "PRbda3bf07ce34/reference_assets/a3c4716f299a0d798a93fed9d236dd6d7e743689ec082ec6e75a9f057e8632ae.png",
+      "pairs/VAL-017/scene.json": "PRbda3bf07ce34/reference_assets/0fb824393a73f66a5876c1ce31352dc23fd185bf341780580ca4ad39fecce644.json",
+      "pairs/VAL-017/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/d96e191caf7fd0b40b9d0c65428bcb00da5720e183227e7da9e556c2ba9a63cc.txt",
+      "pairs/VAL-017/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/a621dface31c1962e828cb4f0cc21cc0b2bf309a2c0f62dfa62f85513d3428af.txt",
+      "pairs/VAL-017/v0.png": "PRbda3bf07ce34/reference_assets/8b08cb83ba12747a45fe666e6e172aabc21d1042d962f0f4660fb093dc8f8fdd.png",
+      "pairs/VAL-017/v1.png": "PRbda3bf07ce34/reference_assets/fb4ce9a88a7744dc153d4c57d15bd52fc8fd3e64a512d8b7d8f02129439a3f50.png",
+      "pairs/VAL-018/alpha_v0.png": "PRbda3bf07ce34/reference_assets/0afdb2adb94ffafc57e779c64d2d3636b37738047dedc84b242ea59025a39e58.png",
+      "pairs/VAL-018/alpha_v1.png": "PRbda3bf07ce34/reference_assets/3a8f618115b431704778cb982a9342d0115d29e7d52e6f298dbccc0935990715.png",
+      "pairs/VAL-018/common_canvas.png": "PRbda3bf07ce34/reference_assets/a4da4a16b4c82892639e220bcf41636e63af198520f1bbcaf42409ea72b09172.png",
+      "pairs/VAL-018/M.png": "PRbda3bf07ce34/reference_assets/e87e4c4a9d88c021eebbced3b3a23add93a466bacfc59c925f67bb916e1e8ccf.png",
+      "pairs/VAL-018/R.png": "PRbda3bf07ce34/reference_assets/c24c942f70483c13b71245296f1ee22471779e74340ecf7fb7367c0048e187d9.png",
+      "pairs/VAL-018/scene.json": "PRbda3bf07ce34/reference_assets/3bd3416f72e4cfce63aad700890a379a51d8f4f7550cfd6959677a3c9a34da02.json",
+      "pairs/VAL-018/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/04129ddf40f8901a3c2c1cbdf36587ccaedce673d8278049f441986caec9594c.txt",
+      "pairs/VAL-018/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/97eb961aaca978d3d2dcf394d5c35667b0be8c006d19e0b0d9fc9e43bf6803f5.txt",
+      "pairs/VAL-018/v0.png": "PRbda3bf07ce34/reference_assets/d7e26cf5e8cca66a500616d02bfb6a9046ccfbcb84bcb20c781894a843a176b3.png",
+      "pairs/VAL-018/v1.png": "PRbda3bf07ce34/reference_assets/f5b61c17f448509e91b323bc536606e9cbce89fe9db31ab72a835c5aae5b233e.png",
+      "pairs/VAL-019/alpha_v0.png": "PRbda3bf07ce34/reference_assets/51e4b989f8affc15f8926c506fd6f6cd55d6127bdac6ce4d034d480f8d49d089.png",
+      "pairs/VAL-019/alpha_v1.png": "PRbda3bf07ce34/reference_assets/05ac9c585ecabb01c501839e4ce59d6913057e9af0b005909ba0b36a57464cfb.png",
+      "pairs/VAL-019/common_canvas.png": "PRbda3bf07ce34/reference_assets/0a3794a9aea5282f2b0ff9947a572133f47208c862c800e61327466e12006924.png",
+      "pairs/VAL-019/M.png": "PRbda3bf07ce34/reference_assets/c2630992979de8b44b11553f5cfaeee252e081ecbc7832721363351e96abc3b5.png",
+      "pairs/VAL-019/R.png": "PRbda3bf07ce34/reference_assets/9d1105323997f567aaa6a32217c1000a7846f64925c6b5dd0537e151346e5c61.png",
+      "pairs/VAL-019/scene.json": "PRbda3bf07ce34/reference_assets/9bbd0856ad26895ca96341b0bef6e7c8bcd238fe8965bb58394d35f3ce71b2ee.json",
+      "pairs/VAL-019/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/b9122afde24d52aaebe45d0a1549769e66d5a237d70ee7745bebdf2f0fd79bb3.txt",
+      "pairs/VAL-019/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/bc2ea28c25e3b85dc8d5fd478333bfa7fc761325e8213bf98435cf634380b1c2.txt",
+      "pairs/VAL-019/v0.png": "PRbda3bf07ce34/reference_assets/9e4eac7d3f1ccb33a11072b4ad308e04d44f3ba27e551f090daa34e2a1ff2a56.png",
+      "pairs/VAL-019/v1.png": "PRbda3bf07ce34/reference_assets/e8750f85cbd406d361ec262c88730123feb83b2d0da888c473aee58aefee79f0.png",
+      "pairs/VAL-020/alpha_v0.png": "PRbda3bf07ce34/reference_assets/c04a87c31858f00df13d3aba9685886f30c1945dd60cb57db72e5d57f5c10399.png",
+      "pairs/VAL-020/alpha_v1.png": "PRbda3bf07ce34/reference_assets/a9088b1677454ec63173642663efbfef5707c116549b37b630b6a405f49a8446.png",
+      "pairs/VAL-020/common_canvas.png": "PRbda3bf07ce34/reference_assets/a32b56910b5df0812b76cf7490557a798a15f1b2de248e128be8df22cc612868.png",
+      "pairs/VAL-020/M.png": "PRbda3bf07ce34/reference_assets/00bf8dfb739dc006dbaecf29f6b5ea5ce332a2b70efbf94933a8f535c4914a10.png",
+      "pairs/VAL-020/R.png": "PRbda3bf07ce34/reference_assets/b85a3df76d26d7759865b5d64770ae379029f09212e0ac4a6435429fb186e6a6.png",
+      "pairs/VAL-020/scene.json": "PRbda3bf07ce34/reference_assets/e94d54c62d8148cfedc811b8dfffe30c18ac1b4d431a531c654adc75e690daa2.json",
+      "pairs/VAL-020/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/5ed81f0673abe5741fffd1382546722c9acc2502654df7feb57aab821395aede.txt",
+      "pairs/VAL-020/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/a689b4a7358cf8c0334f380ee005ccffe266080605b70d7525fd3bb0262a599f.txt",
+      "pairs/VAL-020/v0.png": "PRbda3bf07ce34/reference_assets/ce225e12734089f44a4be2f3344560fd6239d2f3fb02003d588b8e5f65bd88ea.png",
+      "pairs/VAL-020/v1.png": "PRbda3bf07ce34/reference_assets/d3423d1393f5e0d21b10785f880c63847389dc1e0bd44d181d71e8e4ef569ec2.png",
+      "pairs/VAL-021/alpha_v0.png": "PRbda3bf07ce34/reference_assets/dd160c68f57df8d3d07b583b4d8a59c5cf837d11a51a4d5752b124574e22aa92.png",
+      "pairs/VAL-021/alpha_v1.png": "PRbda3bf07ce34/reference_assets/a7b31f5ad9e804a5f7da5ddfb5cc5da380472980120fbbe562147164a7463ae4.png",
+      "pairs/VAL-021/common_canvas.png": "PRbda3bf07ce34/reference_assets/b9c58e47fe9ff631831e76dc6c5c766f845c811c69ba6074583b4085535a61d2.png",
+      "pairs/VAL-021/M.png": "PRbda3bf07ce34/reference_assets/ddcdcc4bdece58790166b60b965bb5126dea705da110d72a224ed42c005ae23e.png",
+      "pairs/VAL-021/R.png": "PRbda3bf07ce34/reference_assets/4b995447742721aebe0648b0b45e79d9832e413f0c90e0099f12adc31ce3d293.png",
+      "pairs/VAL-021/scene.json": "PRbda3bf07ce34/reference_assets/3d7aa59d8990eb45575693b25727271643d5f0cbed20fe49e3fc0d8ef3a96d68.json",
+      "pairs/VAL-021/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/3a819a70707693687c327ae3aed4c45d76bfe777006b9a8e8fe635c68054234a.txt",
+      "pairs/VAL-021/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/248f49a1bc8225d3c2a13ee8bb65fe08e1634a3b81a829d341a53b35aeb49960.txt",
+      "pairs/VAL-021/v0.png": "PRbda3bf07ce34/reference_assets/86d033f12a514d77130ced2a705c0152d384da30df774cceb3c4683a9c5f274b.png",
+      "pairs/VAL-021/v1.png": "PRbda3bf07ce34/reference_assets/13e028913a0a71d79b171d93ce773bf7ebce4d708d02695bb363ee9a84afc91d.png",
+      "pairs/VAL-022/alpha_v0.png": "PRbda3bf07ce34/reference_assets/608ae4affbd6ecea744788d920a3f101e80276f79db073995ada5ced64be90e2.png",
+      "pairs/VAL-022/alpha_v1.png": "PRbda3bf07ce34/reference_assets/b6da97bd3fcebbc858d8e25c048f1bb69f68be891fbbed0cde4a8219c848e2f4.png",
+      "pairs/VAL-022/common_canvas.png": "PRbda3bf07ce34/reference_assets/ced515794d484decc931a9da4364fedcb829185f1ff97a100c9aac09bc301c47.png",
+      "pairs/VAL-022/M.png": "PRbda3bf07ce34/reference_assets/ae11bc8c606077d0ddd04e69df20a7e532c1a7c104eb42e46f57ae84cb65d71e.png",
+      "pairs/VAL-022/R.png": "PRbda3bf07ce34/reference_assets/bad9a17b2b1c5f44e7106c3a554b0193bb437db4abf040263474aacca61a101e.png",
+      "pairs/VAL-022/scene.json": "PRbda3bf07ce34/reference_assets/c45948dab7c43be0c36380251f90e4877c13f15a19d19185a87e94da195015c9.json",
+      "pairs/VAL-022/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/8f71e3522574e5e29a76aa8a3b148d5a50b727804ad14acfe2aa36384989dbc3.txt",
+      "pairs/VAL-022/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/ca8e3c051a1a7b1b32a88ef34109cd21d430242588c5a6c6746d1e9b0180f164.txt",
+      "pairs/VAL-022/v0.png": "PRbda3bf07ce34/reference_assets/09770740b575ce9e667f20da03ebb6f539c17e4f9036eeb1e313874e53b81f43.png",
+      "pairs/VAL-022/v1.png": "PRbda3bf07ce34/reference_assets/3c6cd5d2ce07d42032f0eff6171f8bb082bc54eb2f0a94fad8da929cdb92a6fb.png",
+      "pairs/VAL-023/alpha_v0.png": "PRbda3bf07ce34/reference_assets/7b36e9b16767d3b0d8df28f75bbf912f21ca0a5236b56b5061f136f34e893aab.png",
+      "pairs/VAL-023/alpha_v1.png": "PRbda3bf07ce34/reference_assets/725a10f3f502a6393f2d35ead48ec77d2a7a1002d58c2d94f7c791f7742883c9.png",
+      "pairs/VAL-023/common_canvas.png": "PRbda3bf07ce34/reference_assets/e46f6bf347bd0c8ad67bf45bd4e8a94ca7219af369d3c5d4bd48b85b3b547030.png",
+      "pairs/VAL-023/M.png": "PRbda3bf07ce34/reference_assets/887058fce2fa59359e52cf1c5f16bd597ea1b1b1e3d47e74278b4a09c0a683de.png",
+      "pairs/VAL-023/R.png": "PRbda3bf07ce34/reference_assets/118d4c7e20a5aa681934e7ef7b37ebf9df0adc1fe3cab3e69c31f76b1b507a60.png",
+      "pairs/VAL-023/scene.json": "PRbda3bf07ce34/reference_assets/ccf0487d5ec3085722ed557e34ae0665c025c574d218d7d9f2f08b5083842c77.json",
+      "pairs/VAL-023/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/2cd54514970d44643272257f1214830dca6c205baf2452edcc4a1372a96d54c3.txt",
+      "pairs/VAL-023/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/c01af0437a2d97464909d0bccfcb056de264cb97088119119554e44b1d4f8790.txt",
+      "pairs/VAL-023/v0.png": "PRbda3bf07ce34/reference_assets/33c1d729ef2027513a123db472e49f134da4456e70ce45d3f01b0ccb37cc8673.png",
+      "pairs/VAL-023/v1.png": "PRbda3bf07ce34/reference_assets/b7cd2a3d2312fcb9cf5eb9b819c4253425aeb2bda29caa9b249a50330e8ae9ee.png",
+      "pairs/VAL-024/alpha_v0.png": "PRbda3bf07ce34/reference_assets/d9d6f73803f9c7eec7f6e62e6f5e7ac75ad3d7e05d2128aa955b52f4f20c8e12.png",
+      "pairs/VAL-024/alpha_v1.png": "PRbda3bf07ce34/reference_assets/ebc2cc5130e415688ebf2b6e13988b9607635b2d4f24a6ae553d49cb2a5c611b.png",
+      "pairs/VAL-024/common_canvas.png": "PRbda3bf07ce34/reference_assets/66ba8479ef373390a8573cce7e31cbaa3534e043e99e078dab9ce94ff4e8b96a.png",
+      "pairs/VAL-024/M.png": "PRbda3bf07ce34/reference_assets/78eb29f968af3ec834a4a208ada64a514c4cefc81c295c141a487e0acd644567.png",
+      "pairs/VAL-024/R.png": "PRbda3bf07ce34/reference_assets/d5fb6cf2a5a33244b0682334cdb38da4c4b3b393d3364f751f3ea2b82b7a4eba.png",
+      "pairs/VAL-024/scene.json": "PRbda3bf07ce34/reference_assets/1ca236055c3e5d3563c43122c92d7a33e8bb907559b1e1c2ce1e30f9328086b9.json",
+      "pairs/VAL-024/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/1f3cab6a23467f8275b21ba5b99623a72f9fcb0b675f6467ddfee7ed6a49e7cb.txt",
+      "pairs/VAL-024/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/7384ad246f1ff7724639d5824f31e9166e7338e9fa8611455031d157ee976d8a.txt",
+      "pairs/VAL-024/v0.png": "PRbda3bf07ce34/reference_assets/a522029499ba87ecd64547508de79f3920bc82428a2114d23977af5d826ed51e.png",
+      "pairs/VAL-024/v1.png": "PRbda3bf07ce34/reference_assets/6c6df7449354c4513ac15693bcfad1594bfe528f0d0dec1b810e8c2d48252c70.png",
+      "pairs/VAL-025/alpha_v0.png": "PRbda3bf07ce34/reference_assets/fbd4400e86dc93979f2e159257fc747f70ddc6feb984f3ba45f11cd2ad6300a7.png",
+      "pairs/VAL-025/alpha_v1.png": "PRbda3bf07ce34/reference_assets/981b8bb6c41d05bee37f510a1e967307123e12265a3fe585f59025525436f1fc.png",
+      "pairs/VAL-025/common_canvas.png": "PRbda3bf07ce34/reference_assets/b1a134cb5b69b2bc720e637b49c9adb2ec5f978f8ae0ce52d44dda484eab7280.png",
+      "pairs/VAL-025/M.png": "PRbda3bf07ce34/reference_assets/d46cc8019dc7db8fa868e9f00ef5c6fd4885d68d93e04ab919e1d66c3c10bc14.png",
+      "pairs/VAL-025/R.png": "PRbda3bf07ce34/reference_assets/762fd04ac1acd09b4eb5776bb604811531ffe58543f09a0bed6e06b8150d88bb.png",
+      "pairs/VAL-025/scene.json": "PRbda3bf07ce34/reference_assets/87c4b8b7ad5cac60f79ed686c30dafe795f2f1e797438bf275df5d05e96f95c6.json",
+      "pairs/VAL-025/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/79efba71891795bff72a567e3a31bb09d38b9c04b8695e4b42f09a49e974e0f6.txt",
+      "pairs/VAL-025/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/29cbd0d4787e836a3c169fb19781c278cd5e7cedc0301939fc174607e62eadc9.txt",
+      "pairs/VAL-025/v0.png": "PRbda3bf07ce34/reference_assets/b88f72d6182a7990aa261d1075afafe59dff948280ebdab4b9967a87afa9b67e.png",
+      "pairs/VAL-025/v1.png": "PRbda3bf07ce34/reference_assets/00ca9c0331da45fc0034f205e112756bc1fd4ce4efa3c56b88f6765b74f5b91e.png",
+      "pairs/VAL-026/alpha_v0.png": "PRbda3bf07ce34/reference_assets/2e6d81cdd5a18dfa5270252dddfe9f7c0e76b313114b1eb5a9707d26afb34563.png",
+      "pairs/VAL-026/alpha_v1.png": "PRbda3bf07ce34/reference_assets/5ebcecf04ed97720745ba21ff1a93dfdaccdec880c7287dbe6d6fc8aa5e71bd2.png",
+      "pairs/VAL-026/common_canvas.png": "PRbda3bf07ce34/reference_assets/63a09e2f14ee6e1d12494cb1e2c45f97686a44912b8e5f5d590aef7bc97c8e6f.png",
+      "pairs/VAL-026/M.png": "PRbda3bf07ce34/reference_assets/9faf095b8ddbfd4c8aa1986fd0817892805f52bb1539ef14bea220bbfd4a116f.png",
+      "pairs/VAL-026/R.png": "PRbda3bf07ce34/reference_assets/cfc51ff65aa7a1d80695c27094a5e9caa8a704e210eeedaf8f59449f2c0f4c85.png",
+      "pairs/VAL-026/scene.json": "PRbda3bf07ce34/reference_assets/6044085871eaedcebc4949260c2b4b4d46832e99ce371bf33c323e8356b4e446.json",
+      "pairs/VAL-026/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/c452e3f4c87fbabbd4997e5d2c031e25575feb9f476c2a8107ce3623ba7d2aa6.txt",
+      "pairs/VAL-026/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/954208e7cc9dcd94b956aa6d0e25040642355ce0ba21e92f54fc8539e693f28d.txt",
+      "pairs/VAL-026/v0.png": "PRbda3bf07ce34/reference_assets/67c17a8f70c770b7c9811c37137736308fded0d2a2425e3b108385e57ad828fb.png",
+      "pairs/VAL-026/v1.png": "PRbda3bf07ce34/reference_assets/baea08bdf2b7dcb4ea23190917dc42b13847b2a0fc25317299118e7764d45b0c.png",
+      "pairs/VAL-027/alpha_v0.png": "PRbda3bf07ce34/reference_assets/74e4d267a3821a85a6b68f06a36b52d2aba012e85dd78978fb12c17eec63c45d.png",
+      "pairs/VAL-027/alpha_v1.png": "PRbda3bf07ce34/reference_assets/2d9b345c6d6fadd2e9bb2f9672640d76f52a9c410671036ff7d71d8e9ecde10f.png",
+      "pairs/VAL-027/common_canvas.png": "PRbda3bf07ce34/reference_assets/946ba88e17a8b3937ef135b2211e8f4adf473c6159b33a80f29d6eea5fbc605d.png",
+      "pairs/VAL-027/M.png": "PRbda3bf07ce34/reference_assets/417471a86e2f3f6f6fdfaf5da05ab7a5cc488ea1f5f1d1a66ec66e3989f2e576.png",
+      "pairs/VAL-027/R.png": "PRbda3bf07ce34/reference_assets/842b29af57bed95452b22808d93c66ec76cc211a3033077269de85943648a2eb.png",
+      "pairs/VAL-027/scene.json": "PRbda3bf07ce34/reference_assets/6c4a7277948cadfe18591efc3dc439b98fa93f1d605197169b03f25a163e25d2.json",
+      "pairs/VAL-027/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/a3138bf65e07378d22ba7a05c9b75707ab14564fb9d1fbbdfa5104afdff10414.txt",
+      "pairs/VAL-027/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/f2fddbcd4da7430e9c30a0623cb574a07f0779ddecc1d842342641fa0ef8875a.txt",
+      "pairs/VAL-027/v0.png": "PRbda3bf07ce34/reference_assets/2691cb946608113b8c3066b2e2c3722e04e4d03200836a9e3e46de3015c51436.png",
+      "pairs/VAL-027/v1.png": "PRbda3bf07ce34/reference_assets/f102bed41b9e6be308f56984b71cd144f1077498ddddbf6ddaeb09ee858b6482.png",
+      "pairs/VAL-028/alpha_v0.png": "PRbda3bf07ce34/reference_assets/23dd0891bb277edfbefd70dfc604bf1ba83e8a7bb4f1d12ff05948973c9f10ac.png",
+      "pairs/VAL-028/alpha_v1.png": "PRbda3bf07ce34/reference_assets/e719cac7310de57c60dbe748f6f04c23c8e4939831546b40bae5f7e8e5325ddf.png",
+      "pairs/VAL-028/common_canvas.png": "PRbda3bf07ce34/reference_assets/6b86d04f9d60032523836d2c5d79d0af22a34d3eaac4b97e0d812e4bb8a87335.png",
+      "pairs/VAL-028/M.png": "PRbda3bf07ce34/reference_assets/de524ccf4d02b024fa3caf192beadaff8d5e49844c2e1fb58a48ae315c9b2911.png",
+      "pairs/VAL-028/R.png": "PRbda3bf07ce34/reference_assets/dc3ac96234d6a27ad6ec841ca4c4c41c26155a218391313e7e217342d9717fac.png",
+      "pairs/VAL-028/scene.json": "PRbda3bf07ce34/reference_assets/2d5c28b8bd0b50f0e9618216c7468ae63c23dd6ddbbae6fbac4d5193e300168e.json",
+      "pairs/VAL-028/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/f03b4cca3d39dd04b9741e65f04897a5b0776e5de781c186c9f1e519fd04a34c.txt",
+      "pairs/VAL-028/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/4f4bd1aeb10784edb4634f64fb47aee5f58cd1f04b2b981a4e0ccc1691d1192c.txt",
+      "pairs/VAL-028/v0.png": "PRbda3bf07ce34/reference_assets/011783db7ea77b95ff3d1a9c573385f3dc364353be49068aa89864c2fb5bfb49.png",
+      "pairs/VAL-028/v1.png": "PRbda3bf07ce34/reference_assets/52860d02b47a8bb02af4880e39e9d7d3bdd6a6fe2d7994379324665a027efae9.png",
+      "pairs/VAL-029/alpha_v0.png": "PRbda3bf07ce34/reference_assets/98410e01b1181e94713aede9025c4485527802a13c551d451a1b7e1fa3fb8a33.png",
+      "pairs/VAL-029/alpha_v1.png": "PRbda3bf07ce34/reference_assets/d61a94ef8b62d5553425d6aff45a74217fe185d873f718989dc73e40d98d54f3.png",
+      "pairs/VAL-029/common_canvas.png": "PRbda3bf07ce34/reference_assets/2782702928b3acce2b5e8d92b1eaf7fcc7aef3878fd4550caf1fabdaf1e2eef2.png",
+      "pairs/VAL-029/M.png": "PRbda3bf07ce34/reference_assets/8cdd3bf277b3cc90444e0cc41d78d7f711737bf978d9da8ef779f5610eea4f67.png",
+      "pairs/VAL-029/R.png": "PRbda3bf07ce34/reference_assets/e05394b47cfc36b2af6b1aae607915d11e0655e53ff00287ed4e0fb1cdbe4df8.png",
+      "pairs/VAL-029/scene.json": "PRbda3bf07ce34/reference_assets/7a344b3cefecd99e46de5647a88271da575ecd0541c2bd5715d7466bf5464ef8.json",
+      "pairs/VAL-029/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/21b7f167862a7edc550b5c385af84aa6076cd788f54813efc86d35384a839674.txt",
+      "pairs/VAL-029/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/33180dbf51aa1d4b9e3788b61de54ab516fa4c8380ce28bb9c0435b5e4153c42.txt",
+      "pairs/VAL-029/v0.png": "PRbda3bf07ce34/reference_assets/c2020ca32cf357fa3cffeaa2ddfb3a1152d11f6249d5a3e79ca44c7ef92ab2a4.png",
+      "pairs/VAL-029/v1.png": "PRbda3bf07ce34/reference_assets/ee5a3f94f2792069961142acbf5c5be7b69804c11f0e4f824ae88ab1451a31d4.png",
+      "pairs/VAL-030/alpha_v0.png": "PRbda3bf07ce34/reference_assets/1edffd5d8bd68ace08899b28a4e788c1ad7df7262d745d350d0aac3269dc936f.png",
+      "pairs/VAL-030/alpha_v1.png": "PRbda3bf07ce34/reference_assets/4df09444de8dc9ab91369707a4a872a0c2c8aa40123cef0f3b7eeacef202de22.png",
+      "pairs/VAL-030/common_canvas.png": "PRbda3bf07ce34/reference_assets/b85423b1b0f5f324abaeb306047740f19544f32608df1b09c5696828ffd52183.png",
+      "pairs/VAL-030/M.png": "PRbda3bf07ce34/reference_assets/839436fd5c10a6ebff1fd3d248aba76d87d09158fd67e617836544bcd0bf0242.png",
+      "pairs/VAL-030/R.png": "PRbda3bf07ce34/reference_assets/8ded808eea40ab91675f0766001980f0fd64218d23d49766723ba8df534fbed9.png",
+      "pairs/VAL-030/scene.json": "PRbda3bf07ce34/reference_assets/b4176cc09bc513ea1623fb442f976de9be6d48f5a76dccd4aa7acd5b2586b2c2.json",
+      "pairs/VAL-030/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/e1df2d59eacae632ae055661776156402aae8d52bcb231c40376b175f7f3ce47.txt",
+      "pairs/VAL-030/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/fe7a468c5e98d561fbe318b5376e4370cac726639b6c7ed208f94e795591209e.txt",
+      "pairs/VAL-030/v0.png": "PRbda3bf07ce34/reference_assets/4f05e8d24f2ae8612bb9dbe07da47452da71b519388ab9df0e3551cac8d229ce.png",
+      "pairs/VAL-030/v1.png": "PRbda3bf07ce34/reference_assets/382c769a4afcd7d92045ed31d68e22c173ee1334aa92c884fb8c19d120f1d236.png",
+      "pairs/VAL-031/alpha_v0.png": "PRbda3bf07ce34/reference_assets/6d108b028a83a5eaabf291d93985bb182b14339276ac32b5381b828fa78d0434.png",
+      "pairs/VAL-031/alpha_v1.png": "PRbda3bf07ce34/reference_assets/82383f9879189d76c62a893d903b5ba0a2307d19993a34b0ce0ff2bf7fb4de02.png",
+      "pairs/VAL-031/common_canvas.png": "PRbda3bf07ce34/reference_assets/1f0902e7947f8264555998eea2861a323b13184201cbde2c109d26e3e37c9c4e.png",
+      "pairs/VAL-031/M.png": "PRbda3bf07ce34/reference_assets/0cccc1bea9fab1bfde0710d1f9b9393bf05117e280ad8f333db9bea801aeb35e.png",
+      "pairs/VAL-031/R.png": "PRbda3bf07ce34/reference_assets/b9643af144d78822f81cb0a0f53c5a33448bc5f3bbc1cdf2f04727df11772909.png",
+      "pairs/VAL-031/scene.json": "PRbda3bf07ce34/reference_assets/0c95e7c0298fdd9b3f95c200b0cfb8a2bf149aa8cba9ac7fd26dbe9d992c028f.json",
+      "pairs/VAL-031/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/b28dc4f2c400cecf5a90ef7cdcef0711e7637b6e4814c6d77dcd3cbce0054059.txt",
+      "pairs/VAL-031/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/6580e045b0bdff873a3cbbfc79ec3e26968f7b8dc6d5de05e5ad47caded09f96.txt",
+      "pairs/VAL-031/v0.png": "PRbda3bf07ce34/reference_assets/a30d29396dffccfce9ab33207d5b3f6245006727994a5134106ce9ef21b26768.png",
+      "pairs/VAL-031/v1.png": "PRbda3bf07ce34/reference_assets/35ba5da02050adc1a9b0549e3131fe0bd4ce6874081a24b6b76b1cf20629af43.png",
+      "pairs/VAL-032/alpha_v0.png": "PRbda3bf07ce34/reference_assets/f8559a51d844597e3ead6957b12a42fa29bd02a7267d7b7bc36d80c3c8f0d000.png",
+      "pairs/VAL-032/alpha_v1.png": "PRbda3bf07ce34/reference_assets/ffa087ca831111b4cae7ecd5b75bf74d41ae5767086357406f8d164a3aaf8d00.png",
+      "pairs/VAL-032/common_canvas.png": "PRbda3bf07ce34/reference_assets/248633d8a333179664d4d441ae7a38bb0166cbd9939249a64203078935727f2b.png",
+      "pairs/VAL-032/M.png": "PRbda3bf07ce34/reference_assets/b6aac7906bf6c372bef85edaea93c4d4d3eedb312e86a6bab4ff782c88e3c3ec.png",
+      "pairs/VAL-032/R.png": "PRbda3bf07ce34/reference_assets/c4ff71c542ac2e49083972a464aa962d9d60f8ebdedef852b0bb60f5c755f891.png",
+      "pairs/VAL-032/scene.json": "PRbda3bf07ce34/reference_assets/092378d6c24cfbacf87a5ded14d994a07d08bfde1f4fad033d028e88ec62fed5.json",
+      "pairs/VAL-032/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/ec77c550cc5b3ce55af86d26ff938b8884cf7168f2ab5e37db5bdcc5d58d4048.txt",
+      "pairs/VAL-032/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/9c430a6f4a43b1ec7bd3232bb8a046e957a6ef7e1cce0fa3ae9d10e387c2577a.txt",
+      "pairs/VAL-032/v0.png": "PRbda3bf07ce34/reference_assets/e57c56440af72ae0a3c98caccabfeca6977c098acfb538de846117adcf2030a8.png",
+      "pairs/VAL-032/v1.png": "PRbda3bf07ce34/reference_assets/e3909bddc1c4f12519a2a6465e209ba93b741ce87bcacb59b1461bcf73890fed.png",
+      "pairs/VAL-033/alpha_v0.png": "PRbda3bf07ce34/reference_assets/05deb9ce82d3871129ed8305179881d0fbbb48e8da7db1bf8701eb2e3e5e3414.png",
+      "pairs/VAL-033/alpha_v1.png": "PRbda3bf07ce34/reference_assets/84e1203a74810d824c37cb6b1344775b091c24088944b9f1f99a85530ec6a015.png",
+      "pairs/VAL-033/common_canvas.png": "PRbda3bf07ce34/reference_assets/10c47a084f56a833e4b029324d41206d15f458ec7919ef4df2c86e9877766504.png",
+      "pairs/VAL-033/M.png": "PRbda3bf07ce34/reference_assets/01d6552d5016c8385ca4de4c944ebd7e7d59fc2c520543a2b0d9a9f063ef507f.png",
+      "pairs/VAL-033/R.png": "PRbda3bf07ce34/reference_assets/4f0777e372c082ade669e9ae6593db884fe0803402382a08ea2e5b9afc5a9e99.png",
+      "pairs/VAL-033/scene.json": "PRbda3bf07ce34/reference_assets/a214a81c71fa8b70de036a716b233f9524c4d3a0a5506d8435330fb61f946b70.json",
+      "pairs/VAL-033/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/e8d664dce46a143f56b33a661cd24cb95c1445b12456c607130e091af8743474.txt",
+      "pairs/VAL-033/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/a8792dcb3be0e2935b4744113db4c1af6053ff48d1a49537ee23094ad70ad1dc.txt",
+      "pairs/VAL-033/v0.png": "PRbda3bf07ce34/reference_assets/051c8e7ea01842fbb20ee5d1df7e1533b3e2fd0b6befdaf848c787a8ee3c5a29.png",
+      "pairs/VAL-033/v1.png": "PRbda3bf07ce34/reference_assets/51613508dd1cf80cfc668fe3f70483a3774559af904683fe8f8999c4bc621bdc.png",
+      "pairs/VAL-034/alpha_v0.png": "PRbda3bf07ce34/reference_assets/4076e9301e48e188658dd72bdf4ded9e8eba93b40326e8e7a1037fc8d47ca21b.png",
+      "pairs/VAL-034/alpha_v1.png": "PRbda3bf07ce34/reference_assets/a12b0d5a93a05b4b88f194c185e1f4d29d06c69e317dfaa982ad5e73459b70f1.png",
+      "pairs/VAL-034/common_canvas.png": "PRbda3bf07ce34/reference_assets/62c3882d9b69934c5144710cdc3c10746972a094a23828353091f962d7985f38.png",
+      "pairs/VAL-034/M.png": "PRbda3bf07ce34/reference_assets/0d9368e6141ffaac120352d3be5b22ff7885e0630b3bc1937abad86e73a8dc6c.png",
+      "pairs/VAL-034/R.png": "PRbda3bf07ce34/reference_assets/9eb6bff6a87e73974beb913c9ac7735e1faf0910fea2d8bcabc9a757008569d8.png",
+      "pairs/VAL-034/scene.json": "PRbda3bf07ce34/reference_assets/f990cfb1d481da8dbac947f49fd354336471ef4278b5734fec001f7c9c4f17c7.json",
+      "pairs/VAL-034/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/7835092fe984b7c9e3feeb261f80f59a99b9ad3b13fc827714854458b5ec0b84.txt",
+      "pairs/VAL-034/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/4f830291f9b15caa73c95ae5389e501d348577560cddfbafdd02f8794867d6f5.txt",
+      "pairs/VAL-034/v0.png": "PRbda3bf07ce34/reference_assets/8876eb9aa58ee700433106c958862a77c846d7412f10e8446a968c1aa72c54d5.png",
+      "pairs/VAL-034/v1.png": "PRbda3bf07ce34/reference_assets/cc33ba5792548617fb645bf0ea26dbf523e80d749936394df8cda7e0905e6b7f.png",
+      "pairs/VAL-035/alpha_v0.png": "PRbda3bf07ce34/reference_assets/5e33361c7358ec9f9e927dc5b4905c6ec8861f678260edf094a9a644302826b4.png",
+      "pairs/VAL-035/alpha_v1.png": "PRbda3bf07ce34/reference_assets/834caf803c3d2d24f176811450550d82f361b9522232f0b608e2f2d4290a8ed6.png",
+      "pairs/VAL-035/common_canvas.png": "PRbda3bf07ce34/reference_assets/2f06f9669271803cf62d21423b8d4f4d6e74b7230a07a18c77c4948a4435e3bf.png",
+      "pairs/VAL-035/M.png": "PRbda3bf07ce34/reference_assets/9e513c99e20a99af18e7654d7fe0ce1c44698f4c9f496359682206117661bf82.png",
+      "pairs/VAL-035/R.png": "PRbda3bf07ce34/reference_assets/c284c4d98363d75f8dd605a1a74d1e75fc27766e2c47572829c46e59446111be.png",
+      "pairs/VAL-035/scene.json": "PRbda3bf07ce34/reference_assets/791167f6169477bea7f576379511e3afcd06de681e6bf07a942ffcbfb85d2632.json",
+      "pairs/VAL-035/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/38be3faedac9b0d20d6ccd63751d9e05bd419f7df0a34b850d0479889f043e2e.txt",
+      "pairs/VAL-035/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/853011bd7eba7812e5de2f22f8281e763a6f2ce620d7f5ca19a5dbde5286a00c.txt",
+      "pairs/VAL-035/v0.png": "PRbda3bf07ce34/reference_assets/323eb62e692802b0dbd5a90ec0cc3c17fde38f589ba0c746ff81cf9c44d0375d.png",
+      "pairs/VAL-035/v1.png": "PRbda3bf07ce34/reference_assets/84b25891293778192aa09d69c658eef6b2f35e58685c28e7d40a0f581f4221ab.png",
+      "pairs/VAL-036/alpha_v0.png": "PRbda3bf07ce34/reference_assets/e3c27840c39935dd3b602a358c407a9252dd7a83919bde7dc08aaa596db3b96e.png",
+      "pairs/VAL-036/alpha_v1.png": "PRbda3bf07ce34/reference_assets/7032eddc2698846370de21a9d2f818cabc2791c03d5ce62fd0d2ef5fa6888cd0.png",
+      "pairs/VAL-036/common_canvas.png": "PRbda3bf07ce34/reference_assets/0f87d53dce66d3fded97267bb1ecf55eb7fa3edbb26711e326d5a72cfb14dcf0.png",
+      "pairs/VAL-036/M.png": "PRbda3bf07ce34/reference_assets/1b01601550999eb5197c917d76d47386c25bde3268fdd40a40ee5cd17b3c8aea.png",
+      "pairs/VAL-036/R.png": "PRbda3bf07ce34/reference_assets/b0e46163ad3114b08964c66f80479441a23338dc474cee879a856a4211e09614.png",
+      "pairs/VAL-036/scene.json": "PRbda3bf07ce34/reference_assets/a002e21a8bad6934cb097d7c4e9cf9496e1f062cf836426f532a99bd0326520f.json",
+      "pairs/VAL-036/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/26e5eb4f48e0b7c0bfc5155c3e165466eba3bdc9c3cc004d8349201dc6611885.txt",
+      "pairs/VAL-036/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/cdab507ffdcc2d92017508cb1d04eb144dc4deae0a72d88af43a5d61c2f1126d.txt",
+      "pairs/VAL-036/v0.png": "PRbda3bf07ce34/reference_assets/ecc4b3a68dbb5df5ce978713bf6054cb28f5126a1c37ac48dcca4bd57e2f79e7.png",
+      "pairs/VAL-036/v1.png": "PRbda3bf07ce34/reference_assets/e6a2184e2d3751573cdd83cc80110c4a91d6ac286b8fe60f645c588dbb922119.png",
+      "pairs/VAL-037/alpha_v0.png": "PRbda3bf07ce34/reference_assets/7592ba0559622756a12b256f1d8461ffe5930e835be51b744ff20d63210d05d9.png",
+      "pairs/VAL-037/alpha_v1.png": "PRbda3bf07ce34/reference_assets/b79a46ab6aa839c7b5d2c24c0f41d4f3d10a7d9053d68d48330f2c87abd3d68e.png",
+      "pairs/VAL-037/common_canvas.png": "PRbda3bf07ce34/reference_assets/74097d1b5cca700bdc47f4af0625f738f57c62c87b980c32c9fc13512bdbfdf8.png",
+      "pairs/VAL-037/M.png": "PRbda3bf07ce34/reference_assets/40eae984c7d1b2b38e72432e1570a4dcd010f46bc82b42da4f8fc6923a249787.png",
+      "pairs/VAL-037/R.png": "PRbda3bf07ce34/reference_assets/cf837bf4ef136d35e92423ed06a0f75ffe333934706b13091bc719df0de4980e.png",
+      "pairs/VAL-037/scene.json": "PRbda3bf07ce34/reference_assets/9bfb58c324aa5a81c789faf4cbff47ac69b0b708aefc0f15092f17b4b07e6626.json",
+      "pairs/VAL-037/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/ef28ae4e6532f0fd26818d141a2827c2b8407ea5f6cd08642ec22c28fe711da8.txt",
+      "pairs/VAL-037/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/762e341a81f16a38fb6bf92c139a2cdd9676d3861f7e48da0914c74e10f0ee69.txt",
+      "pairs/VAL-037/v0.png": "PRbda3bf07ce34/reference_assets/501a9a7884e70d84fb505ffe54d7019699fda542e2a88a0a976af0bbf3472d85.png",
+      "pairs/VAL-037/v1.png": "PRbda3bf07ce34/reference_assets/46add7fa0fbdc03f97bd20662a0160a68e3faefb746d0091992618ea8628b6ab.png",
+      "pairs/VAL-038/alpha_v0.png": "PRbda3bf07ce34/reference_assets/06c2b3ebfc8757063ab58f64e476252c5b08b2d0e9045d4ec146788df7b8fe73.png",
+      "pairs/VAL-038/alpha_v1.png": "PRbda3bf07ce34/reference_assets/d413de3127f6ecb8dec74f56d6e56a59259723234e1393f2970980d5fb295c73.png",
+      "pairs/VAL-038/common_canvas.png": "PRbda3bf07ce34/reference_assets/f6059243b0b2c9b96e56521c6498c093467b2ed9e941b3d558fa18afbead65eb.png",
+      "pairs/VAL-038/M.png": "PRbda3bf07ce34/reference_assets/0c980fcceea10933d20db46358fcf47acc7e42248ecab1b3b681c5fa3afb38c8.png",
+      "pairs/VAL-038/R.png": "PRbda3bf07ce34/reference_assets/4bafa385f459afaa1fb2d3c746b81e8238d82034be979aac2d04ff00af08199a.png",
+      "pairs/VAL-038/scene.json": "PRbda3bf07ce34/reference_assets/0488c3d366bbc37e5ec0402acdcb234deac000301e7cd95c541498391adee6e7.json",
+      "pairs/VAL-038/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/2fb6c80e63b9e76864facc2a211481798f8bb10c90a70173844ce8755eda8278.txt",
+      "pairs/VAL-038/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/a3911c738ec255ea703fd8e97d0736a72725133d182385e789a84ffbaafbcb64.txt",
+      "pairs/VAL-038/v0.png": "PRbda3bf07ce34/reference_assets/5965a45e49e764de6de88383246093bc38603ac60747f93fbe37c870d33cf8c0.png",
+      "pairs/VAL-038/v1.png": "PRbda3bf07ce34/reference_assets/e4dc838d1d4ab7d2eeaccb2c871f70eb626a915200f7361148a4da60abe77fba.png",
+      "pairs/VAL-039/alpha_v0.png": "PRbda3bf07ce34/reference_assets/0731f4a337fd91c24aabb21290f3e607691f6267cebd00c1c9160fe5ba4b7dd9.png",
+      "pairs/VAL-039/alpha_v1.png": "PRbda3bf07ce34/reference_assets/e2b50cca9bee3952e85e07472bb3bd0e0143b4d40cf5bb491198299cbe4e9b3f.png",
+      "pairs/VAL-039/common_canvas.png": "PRbda3bf07ce34/reference_assets/1e335a8d84d6cb4e9309acf56fe4b8f62907c0174ab8c1ceb84a2fd93b8d042e.png",
+      "pairs/VAL-039/M.png": "PRbda3bf07ce34/reference_assets/87826d5e5adbc3900e51632fe48f9a4f1b1dbb53bb92fcbcebab24ea2c7db159.png",
+      "pairs/VAL-039/R.png": "PRbda3bf07ce34/reference_assets/62dab226f29c4c1acc1f7ece1ee3ad9048029e90da7855b0d08976310b3b165c.png",
+      "pairs/VAL-039/scene.json": "PRbda3bf07ce34/reference_assets/bca1e9cc00b2a11fbe6848c6f78544e8db9bb0afa2b991c09c41892d8ccc5c03.json",
+      "pairs/VAL-039/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/286e3ac1109ca501aef1f8347cb3bf1309af3d729a6ccd34731e4294384ef8fc.txt",
+      "pairs/VAL-039/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/71239449d3ca8f19256617902eb660d09a8fcac57c1f285d1967fb88e37081f4.txt",
+      "pairs/VAL-039/v0.png": "PRbda3bf07ce34/reference_assets/d5854b6e5293e2b2d67d3364bfcb36cfe6aed1a05df6633c18c8379a11900911.png",
+      "pairs/VAL-039/v1.png": "PRbda3bf07ce34/reference_assets/b92d72d374b44c9ee52899a45f363b4d9e0e94a62f9cb49da08319ee0f40a66a.png",
+      "pairs/VAL-040/alpha_v0.png": "PRbda3bf07ce34/reference_assets/0bbd93d6b03296e49c511492e6ffae1236676ef084316334cb3a6c773e310a65.png",
+      "pairs/VAL-040/alpha_v1.png": "PRbda3bf07ce34/reference_assets/89e3fa37b836745ffe6e1e72f338302128c15fb8f9dbd643c5ce4606d41c340a.png",
+      "pairs/VAL-040/common_canvas.png": "PRbda3bf07ce34/reference_assets/8bc953281922abbeba5144adb51113ac96062788c55fb00c197b31a40a9d2398.png",
+      "pairs/VAL-040/M.png": "PRbda3bf07ce34/reference_assets/abb7956f76ad6d800b25180cc7c9298845c32036a644f3aa2cdc077b0ef08c09.png",
+      "pairs/VAL-040/R.png": "PRbda3bf07ce34/reference_assets/d8acc83bbeb479fb9aa38308138515bd82f91d10d3738728a9d21955b767d9c8.png",
+      "pairs/VAL-040/scene.json": "PRbda3bf07ce34/reference_assets/693d8c8062f779a78bc57dcaee826fec831c44c1b751c1fbf6c2fa28a6ccca85.json",
+      "pairs/VAL-040/transcript_v0.txt": "PRbda3bf07ce34/reference_assets/1b878e3356b217bea0da54829e2067603c655a2846a623c197262914f7ba53a3.txt",
+      "pairs/VAL-040/transcript_v1.txt": "PRbda3bf07ce34/reference_assets/a569fab9b082da961f9f727f501ad6fc4743d8172aedc277c8df251e5eaaf9a1.txt",
+      "pairs/VAL-040/v0.png": "PRbda3bf07ce34/reference_assets/2a95191271761796f7a214d3665916c75b156031fc4f34767238530a27981272.png",
+      "pairs/VAL-040/v1.png": "PRbda3bf07ce34/reference_assets/2bbf65e7794085c9315e18f990eb68341c980e1d63298f69f337b1202693c49c.png",
+      "files.json": "PRbda3bf07ce34/reference_assets/0db07ab05ac226f5e7f45a39db92370e803251ceda7ead7d145e2f451e7c5612.json",
+      "bundle.json": "PRbda3bf07ce34/reference_assets/9c69428f2428ec370e4e92ce81184cc218654a88a501928f5351906ee9e0a00c.json"
+    },
+    "zip_path": "PRbda3bf07ce34/reference_bundles/aad741964030c1f7bc3249197efceec928cee250bccd9b50efde95c19dbb8998.zip",
+    "zip_sha256": "aad741964030c1f7bc3249197efceec928cee250bccd9b50efde95c19dbb8998",
+    "header": {
+      "format": "cs406.clean_reference_bundle",
+      "schema_version": "1.0.0",
+      "bundle_id": "cs406-val40-v1",
+      "bundle_revision": 1,
+      "purpose": "pre_capture_reference",
+      "phase": "pilot",
+      "created_at": "2026-11-21T10:44:16.233870+00:00",
+      "canvas": {
+        "width": 1280,
+        "height": 720,
+        "mode": "RGB",
+        "coordinate_frame": "clean_canvas_px",
+        "bbox_format": "xyxy_half_open"
+      },
+      "mask_policy": {
+        "roi_margin_px": 10,
+        "delta_threshold": 0,
+        "delta_dilation": 0,
+        "mask_source": "exact_clean_rgb_diff"
+      },
+      "pair_count": 40,
+      "manifest_path": "pairs.jsonl",
+      "manifest_sha256": "8e7b985b347e5e4620e9bc0a14b9e2a0968ecdc11a09d8b7b995d4ecb1532984",
+      "inventory_path": "files.json",
+      "inventory_sha256": "0db07ab05ac226f5e7f45a39db92370e803251ceda7ead7d145e2f451e7c5612",
+      "renderer": {
+        "name": "cs406_val40",
+        "version": "1.0.0",
+        "engine": "Pillow Dev40 Node",
+        "engine_version": "1.0.1"
+      },
+      "fonts": [
+        {
+          "font_id": "sans",
+          "file": "assets/fonts/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+          "license_path": "assets/fonts/LICENSE_DejaVuSans.txt"
+        },
+        {
+          "font_id": "mono",
+          "file": "assets/fonts/NotoSansMono.ttf",
+          "family": "Noto Sans Mono",
+          "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f",
+          "license_path": "assets/fonts/LICENSE_NotoSansMono.txt"
+        }
+      ]
+    },
+    "review": {
+      "actor": "Sơn",
+      "reason": "Sơn xác nhận trong chat đã duyệt B01. Đã đối chiếu hai ảnh sạch, nhãn và revision 1 với checklist Val40.",
+      "time": "2026-11-21T13:40:42.404319+00:00",
+      "render": "RV62278d5e51af",
+      "fingerprint": "4dac53e8c6068b3a180c101a67d6381f4b04ee1a31bdbecd6960864670ec96ed",
+      "scope": "source+both_variants+transcript+R+M+family"
+    },
+    "created": "2026-11-21T10:46:52.563311+00:00"
+  }
+}

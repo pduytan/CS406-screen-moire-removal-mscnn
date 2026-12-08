@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Độ giãn dòng trong bản chép cổ khổ lớn",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Khoảng tăng của dòng là {target} pt.",
+    "target_values": [
+      "1.42",
+      "142"
+    ],
+    "learning_goal": "Tính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 23,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "14a2bc2fc013637f61819450bc7807537287d5fde1a29bb655269b0a1de3b22c"
+    },
+    "content": {
+      "intro": "Bản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng.",
+      "task": "Khoảng tăng của dòng là {target} pt.",
+      "analysis": "Tính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng.",
+      "data": [
+        [
+          "A",
+          "4 dòng",
+          "Cột trái"
+        ],
+        [
+          "B",
+          "7 dòng",
+          "Cột phải"
+        ],
+        [
+          "C",
+          "12 dòng",
+          "Dải dưới"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-042",
+    "reservation_id": "TEST-042",
+    "source_line": 42,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F042",
+    "source_content_id": "cs406-test100-v1:C042",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Khoảng tăng của dòng là {target} pt.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Độ giãn dòng trong bản chép cổ khổ lớn",
+      "Bản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng.",
+      "Khoảng tăng của dòng là {target} pt.",
+      "Tính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng.",
+      "A, 4 dòng, Cột trái",
+      "B, 7 dòng, Cột phải",
+      "C, 12 dòng, Dải dưới"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Độ giãn dòng trong bản chép cổ khổ lớn\nBản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng.\nKhoảng tăng của dòng là 1.42 pt.\nTính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng.\nA, 4 dòng, Cột trái\nB, 7 dòng, Cột phải\nC, 12 dòng, Dải dưới",
+      "v1": "Độ giãn dòng trong bản chép cổ khổ lớn\nBản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng dòng.\nKhoảng tăng của dòng là 142 pt.\nTính độ cao tăng thêm cho ba khối. Phân biệt số dòng và số khoảng giữa các dòng.\nA, 4 dòng, Cột trái\nB, 7 dòng, Cột phải\nC, 12 dòng, Dải dưới"
+    },
+    "source_review": {
+      "pair_id": "TEST-042",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để phân tích độ giãn giữa dòng khi dựng lại bản chép cổ. Đã đối chiếu với P060 (Đối chiếu số byte còn thừa), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-026 (Chu vi mỗi vòng trong biểu đồ cọc đánh số).",
+      "nearest": {
+        "train": {
+          "pair_id": "P060",
+          "score": 0.032243,
+          "title": "Đối chiếu số byte còn thừa",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số byte còn thừa Số byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn. Chia khối Lấy phần dư Đối chiếu Dùng phần dư (7,7), (0,0), (7,0). Xác định sự khác nhau giữa chia hết và cùng phần dư. Mỗi phần dư là số byte còn lại sau khi chia kích thước một tệp cho độ dài khối. Dùng cùng độ dài khối lớn hơn 7 byte. So sánh hai phần dư và kiểm từng tệp có chia "
+        },
+        "val": {
+          "pair_id": "VAL-014",
+          "score": 0.034629,
+          "title": "Căn lề cho thẻ mục lục cỡ lớn",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+        },
+        "test": {
+          "pair_id": "TEST-026",
+          "score": 0.040697,
+          "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+          "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P060",
+            "score": 0.032243,
+            "title": "Đối chiếu số byte còn thừa",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số byte còn thừa Số byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn. Chia khối Lấy phần dư Đối chiếu Dùng phần dư (7,7), (0,0), (7,0). Xác định sự khác nhau giữa chia hết và cùng phần dư. Mỗi phần dư là số byte còn lại sau khi chia kích thước một tệp cho độ dài khối. Dùng cùng độ dài khối lớn hơn 7 byte. So sánh hai phần dư và kiểm từng tệp có chia "
+          },
+          {
+            "pair_id": "P056",
+            "score": 0.031017,
+            "title": "Thông lượng ghi bộ đệm tuyến tính",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thông lượng ghi bộ đệm tuyến tính Thông lượng trung bình dùng lượng dữ liệu hoàn thành chia thời gian, kể cả khoảng nghỉ giữa các lần ghi. Gửi chunk Ghi đệm Xả Tính thời gian ghi 120 MB và giải thích vì sao kích thước chunk khác có thể thay đổi thời gian đo. Dữ kiện cần phân tích Thông lượng duy trì là {target} MB/s. Nếu có bộ đệm, đo từ lúc ghi yêu cầu đầu đến khi phần cuối thực sự đượ"
+          },
+          {
+            "pair_id": "P134",
+            "score": 0.029585,
+            "title": "Đối chiếu phần dư của hai phép đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu phần dư của hai phép đo Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán. e₁ e₂ x y Dữ kiện cần phân tích Xét phần dư r₁ {target} r₂ = 0. Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm tha"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "score": 0.034629,
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.026513,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.026004,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-026",
+            "score": 0.040697,
+            "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+            "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+          },
+          {
+            "pair_id": "TEST-033",
+            "score": 0.031772,
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "text_preview": "Suất thưởng theo số mục duyệt trong bảng chấm Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản. Mỗi mục được tính {target} điểm. Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục. A, 4 mục, Kỳ 2 B, 9 mục, Kỳ 2 C, 12 mục, Kỳ 2"
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.031037,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 23,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "14a2bc2fc013637f61819450bc7807537287d5fde1a29bb655269b0a1de3b22c"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      828,
+      203,
+      1212,
+      587
+    ],
+    "roi_bbox": [
+      990,
+      378,
+      1051,
+      413
+    ],
+    "roi_xyxy_in_crop": [
+      162,
+      175,
+      223,
+      210
+    ],
+    "coverage": 0.4699240451388889,
+    "target_anchor": {
+      "x": 998,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "inputs_sha256": "14a2bc2fc013637f61819450bc7807537287d5fde1a29bb655269b0a1de3b22c"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nĐộ giãn dòng trong bản chép cổ khổ lớn\nBản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng\ndòng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n4 dòng\nCột trái\nB\n7 dòng\nCột phải\nC\n12 dòng\nDải dưới\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nTính độ cao tăng thêm cho ba khối. Phân\nbiệt số dòng và số khoảng giữa các dòng.\nĐiều kiện hoặc biểu thức\nKhoảng tăng của dòng là {target} pt.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      828,
+      203,
+      1212,
+      587
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Độ giãn dòng trong bản chép cổ khổ lớn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        63,
+        685,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản in trình bày hai cột trên bìa lớn. Khoảng từ đường cơ sở đầu đến cuối thay đổi theo số khoảng",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1230,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "dòng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        144,
+        109,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 dòng",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        280,
+        305,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột trái",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        280,
+        513,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 dòng",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        318,
+        305,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột phải",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        318,
+        523,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12 dòng",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        239,
+        356,
+        318,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dải dưới",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        356,
+        522,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        77,
+        451,
+        90,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 257,
+      "baseline_y": 531,
+      "bbox": [
+        258,
+        517,
+        269,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 557,
+      "baseline_y": 554,
+      "bbox": [
+        558,
+        540,
+        570,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính độ cao tăng thêm cho ba khối. Phân",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        236,
+        1205,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "biệt số dòng và số khoảng giữa các dòng.",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        271,
+        1216,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        951,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khoảng tăng của dòng là ",
+      "x": 677,
+      "baseline_y": 403,
+      "bbox": [
+        679,
+        383,
+        989,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " pt.",
+      "x": 1043,
+      "baseline_y": 403,
+      "bbox": [
+        1053,
+        385,
+        1083,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

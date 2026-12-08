@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-039",
+    "reservation_id": "VAL-039",
+    "source_family_id": "cs406-val40-v1:F039",
+    "source_content_id": "cs406-val40-v1:C039",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh lệch.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Kiểm dòng m_đông {target} m_tây.",
+    "presentation": "math",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 39,
+    "content": {
+      "intro": "Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình.",
+      "task": "Kiểm dòng m_đông {target} m_tây.",
+      "analysis": "Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh lệch.",
+      "detail": "Kiểm mốc đọc sau khi đặt bình về phương thẳng đứng. Cần ghi lượng nước tràn nếu ngày mưa lớn.",
+      "data": [
+        [
+          "Thứ hai",
+          "12 mm",
+          "10 mm"
+        ],
+        [
+          "Thứ tư",
+          "0 mm",
+          "0 mm"
+        ],
+        [
+          "Thứ sáu",
+          "8 mm",
+          "11 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      112,
+      203,
+      496,
+      587
+    ],
+    "roi_bbox": [
+      285,
+      382,
+      324,
+      409
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.5369694010416667,
+    "target_anchor": {
+      "x": 294,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nBiểu thức đối chiếu hai mức nước mưa theo ngày\nHai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nThứ hai\n12 mm\n10 mm\nThứ tư\n0 mm\n0 mm\nThứ sáu\n8 mm\n11 mm\nĐọc các mốc trong bảng\nThứ hai\nThứ tư\nThứ sáu\nViệc cần làm\nDùng công thức hoặc quan hệ đúng theo ký\nhiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị\nmilimét khi báo chênh lệch.\nĐiều kiện hoặc biểu thức\nKiểm dòng m_đông {target} m_tây.\nĐối chiếu phép đo hoặc bản ghi\nKiểm mốc đọc sau khi đặt bình về phương thẳng đứng. Cần ghi lượng nước tràn nếu ngày mưa\nlớn.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      112,
+      203,
+      496,
+      587
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        829,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1127,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thứ hai",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        682,
+        248,
+        756,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12 mm",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        869,
+        249,
+        936,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 mm",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1053,
+        249,
+        1120,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thứ tư",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        682,
+        286,
+        749,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mm",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        287,
+        923,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mm",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        287,
+        1107,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thứ sáu",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        682,
+        324,
+        760,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 mm",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        923,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11 mm",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1053,
+        325,
+        1120,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 395,
+      "bbox": [
+        677,
+        376,
+        942,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thứ hai",
+      "x": 1143,
+      "baseline_y": 433,
+      "bbox": [
+        1142,
+        418,
+        1213,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Thứ tư",
+      "x": 709,
+      "baseline_y": 499,
+      "bbox": [
+        708,
+        484,
+        771,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Thứ sáu",
+      "x": 998,
+      "baseline_y": 522,
+      "bbox": [
+        997,
+        507,
+        1073,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng công thức hoặc quan hệ đúng theo ký",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        47,
+        204,
+        610,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        47,
+        239,
+        633,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "milimét khi báo chênh lệch.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        274,
+        398,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        319,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm dòng m_đông ",
+      "x": 45,
+      "baseline_y": 404,
+      "bbox": [
+        47,
+        383,
+        284,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " m_tây.",
+      "x": 316,
+      "baseline_y": 404,
+      "bbox": [
+        326,
+        384,
+        407,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 569,
+      "bbox": [
+        45,
+        550,
+        392,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm mốc đọc sau khi đặt bình về phương thẳng đứng. Cần ghi lượng nước tràn nếu ngày mưa",
+      "x": 45,
+      "baseline_y": 604,
+      "bbox": [
+        47,
+        582,
+        1228,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lớn.",
+      "x": 45,
+      "baseline_y": 638,
+      "bbox": [
+        47,
+        618,
+        89,
+        638
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

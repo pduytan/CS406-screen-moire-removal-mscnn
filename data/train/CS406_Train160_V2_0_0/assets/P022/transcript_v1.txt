@@ -1,0 +1,42 @@
+LẬP TRÌNH · THAM SỐ VÀ KIỂM THỬ
+Tham số số học và hàm Python
+Một tham số số học ảnh hưởng trực tiếp đến hành vi của chương trình. Ta cần phân biệt văn bản mã nguồn,
+giá trị số và kết quả chạy trên dữ liệu cụ thể.
+1. Giá trị và kiểu dữ liệu
+Python có các kiểu số như int và float. Dấu chấm
+trong literal số thuộc cú pháp của giá trị. Với số thực
+máy, không nên giả định mọi số thập phân đều được
+biểu diễn chính xác. Trong ví dụ này, tham số ngưỡng
+được truyền tường minh; không sửa giá trị theo suy
+đoán về kết quả mà người viết chương trình muốn
+nhận. So sánh giá trị bằng kiểm thử cụ thể.
+2. Hàm nhận tham số ngưỡng
+threshold = 35
+def select(values, limit):
+    return [x for x in values if x >= limit]
+
+values = [1.0, 4.0, 8.0, 40.0]
+result = select(values, threshold)
+Không in sẵn result trên slide. Kết quả được xác định từ mã
+nguồn và tham số thực tế của từng phiên bản.
+3. Thiết kế ca kiểm thử
+Dùng dữ liệu nằm dưới ngưỡng, đúng ngưỡng và trên
+ngưỡng. Mỗi ca cần ghi cả đầu vào lẫn kết quả mong
+đợi do người kiểm xác định. Kiểm thêm danh sách
+rỗng và các giá trị lặp. Khi hàm sai, tách lỗi đọc tham
+số khỏi lỗi ở phép so sánh hoặc ở cấu trúc vòng lặp;
+chúng có thể tạo ra những dấu hiệu khác nhau. Với
+trường hợp ở đúng biên, ghi literal trong mã và giá trị
+truyền cho hàm. Điều này giúp phân biệt lỗi số học
+với lỗi nhập dữ liệu.
+4. Theo dõi một lần gọi hàm
+Danh sách đầu vào
+Truyền limit
+Kiểm từng phần tử
+Tạo danh sách mới
+
+Bài tập: dự đoán đầu ra cho một bộ dữ liệu tự chọn rồi mới
+chạy chương trình. Khi đổi tham số, giữ bộ dữ liệu để thấy
+ảnh hưởng của giá trị ngưỡng. Việc kiểm thử phải dựa trên
+phiên bản mã thực sự được cung cấp. Lưu ca kiểm thử để
+có thể chạy lại.

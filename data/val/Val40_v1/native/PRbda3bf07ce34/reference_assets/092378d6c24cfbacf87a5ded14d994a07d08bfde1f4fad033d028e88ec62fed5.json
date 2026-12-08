@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-032",
+    "reservation_id": "VAL-032",
+    "source_family_id": "cs406-val40-v1:F032",
+    "source_content_id": "cs406-val40-v1:C032",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Ô đối chiếu hai tổng số vé vào cửa",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "n_A {target} n_B",
+    "presentation": "table",
+    "palette": "dark_plum",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 32,
+    "content": {
+      "intro": "Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập.",
+      "task": "n_A {target} n_B",
+      "analysis": "Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số.",
+      "detail": "Nếu tổng bằng nhau, vẫn dò mã vé khi cần tìm hai danh sách có cùng các mục. Dùng ví dụ ở ca C để kiểm.",
+      "data": [
+        [
+          "A",
+          "48 vé",
+          "51 vé"
+        ],
+        [
+          "B",
+          "50 vé",
+          "50 vé"
+        ],
+        [
+          "C",
+          "43 vé",
+          "43 vé"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      500,
+      31,
+      884,
+      415
+    ],
+    "roi_bbox": [
+      676,
+      210,
+      709,
+      237
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      179,
+      209,
+      206
+    ],
+    "coverage": 0.4336382378472222,
+    "target_anchor": {
+      "x": 685,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nÔ đối chiếu hai tổng số vé vào cửa\nMỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n48 vé\n51 vé\nB\n50 vé\n50 vé\nC\n43 vé\n43 vé\nÔ cần đọc\nn_A {target} n_B\nViệc cần làm\nĐọc dòng trong ô đối chiếu và tính theo dạng\nđược giao. Nếu là phép trừ, ghi dấu của kết\nquả sau khi thay số.\nĐối chiếu phép đo hoặc bản ghi\nNếu tổng bằng nhau, vẫn dò mã vé khi cần tìm hai danh sách có cùng các mục. Dùng ví dụ ở\nca C để kiểm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      500,
+      31,
+      884,
+      415
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ô đối chiếu hai tổng số vé vào cửa",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        61,
+        596,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1095,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "48 vé",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        235,
+        248,
+        291,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "51 vé",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        248,
+        475,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "50 vé",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        286,
+        291,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "50 vé",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        475,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "43 vé",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        235,
+        324,
+        291,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "43 vé",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        419,
+        324,
+        475,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        632,
+        176,
+        739,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "n_A ",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        633,
+        215,
+        677,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " n_B",
+      "x": 701,
+      "baseline_y": 233,
+      "bbox": [
+        711,
+        215,
+        754,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc dòng trong ô đối chiếu và tính theo dạng",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        631,
+        309,
+        1216,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "được giao. Nếu là phép trừ, ghi dấu của kết",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        632,
+        344,
+        1191,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "quả sau khi thay số.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        379,
+        889,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu tổng bằng nhau, vẫn dò mã vé khi cần tìm hai danh sách có cùng các mục. Dùng ví dụ ở",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        47,
+        465,
+        1215,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ca C để kiểm.",
+      "x": 45,
+      "baseline_y": 521,
+      "bbox": [
+        46,
+        500,
+        212,
+        521
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

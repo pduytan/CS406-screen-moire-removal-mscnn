@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Từ gợi vần trong phiếu luyện vần",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ gợi vần được in là “{target}”.",
+    "target_values": [
+      "lam",
+      "làm"
+    ],
+    "learning_goal": "Chép từ, đánh dấu phần vần và ghi ứng viên đồng vần dù có thanh khác. Dùng cột ghi chú cho từ hiếm.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 9,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "aa02492c878a66c6c9eb37f05cab32ec1438aeb3653eba01d5b769471d83a0a9"
+    },
+    "content": {
+      "intro": "Phiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh mục rời.",
+      "task": "Từ gợi vần được in là “{target}”.",
+      "analysis": "Chép từ, đánh dấu phần vần và ghi ứng viên đồng vần dù có thanh khác. Dùng cột ghi chú cho từ hiếm.",
+      "data": [
+        [
+          "F8",
+          "Vần an",
+          "Mục 3"
+        ],
+        [
+          "F9",
+          "Vần ang",
+          "Mục 1"
+        ],
+        [
+          "F12",
+          "Vần am",
+          "Mục 5"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-007",
+    "reservation_id": "TEST-007",
+    "source_line": 7,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F007",
+    "source_content_id": "cs406-test100-v1:C007",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Từ gợi vần được in là “{target}”.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "table_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Từ gợi vần trong phiếu luyện vần",
+      "Phiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh mục rời.",
+      "Từ gợi vần được in là “{target}”.",
+      "Chép từ, đánh dấu phần vần và ghi ứng viên đồng vần dù có thanh khác. Dùng cột ghi chú cho từ hiếm.",
+      "F8, Vần an, Mục 3",
+      "F9, Vần ang, Mục 1",
+      "F12, Vần am, Mục 5"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Từ gợi vần trong phiếu luyện vần\nPhiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh mục rời.\nTừ gợi vần được in là “lam”.\nChép từ, đánh dấu phần vần và ghi ứng viên đồng vần dù có thanh khác. Dùng cột ghi chú cho từ hiếm.\nF8, Vần an, Mục 3\nF9, Vần ang, Mục 1\nF12, Vần am, Mục 5",
+      "v1": "Từ gợi vần trong phiếu luyện vần\nPhiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh mục rời.\nTừ gợi vần được in là “làm”.\nChép từ, đánh dấu phần vần và ghi ứng viên đồng vần dù có thanh khác. Dùng cột ghi chú cho từ hiếm.\nF8, Vần an, Mục 3\nF9, Vần ang, Mục 1\nF12, Vần am, Mục 5"
+    },
+    "source_review": {
+      "pair_id": "TEST-007",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tìm từ đồng vần theo âm cuối, giữ dấu thanh trong bản chép. Đã đối chiếu với P151 (Phiếu từ điển cho dạng gần âm), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-005 (Nhãn trang trong sổ danh mục món bánh).  P151 ghi chuỗi Unicode và tra nghĩa/từ loại. Bài này tra các từ cùng âm cuối, kể cả khác thanh.",
+      "nearest": {
+        "train": {
+          "pair_id": "P151",
+          "score": 0.025598,
+          "title": "Phiếu từ điển cho dạng gần âm",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phiếu từ điển cho dạng gần âm Tra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode. Quan sát Chép nguyên Tra nghĩa Viết một câu mới dùng từ được giao. Lưu chuỗi nguyên và ghi từ loại sau khi tra. Trình bày thứ tự kiểm: Quan sát → Chép nguyên → Tra nghĩa. Tổ chức phiếu như hai lớp thông tin. Lớp quan sát lưu đúng mục từ xuất hiện trên ảnh. Lớp biên tập ghi từ loại, "
+        },
+        "val": {
+          "pair_id": "VAL-003",
+          "score": 0.033429,
+          "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+        },
+        "test": {
+          "pair_id": "TEST-005",
+          "score": 0.033094,
+          "title": "Nhãn trang trong sổ danh mục món bánh",
+          "text_preview": "Nhãn trang trong sổ danh mục món bánh Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh. Nhãn trong sổ là “{target}”. Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số. T02, Bột nếp, Ảnh 4 T06, Bột mì, Ảnh 7 T15, Bột gạo, Ảnh 9"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P151",
+            "score": 0.025598,
+            "title": "Phiếu từ điển cho dạng gần âm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phiếu từ điển cho dạng gần âm Tra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode. Quan sát Chép nguyên Tra nghĩa Viết một câu mới dùng từ được giao. Lưu chuỗi nguyên và ghi từ loại sau khi tra. Trình bày thứ tự kiểm: Quan sát → Chép nguyên → Tra nghĩa. Tổ chức phiếu như hai lớp thông tin. Lớp quan sát lưu đúng mục từ xuất hiện trên ảnh. Lớp biên tập ghi từ loại, "
+          },
+          {
+            "pair_id": "P110",
+            "score": 0.024068,
+            "title": "Phân loại danh xưng trong chỉ mục",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân loại danh xưng trong chỉ mục Một mã danh xưng có thể dùng với nhiều nghĩa. Bảng đánh giá tách việc đọc mã và suy luận nghĩa. from unicodedata import normalize def ocr_key(value): return normalize('NFC', value) Ghi từ Viết ngữ cảnh So OCR Viết hai ngữ cảnh minh họa cho từ được giao và chứng minh chuỗi chỉ có một nhãn OCR. Giá trị ghi trong ô là “{target}”. Một ô OCR lưu một chuỗi ch"
+          },
+          {
+            "pair_id": "P021",
+            "score": 0.022938,
+            "title": "Thanh điệu và nghĩa của từ",
+            "text_preview": "NGÔN NGỮ HỌC · CẤU TRÚC ÂM TIẾT Thanh điệu và nghĩa của từ Trong tiếng Việt, thanh điệu góp phần phân biệt nghĩa. Bài học xem chữ viết, cấu trúc âm tiết và ngữ cảnh sử dụng như những nguồn thông tin có vai trò khác nhau. 1. Phân tích một âm tiết Khi phân tích âm tiết, có thể mô tả âm đầu, phần vần và thanh điệu. Không đồng nhất một ký tự Unicode với một thành phần ngữ âm. Cùng một cách viết cần được đọc trong ngữ cảnh phù hợp;"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-003",
+            "score": 0.033429,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-006",
+            "score": 0.029545,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          },
+          {
+            "pair_id": "VAL-025",
+            "score": 0.024526,
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-005",
+            "score": 0.033094,
+            "title": "Nhãn trang trong sổ danh mục món bánh",
+            "text_preview": "Nhãn trang trong sổ danh mục món bánh Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh. Nhãn trong sổ là “{target}”. Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số. T02, Bột nếp, Ảnh 4 T06, Bột mì, Ảnh 7 T15, Bột gạo, Ảnh 9"
+          },
+          {
+            "pair_id": "TEST-006",
+            "score": 0.030486,
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+          },
+          {
+            "pair_id": "TEST-019",
+            "score": 0.028708,
+            "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 9,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "aa02492c878a66c6c9eb37f05cab32ec1438aeb3653eba01d5b769471d83a0a9"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      165,
+      223,
+      549,
+      607
+    ],
+    "roi_bbox": [
+      320,
+      392,
+      395,
+      438
+    ],
+    "roi_xyxy_in_crop": [
+      155,
+      169,
+      230,
+      215
+    ],
+    "coverage": 0.389423828125,
+    "target_anchor": {
+      "x": 327,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "inputs_sha256": "aa02492c878a66c6c9eb37f05cab32ec1438aeb3653eba01d5b769471d83a0a9"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nTừ gợi vần trong phiếu luyện vần\nPhiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh\nmục rời.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nF8\nVần an\nMục 3\nF9\nVần ang\nMục 1\nF12\nVần am\nMục 5\nViệc cần làm\nChép từ, đánh dấu phần vần và ghi ứng viên\nđồng vần dù có thanh khác. Dùng cột ghi chú\ncho từ hiếm.\nÔ cần đọc\nTừ gợi vần được in là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      165,
+      223,
+      549,
+      607
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Từ gợi vần trong phiếu luyện vần",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        571,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phiếu luyện vần nhóm từ theo phần âm cuối. Từ gợi vần là dữ kiện để chọn ứng viên trong danh",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1202,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "mục rời.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        140,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F8",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        707,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vần an",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        867,
+        279,
+        935,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục 3",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        281,
+        1110,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F9",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        707,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vần ang",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        867,
+        317,
+        948,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục 1",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        319,
+        1109,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F12",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        719,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vần am",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        867,
+        355,
+        942,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục 5",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        357,
+        1109,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép từ, đánh dấu phần vần và ghi ứng viên",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        46,
+        236,
+        617,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đồng vần dù có thanh khác. Dùng cột ghi chú",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        271,
+        630,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cho từ hiếm.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        306,
+        203,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        46,
+        366,
+        153,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ gợi vần được in là “",
+      "x": 45,
+      "baseline_y": 428,
+      "bbox": [
+        44,
+        408,
+        325,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 387,
+      "baseline_y": 428,
+      "bbox": [
+        389,
+        410,
+        406,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

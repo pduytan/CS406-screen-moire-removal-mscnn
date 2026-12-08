@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu hai điện thế nút
+Điện thế đo theo cùng nút chuẩn, còn hiệu điện thế chỉ phụ thuộc sai khác giữa hai nút.
+Nút V₁
+Mốc chung
+Nút V₂
+Thử (5,5), (0,0), (5,0) V rồi phân biệt hiệu điện thế
+và điện thế tuyệt đối theo chuẩn.
+Trình bày thứ tự kiểm: Nút V₁ → Mốc chung → Nút
+V₂.
+Đo từng nút so với cùng điểm nối tham chiếu trên
+mạch giả định. Ghi cực tính và giá trị chỉ báo để
+có thể kiểm dòng biểu thức, kể cả khi một giá trị
+âm. Tạo thêm hai dòng khi đổi điểm mốc theo
+cùng một độ lệch. Khi đọc lại, lập một cột cho giá
+trị mới của từng nút và một cột cho hiệu.
+Mẫu
+V₁ (V)
+V₂ (V)
+A
+5
+5
+B
+0
+0
+C
+5
+0
+Dữ kiện cần phân tích
+Điều kiện là V₁ - V₂ = 0.
+Đặt que tham chiếu của hai kênh tại mốc
+chung. Khi đổi mốc, hai số điện thế có thể
+cùng dịch dù hiệu giữ nguyên. Viết phép
+thử kiểm tra tính bất biến đó và phân biệt
+với việc cả hai số đọc cùng bằng mốc.

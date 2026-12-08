@@ -1,0 +1,834 @@
+{
+  "pair_id": "P017",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F017",
+  "source_content_id": "cs406-pilot40-contextual:C017",
+  "title": "Khoảng cách chỉnh sửa chuỗi",
+  "topic": "Giải thích các thao tác thêm, xóa, thay và truy hồi Levenshtein; chưa tính đáp số target.",
+  "context_type": "prose_slide",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_ba",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "light_warm",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 230,
+    "baseline_y": 513,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKhoảng cách chỉnh sửa chuỗi\nKhoảng cách chỉnh sửa đo số phép thêm, xóa hoặc thay ký tự cần để biến một chuỗi thành chuỗi khác theo\nmô hình chi phí đã chọn. Cần xác định đơn vị ký tự trước khi lập bảng quy hoạch động cho văn bản Unicode.\nD(0,0)\nD(0,1)\nD(0,2)\nD(0,3)\nD(1,0)\nD(1,1)\nD(1,2)\nD(1,3)\nD(2,0)\nD(2,1)\nD(2,2)\nD(2,3)\nĐặt D(i,j) là chi phí nhỏ nhất để biến i đơn vị đầu của\nchuỗi thứ nhất thành j đơn vị đầu của chuỗi thứ hai. Với\nchi phí đơn vị, ta xét ba khả năng cuối: xóa, thêm hoặc\nkhớp/thay. Khởi tạo hàng và cột biên theo độ dài tiền tố.\nĐơn vị có thể là code point hoặc cụm ký tự; hai quy ước\nkhông được trộn trong cùng một phép so sánh.\nDữ kiện cần phân tích\nChuỗi đầu vào s = “{target}”. Hãy tự chọn chuỗi đích t rồi lập\nbảng D cho đúng cặp chuỗi. Không có kết quả khoảng\ncách được in sẵn cho s. Trước khi tính, ghi rõ có chuẩn hóa\nNFC hay không và phép thêm, xóa, thay có cùng chi phí\nhay không.\nPhép cuối\nÔ tham chiếu\nChi phí thêm\nXóa\nD(i-1,j)\n1\nThêm\nD(i,j-1)\n1\nKhớp / thay\nD(i-1,j-1)\n0 hoặc 1\nBảng trên trang chỉ mô tả ba phép chuyển, không phải ma\ntrận đáp án chứa mục từ đầu vào. Trong tính toán, mỗi ô\nphụ thuộc các tiền tố ngắn hơn nên cần duyệt theo thứ tự\nhợp lệ. Lưu đường truy vết nếu muốn giải thích một chuỗi\nthao tác tối ưu; chỉ lưu giá trị cuối chưa cho biết cách biến\nđổi cụ thể và có thể có nhiều đường cùng chi phí.\nBài tập: kiểm hai chuỗi giống nhau, một chuỗi rỗng và\ntrường hợp chỉ cần một thao tác. Đối chiếu phép truy vết\nvới chi phí tổng. Khi gặp chữ có dấu kết hợp, dùng biểu\ndiễn mã ký tự để xem khác biệt nằm ở dữ liệu hay ở thuật\ntoán. Không bỏ dấu để làm kết quả có vẻ gần nhau hơn\nnếu đó không phải quy tắc của bài toán.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P017/v0.png",
+      "transcript_path": "pairs/P017/transcript_v0.txt",
+      "target_text": "ba",
+      "target_ink_bbox": [
+        232,
+        493,
+        261,
+        513
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P017/v1.png",
+      "transcript_path": "pairs/P017/transcript_v1.txt",
+      "target_text": "bà",
+      "target_ink_bbox": [
+        232,
+        492,
+        261,
+        513
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    232,
+    492,
+    261,
+    513
+  ],
+  "roi_bbox": [
+    222,
+    482,
+    271,
+    523
+  ],
+  "roi_path": "pairs/P017/R.png",
+  "delta_mask_path": "pairs/P017/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Khoảng cách chỉnh sửa chuỗi",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        532,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Khoảng cách chỉnh sửa đo số phép thêm, xóa hoặc thay ký tự cần để biến một chuỗi thành chuỗi khác theo",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1212,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mô hình chi phí đã chọn. Cần xác định đơn vị ký tự trước khi lập bảng quy hoạch động cho văn bản Unicode.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1218,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "D(0,0)",
+      "x": 60,
+      "baseline_y": 179,
+      "bbox": [
+        61,
+        165,
+        115,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,1)",
+      "x": 200,
+      "baseline_y": 179,
+      "bbox": [
+        201,
+        165,
+        255,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,2)",
+      "x": 340,
+      "baseline_y": 179,
+      "bbox": [
+        341,
+        165,
+        395,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,3)",
+      "x": 480,
+      "baseline_y": 179,
+      "bbox": [
+        481,
+        165,
+        535,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,0)",
+      "x": 60,
+      "baseline_y": 219,
+      "bbox": [
+        61,
+        205,
+        115,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,1)",
+      "x": 200,
+      "baseline_y": 219,
+      "bbox": [
+        201,
+        205,
+        255,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,2)",
+      "x": 340,
+      "baseline_y": 219,
+      "bbox": [
+        341,
+        205,
+        395,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,3)",
+      "x": 480,
+      "baseline_y": 219,
+      "bbox": [
+        481,
+        205,
+        535,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,0)",
+      "x": 60,
+      "baseline_y": 259,
+      "bbox": [
+        61,
+        245,
+        115,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,1)",
+      "x": 200,
+      "baseline_y": 259,
+      "bbox": [
+        201,
+        245,
+        255,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,2)",
+      "x": 340,
+      "baseline_y": 259,
+      "bbox": [
+        341,
+        245,
+        395,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,3)",
+      "x": 480,
+      "baseline_y": 259,
+      "bbox": [
+        481,
+        245,
+        535,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đặt D(i,j) là chi phí nhỏ nhất để biến i đơn vị đầu của",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        31,
+        297,
+        562,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chuỗi thứ nhất thành j đơn vị đầu của chuỗi thứ hai. Với",
+      "x": 31,
+      "baseline_y": 339,
+      "bbox": [
+        32,
+        322,
+        589,
+        343
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chi phí đơn vị, ta xét ba khả năng cuối: xóa, thêm hoặc",
+      "x": 31,
+      "baseline_y": 364,
+      "bbox": [
+        32,
+        347,
+        582,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khớp/thay. Khởi tạo hàng và cột biên theo độ dài tiền tố.",
+      "x": 31,
+      "baseline_y": 389,
+      "bbox": [
+        32,
+        372,
+        596,
+        393
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị có thể là code point hoặc cụm ký tự; hai quy ước",
+      "x": 31,
+      "baseline_y": 414,
+      "bbox": [
+        31,
+        397,
+        589,
+        418
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không được trộn trong cùng một phép so sánh.",
+      "x": 31,
+      "baseline_y": 439,
+      "bbox": [
+        32,
+        423,
+        501,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 477,
+      "bbox": [
+        33,
+        458,
+        271,
+        482
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cách được in sẵn cho s. Trước khi tính, ghi rõ có chuẩn hóa",
+      "x": 31,
+      "baseline_y": 562,
+      "bbox": [
+        32,
+        545,
+        617,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "NFC hay không và phép thêm, xóa, thay có cùng chi phí",
+      "x": 31,
+      "baseline_y": 587,
+      "bbox": [
+        32,
+        571,
+        593,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hay không.",
+      "x": 31,
+      "baseline_y": 612,
+      "bbox": [
+        32,
+        596,
+        142,
+        616
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phép cuối",
+      "x": 661,
+      "baseline_y": 177,
+      "bbox": [
+        662,
+        160,
+        757,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô tham chiếu",
+      "x": 847,
+      "baseline_y": 177,
+      "bbox": [
+        848,
+        158,
+        980,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chi phí thêm",
+      "x": 1051,
+      "baseline_y": 177,
+      "bbox": [
+        1052,
+        161,
+        1179,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xóa",
+      "x": 661,
+      "baseline_y": 215,
+      "bbox": [
+        661,
+        199,
+        698,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D(i-1,j)",
+      "x": 847,
+      "baseline_y": 215,
+      "bbox": [
+        848,
+        200,
+        915,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 1051,
+      "baseline_y": 215,
+      "bbox": [
+        1053,
+        200,
+        1062,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thêm",
+      "x": 661,
+      "baseline_y": 253,
+      "bbox": [
+        660,
+        237,
+        716,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D(i,j-1)",
+      "x": 847,
+      "baseline_y": 253,
+      "bbox": [
+        848,
+        238,
+        915,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 1051,
+      "baseline_y": 253,
+      "bbox": [
+        1053,
+        238,
+        1062,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khớp / thay",
+      "x": 661,
+      "baseline_y": 291,
+      "bbox": [
+        662,
+        275,
+        776,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D(i-1,j-1)",
+      "x": 847,
+      "baseline_y": 291,
+      "bbox": [
+        848,
+        276,
+        935,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 hoặc 1",
+      "x": 1051,
+      "baseline_y": 291,
+      "bbox": [
+        1052,
+        275,
+        1135,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bảng trên trang chỉ mô tả ba phép chuyển, không phải ma",
+      "x": 655,
+      "baseline_y": 331,
+      "bbox": [
+        656,
+        314,
+        1242,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trận đáp án chứa mục từ đầu vào. Trong tính toán, mỗi ô",
+      "x": 655,
+      "baseline_y": 356,
+      "bbox": [
+        655,
+        339,
+        1222,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phụ thuộc các tiền tố ngắn hơn nên cần duyệt theo thứ tự",
+      "x": 655,
+      "baseline_y": 381,
+      "bbox": [
+        656,
+        363,
+        1238,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hợp lệ. Lưu đường truy vết nếu muốn giải thích một chuỗi",
+      "x": 655,
+      "baseline_y": 406,
+      "bbox": [
+        656,
+        389,
+        1232,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thao tác tối ưu; chỉ lưu giá trị cuối chưa cho biết cách biến",
+      "x": 655,
+      "baseline_y": 431,
+      "bbox": [
+        655,
+        414,
+        1238,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đổi cụ thể và có thể có nhiều đường cùng chi phí.",
+      "x": 655,
+      "baseline_y": 456,
+      "bbox": [
+        656,
+        439,
+        1150,
+        460
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: kiểm hai chuỗi giống nhau, một chuỗi rỗng và",
+      "x": 655,
+      "baseline_y": 490,
+      "bbox": [
+        656,
+        473,
+        1199,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trường hợp chỉ cần một thao tác. Đối chiếu phép truy vết",
+      "x": 655,
+      "baseline_y": 515,
+      "bbox": [
+        655,
+        498,
+        1226,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "với chi phí tổng. Khi gặp chữ có dấu kết hợp, dùng biểu",
+      "x": 655,
+      "baseline_y": 540,
+      "bbox": [
+        655,
+        523,
+        1209,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "diễn mã ký tự để xem khác biệt nằm ở dữ liệu hay ở thuật",
+      "x": 655,
+      "baseline_y": 565,
+      "bbox": [
+        656,
+        547,
+        1236,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "toán. Không bỏ dấu để làm kết quả có vẻ gần nhau hơn",
+      "x": 655,
+      "baseline_y": 590,
+      "bbox": [
+        655,
+        573,
+        1209,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nếu đó không phải quy tắc của bài toán.",
+      "x": 655,
+      "baseline_y": 615,
+      "bbox": [
+        656,
+        597,
+        1059,
+        619
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1218,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        48,
+        151,
+        608,
+        271
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        297,
+        596,
+        443
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        458,
+        617,
+        616
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        314,
+        1242,
+        460
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        473,
+        1236,
+        619
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://web.stanford.edu/~jurafsky/slp3/2.pdf"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P017/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P017/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P017/target_alpha_v0.png",
+        "sources/P017/target_alpha_v1.png"
+      ],
+      "target_color": "#3b342b"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7062847222222223,
+        "coverage_70_80": true,
+        "M_pixels": 20,
+        "R_pixels": 2009,
+        "visible_word_count": 376,
+        "drawn_text_runs": 53,
+        "table_cells": 12,
+        "column_heights": [
+          473,
+          476
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Khoảng cách chỉnh sửa chuỗi",
+      "actual_layout_template": "formula_table"
+    }
+  }
+}

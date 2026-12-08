@@ -1,0 +1,687 @@
+{
+  "pair_id": "P134",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 220,
+    "baseline_y": 372,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      224,
+      361,
+      235,
+      364
+    ],
+    [
+      222,
+      356,
+      237,
+      365
+    ]
+  ],
+  "allowed_target_bbox": [
+    222,
+    356,
+    237,
+    365
+  ],
+  "roi_bbox": [
+    212,
+    346,
+    247,
+    375
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu phần dư của hai phép đo\nPhần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán.\ne₁\ne₂\nx\ny\nDữ kiện cần phân tích\nXét phần dư r₁ {target} r₂ = 0.\nHai phần dư bằng nhau có thể cùng lệch so với\nchuẩn. Khi đánh giá độ chệch của từng thiết\nbị, giữ bảng giá trị đo và chuẩn ban đầu cùng\nvới kết quả kiểm. Với nhiều lần đo, nên xét sự\nthay đổi theo thời điểm thay vì diễn giải chung\ntừ một cặp số.\nLần\nPhần dư r₁\nPhần dư r₂\nA\n+1 mm\n+1 mm\nB\n0 mm\n0 mm\nC\n+1 mm\n−1 mm\nDùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải\nđiều kiện cho mỗi cặp.\nPhần dư có dấu bằng giá trị đo trừ giá trị tham\nchiếu. Hai thiết bị dùng chung chuẩn và đơn\nvị. Điền kết luận từng dòng dựa vào chính biểu\nthức đã giao, rồi nêu dòng nào giúp phân biệt\nhai cách kiểm.\nTrình bày thứ tự kiểm: Đọc chuẩn → Tính phần\ndư → Ghi kết luận.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        937,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        133,
+        605,
+        281
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        312,
+        326,
+        377
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        398,
+        620,
+        574
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        295,
+        1233,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        373,
+        1241,
+        514
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        540,
+        1234,
+        596
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu phần dư của hai phép đo",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        630,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        937,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "e₁",
+      "x": 220,
+      "baseline_y": 166,
+      "bbox": [
+        221,
+        155,
+        239,
+        166
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e₂",
+      "x": 350,
+      "baseline_y": 226,
+      "bbox": [
+        351,
+        215,
+        369,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x",
+      "x": 593,
+      "baseline_y": 281,
+      "bbox": [
+        593,
+        271,
+        603,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 31,
+      "baseline_y": 152,
+      "bbox": [
+        31,
+        142,
+        42,
+        156
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        312,
+        271,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét phần dư r₁ ",
+      "x": 31,
+      "baseline_y": 372,
+      "bbox": [
+        31,
+        352,
+        211,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " r₂ = 0.",
+      "x": 239,
+      "baseline_y": 372,
+      "bbox": [
+        249,
+        354,
+        326,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai phần dư bằng nhau có thể cùng lệch so với",
+      "x": 31,
+      "baseline_y": 419,
+      "bbox": [
+        33,
+        398,
+        620,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuẩn. Khi đánh giá độ chệch của từng thiết",
+      "x": 31,
+      "baseline_y": 449,
+      "bbox": [
+        32,
+        428,
+        587,
+        454
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bị, giữ bảng giá trị đo và chuẩn ban đầu cùng",
+      "x": 31,
+      "baseline_y": 479,
+      "bbox": [
+        33,
+        458,
+        601,
+        484
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "với kết quả kiểm. Với nhiều lần đo, nên xét sự",
+      "x": 31,
+      "baseline_y": 509,
+      "bbox": [
+        31,
+        488,
+        605,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thay đổi theo thời điểm thay vì diễn giải chung",
+      "x": 31,
+      "baseline_y": 539,
+      "bbox": [
+        31,
+        517,
+        616,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "từ một cặp số.",
+      "x": 31,
+      "baseline_y": 569,
+      "bbox": [
+        31,
+        549,
+        209,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lần",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        133,
+        695,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phần dư r₁",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        133,
+        950,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phần dư r₂",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        133,
+        1154,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "+1 mm",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        920,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "+1 mm",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1053,
+        173,
+        1124,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mm",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        903,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mm",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1107,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "+1 mm",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        849,
+        249,
+        920,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "−1 mm",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1053,
+        249,
+        1124,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        295,
+        1233,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện cho mỗi cặp.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        325,
+        935,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phần dư có dấu bằng giá trị đo trừ giá trị tham",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        657,
+        373,
+        1237,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu. Hai thiết bị dùng chung chuẩn và đơn",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        656,
+        403,
+        1211,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vị. Điền kết luận từng dòng dựa vào chính biểu",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        655,
+        433,
+        1241,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thức đã giao, rồi nêu dòng nào giúp phân biệt",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        655,
+        464,
+        1229,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai cách kiểm.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        493,
+        834,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc chuẩn → Tính phần",
+      "x": 655,
+      "baseline_y": 561,
+      "bbox": [
+        654,
+        540,
+        1234,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dư → Ghi kết luận.",
+      "x": 655,
+      "baseline_y": 591,
+      "bbox": [
+        656,
+        571,
+        881,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5803689236111111,
+    "coverage_70_80": false,
+    "M_pixels": 91,
+    "R_pixels": 1015,
+    "visible_word_count": 205,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      457,
+      479
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc chuẩn",
+      "Tính phần dư",
+      "Ghi kết luận"
+    ],
+    "table": {
+      "headers": [
+        "Lần",
+        "Phần dư r₁",
+        "Phần dư r₂"
+      ],
+      "rows": [
+        [
+          "A",
+          "+1 mm",
+          "+1 mm"
+        ],
+        [
+          "B",
+          "0 mm",
+          "0 mm"
+        ],
+        [
+          "C",
+          "+1 mm",
+          "−1 mm"
+        ]
+      ]
+    },
+    "analysis": "Phần dư có dấu bằng giá trị đo trừ giá trị tham chiếu. Hai thiết bị dùng chung chuẩn và đơn vị. Điền kết luận từng dòng dựa vào chính biểu thức đã giao, rồi nêu dòng nào giúp phân biệt hai cách kiểm.",
+    "detail": "Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm thay vì diễn giải chung từ một cặp số.",
+    "intro": "Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán.",
+    "figure": "vectors",
+    "concept": "Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp.",
+    "task": "Xét phần dư r₁ {target} r₂ = 0.",
+    "practice": "Trình bày thứ tự kiểm: Đọc chuẩn → Tính phần dư → Ghi kết luận."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "b268a00011c0b7c8b841027c6c2cbc8c1361f047a0025fa79aa260639cce736a",
+    "v1.png": "4aa6c3f155d1ae1ef1495e23820e658c9241d7326c4e35a2b04f395c212f71e8",
+    "R.png": "7c8f72f72b3d581e9dd6a8ab78c6893b261080088f5097f1bb09bc5c249226f7",
+    "M.png": "710a3087cfa84448305c9b6c89d43918c4f2a8873e2fde34b150fbe6b7070251",
+    "common_canvas.png": "dc0418438c2e470db2f0774a737831059c49db5b5858e68658b1118dc9f18f2d",
+    "target_alpha_v0.png": "04ef5dbeadd6907dce6b1ed00d0e5ba59e211be3b695e1b063e6ae3146cb988e",
+    "target_alpha_v1.png": "e0d56b6171e150899526b4332fb414b7e9b5fd991101e55033afca248c0d0eb1",
+    "transcript_v0.txt": "99b57e84e3ed36acfab9d92a03183e27c6ba29badedfc0e79df96a9e729de2b2",
+    "transcript_v1.txt": "e4782481d89e18ffe0b4feeb0f3f00942f2dc20a1e1c8f3f957c103e777ca6ef"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F134",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    37,
+    168,
+    421,
+    552
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

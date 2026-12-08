@@ -1,0 +1,25 @@
+LẬP TRÌNH VÀ HỆ THỐNG
+Đưa dòng log đủ thời lượng vào nhật ký kiểm
+Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+L1
+249 ms
+Tác vụ đọc
+L2
+250 ms
+Tác vụ ghi
+L3
+251 ms
+Tác vụ sao
+Việc cần làm
+Giải thích tác vụ 249, 250 và 251 ms theo
+điều kiện. Chuỗi trong mã là giá trị lưu để
+bài tập đọc lại.
+Đoạn cấu hình
+rule = "duration_ms ≥ 250"
+Đối chiếu phép đo hoặc bản ghi
+Phần thu log giữ cả mốc đầu và cuối; cần đo cùng đồng hồ trong một tiến trình để tránh sai
+đơn vị.

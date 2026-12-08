@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Kiểm kích cỡ nhóm bảng điều khiển plugin",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "rule = \"columns {target} 5\"",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Áp điều kiện cho số cột hiện của từng widget. Giải thích cách bố trí của C2 dựa trên ký hiệu trong cấu hình.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 7,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "3ffe63cb479863926a26917b57abeb0ebd622831edf63a81779ad2700c0fb908"
+    },
+    "content": {
+      "intro": "Trang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn được lưu trong cấu hình.",
+      "task": "rule = \"columns {target} 5\"",
+      "analysis": "Áp điều kiện cho số cột hiện của từng widget. Giải thích cách bố trí của C2 dựa trên ký hiệu trong cấu hình.",
+      "data": [
+        [
+          "C1",
+          "4 cột hiện",
+          "Không có cột ẩn"
+        ],
+        [
+          "C2",
+          "5 cột hiện",
+          "1 ẩn, tổng 6 cột"
+        ],
+        [
+          "C3",
+          "6 cột hiện",
+          "Không có cột ẩn"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-058",
+    "reservation_id": "TEST-058",
+    "source_line": 58,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F058",
+    "source_content_id": "cs406-test100-v1:C058",
+    "split": "test",
+    "revision": 2,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "rule = \"columns {target} 5\"",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "code_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Kiểm kích cỡ nhóm bảng điều khiển plugin",
+      "Trang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn được lưu trong cấu hình.",
+      "rule = \"columns {target} 5\"",
+      "Áp điều kiện cho số cột hiện của từng widget. Giải thích cách bố trí của C2 dựa trên ký hiệu trong cấu hình.",
+      "C1, 4 cột hiện, Không có cột ẩn",
+      "C2, 5 cột hiện, 1 ẩn, tổng 6 cột",
+      "C3, 6 cột hiện, Không có cột ẩn"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Kiểm kích cỡ nhóm bảng điều khiển plugin\nTrang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn được lưu trong cấu hình.\nrule = \"columns < 5\"\nÁp điều kiện cho số cột hiện của từng widget. Giải thích cách bố trí của C2 dựa trên ký hiệu trong cấu hình.\nC1, 4 cột hiện, Không có cột ẩn\nC2, 5 cột hiện, 1 ẩn, tổng 6 cột\nC3, 6 cột hiện, Không có cột ẩn",
+      "v1": "Kiểm kích cỡ nhóm bảng điều khiển plugin\nTrang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn được lưu trong cấu hình.\nrule = \"columns ≤ 5\"\nÁp điều kiện cho số cột hiện của từng widget. Giải thích cách bố trí của C2 dựa trên ký hiệu trong cấu hình.\nC1, 4 cột hiện, Không có cột ẩn\nC2, 5 cột hiện, 1 ẩn, tổng 6 cột\nC3, 6 cột hiện, Không có cột ẩn"
+    },
+    "source_review": {
+      "pair_id": "TEST-058",
+      "revision": 2,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để kiểm kích cỡ nhóm bảng điều khiển của plugin. Đã đối chiếu với P087 (Ký hiệu hạng mục của mẫu phân tầng), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-051 (Rà số cửa sổ đang mở khi đổi bàn làm việc).",
+      "nearest": {
+        "train": {
+          "pair_id": "P087",
+          "score": 0.029973,
+          "title": "Ký hiệu hạng mục của mẫu phân tầng",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ký hiệu hạng mục của mẫu phân tầng Tên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa. Tạo tầng Lấy mẫu Tổng hợp Tên tầng là mã phân loại. Kích thước tầng và cỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy. Bảng mã giúp tách hai nhóm ngay cả khi một tên nhóm được đổi cách trình bày. Tính tỷ lệ lấy của A và B theo quy mô từng tầng. Nếu cần gộp một đại lư"
+        },
+        "val": {
+          "pair_id": "VAL-033",
+          "score": 0.022783,
+          "title": "Cân đối hai tải đặt trên cầu cân",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+        },
+        "test": {
+          "pair_id": "TEST-051",
+          "score": 0.037163,
+          "title": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+          "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Rà số cửa sổ đang mở khi đổi bàn làm việc Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B C1 8 cửa sổ Bàn X C2 9 cửa sổ Bàn Y C3 10 cửa sổ Bàn Z Việc cần làm Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc t"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P087",
+            "score": 0.029973,
+            "title": "Ký hiệu hạng mục của mẫu phân tầng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ký hiệu hạng mục của mẫu phân tầng Tên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa. Tạo tầng Lấy mẫu Tổng hợp Tên tầng là mã phân loại. Kích thước tầng và cỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy. Bảng mã giúp tách hai nhóm ngay cả khi một tên nhóm được đổi cách trình bày. Tính tỷ lệ lấy của A và B theo quy mô từng tầng. Nếu cần gộp một đại lư"
+          },
+          {
+            "pair_id": "P046",
+            "score": 0.029086,
+            "title": "Khớp hai hệ số phổ thực",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+          },
+          {
+            "pair_id": "P085",
+            "score": 0.028855,
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ thành phần liên thông đủ lớn Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông. Tìm thành phần Đếm pixel Giữ vùng Dữ kiện cần phân tích Giữ vùng khi diện tích A {target} 32 px². Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các n"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "score": 0.022783,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.02015,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.019975,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-051",
+            "score": 0.037163,
+            "title": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Rà số cửa sổ đang mở khi đổi bàn làm việc Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B C1 8 cửa sổ Bàn X C2 9 cửa sổ Bàn Y C3 10 cửa sổ Bàn Z Việc cần làm Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc t"
+          },
+          {
+            "pair_id": "TEST-070",
+            "score": 0.036654,
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+          },
+          {
+            "pair_id": "TEST-080",
+            "score": 0.035621,
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 7,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "3ffe63cb479863926a26917b57abeb0ebd622831edf63a81779ad2700c0fb908"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 2,
+    "crop_xyxy": [
+      671,
+      231,
+      1055,
+      615
+    ],
+    "roi_bbox": [
+      845,
+      403,
+      881,
+      443
+    ],
+    "roi_xyxy_in_crop": [
+      174,
+      172,
+      210,
+      212
+    ],
+    "coverage": 0.38335286458333334,
+    "target_anchor": {
+      "x": 853,
+      "baseline_y": 433,
+      "align": "left"
+    },
+    "inputs_sha256": "3ffe63cb479863926a26917b57abeb0ebd622831edf63a81779ad2700c0fb908"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nKiểm kích cỡ nhóm bảng điều khiển plugin\nTrang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn\nđược lưu trong cấu hình.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nC1\n4 cột hiện\nKhông có cột ẩn\nC2\n5 cột hiện\n1 ẩn, tổng 6 cột\nC3\n6 cột hiện\nKhông có cột ẩn\nViệc cần làm\nÁp điều kiện cho số cột hiện của từng\nwidget. Giải thích cách bố trí của C2 dựa\ntrên ký hiệu trong cấu hình.\nĐoạn cấu hình\nrule = \"columns {target} 5\"\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      671,
+      231,
+      1055,
+      615
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm kích cỡ nhóm bảng điều khiển plugin",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        722,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Trang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1209,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "được lưu trong cấu hình.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        335,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C1",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        76,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 cột hiện",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        280,
+        335,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không có cột ẩn",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        279,
+        600,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C2",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        76,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 cột hiện",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        318,
+        335,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 ẩn, tổng 6 cột",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        443,
+        317,
+        599,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C3",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        77,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 cột hiện",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        356,
+        335,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không có cột ẩn",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        355,
+        600,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Áp điều kiện cho số cột hiện của từng",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        677,
+        233,
+        1160,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "widget. Giải thích cách bố trí của C2 dựa",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        678,
+        271,
+        1199,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trên ký hiệu trong cấu hình.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        677,
+        306,
+        1032,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        677,
+        368,
+        834,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rule = \"columns ",
+      "x": 677,
+      "baseline_y": 433,
+      "bbox": [
+        678,
+        419,
+        840,
+        433
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " 5\"",
+      "x": 872,
+      "baseline_y": 433,
+      "bbox": [
+        884,
+        420,
+        902,
+        433
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    }
+  ]
+}

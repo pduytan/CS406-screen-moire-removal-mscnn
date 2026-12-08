@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Xác định biến cố từ tổng hai thẻ
+Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập.
+Rút một thẻ mỗi hộp
+Cộng điểm
+Đếm kết quả
+Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7.
+Đếm kết quả thuộc A, xét riêng tổng đúng 10.
+Dữ kiện cần phân tích
+Biến cố A xảy ra nếu tổng S ≤ 10.
+Rút đều một thẻ từ mỗi hộp, với hai lượt rút
+độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp
+để các tổ hợp đều có trọng số bằng nhau.
+Gạch dưới các cặp thỏa điều kiện, sau đó chia
+số cặp được chọn cho sáu.
+Hộp A
+Hộp B
+Tổng S
+3
+5 / 6 / 7
+8 / 9 / 10
+4
+5 / 6 / 7
+9 / 10 / 11
+Cả hai
+Sáu kết quả
+Rà hai tổng bằng
+10
+Trình bày thứ tự kiểm: Rút một thẻ mỗi hộp →
+Cộng điểm → Đếm kết quả.
+Cùng tổng điểm có thể do nhiều cặp thẻ tạo
+ra. Khi lập bảng phân phối theo tổng, cộng tần
+suất của các cặp có chung số điểm. Kiểm tổng
+xác suất của phân phối và mô tả riêng việc xử
+lý các tổ hợp nằm đúng tại ngưỡng.

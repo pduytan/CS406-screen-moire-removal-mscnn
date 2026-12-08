@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Tốc độ quay gương trên máy quét thử",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Gương quét chạy {target} vòng/s.",
+    "target_values": [
+      "1.26",
+      "126"
+    ],
+    "learning_goal": "Tính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 22,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "d2319c04c8bcc1d8f52860de0f14d474d77737cda4032834090b4fe81bae7310"
+    },
+    "content": {
+      "intro": "Một cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây.",
+      "task": "Gương quét chạy {target} vòng/s.",
+      "analysis": "Tính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm.",
+      "data": [
+        [
+          "Mỗi vòng",
+          "60 xung",
+          "Quy ước"
+        ],
+        [
+          "Cửa đo",
+          "5 s",
+          "Cố định"
+        ],
+        [
+          "Tần số",
+          "Cần tính",
+          "Hz"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-030",
+    "reservation_id": "TEST-030",
+    "source_line": 30,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F030",
+    "source_content_id": "cs406-test100-v1:C030",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Gương quét chạy {target} vòng/s.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "prose_slide_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tốc độ quay gương trên máy quét thử",
+      "Một cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây.",
+      "Gương quét chạy {target} vòng/s.",
+      "Tính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm.",
+      "Mỗi vòng, 60 xung, Quy ước",
+      "Cửa đo, 5 s, Cố định",
+      "Tần số, Cần tính, Hz"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tốc độ quay gương trên máy quét thử\nMột cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây.\nGương quét chạy 1.26 vòng/s.\nTính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm.\nMỗi vòng, 60 xung, Quy ước\nCửa đo, 5 s, Cố định\nTần số, Cần tính, Hz",
+      "v1": "Tốc độ quay gương trên máy quét thử\nMột cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây.\nGương quét chạy 126 vòng/s.\nTính nhịp xung mỗi giây và số xung dự kiến trong cửa đo. Đặt ngưỡng đọc theo độ phân giải bộ đếm.\nMỗi vòng, 60 xung, Quy ước\nCửa đo, 5 s, Cố định\nTần số, Cần tính, Hz"
+    },
+    "source_review": {
+      "pair_id": "TEST-030",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đổi tốc độ quay của gương quét thành thông số lần quét. Đã đối chiếu với P076 (Tốc độ tải bàn giao số liệu), VAL-011 (Hiệu chỉnh tốc độ tua phim thí nghiệm), TEST-038 (Góc vặn vít trên gá đo biến dạng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P076",
+          "score": 0.033048,
+          "title": "Tốc độ tải bàn giao số liệu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tốc độ tải bàn giao số liệu Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng. Chốt đầu Đếm nhận Chốt cuối Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn tất và mô tả ảnh hưởng của một lượt retry. Mức tải được tính bằng số bản ghi hoàn tất chia số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ đếm một bản ghi thành công theo quy tắc của báo cáo. Lượt gọi"
+        },
+        "val": {
+          "pair_id": "VAL-011",
+          "score": 0.032776,
+          "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hiệu chỉnh tốc độ tua phim thí nghiệm Một phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Mở 120 Lá 1 Giao 360 Lá 2 Dừng 720 Lá 3 Việc cần làm So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem. Dữ kiện của bài Tốc độ tua thử là {target} khung/s. Đ"
+        },
+        "test": {
+          "pair_id": "TEST-038",
+          "score": 0.032686,
+          "title": "Góc vặn vít trên gá đo biến dạng",
+          "text_preview": "Góc vặn vít trên gá đo biến dạng Vít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay. Góc quay thước đĩa là {target}°. Quy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó. Một vòng, 360°, 2 mm Nửa vòng, 180°, 1 mm Lần kiểm, Theo đề, Cần tính"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P076",
+            "score": 0.033048,
+            "title": "Tốc độ tải bàn giao số liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tốc độ tải bàn giao số liệu Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng. Chốt đầu Đếm nhận Chốt cuối Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn tất và mô tả ảnh hưởng của một lượt retry. Mức tải được tính bằng số bản ghi hoàn tất chia số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ đếm một bản ghi thành công theo quy tắc của báo cáo. Lượt gọi"
+          },
+          {
+            "pair_id": "P145",
+            "score": 0.032694,
+            "title": "Phân loại rung theo biên độ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân loại rung theo biên độ RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương. e₁ e₂ x y Dữ kiện cần phân tích Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s. Một đỉnh tức thời và RMS mô tả hai đặc trưng khác nhau. Ví dụ có thể có một xung ngắn cao trong cửa sổ còn lại yên. Nếu so cửa sổ mới, ghi cả tần số lấy mẫu, hướng cảm biến và khoảng thời gian đã dùng đ"
+          },
+          {
+            "pair_id": "P084",
+            "score": 0.030252,
+            "title": "Phơi sáng cảm biến ảnh",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phơi sáng cảm biến ảnh Thời gian tích lũy ảnh hưởng cả mức sáng và độ nhòe đối với vật chuyển động. Thời gian tăng Mốc mở Tích lũy Giữ ISO và khẩu cố định, tính độ dịch của vật đi 100 px/s trong khoảng phơi đã cho. Khi giữ nguyên tốc độ dịch trên ảnh, kéo dài khoảng tích lũy làm tăng quãng đường. Chỉ so độ nhòe giữa các ảnh có cùng kích thước hiển thị. Dùng tốc độ trên ảnh chứ không đưa"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-011",
+            "score": 0.032776,
+            "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hiệu chỉnh tốc độ tua phim thí nghiệm Một phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Mở 120 Lá 1 Giao 360 Lá 2 Dừng 720 Lá 3 Việc cần làm So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem. Dữ kiện của bài Tốc độ tua thử là {target} khung/s. Đ"
+          },
+          {
+            "pair_id": "VAL-015",
+            "score": 0.027219,
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Thiết lập tốc độ đọc bộ dữ liệu âm Một tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 295 kB Mở ngay B 590 kB Mở ngay C 1180 kB Có độ trễ Việc cần làm Ước tính số giây cần cho một khối 590 kilobyte ở tốc độ đã ghi. Tính riêng thời gian đọc dữ liệu và thời gian đợi mở tệp. Đoạn cấu hình rate_kb = {target} Đối chi"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.026879,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-038",
+            "score": 0.032686,
+            "title": "Góc vặn vít trên gá đo biến dạng",
+            "text_preview": "Góc vặn vít trên gá đo biến dạng Vít có bước ren cố định 2 mm mỗi vòng, cho phép suy dịch chuyển dọc trục từ góc quay. Góc quay thước đĩa là {target}°. Quy đổi góc thành phần của một vòng rồi tính dịch chuyển. Chọn thước phù hợp với mức dịch chuyển đó. Một vòng, 360°, 2 mm Nửa vòng, 180°, 1 mm Lần kiểm, Theo đề, Cần tính"
+          },
+          {
+            "pair_id": "TEST-085",
+            "score": 0.024334,
+            "title": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+            "text_preview": "So số frame hoạt ảnh bị loại giữa hai tốc độ Ứng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10 giây kể từ lần bắt đầu. label = \"skipped_fast {target} skipped_slow\" Thay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác. K1, 32, 30 K2, 46, 46 K3, 35, 38"
+          },
+          {
+            "pair_id": "TEST-035",
+            "score": 0.024163,
+            "title": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+            "text_preview": "Thời gian tích lũy phiếu nhận nhiệt tự ghi Tấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W. Thiết bị tích lũy trong {target} s. Tính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định. Mức A, 1 W, Đối chứng Mức B, 2 W, Tính chính Mức C, 3 W, Thử nhạy"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 22,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "d2319c04c8bcc1d8f52860de0f14d474d77737cda4032834090b4fe81bae7310"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      731,
+      203,
+      1115,
+      587
+    ],
+    "roi_bbox": [
+      892,
+      378,
+      954,
+      413
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      175,
+      223,
+      210
+    ],
+    "coverage": 0.33706163194444444,
+    "target_anchor": {
+      "x": 900,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "inputs_sha256": "d2319c04c8bcc1d8f52860de0f14d474d77737cda4032834090b4fe81bae7310"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nTốc độ quay gương trên máy quét thử\nMột cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nMỗi vòng\n60 xung\nQuy ước\nCửa đo\n5 s\nCố định\nTần số\nCần tính\nHz\nViệc cần làm\nTính nhịp xung mỗi giây và số xung dự\nkiến trong cửa đo. Đặt ngưỡng đọc theo\nđộ phân giải bộ đếm.\nDữ kiện của bài\nGương quét chạy {target} vòng/s.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      731,
+      203,
+      1115,
+      587
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tốc độ quay gương trên máy quét thử",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        654,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một cảm biến cho 60 xung đều trong mỗi vòng. Máy ghi số xung nhận được trong 5 giây.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1116,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mỗi vòng",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        248,
+        140,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "60 xung",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        249,
+        318,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy ước",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        248,
+        523,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cửa đo",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        286,
+        121,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 s",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        287,
+        266,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cố định",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        285,
+        516,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tần số",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        50,
+        323,
+        116,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        238,
+        323,
+        320,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hz",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        325,
+        466,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính nhịp xung mỗi giây và số xung dự",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        676,
+        203,
+        1179,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "kiến trong cửa đo. Đặt ngưỡng đọc theo",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        679,
+        239,
+        1192,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "độ phân giải bộ đếm.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        678,
+        274,
+        951,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        679,
+        350,
+        847,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gương quét chạy ",
+      "x": 677,
+      "baseline_y": 403,
+      "bbox": [
+        678,
+        383,
+        891,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " vòng/s.",
+      "x": 945,
+      "baseline_y": 403,
+      "bbox": [
+        953,
+        383,
+        1042,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

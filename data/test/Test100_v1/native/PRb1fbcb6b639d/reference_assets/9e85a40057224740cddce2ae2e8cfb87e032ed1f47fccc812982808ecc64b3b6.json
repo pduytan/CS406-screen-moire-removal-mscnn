@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Đọc hai áp suất khi test máy nén mô phỏng",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Hiển thị p_mở {target} p_đóng.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Ở mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 10,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "c285b6e95421805bd7e3468f36bf9fb3eba0d362bec048f70097aa1860be77aa"
+    },
+    "content": {
+      "intro": "Cùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị trước khi đối chiếu.",
+      "task": "note = \"Hiển thị p_mở {target} p_đóng.\"",
+      "analysis": "Ở mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất.",
+      "data": [
+        [
+          "Ca 1",
+          "26 kPa",
+          "29 kPa"
+        ],
+        [
+          "Ca 2",
+          "30 kPa",
+          "30 kPa"
+        ],
+        [
+          "Ca 3",
+          "35 kPa",
+          "34 kPa"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-099",
+    "reservation_id": "TEST-099",
+    "source_line": 99,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F099",
+    "source_content_id": "cs406-test100-v1:C099",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "note = \"Hiển thị p_mở {target} p_đóng.\"",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "code_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đọc hai áp suất khi test máy nén mô phỏng",
+      "Cùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị trước khi đối chiếu.",
+      "note = \"Hiển thị p_mở {target} p_đóng.\"",
+      "Ở mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất.",
+      "Ca 1, 26 kPa, 29 kPa",
+      "Ca 2, 30 kPa, 30 kPa",
+      "Ca 3, 35 kPa, 34 kPa"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đọc hai áp suất khi test máy nén mô phỏng\nCùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị trước khi đối chiếu.\nnote = \"Hiển thị p_mở - p_đóng.\"\nỞ mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất.\nCa 1, 26 kPa, 29 kPa\nCa 2, 30 kPa, 30 kPa\nCa 3, 35 kPa, 34 kPa",
+      "v1": "Đọc hai áp suất khi test máy nén mô phỏng\nCùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị trước khi đối chiếu.\nnote = \"Hiển thị p_mở = p_đóng.\"\nỞ mỗi lượt dùng phép toán hoặc quan hệ được in. Ghi phụ chú nếu có hai trạng thái khác nhưng cùng áp suất.\nCa 1, 26 kPa, 29 kPa\nCa 2, 30 kPa, 30 kPa\nCa 3, 35 kPa, 34 kPa"
+    },
+    "source_review": {
+      "pair_id": "TEST-099",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc hai áp suất trong mô phỏng máy nén ở từng ca thử. Đã đối chiếu với P144 (Dung sai sai số đồng hồ áp), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-076 (So góc mở hai thước trong bản ghi sai lệch cơ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P144",
+          "score": 0.042725,
+          "title": "Dung sai sai số đồng hồ áp",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+        },
+        "val": {
+          "pair_id": "VAL-040",
+          "score": 0.050854,
+          "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+        },
+        "test": {
+          "pair_id": "TEST-076",
+          "score": 0.039726,
+          "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+          "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P144",
+            "score": 0.042725,
+            "title": "Dung sai sai số đồng hồ áp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+          },
+          {
+            "pair_id": "P095",
+            "score": 0.0382,
+            "title": "Tên trạng thái trong máy hữu hạn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tên trạng thái trong máy hữu hạn Tên là mã do thiết kế chọn, còn chuyển trạng thái phụ thuộc sự kiện và bảng chuyển. def next_state(table, state, event): return table.get((state, event)) Nhận sự kiện Tra chuyển Ghi trạng thái Dùng tên trạng thái “{target}”. Bảng chuyển lưu cặp trạng thái hiện tại và sự kiện. Tên hiển thị dùng để đối chiếu, còn ID nội bộ dùng làm khóa truy vết. Khi đổi c"
+          },
+          {
+            "pair_id": "P077",
+            "score": 0.034107,
+            "title": "Tỷ lệ hoàn thành trên dashboard",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tỷ lệ hoàn thành trên dashboard Giá trị 0–100 biểu diễn phần trăm, không phải tỷ lệ 0–1. Cần giữ đơn vị ở schema và báo cáo. Đếm hoàn tất Chia tổng Hiển thị % Giữ cùng mẫu số khi so hai nhóm trong bài, sau đó lập thêm một trường hợp nhóm có tổng khác. Khi bảng hiển thị phần trăm, việc nhân tỷ lệ thô với một trăm chỉ dành cho lớp trình bày. Tách đó khỏi bước tính số tác vụ. Đặt một quy t"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-040",
+            "score": 0.050854,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          },
+          {
+            "pair_id": "VAL-036",
+            "score": 0.035833,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.034546,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-076",
+            "score": 0.039726,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          },
+          {
+            "pair_id": "TEST-092",
+            "score": 0.037486,
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+          },
+          {
+            "pair_id": "TEST-087",
+            "score": 0.03644,
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 10,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "c285b6e95421805bd7e3468f36bf9fb3eba0d362bec048f70097aa1860be77aa"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      104,
+      229,
+      488,
+      613
+    ],
+    "roi_bbox": [
+      279,
+      407,
+      314,
+      436
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      178,
+      210,
+      207
+    ],
+    "coverage": 0.38086263020833333,
+    "target_anchor": {
+      "x": 287,
+      "baseline_y": 433,
+      "align": "left"
+    },
+    "inputs_sha256": "c285b6e95421805bd7e3468f36bf9fb3eba0d362bec048f70097aa1860be77aa"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nĐọc hai áp suất khi test máy nén mô phỏng\nCùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị\ntrước khi đối chiếu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCa 1\n26 kPa\n29 kPa\nCa 2\n30 kPa\n30 kPa\nCa 3\n35 kPa\n34 kPa\nViệc cần làm\nỞ mỗi lượt dùng phép toán hoặc quan hệ\nđược in. Ghi phụ chú nếu có hai trạng thái\nkhác nhưng cùng áp suất.\nĐoạn cấu hình\nnote = \"Hiển thị p_mở {target} p_đóng.\"\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      104,
+      229,
+      488,
+      613
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc hai áp suất khi test máy nén mô phỏng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        745,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Cùng đồng hồ lần lượt ghi áp suất trước và sau khi đóng van mô phỏng. Đưa số đo về cùng đơn vị",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1226,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "trước khi đối chiếu.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        273,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 1",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        726,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "26 kPa",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        934,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "29 kPa",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        281,
+        1118,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 2",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        726,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 kPa",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        319,
+        934,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 kPa",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        319,
+        1118,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 3",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        727,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "35 kPa",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        357,
+        934,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "34 kPa",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        357,
+        1118,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ở mỗi lượt dùng phép toán hoặc quan hệ",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        46,
+        231,
+        578,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "được in. Ghi phụ chú nếu có hai trạng thái",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        271,
+        583,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khác nhưng cùng áp suất.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        47,
+        306,
+        377,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        202,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "note = \"Hiển thị p_mở ",
+      "x": 45,
+      "baseline_y": 433,
+      "bbox": [
+        46,
+        413,
+        276,
+        437
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " p_đóng.\"",
+      "x": 306,
+      "baseline_y": 433,
+      "bbox": [
+        318,
+        419,
+        402,
+        437
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    }
+  ]
+}

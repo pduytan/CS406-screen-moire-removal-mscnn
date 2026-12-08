@@ -1,0 +1,43 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Lấy mẫu tín hiệu và tần số lấy mẫu
+Lấy mẫu biến một mô hình tín hiệu theo thời gian thành dãy giá trị tại những thời điểm đã chọn. Tần số lấy
+mẫu và tần số thành phần của tín hiệu là hai đại lượng khác nhau. Đường sóng minh họa không vẽ các điểm
+mẫu phụ thuộc dữ kiện.
+t
+s(t)
+Với lấy mẫu đều, chu kỳ T_s là khoảng thời gian giữa hai
+mẫu và f_s = 1/T_s. Nếu f_s tính theo hertz thì T_s tính
+theo giây. Định lý lấy mẫu lý tưởng cần giả thiết tín hiệu
+giới hạn băng thông và các điều kiện tái dựng thích hợp.
+Trong thiết bị thật, bộ lọc chống chồng phổ và đáp ứng
+của hệ đo cũng ảnh hưởng dữ liệu thu được.
+Bài tập: chọn một thời lượng hữu hạn rồi lập danh sách
+thời điểm lấy mẫu theo T_s. Sau đó chọn một tín hiệu thử
+có băng thông đã biết để thảo luận điều kiện lý tưởng. Ghi
+rõ đại lượng nào là tham số nguồn và đại lượng nào thuộc
+thiết bị thu. Không công bố kết quả tái dựng cho trường
+hợp chưa có tín hiệu đầu vào hoặc bộ lọc đã xác định.
+Đại lượng
+Ký hiệu
+Đơn vị
+Tần số lấy mẫu
+f_s
+Hz hoặc kHz
+Chu kỳ lấy mẫu
+T_s
+s
+Băng thông xét
+B
+Hz
+Dữ kiện cần phân tích
+Tần số lấy mẫu f_s = 2.5 kHz. Hãy đổi sang hertz rồi lập
+biểu thức chu kỳ lấy mẫu của phiên bản đang có. Chưa
+cho băng thông của tín hiệu cần tái dựng nên không kết
+luận cấu hình này đủ hay thiếu chỉ từ một số trên slide.
+Hình là một đường liên tục định tính; mật độ điểm trên
+hình không biểu diễn tần số lấy mẫu đang khảo sát. Khi so
+với băng thông B, cần dùng cùng đơn vị và nêu giả thiết lý
+tưởng trước. Dùng nhiều mẫu trong một khoảng thời gian
+không tự loại được nhiễu hoặc sửa lại thông tin đã mất do
+aliasing. Thời lượng quan sát còn ảnh hưởng độ phân giải
+của các phân tích phổ.

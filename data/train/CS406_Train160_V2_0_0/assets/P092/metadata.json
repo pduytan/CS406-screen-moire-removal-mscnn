@@ -1,0 +1,713 @@
+{
+  "pair_id": "P092",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 115,
+    "baseline_y": 360,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      116,
+      350,
+      125,
+      353
+    ],
+    [
+      118,
+      345,
+      139,
+      355
+    ]
+  ],
+  "allowed_target_bbox": [
+    116,
+    345,
+    139,
+    355
+  ],
+  "roi_bbox": [
+    106,
+    335,
+    149,
+    365
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSo hai độ lệch chuẩn mẫu\nHai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng.\nTính σ₁\nTính σ₂\nRà điều kiện\nTạo ví dụ hai mẫu có độ lệch chuẩn dương\nbằng nhau và hai mẫu có độ lệch chuẩn bằng\nkhông.\nDữ kiện cần phân tích\nXét σ₁ {target} σ₂ = 0.\nCó thể lập hai mẫu bằng cách cộng hằng số\nvào toàn bộ phần tử của mẫu thứ nhất. Khi đó\nvị trí trung tâm đổi nhưng mức phân tán có thể\ngiữ nguyên. Giữ cùng định nghĩa mẫu hoặc\ntổng thể khi đưa hai độ lệch chuẩn vào cùng\nphép kiểm.\nCa\nσ₁\nσ₂\nA\n3\n3\nB\n0\n0\nC\n3\n1\nTrình bày thứ tự kiểm: Tính σ₁ → Tính σ₂ → Rà\nđiều kiện.\nĐộ lệch chuẩn có đơn vị của biến đang đo.\nKiểm rằng hai ca dùng cùng đơn vị và cùng\ncách xử lý giá trị thiếu trước khi áp dụng biểu\nthức. Với cả hai mẫu là hằng số, độ phân tán\nbằng không. Nếu một mẫu có hai lần đo giống\nnhau và một điểm khác, thử xác định điều gì\nkéo độ phân tán lên.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1108,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        191,
+        602,
+        278
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        300,
+        271,
+        360
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        385,
+        624,
+        562
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1222,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        373,
+        1233,
+        579
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "So hai độ lệch chuẩn mẫu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        39,
+        474,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Hai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1108,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính σ₁",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        34,
+        135,
+        97,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính σ₂",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        244,
+        135,
+        307,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Rà điều kiện",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        134,
+        565,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo ví dụ hai mẫu có độ lệch chuẩn dương",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        191,
+        561,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bằng nhau và hai mẫu có độ lệch chuẩn bằng",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        221,
+        602,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "không.",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        253,
+        114,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 319,
+      "bbox": [
+        33,
+        300,
+        271,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét σ₁ ",
+      "x": 31,
+      "baseline_y": 360,
+      "bbox": [
+        31,
+        340,
+        106,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " σ₂ = 0.",
+      "x": 142,
+      "baseline_y": 360,
+      "bbox": [
+        151,
+        342,
+        235,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Có thể lập hai mẫu bằng cách cộng hằng số",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        32,
+        385,
+        581,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vào toàn bộ phần tử của mẫu thứ nhất. Khi đó",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        31,
+        415,
+        608,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vị trí trung tâm đổi nhưng mức phân tán có thể",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        31,
+        446,
+        624,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữ nguyên. Giữ cùng định nghĩa mẫu hoặc",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        32,
+        475,
+        571,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tổng thể khi đưa hai độ lệch chuẩn vào cùng",
+      "x": 31,
+      "baseline_y": 527,
+      "bbox": [
+        31,
+        506,
+        588,
+        532
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phép kiểm.",
+      "x": 31,
+      "baseline_y": 557,
+      "bbox": [
+        33,
+        536,
+        168,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        135,
+        686,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "σ₁",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        139,
+        867,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "σ₂",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        139,
+        1071,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        859,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1063,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1063,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        859,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1053,
+        249,
+        1062,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tính σ₁ → Tính σ₂ → Rà",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1222,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        327,
+        775,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Độ lệch chuẩn có đơn vị của biến đang đo.",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        655,
+        373,
+        1187,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kiểm rằng hai ca dùng cùng đơn vị và cùng",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        403,
+        1198,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cách xử lý giá trị thiếu trước khi áp dụng biểu",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        433,
+        1225,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thức. Với cả hai mẫu là hằng số, độ phân tán",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        655,
+        462,
+        1214,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bằng không. Nếu một mẫu có hai lần đo giống",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        492,
+        1233,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhau và một điểm khác, thử xác định điều gì",
+      "x": 655,
+      "baseline_y": 544,
+      "bbox": [
+        657,
+        523,
+        1215,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kéo độ phân tán lên.",
+      "x": 655,
+      "baseline_y": 574,
+      "bbox": [
+        657,
+        554,
+        910,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5834407552083334,
+    "coverage_70_80": false,
+    "M_pixels": 141,
+    "R_pixels": 1290,
+    "visible_word_count": 220,
+    "drawn_text_runs": 39,
+    "table_cells": 12,
+    "column_heights": [
+      445,
+      462
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tính σ₁",
+      "Tính σ₂",
+      "Rà điều kiện"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "σ₁",
+        "σ₂"
+      ],
+      "rows": [
+        [
+          "A",
+          "3",
+          "3"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "3",
+          "1"
+        ]
+      ]
+    },
+    "analysis": "Có thể lập hai mẫu bằng cách cộng hằng số vào toàn bộ phần tử của mẫu thứ nhất. Khi đó vị trí trung tâm đổi nhưng mức phân tán có thể giữ nguyên. Giữ cùng định nghĩa mẫu hoặc tổng thể khi đưa hai độ lệch chuẩn vào cùng phép kiểm.",
+    "detail": "Độ lệch chuẩn có đơn vị của biến đang đo. Kiểm rằng hai ca dùng cùng đơn vị và cùng cách xử lý giá trị thiếu trước khi áp dụng biểu thức. Với cả hai mẫu là hằng số, độ phân tán bằng không. Nếu một mẫu có hai lần đo giống nhau và một điểm khác, thử xác định điều gì kéo độ phân tán lên.",
+    "intro": "Hai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng.",
+    "figure": "mapping",
+    "concept": "Tạo ví dụ hai mẫu có độ lệch chuẩn dương bằng nhau và hai mẫu có độ lệch chuẩn bằng không.",
+    "task": "Xét σ₁ {target} σ₂ = 0.",
+    "practice": "Trình bày thứ tự kiểm: Tính σ₁ → Tính σ₂ → Rà điều kiện."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "0f114ff6e585b8e9834952c007d95d4184dee070ed8d12f70789ab290b444392",
+    "v1.png": "e8a12842741414a9ab4365978c179ce2d85d4f2d8a1c8eeb5c5fe71e69144a9f",
+    "R.png": "15d1fa24fda62b53a026a00c10b8208cd0a8f0621e6c2cea982d5d6b7da42b88",
+    "M.png": "433e3432294aac02e7e319895a538f2c15aaad0f9a5c5cd4983b79931b4d89a3",
+    "common_canvas.png": "b92b39c889ed102c65c8deeba763cb4aa77ccc585d54ee92d221c97d2ad15289",
+    "target_alpha_v0.png": "48fc9361b58492768e4d0ad2f96f0e674002293997fb60e645368126ae3305cf",
+    "target_alpha_v1.png": "7f8bb82d5a056381d29a7a5c21de6b6901e583682ebf43f25dc7b57f52da5297",
+    "transcript_v0.txt": "b3306756487e81a9c2d8878b35e2b6a5c36de639a3b2fe4f05c7c3b1c82abee8",
+    "transcript_v1.txt": "91a6c4f01054eb2ac3772d6be01db9bee3add9da7a43e21e4ca9bb8124bb0676"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F092",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    0,
+    158,
+    384,
+    542
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

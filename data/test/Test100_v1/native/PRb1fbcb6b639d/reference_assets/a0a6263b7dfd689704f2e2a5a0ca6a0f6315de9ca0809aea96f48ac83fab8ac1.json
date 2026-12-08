@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Vệt giữa dịch {target} µm.",
+    "target_values": [
+      "4.23",
+      "423"
+    ],
+    "learning_goal": "Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 13,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "44587b3af7e107afeeb28f699739a9bd780ca5c65851a4af493e5a9538a22e89"
+    },
+    "content": {
+      "intro": "Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn.",
+      "task": "Vệt giữa dịch {target} µm.",
+      "analysis": "Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy.",
+      "data": [
+        [
+          "Gốc",
+          "0 vạch",
+          "Mốc đọc"
+        ],
+        [
+          "Mẫu giữa",
+          "Theo đề",
+          "Dịch phải"
+        ],
+        [
+          "Đối chứng",
+          "50 µm",
+          "Dịch trái"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-039",
+    "reservation_id": "TEST-039",
+    "source_line": 39,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F039",
+    "source_content_id": "cs406-test100-v1:C039",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Vệt giữa dịch {target} µm.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "table_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tính vị trí dịch tâm vệt huỳnh quang",
+      "Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn.",
+      "Vệt giữa dịch {target} µm.",
+      "Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy.",
+      "Gốc, 0 vạch, Mốc đọc",
+      "Mẫu giữa, Theo đề, Dịch phải",
+      "Đối chứng, 50 µm, Dịch trái"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tính vị trí dịch tâm vệt huỳnh quang\nHai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn.\nVệt giữa dịch 4.23 µm.\nTính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy.\nGốc, 0 vạch, Mốc đọc\nMẫu giữa, Theo đề, Dịch phải\nĐối chứng, 50 µm, Dịch trái",
+      "v1": "Tính vị trí dịch tâm vệt huỳnh quang\nHai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn.\nVệt giữa dịch 423 µm.\nTính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy.\nGốc, 0 vạch, Mốc đọc\nMẫu giữa, Theo đề, Dịch phải\nĐối chứng, 50 µm, Dịch trái"
+    },
+    "source_review": {
+      "pair_id": "TEST-039",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính độ dịch tâm vệt huỳnh quang theo mốc tham chiếu. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-028 (Hệ số giảm của đèn qua tấm lọc).",
+      "nearest": {
+        "train": {
+          "pair_id": "P143",
+          "score": 0.041203,
+          "title": "Độ dày theo thước quang",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+        },
+        "val": {
+          "pair_id": "VAL-032",
+          "score": 0.029045,
+          "title": "Ô đối chiếu hai tổng số vé vào cửa",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+        },
+        "test": {
+          "pair_id": "TEST-028",
+          "score": 0.035545,
+          "title": "Hệ số giảm của đèn qua tấm lọc",
+          "text_preview": "Hệ số giảm của đèn qua tấm lọc Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản. Hệ số suy giảm là {target}. Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo. Không tấm, 484 lux, Tham chiếu Có tấm, Cần tính, Vị trí cũ Tối, 0 lux, Đối chứng"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P143",
+            "score": 0.041203,
+            "title": "Độ dày theo thước quang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+          },
+          {
+            "pair_id": "P109",
+            "score": 0.031298,
+            "title": "Dấu trong nhãn văn bản nhỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dấu trong nhãn văn bản nhỏ Tăng độ phóng đại giúp thấy dấu nhưng có thể làm thay cảm nhận về viền nét nếu dùng nội suy. Mở ảnh Phóng đại Ghi độ chắc So hai cách phóng đại, chép từ rồi đánh dấu mức chắc chắn mà không tham chiếu đáp án. Dữ kiện cần phân tích Nhãn phải chép nguyên là “{target}”. Phải đọc đúng nét chữ của vùng trên ảnh. Một lần phóng to có thể làm lộ dấu thanh rõ hơn nhưng "
+          },
+          {
+            "pair_id": "P158",
+            "score": 0.029997,
+            "title": "Chỉ số sử dụng tài nguyên",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chỉ số sử dụng tài nguyên Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do. Đọc tỷ lệ Nhân thời lượng Tính mức chung Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số. Trình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời lượng → Tính mức chung. Hai phiên có thời lượng khác nhau nên phiên dài hơn có trọng số lớ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "score": 0.029045,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.026513,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.026029,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-028",
+            "score": 0.035545,
+            "title": "Hệ số giảm của đèn qua tấm lọc",
+            "text_preview": "Hệ số giảm của đèn qua tấm lọc Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản. Hệ số suy giảm là {target}. Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo. Không tấm, 484 lux, Tham chiếu Có tấm, Cần tính, Vị trí cũ Tối, 0 lux, Đối chứng"
+          },
+          {
+            "pair_id": "TEST-034",
+            "score": 0.033654,
+            "title": "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Kích cỡ mẫu hình dấu kiểm trong bản chú thích Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và chú giải ở tỉ lệ khác. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 42 cm Khổ lớn Khung 24 cm Minh họa Dấu Theo đề Ghi chú Đọc các mốc trong bảng Trang Khung Dấu Việc cần làm Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằ"
+          },
+          {
+            "pair_id": "TEST-036",
+            "score": 0.033446,
+            "title": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+            "text_preview": "Độ xê dịch cột số bài trong sổ kho tư liệu Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy. Cột số bài dịch sang trái {target} px. Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải. Gốc, 0 px, Mép trái Gáy, 200 px, Biên an toàn Cột, 620 px, Trước chỉnh"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 13,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "44587b3af7e107afeeb28f699739a9bd780ca5c65851a4af493e5a9538a22e89"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      55,
+      202,
+      439,
+      586
+    ],
+    "roi_bbox": [
+      209,
+      375,
+      285,
+      414
+    ],
+    "roi_xyxy_in_crop": [
+      154,
+      173,
+      230,
+      212
+    ],
+    "coverage": 0.3484613715277778,
+    "target_anchor": {
+      "x": 218,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "inputs_sha256": "44587b3af7e107afeeb28f699739a9bd780ca5c65851a4af493e5a9538a22e89"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nTính vị trí dịch tâm vệt huỳnh quang\nHai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên\nmàn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nGốc\n0 vạch\nMốc đọc\nMẫu giữa\nTheo đề\nDịch phải\nĐối chứng\n50 µm\nDịch trái\nViệc cần làm\nTính số vạch tương đương. Ghi rõ thước đọc\ncó thể cho phần lẻ vạch do nội suy.\nÔ cần đọc\nVệt giữa dịch {target} µm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      55,
+      202,
+      439,
+      586
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính vị trí dịch tâm vệt huỳnh quang",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        65,
+        625,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1175,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "màn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        102,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gốc",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        279,
+        721,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 vạch",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        932,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc đọc",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1132,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu giữa",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        318,
+        774,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        866,
+        317,
+        947,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dịch phải",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1144,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chứng",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        683,
+        355,
+        784,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "50 µm",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        357,
+        930,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dịch trái",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1134,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính số vạch tương đương. Ghi rõ thước đọc",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        44,
+        236,
+        608,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "có thể cho phần lẻ vạch do nội suy.",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        270,
+        499,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        46,
+        347,
+        153,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Vệt giữa dịch ",
+      "x": 45,
+      "baseline_y": 404,
+      "bbox": [
+        45,
+        384,
+        208,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " µm.",
+      "x": 277,
+      "baseline_y": 404,
+      "bbox": [
+        287,
+        390,
+        331,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

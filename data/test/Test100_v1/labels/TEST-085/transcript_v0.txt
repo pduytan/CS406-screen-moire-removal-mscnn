@@ -1,0 +1,23 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+So số frame hoạt ảnh bị loại giữa hai tốc độ
+Ứng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10
+giây kể từ lần bắt đầu.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+K1
+32
+30
+K2
+46
+46
+K3
+35
+38
+Đoạn cấu hình
+label = "skipped_fast - skipped_slow"
+Việc cần làm
+Thay số và giải thích kết quả bằng ký
+hiệu. Giữ tốc độ và tổng frame gốc khi so
+lại lần thử khác.

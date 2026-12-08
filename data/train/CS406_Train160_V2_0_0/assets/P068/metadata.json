@@ -1,0 +1,674 @@
+{
+  "pair_id": "P068",
+  "target_values": [
+    "nghỉ",
+    "nghĩ"
+  ],
+  "target_anchor": {
+    "x": 898,
+    "baseline_y": 357,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      900,
+      331,
+      967,
+      364
+    ],
+    [
+      900,
+      332,
+      968,
+      364
+    ]
+  ],
+  "allowed_target_bbox": [
+    900,
+    331,
+    968,
+    364
+  ],
+  "roi_bbox": [
+    890,
+    321,
+    978,
+    374
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNhãn lớp ảnh của mục từ\nKhi tạo bộ OCR, nhãn ở mức ảnh cần tách với phán đoán ngữ nghĩa của câu.\nXem ảnh\nGhi ký tự\nSo nhãn\nGhi riêng dấu trên ảnh và nghĩa từ sau tra cứu.\nSo sánh hai cách chấm nếu OCR đúng chữ cái\nnhưng sai dấu.\nMột nhãn OCR ở cấp từ gồm cả chữ cái và dấu\nthanh. Nếu dùng phép chấm bỏ dấu, hãy ghi\nchính sách đó trước khi tổng hợp để giữ ý\nnghĩa của điểm. Giá trị nghĩa từ được tra cứu\nsau khi chép đúng nhãn.\nTrình bày thứ tự kiểm: Xem ảnh → Ghi ký tự →\nSo nhãn.\nThành phần\nNguồn\nCách đối chiếu\nChữ gốc\nẢnh mục từ\nNhìn nét\nThanh điệu\nẢnh mục từ\nZoom dấu\nGiải nghĩa\nPhiếu tra\nTrình bày\nDữ kiện cần phân tích\nMục từ cần đọc là “{target}”.\nDùng một trường hợp sai duy nhất dấu hỏi\nhoặc ngã để kiểm hai phép chấm. Giữ nguyên\nảnh và nhãn chuẩn khi thử. Nếu ký tự gốc và\ndấu được ghi riêng để thống kê lỗi, lưu thêm\ndạng NFC đã ghép để truy ra nhãn đầy đủ.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        863,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        619,
+        278
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        300,
+        610,
+        445
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        466,
+        606,
+        517
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        297,
+        986,
+        364
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        384,
+        1229,
+        529
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Nhãn lớp ảnh của mục từ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        465,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Khi tạo bộ OCR, nhãn ở mức ảnh cần tách với phán đoán ngữ nghĩa của câu.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        863,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xem ảnh",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        135,
+        114,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi ký tự",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        246,
+        135,
+        328,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So nhãn",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        135,
+        526,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi riêng dấu trên ảnh và nghĩa từ sau tra cứu.",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        32,
+        193,
+        619,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "So sánh hai cách chấm nếu OCR đúng chữ cái",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        223,
+        605,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhưng sai dấu.",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        253,
+        215,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một nhãn OCR ở cấp từ gồm cả chữ cái và dấu",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        33,
+        300,
+        610,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thanh. Nếu dùng phép chấm bỏ dấu, hãy ghi",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        31,
+        330,
+        591,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chính sách đó trước khi tổng hợp để giữ ý",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        32,
+        359,
+        551,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nghĩa của điểm. Giá trị nghĩa từ được tra cứu",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        33,
+        389,
+        592,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sau khi chép đúng nhãn.",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        32,
+        420,
+        338,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Xem ảnh → Ghi ký tự →",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        30,
+        466,
+        606,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "So nhãn.",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        32,
+        498,
+        139,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thành phần",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        133,
+        779,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nguồn",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        133,
+        911,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cách đối chiếu",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        133,
+        1197,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chữ gốc",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        171,
+        742,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh mục từ",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        847,
+        168,
+        964,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhìn nét",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        172,
+        1137,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thanh điệu",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        660,
+        210,
+        772,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh mục từ",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        847,
+        206,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Zoom dấu",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        209,
+        1150,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giải nghĩa",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        763,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phiếu tra",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        247,
+        936,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        248,
+        1146,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 316,
+      "bbox": [
+        657,
+        297,
+        895,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mục từ cần đọc là “",
+      "x": 655,
+      "baseline_y": 357,
+      "bbox": [
+        657,
+        337,
+        896,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 967,
+      "baseline_y": 357,
+      "bbox": [
+        969,
+        339,
+        986,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng một trường hợp sai duy nhất dấu hỏi",
+      "x": 655,
+      "baseline_y": 404,
+      "bbox": [
+        657,
+        384,
+        1187,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hoặc ngã để kiểm hai phép chấm. Giữ nguyên",
+      "x": 655,
+      "baseline_y": 434,
+      "bbox": [
+        657,
+        413,
+        1229,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ảnh và nhãn chuẩn khi thử. Nếu ký tự gốc và",
+      "x": 655,
+      "baseline_y": 464,
+      "bbox": [
+        656,
+        443,
+        1218,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu được ghi riêng để thống kê lỗi, lưu thêm",
+      "x": 655,
+      "baseline_y": 494,
+      "bbox": [
+        656,
+        472,
+        1211,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dạng NFC đã ghép để truy ra nhãn đầy đủ.",
+      "x": 655,
+      "baseline_y": 524,
+      "bbox": [
+        656,
+        503,
+        1188,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5016134982638889,
+    "coverage_70_80": false,
+    "M_pixels": 50,
+    "R_pixels": 4664,
+    "visible_word_count": 210,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      405,
+      412
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Xem ảnh",
+      "Ghi ký tự",
+      "So nhãn"
+    ],
+    "table": {
+      "headers": [
+        "Thành phần",
+        "Nguồn",
+        "Cách đối chiếu"
+      ],
+      "rows": [
+        [
+          "Chữ gốc",
+          "Ảnh mục từ",
+          "Nhìn nét"
+        ],
+        [
+          "Thanh điệu",
+          "Ảnh mục từ",
+          "Zoom dấu"
+        ],
+        [
+          "Giải nghĩa",
+          "Phiếu tra",
+          "Trình bày"
+        ]
+      ]
+    },
+    "analysis": "Một nhãn OCR ở cấp từ gồm cả chữ cái và dấu thanh. Nếu dùng phép chấm bỏ dấu, hãy ghi chính sách đó trước khi tổng hợp để giữ ý nghĩa của điểm. Giá trị nghĩa từ được tra cứu sau khi chép đúng nhãn.",
+    "detail": "Dùng một trường hợp sai duy nhất dấu hỏi hoặc ngã để kiểm hai phép chấm. Giữ nguyên ảnh và nhãn chuẩn khi thử. Nếu ký tự gốc và dấu được ghi riêng để thống kê lỗi, lưu thêm dạng NFC đã ghép để truy ra nhãn đầy đủ.",
+    "intro": "Khi tạo bộ OCR, nhãn ở mức ảnh cần tách với phán đoán ngữ nghĩa của câu.",
+    "figure": "mapping",
+    "concept": "Ghi riêng dấu trên ảnh và nghĩa từ sau tra cứu. So sánh hai cách chấm nếu OCR đúng chữ cái nhưng sai dấu.",
+    "task": "Mục từ cần đọc là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Xem ảnh → Ghi ký tự → So nhãn."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "dbf59ce311ace5c69c1ae8209569b2fd806316c80a7e511a3749c4971947b200",
+    "v1.png": "7d4438cb417e0382e6ae289172e1046de32debed7b9bfb9275d105edff0f3d2b",
+    "R.png": "df48af80fc848eca81206d3ec3b5a7414f4b3411feadceee268bed120459842b",
+    "M.png": "55fb2708b5fbe4d3c8474f2afeffef3b4dca2f659b11f0949442cc2e5fc47ae7",
+    "common_canvas.png": "db250006fff29388702658cc019f232a214737876e21fb13b3fa99a4454d7396",
+    "target_alpha_v0.png": "ba75b7572ea848719956ef2913d2563d4970da43d957f2aaa79c5ec0f3891b21",
+    "target_alpha_v1.png": "de8570ae97ce5a75f60325c36e1f82168dd412bea569e6baf790858fe06f966f",
+    "transcript_v0.txt": "5120e1105a2fc26419ee90623bba05beba31d96326b367b58974ad90dd306efc",
+    "transcript_v1.txt": "3c5c14259b721145e7e543f5380a65e63ea5350f3e25dd21bc8ae9fa516838d5"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F068",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    742,
+    155,
+    1126,
+    539
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

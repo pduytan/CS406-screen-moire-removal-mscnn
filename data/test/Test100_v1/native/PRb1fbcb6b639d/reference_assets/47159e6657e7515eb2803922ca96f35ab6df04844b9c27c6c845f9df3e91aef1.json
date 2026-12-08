@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Tên trường tùy chọn xuất phụ đề",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "option = \"{target}\"",
+    "target_values": [
+      "châm",
+      "chấm"
+    ],
+    "learning_goal": "Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 15,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "4f42be7f8a60fec19fa89d3a46692031889b5c91be0dda7f8c3be3789b6b8eb9"
+    },
+    "content": {
+      "intro": "Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8.",
+      "task": "option = \"{target}\"",
+      "analysis": "Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất.",
+      "data": [
+        [
+          "D15",
+          "00:04",
+          "00:06"
+        ],
+        [
+          "D21",
+          "00:10",
+          "00:12"
+        ],
+        [
+          "D34",
+          "00:21",
+          "Thiếu mốc"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-020",
+    "reservation_id": "TEST-020",
+    "source_line": 20,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F020",
+    "source_content_id": "cs406-test100-v1:C020",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "option = \"{target}\"",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "code_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tên trường tùy chọn xuất phụ đề",
+      "Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8.",
+      "option = \"{target}\"",
+      "Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất.",
+      "D15, 00:04, 00:06",
+      "D21, 00:10, 00:12",
+      "D34, 00:21, Thiếu mốc"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tên trường tùy chọn xuất phụ đề\nTệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8.\noption = \"châm\"\nĐọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất.\nD15, 00:04, 00:06\nD21, 00:10, 00:12\nD34, 00:21, Thiếu mốc",
+      "v1": "Tên trường tùy chọn xuất phụ đề\nTệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8.\noption = \"chấm\"\nĐọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất.\nD15, 00:04, 00:06\nD21, 00:10, 00:12\nD34, 00:21, Thiếu mốc"
+    },
+    "source_review": {
+      "pair_id": "TEST-020",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc khóa tùy chọn để xuất phụ đề theo schema. Đã đối chiếu với P156 (Mã ca phản hồi trong cột TSV), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-092 (Dòng xuất giá trị hai số bản ghi cây nhật ký).",
+      "nearest": {
+        "train": {
+          "pair_id": "P156",
+          "score": 0.047717,
+          "title": "Mã ca phản hồi trong cột TSV",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã ca phản hồi trong cột TSV TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ. Chuẩn bị cột Ghi bằng tab Đọc thử Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã bằng so sánh chuỗi chính xác. Trình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng tab → Đọc thử. Nếu trường tự do có tab hoặc xuống dòng, chọn và ghi rõ một quy ước ghi và đọc tương ứn"
+        },
+        "val": {
+          "pair_id": "VAL-017",
+          "score": 0.031761,
+          "title": "Chu kỳ bánh quay chụp stroboscope",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+        },
+        "test": {
+          "pair_id": "TEST-092",
+          "score": 0.041073,
+          "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+          "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P156",
+            "score": 0.047717,
+            "title": "Mã ca phản hồi trong cột TSV",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã ca phản hồi trong cột TSV TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ. Chuẩn bị cột Ghi bằng tab Đọc thử Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã bằng so sánh chuỗi chính xác. Trình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng tab → Đọc thử. Nếu trường tự do có tab hoặc xuống dòng, chọn và ghi rõ một quy ước ghi và đọc tương ứn"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.03455,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P018",
+            "score": 0.034413,
+            "title": "Độ trễ và thông lượng mạng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ trễ và thông lượng mạng Độ trễ và thông lượng mô tả hai khía cạnh khác nhau của một hệ truyền dữ liệu. Bảng là dữ liệu bài tập minh họa, không phải đo một mạng thật. Cần ghi rõ mốc bắt đầu, mốc kết thúc và đơn vị của mỗi phép tính. Gửi gói Liên kết Nhận gói Đối chiếu mốc Sơ đồ gửi, truyền và nhận chỉ biểu diễn thứ tự công việc, không có chiều dài tỉ lệ với số mili giây. Khi so thông "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "score": 0.031761,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-027",
+            "score": 0.029253,
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+          },
+          {
+            "pair_id": "VAL-020",
+            "score": 0.026378,
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Cấu hình phí dung lượng lưu nhật ký Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 2 GB Nhật ký đọc L2 3 GB Nhật ký ghi L3 3 GB Nhật ký dò Đoạn cấu hình unit_cost = {target} Việc cần làm Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng. Đối chiếu phép đo hoặc bản"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "score": 0.041073,
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.036089,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          },
+          {
+            "pair_id": "TEST-051",
+            "score": 0.032697,
+            "title": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Rà số cửa sổ đang mở khi đổi bàn làm việc Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B C1 8 cửa sổ Bàn X C2 9 cửa sổ Bàn Y C3 10 cửa sổ Bàn Z Việc cần làm Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc t"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 15,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "4f42be7f8a60fec19fa89d3a46692031889b5c91be0dda7f8c3be3789b6b8eb9"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      573,
+      60,
+      957,
+      444
+    ],
+    "roi_bbox": [
+      732,
+      232,
+      799,
+      272
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      172,
+      226,
+      212
+    ],
+    "coverage": 0.35836046006944444,
+    "target_anchor": {
+      "x": 741,
+      "baseline_y": 262,
+      "align": "left"
+    },
+    "inputs_sha256": "4f42be7f8a60fec19fa89d3a46692031889b5c91be0dda7f8c3be3789b6b8eb9"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nTên trường tùy chọn xuất phụ đề\nTệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi\nUTF-8.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nD15\n00:04\n00:06\nD21\n00:10\n00:12\nD34\n00:21\nThiếu mốc\nĐoạn cấu hình\noption = \"{target}\"\nViệc cần làm\nĐọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu\nở từng dòng. Báo dòng không có mốc kết\nthúc để kiểm trước khi xuất.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      573,
+      60,
+      957,
+      444
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên trường tùy chọn xuất phụ đề",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        569,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1147,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "UTF-8.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        145,
+        120,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D15",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        90,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "00:04",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        293,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "00:06",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        281,
+        477,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D21",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        90,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "00:10",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        293,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "00:12",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        319,
+        476,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D34",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        91,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "00:21",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        292,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thiếu mốc",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        418,
+        355,
+        522,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        788,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "option = \"",
+      "x": 631,
+      "baseline_y": 262,
+      "bbox": [
+        632,
+        248,
+        738,
+        266
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 789,
+      "baseline_y": 262,
+      "bbox": [
+        791,
+        249,
+        797,
+        254
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 313,
+      "bbox": [
+        631,
+        294,
+        770,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu",
+      "x": 631,
+      "baseline_y": 349,
+      "bbox": [
+        631,
+        326,
+        1212,
+        354
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ở từng dòng. Báo dòng không có mốc kết",
+      "x": 631,
+      "baseline_y": 384,
+      "bbox": [
+        632,
+        363,
+        1166,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thúc để kiểm trước khi xuất.",
+      "x": 631,
+      "baseline_y": 419,
+      "bbox": [
+        631,
+        397,
+        991,
+        419
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

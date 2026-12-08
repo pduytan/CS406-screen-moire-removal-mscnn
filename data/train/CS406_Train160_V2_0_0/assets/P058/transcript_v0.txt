@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Hạn mức kích hoạt flush
+Flush đưa dữ liệu đã đệm xuống tầng lưu trữ, còn kích thước gói ghi phải xét riêng.
+Đếm byte
+Kiểm mốc
+Xả đệm
+Xét trạng thái 4095, 4096, 4097 byte và vẽ
+vết hàng đợi khi một gói vượt mốc.
+Dữ kiện cần phân tích
+Kích hoạt flush nếu số byte chờ b > 4096.
+Mã giả dùng số byte đang chờ ngay sau khi
+đã ghi một gói. Thao tác đánh giá điều kiện
+diễn ra trước khi xả. Nếu điều kiện thỏa, ghi
+sự kiện flush rồi áp dụng chính sách sao lưu
+bộ đệm của hệ thống đang mô phỏng.
+Trạng thái
+Byte chờ
+Ghi chú
+A
+4095
+Trước mốc
+B
+4096
+Đúng mốc
+C
+4097
+Sau mốc
+Trình bày thứ tự kiểm: Đếm byte → Kiểm mốc →
+Xả đệm.
+Giữ nguyên khối lượng và thứ tự các gói khi so hai
+quy tắc. Dùng một chuỗi đưa bộ đệm từ 4095 lên
+4096 rồi lên 4097 nếu chưa xả. Vẽ trạng thái sau
+mỗi bước để thấy lựa chọn ở đúng mốc có thể
+thay đổi thời điểm flush.

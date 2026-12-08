@@ -1,0 +1,113 @@
+{
+  "run_id": "runtime_20261120T102614066313Z",
+  "pairing_mode": "shared_recipe",
+  "protocol_version": "1.0",
+  "verification_only": false,
+  "expected_rounds": [
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "variant_order": "0,1",
+  "recipe_bank": "../../../../stage3_v1_0/recipe_bank/bank.json",
+  "recipe_bank_sha256": "f667fd0d61c517929b832c367e079cf1d4676dbe71b896edbb855ad2372284ac",
+  "prepared": "../prepared",
+  "prepared_sha256": "ce1215d9b33721760780320f2dda802b97bbbd75585bda4ee00f4cd806eec058",
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "torch": "2.7.1+cu128",
+    "numpy": "1.26.4",
+    "pillow": "13.0.0",
+    "cuda": "12.8",
+    "cudnn": 90701,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "autocast_cuda": false,
+    "precision": "torch.float32",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "byte_order": "little"
+  },
+  "model": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "device": "cuda",
+    "checkpoint": "D:\\Documents\\Codex\\CS406\\moire_pilot\\assets\\bl_uhdm.ckpt",
+    "checkpoint_sha256": "0eaf48c6ec9f3133ebbd1867bb551857769762ffeaf4ae53c9d51a11ad0e6dfb",
+    "config_sha256": "82614f4617f31b74352017b0784aa48dfc0ee5e6b164e74c134ddfe74024aa72",
+    "network_config": {
+      "init_blending_args": {
+        "bl_method_1": "multiply",
+        "bl_method_1_op": 1.0,
+        "bl_method_2": "grain_merge",
+        "bl_method_2_op": 0.8,
+        "bl_final_weight_min": 0.65,
+        "bl_final_weight_max": 0.75
+      },
+      "blending_network_args": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "embed_dim": 16,
+        "win_size": 8,
+        "modulator": false,
+        "shift_flag": false
+      }
+    },
+    "state_prefix": "refine_net.",
+    "official_git_commit": "4221a0e98f0078c3f72ef1da8128642e7f02662a",
+    "reference_commit": "4221a0e98f0078c3f72ef1da8128642e7f02662a",
+    "trn_source_sha256": "206c9a98a5f126ac379af34d376ad876ed7525771d2e585eef2a6e5b8ec7cfd2",
+    "mib_source_sha256": "0bfc0bff86211f6ece3141a3455a84fc02b2f4c5ff62619abb01baa2f4b6c0c8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "code_snapshots": {
+    "adapter": {
+      "path": "sources/adapter.py",
+      "sha256": "cac1b83d43ff7070c3a03b9c2d9cf38b2d522f409db9f64694f94817f5cbad3b"
+    },
+    "shared_recipe": {
+      "path": "sources/shared_recipe.py",
+      "sha256": "7621ec6318a0d9bb37dee4471a41bc3864df7b035aa7662f1891690fb6a51220"
+    },
+    "MIB": {
+      "path": "sources/MIB.py",
+      "sha256": "0bfc0bff86211f6ece3141a3455a84fc02b2f4c5ff62619abb01baa2f4b6c0c8"
+    },
+    "TRN": {
+      "path": "sources/TRN.py",
+      "sha256": "206c9a98a5f126ac379af34d376ad876ed7525771d2e585eef2a6e5b8ec7cfd2"
+    }
+  },
+  "replay_criteria": {
+    "normalized_max_abs": 1e-05,
+    "normalized_mean_abs": 1e-06,
+    "uint8_max_abs": 1
+  },
+  "inference": {
+    "eval": true,
+    "no_grad": true,
+    "x_rm": null,
+    "autocast": false,
+    "formula": "mib * model(mib,x_rm=None)",
+    "postprocessing": "per-image global minmax -> clamp[0,1] -> HWC -> numpy.rint(x*255) -> uint8"
+  },
+  "completed_images": 168,
+  "wall_seconds": 40.9579888000153
+}

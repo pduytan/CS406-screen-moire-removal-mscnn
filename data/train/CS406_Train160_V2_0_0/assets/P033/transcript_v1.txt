@@ -1,0 +1,50 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+CSV và trường văn bản có dấu
+CSV lưu dữ liệu dạng bảng nhưng không phải mọi dấu phẩy đều là ranh giới trường. Dấu nháy, ký tự xuống
+dòng và encoding cần được xử lý theo quy tắc của định dạng. Ví dụ dùng thư viện csv thay vì tách một dòng
+bằng split.
+import csv, io
+row = ["má", "nhóm A", "đạt"]
+buf = io.StringIO(newline="")
+csv.writer(buf).writerow(row)
+buf.seek(0); restored = next(csv.reader(buf))
+assert restored == row
+Một writer nhận các trường riêng rồi tạo văn bản theo dialect đã
+chọn. Khi một trường chứa dấu phân cách hoặc dấu nháy, thư
+viện áp dụng quy tắc quoting thích hợp. Khi đọc, reader cần
+cùng quy ước để khôi phục cấu trúc bảng. Việc tệp có đuôi csv
+chưa đủ nói rõ delimiter, encoding hoặc cách biểu diễn dòng kết
+thúc.
+Một hàng có ba trường không nhất thiết có đúng hai dấu phẩy
+nhìn thấy trong văn bản tệp, vì bản thân dữ liệu có thể chứa dấu
+phẩy. So sánh danh sách trường sau khi parse giúp tách lỗi cấu
+trúc khỏi lỗi ký tự Unicode. Khi ghi ra tệp thật bằng Python, mở
+theo encoding đã chọn và cách xử lý newline phù hợp với thư
+viện để tránh thêm dòng ngoài ý muốn.
+Dữ liệu phụ
+Tình huống
+Cách xử lý
+Hà Nội, Việt
+Nam
+Có dấu phẩy
+Dùng writer
+Một dấu " trong
+ô
+Có dấu nháy
+Theo quoting
+Đường xuống
+dòng
+Có LF trong
+trường
+Theo dialect
+Đoạn mã ghi một hàng vào bộ đệm rồi đọc lại. Giữ
+nguyên literal trường đầu, kiểm số trường sau round
+trip. Ví dụ dấu phẩy trong bảng là dữ liệu phụ,
+không là đáp án của mã nguồn.
+Bài tập: thêm một hàng phụ có dấu phẩy trong một
+trường và một hàng có dấu nháy kép. Ghi rồi đọc lại
+bằng cùng dialect; kiểm cả giá trị lẫn số trường. Sau
+đó thử đọc với delimiter khác để thấy vì sao cần lưu
+cấu hình định dạng cùng dữ liệu. Không sửa nội
+dung trường chỉ để làm cho cách tách chuỗi thủ
+công của một chương trình có vẻ chạy đúng.

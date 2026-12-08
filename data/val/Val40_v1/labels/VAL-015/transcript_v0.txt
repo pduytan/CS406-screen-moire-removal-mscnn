@@ -1,0 +1,26 @@
+LẬP TRÌNH VÀ HỆ THỐNG
+Thiết lập tốc độ đọc bộ dữ liệu âm
+Một tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi
+giây.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A
+295 kB
+Mở ngay
+B
+590 kB
+Mở ngay
+C
+1180 kB
+Có độ trễ
+Việc cần làm
+Ước tính số giây cần cho một khối 590
+kilobyte ở tốc độ đã ghi. Tính riêng thời gian
+đọc dữ liệu và thời gian đợi mở tệp.
+Đoạn cấu hình
+rate_kb = 5.9
+Đối chiếu phép đo hoặc bản ghi
+Bảng ghi ba lần thử có cùng hệ lưu nhưng khác khối dữ liệu. So sánh bằng đơn vị thống nhất
+trước khi đọc log.

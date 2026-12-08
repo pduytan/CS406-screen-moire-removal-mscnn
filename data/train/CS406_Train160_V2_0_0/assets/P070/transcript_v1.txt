@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Quy tắc nối dòng trong lời thoại
+Xuống dòng trên màn hình có thể do bố cục chứ không biểu diễn hết câu. Dấu tiếng Việt vẫn thuộc về chữ.
+from unicodedata import normalize
+def join_line(a, b):
+    return normalize('NFC', a + ' ' + b)
+Đọc dòng 1
+Đọc dòng 2
+Nối NFC
+Viết hai dòng mô phỏng lời thoại, thử nối dòng
+và kiểm lại từ cuối bằng so chuỗi NFC.
+Xuống dòng do chiều rộng trang có thể bỏ khi
+nối câu liên tục. Xuống dòng giữa hai người nói
+cần một quy ước riêng. Chuẩn hóa Unicode
+sau khi nối để so khóa văn bản với bản tham
+chiếu.
+Dòng
+Quy tắc
+Ghi chú
+1
+Giữ nguyên
+Đầu lời thoại
+2
+Bỏ xuống dòng
+Cuối đoạn
+Kết quả
+So NFC
+Giữ dấu
+Từ ở cuối đoạn trích là “thờ”.
+Trình bày thứ tự kiểm: Đọc dòng 1 → Đọc dòng
+2 → Nối NFC.
+Viết hai dòng có một khoảng ngắt giữa hai từ,
+nối bằng đúng một khoảng trắng. Kiểm lại từ ở
+cuối bằng chuỗi NFC. Giữ bản chụp và văn bản
+trước nối để thấy thao tác nào thay đổi dấu
+câu hoặc khoảng trắng.

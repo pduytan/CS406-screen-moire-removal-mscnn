@@ -1,0 +1,29 @@
+DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đọc số liệu trong bảng đo minh họa
+Bảng ghi lại các giá trị đầu vào để luyện cách đọc số. Các dòng là dữ liệu minh họa, không đại
+diện một phép đo thực hoặc giới hạn của thiết bị.
+Mẫu
+Điện áp (V)
+Ghi chú đầu vào
+A
+1.8
+Bản ghi mở đầu
+B
+3.5
+Giá trị đang đọc
+C
+9.2
+Bản ghi tiếp theo
+Chu trình ghi nhận
+Nguồn số được ghi vào bảng, sau
+đó người đọc kiểm tra token đang
+có trước khi sử dụng.
+Nguồn số
+Lưu bảng
+Đọc token
+Cách sử dụng bảng
+Giữ nguyên chuỗi số đã ghi. Dấu thập phân thuộc nội
+dung của token; không thêm hoặc bỏ dấu theo suy đoán
+khi chép lại. Đọc cả tên cột và đơn vị trước khi lưu.
+Chỉ diễn giải ý nghĩa của đại lượng sau khi có đủ thông tin về nguồn, đơn vị và mục đích sử
+dụng. Cả hai giá trị thử đều được xem là dữ liệu đầu vào.

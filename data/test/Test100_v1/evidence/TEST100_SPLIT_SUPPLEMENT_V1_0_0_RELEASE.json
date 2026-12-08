@@ -1,0 +1,5740 @@
+{
+  "format": "cs406.test100.split_supplement",
+  "version": "1.0.0",
+  "state": "TEST100_COMPLETE",
+  "capture_status": {
+    "B01": "B01_ACCEPTED",
+    "B02": "B02_ACCEPTED",
+    "B03": "B03_ACCEPTED",
+    "B04": "B04_ACCEPTED"
+  },
+  "design_revision": 2,
+  "roster_sha256": "df7c9c1552642226837fdc013c6bcc611c0519112797599aad5c8dfb0654e7d4",
+  "clean_bundle_sha256": "168853fef2d427fdfef051a0d4a47ad787d730a789a7a8fafa53c775c0c251f0",
+  "source_audit_sha256": "e1b09525bb46601511ac1e6bcb8f656c43a53c5d1a59a264ab406f74b359425e",
+  "native_project": "PRb1fbcb6b639d",
+  "source_releases": {
+    "train": {
+      "root": "D:\\Documents\\Codex\\CS406\\moire_pilot\\Train160_stage1_2_v2_0\\stage6_v2_0\\ban_giai_nen_nghiem_thu",
+      "zip_sha256": "cda97ff09a34d275d55eccc52172a219782117d7d8130bc1a541fc2b1c92a7cf",
+      "split_sha256": "7ee6c293d4f221eca866477947918ddd05e8318723d82e3543f66906e6ff9cc1",
+      "roster_sha256": "342a00bfc11289cf316b0fd5cbbb5965a40fbf72fb1a4bfa54b523108e3491a9",
+      "manifest_sha256": "ffd0bbc70595a4df9e4351e2e265e49c6294070a28e6df71ffa1b025851bedf1",
+      "inventory_sha256": "cdcaef13b9fe886f13641e1006f8c7b9b41cc31889a26602f9b704daba4f5ee7",
+      "files_checked": 1123
+    },
+    "val": {
+      "root": "D:\\Documents\\Codex\\CS406\\data\\val\\Val40_v1",
+      "zip_sha256": "1753aa755df791bd2cdb55ed8ccc736b367e799874c18cd10e1b872080d76494",
+      "registry_sha256": "cdf71974b8ceb757a7a6042be1e170aa42e8f79c3f621d9ee49ea7079627a53d",
+      "manifest_sha256": "bb96c81a82e8fd1c4b3095206acce3245850282ab3228233f6a155c55783aeaf",
+      "inventory_sha256": "cfeab79ba4cbb2053780ac94c44ef6ed2bfaefd72998c13a89cecda24d28b86f",
+      "files_checked": 287
+    }
+  },
+  "families": [
+    {
+      "pair_id": "TEST-001",
+      "reservation_id": "TEST-001",
+      "source_family_id": "cs406-test100-v1:F001",
+      "source_content_id": "cs406-test100-v1:C001",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "thơ",
+        "thở"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        214,
+        63,
+        598,
+        447
+      ],
+      "assets": {
+        "v0.png": "11d6d493c6cfc1aafc12500faa09a49aea814124cf25f7141f84d9019c9ba217",
+        "v1.png": "aac17de841e02b1c0988fefe7742c0a96a0e6a513eebb709c38b42c8966ff3b2",
+        "R.png": "744359425ff69ede597e4d950978320b43409e26e800668df7d0030fe9e19e9f",
+        "M.png": "c54a4d8615e861ab698d9d65caf639c7800fb65eca4c9b35f8d802f9bd09db55",
+        "scene.json": "23a0f08730daab5db97803e96dfeaac6d20a3c9eeffb6180d2345923b880dc56",
+        "transcript_v0.txt": "545f2363040ddb6693f193270bdaed7f14dd4c3c71f3ebd779237d85f3ad93a1",
+        "transcript_v1.txt": "55211ae833dfde3c64ae24f7246777582ef1f9c313701611c9088ea45f103c1e"
+      },
+      "crop_assets": {
+        "v0.png": "d44fb14a5af985024d8326ef911e3f9d725e5901e7b540aa517dae4a1e7f09ee",
+        "v1.png": "84bc469c15d5e83f81297329f9d838e2f9f9a5f1b25100e9959325bb973dde2c",
+        "R.png": "ea8dbca8e4235a14215c5fa52ec391d8cd5ca3d25b24bcfd01a70cc43c478d05",
+        "M.png": "3eb46ba91caa7d5a03db3b179bab3fb831e0464fa904ca99fe5ec27274d9ac5b"
+      },
+      "content_revision": 1,
+      "native_pair": "Pfe8d4eace169",
+      "native_render": "RVa115878cc9e5",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        379,
+        236,
+        434,
+        274
+      ],
+      "roi_xyxy_in_crop": [
+        165,
+        173,
+        220,
+        211
+      ]
+    },
+    {
+      "pair_id": "TEST-002",
+      "reservation_id": "TEST-002",
+      "source_family_id": "cs406-test100-v1:F002",
+      "source_content_id": "cs406-test100-v1:C002",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "dung",
+        "dũng"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        833,
+        223,
+        1217,
+        607
+      ],
+      "assets": {
+        "v0.png": "0a9be104f3ad402a2d9c3afc18b0b55913753facf24503606c8ad118167fe427",
+        "v1.png": "0b38bf838c9f3a7713ef0055f711e52e32969a18f42438a9c9433348dc274945",
+        "R.png": "0afbd97a0e995cbce6ed581b435e23a9af70e0fae5cd85cbc399ec5d71190b3a",
+        "M.png": "788fc0e47fc7afc1b62d49f848c7a1749f1ce2847ab09c38281a7f15f178d045",
+        "scene.json": "e5fe88658c1c2637a058bfb4ee435b5763b09d0a898baa1ccd29529b9a4ecf55",
+        "transcript_v0.txt": "a70f48197e7c76a4d73fdd8d34bf9c13efd274c8dd7d12d1746e58b63c6712bf",
+        "transcript_v1.txt": "5f59c42ba20a93c684f95d6f218285c80c37e25540af305d091b34735c291851"
+      },
+      "crop_assets": {
+        "v0.png": "54f5c6023569f16b3091c28501ff935007aee8b6b814a28e0c1ffd321cae9b2c",
+        "v1.png": "867a9f9424804317e553e506ec8c0a584a96e126e0dca44d3a66110fad409f17",
+        "R.png": "b23f512ebfe20ce0a969e67071fec1aee4eb70a75e7b754405bd422b26c2acd7",
+        "M.png": "5579483b6b9d5cc9cd940d371dc37296d64dabe8bb0a9d1a4138b992964aa9ed"
+      },
+      "content_revision": 1,
+      "native_pair": "P6ed998eb775a",
+      "native_render": "RVc8977d24f03a",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        984,
+        393,
+        1067,
+        438
+      ],
+      "roi_xyxy_in_crop": [
+        151,
+        170,
+        234,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-003",
+      "reservation_id": "TEST-003",
+      "source_family_id": "cs406-test100-v1:F003",
+      "source_content_id": "cs406-test100-v1:C003",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "song",
+        "sóng"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        142,
+        224,
+        526,
+        608
+      ],
+      "assets": {
+        "v0.png": "be43a297852120d1b4d769e2eb5507d00735c43cf6a89de48f4d3b493a18bf9f",
+        "v1.png": "ccdf1c7f6e638898aca96ea44844f0017cbf24964d41a16119821278477dad31",
+        "R.png": "c5bff5a20df2e85864888e4bf869e794ea2ece2ca391844bc9d3875aead78aa6",
+        "M.png": "cef309c77dd9c6c44e9887d081b594819d3987a815ce9817c4d5ca74320faca9",
+        "scene.json": "bb5e7ed8e3c2b45120c7e29e03dd1cea8f84fe73fcd074a8387c1b204e8cbccf",
+        "transcript_v0.txt": "094a22fdae6534cf6edd7abc3e72a8addb473613373617dd9a8fb3e7f7daf350",
+        "transcript_v1.txt": "adf2703a246d97795cd484b95749589798dd6be181837bb9b6018098172ba6d6"
+      },
+      "crop_assets": {
+        "v0.png": "912c1ed6a55d923e89a8d248d5abbc7a3a66ea1929d772123dd80253a4715587",
+        "v1.png": "2813d3e71764e981142aafba4f504441f57f6e71f59a92dc082aeea9921d9dca",
+        "R.png": "c81d8255956c0a071ef73fdd15f95d1319ee921414f94eccd31e3d1cd084f12a",
+        "M.png": "a1df8bbb4be175364236aa9c3915f6aff8ada984798bcbc1415f3212acd5bdb4"
+      },
+      "content_revision": 1,
+      "native_pair": "Pd6e2e7170941",
+      "native_render": "RVc9fd80a13648",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        302,
+        396,
+        367,
+        436
+      ],
+      "roi_xyxy_in_crop": [
+        160,
+        172,
+        225,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-004",
+      "reservation_id": "TEST-004",
+      "source_family_id": "cs406-test100-v1:F004",
+      "source_content_id": "cs406-test100-v1:C004",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "ban",
+        "bạn"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        694,
+        66,
+        1078,
+        450
+      ],
+      "assets": {
+        "v0.png": "3caca87b3576d74d6001ef27bce17e0455dbefadbfa919abff1f5b91ae8b5161",
+        "v1.png": "479435aa33df3fc9ae34cc946b2022e1b83960363e4822880aaf8c6e165fb2a4",
+        "R.png": "a7f0a238a0670df4913fa0ec595cfb1c9aba279eac0e35a0d650e4828916c643",
+        "M.png": "148548d19ac35fd8146c55949dd18830b4e0c89908e5b7766f427171bdae3917",
+        "scene.json": "c4257639c51291c708386febaa5c1c75d90fb2dc93a2555fe49672febc2a1b8a",
+        "transcript_v0.txt": "7f43a431788023a4f353e6d459cd7bd4faea432563fa645d83134a2563093abd",
+        "transcript_v1.txt": "826a8a58d08044ba05ef7e9c3c1213014fadeeac45459f0e8f22abe456b14e3a"
+      },
+      "crop_assets": {
+        "v0.png": "6aca0e03adb5ef48fd1264bc788a90ca4bfa6152de92b3b50d7b2833e01a2927",
+        "v1.png": "9911f72fe4328f5f6145bf62de8e7ecc48a75a0b03ddc15f01a3da4a78991793",
+        "R.png": "23c4fec35df2c91a6ebaeca2ac9498d2569a2ebcbfd296c67386ab4902d1b6e3",
+        "M.png": "8276766e7ed8792d6016435e0491df1e963dabc4dfdd73b5f7658f6f25804b4f"
+      },
+      "content_revision": 1,
+      "native_pair": "P91d3730afe3d",
+      "native_render": "RV62c1015fa1c0",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        859,
+        239,
+        914,
+        278
+      ],
+      "roi_xyxy_in_crop": [
+        165,
+        173,
+        220,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-005",
+      "reservation_id": "TEST-005",
+      "source_family_id": "cs406-test100-v1:F005",
+      "source_content_id": "cs406-test100-v1:C005",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "dan",
+        "dán"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        110,
+        65,
+        494,
+        449
+      ],
+      "assets": {
+        "v0.png": "9d2e972cda2c3d93fa29ac0abe7630138873d10495b3f212761628e77af41749",
+        "v1.png": "c9da815f34ceb5f7d6a220da3d2b1e2e8020a8cceba1357969528effc320f999",
+        "R.png": "09e3dff0830aa8cf32a125040da55ff0c49f62d9a5d9e55c3a4c9866f37a72a1",
+        "M.png": "7fe2ac06d66efecc73300358ecb43adfc0f70f02f934d397373261ccca4d4698",
+        "scene.json": "02601236bc02237fc33f248f7c638c5a5ebc3126707e6ed922c4ca15ba93280d",
+        "transcript_v0.txt": "ce1a1c0d96c80117633bd3b53e5b884cea09b4174592b4f0bee57321163dd64c",
+        "transcript_v1.txt": "7b867c99008f3596cc196f865eada1296ed18b15ae590dc1743c21fb5bfb2f0c"
+      },
+      "crop_assets": {
+        "v0.png": "8478aedc0fbb363737aae12e9afe84598bf3907d0f2ab3fd28e683b4cc0b773d",
+        "v1.png": "87e82a884496a2d6114949b8009bddb7452658dd53456f501277ba6209cd63a6",
+        "R.png": "333f0d6f53626345ac5199a08038e4ace7e6e587182454be1f9a1674cdfa8e45",
+        "M.png": "05decfe05b178b36e012fdcfcaaf36fdcc3274051ccbddaf90ae6aa1e00fd800"
+      },
+      "content_revision": 1,
+      "native_pair": "Pecff7ba890cc",
+      "native_render": "RVbff0d04b6045",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        264,
+        234,
+        341,
+        280
+      ],
+      "roi_xyxy_in_crop": [
+        154,
+        169,
+        231,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-006",
+      "reservation_id": "TEST-006",
+      "source_family_id": "cs406-test100-v1:F006",
+      "source_content_id": "cs406-test100-v1:C006",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "mô",
+        "mộ"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        838,
+        206,
+        1222,
+        590
+      ],
+      "assets": {
+        "v0.png": "1908785d5e2a99b5f2a6073376b5895e0885cbc63db0f3788554152ac991bc2d",
+        "v1.png": "eac5a3ccadef51c83415a18597014c585c38e38cbaf720d6a0dd11c6300f747b",
+        "R.png": "0ebd2b55e880b393595ecd3be6783bbf00da93fe0c367506755313cd64fffae6",
+        "M.png": "a2e37d3f31fead842e7421ce0eec2b68407fb9519b4ddef60bcff5f1f78f1c77",
+        "scene.json": "466b90e2b35534deab286b5f09963485d6ddf7a4e39e4e9039134889fb146b04",
+        "transcript_v0.txt": "57a75529794a85ec799e24d7cd3d7d3ee6a7f21230e9d1638b8b1efe8567d2a7",
+        "transcript_v1.txt": "cd3918a1681072300c874a4b97729cefa852cf46cd7a50135622ff4dd6b20c33"
+      },
+      "crop_assets": {
+        "v0.png": "0e763d7efa0bb81a6db2c8f38dedc9f637ab20c4731ef58fcd22963491c758c0",
+        "v1.png": "4346513a99ec3c02cd58350997f5b2533644cb39f8b42b7fa43bb29f1131a85c",
+        "R.png": "aba0a9cf79976653af4a4ab2b606b23d6a58cbbb155afae48520cff68e44c780",
+        "M.png": "8cfe9a781e94a177d7c5a1b743a0954bb617d3afa9e3321293d2f2c6fa49b9f4"
+      },
+      "content_revision": 1,
+      "native_pair": "P80fde1e8ba41",
+      "native_render": "RVba8014310adc",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1002,
+        373,
+        1058,
+        424
+      ],
+      "roi_xyxy_in_crop": [
+        164,
+        167,
+        220,
+        218
+      ]
+    },
+    {
+      "pair_id": "TEST-007",
+      "reservation_id": "TEST-007",
+      "source_family_id": "cs406-test100-v1:F007",
+      "source_content_id": "cs406-test100-v1:C007",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "lam",
+        "làm"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        165,
+        223,
+        549,
+        607
+      ],
+      "assets": {
+        "v0.png": "2fae44fe82b9506a83dd463e19f7846de5a829eae37df3e14f0be8e53007ce46",
+        "v1.png": "1e936837b3956769c9471f7eb7d728b21c59745cf3b78246b9dd3b660757a5d3",
+        "R.png": "cba05d6edc34b5e80d023895a71ba18770eaa228546c05c7283dc3acd3500685",
+        "M.png": "08f368433cde22777b1a6f7d69b25cc418143c4009c8b6a17c77964e644fb748",
+        "scene.json": "367534130ee34cdde84b78c7d2fb6ed82a6159a7762fe4cfdaaaef03cba12685",
+        "transcript_v0.txt": "c4bc73c11306f03b7715c6575bbbb0ec7dc07ecf090e8e6bdc37070f82b54610",
+        "transcript_v1.txt": "4e32c13b1b28d82322c7b0260228ba8044a4846a63ff8646d0e343e74541c0c2"
+      },
+      "crop_assets": {
+        "v0.png": "99cbc75e71230aca2d718969803844fb9d10a612e35abbda72c259c7fb28b498",
+        "v1.png": "6133d7fb520a9200d88c1d70d3abf720dd8f20711a74481ba666af29277deab3",
+        "R.png": "e1c92fb7aa788c50c7bff9088a386c382c3faa1f69e9c1f2e546cfe7c115252c",
+        "M.png": "71e733074871755a95578081e6878eb252ebe22c9a4e9f174a8e38b85ba45a57"
+      },
+      "content_revision": 1,
+      "native_pair": "P3ad9790412ec",
+      "native_render": "RV6ac31c8df074",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        320,
+        392,
+        395,
+        438
+      ],
+      "roi_xyxy_in_crop": [
+        155,
+        169,
+        230,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-008",
+      "reservation_id": "TEST-008",
+      "source_family_id": "cs406-test100-v1:F008",
+      "source_content_id": "cs406-test100-v1:C008",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "xi",
+        "xỉ"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        532,
+        33,
+        916,
+        417
+      ],
+      "assets": {
+        "v0.png": "a9f709faf4675dd5fe40ee5886db65ba15db36607d011a1fabb0cfd9bd9c50d8",
+        "v1.png": "20035562ab7c3beaeb48193e7b85299f67e7d94bbd089329194406e2bcb59c1a",
+        "R.png": "056cbc3f439ca1551ef4d58e5ceb80423e39ac27333305fb761f75b0a3e61b7a",
+        "M.png": "18343ecef0cd2197859c76a25024a4d767cc702d4a58ad2e9d5c5929ecc8f0bb",
+        "scene.json": "3bda1b8aaaf36a6a14d460231ac66ac4ad0af86fdc82219def832dfe75bf7088",
+        "transcript_v0.txt": "d2627991ae9e950e2398db35b68e3728bc3e954660244a564b71d0c1a6b32a9a",
+        "transcript_v1.txt": "3d56f817fdb84460ba9838742fe2bfc4ffff655fc48408935f64d5d9462e52cb"
+      },
+      "crop_assets": {
+        "v0.png": "19cface00921cba8135cb4c9c0a71202cb08cbcce16892d7cbe35e511d4a3737",
+        "v1.png": "b5697fc12974df8f8ac5fed4c559764e07448bad960803f2bdcbd68f3504100b",
+        "R.png": "12d83a472c958aaed597b0420b18a25774166a29acbdbf51a4dcfc9f15bc723d",
+        "M.png": "e721dd57c786e5e465ab4533ad7379765f86762a789468ce9174cd818870ff79"
+      },
+      "content_revision": 1,
+      "native_pair": "Pbd76920d3634",
+      "native_render": "RV4c1d48419f44",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        699,
+        204,
+        749,
+        246
+      ],
+      "roi_xyxy_in_crop": [
+        167,
+        171,
+        217,
+        213
+      ]
+    },
+    {
+      "pair_id": "TEST-009",
+      "reservation_id": "TEST-009",
+      "source_family_id": "cs406-test100-v1:F009",
+      "source_content_id": "cs406-test100-v1:C009",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "lưng",
+        "lừng"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        166,
+        66,
+        550,
+        450
+      ],
+      "assets": {
+        "v0.png": "af5800165beef8adaa050cc279e9485af96b2c9a06f169c09c48697fec94267c",
+        "v1.png": "040018b62f956c0f488dec68e61270a127c5b328ec22e5d7e8b969883fffd4e9",
+        "R.png": "f0034763371833c07cf8c129a27e80dd9b072fba9f4733118dd8cf29a82f0433",
+        "M.png": "fa309b60dd0f903e874bdbac98f946a9da64f342db1daad8fc271050c7867ef3",
+        "scene.json": "64b42bcf51bd4bcf9ff9e4afbfb8e6aed66331319b23ea3d62fdd5b2c4509cf3",
+        "transcript_v0.txt": "e76de77171be73481d59d10404c68080a1e62f6cd6c7cc66e5dbfed2a0d44e70",
+        "transcript_v1.txt": "a51b20f0119604644164054c65d349725ec983524a70ab6802630802a8edfe95"
+      },
+      "crop_assets": {
+        "v0.png": "01bfa5870623a8f01ab7a32a137b696b522378ec08f44549b937e6ce295555f5",
+        "v1.png": "7f84436c8e82fa66961be29e82fbaa571fc4e19c253e5bd53fde930cc61b6283",
+        "R.png": "01b4ed25992af44a7e7a5293db66b9e33b1e8d7470a853898a051e96fc09fbbc",
+        "M.png": "1ebb6871c5f0fdae3b7c4ae4c9c2871d6395c2a28202abd510025472160f82e4"
+      },
+      "content_revision": 1,
+      "native_pair": "P98de598eb0e4",
+      "native_render": "RV848687a10576",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        327,
+        238,
+        389,
+        278
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        172,
+        223,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-010",
+      "reservation_id": "TEST-010",
+      "source_family_id": "cs406-test100-v1:F010",
+      "source_content_id": "cs406-test100-v1:C010",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "cua",
+        "của"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        819,
+        223,
+        1203,
+        607
+      ],
+      "assets": {
+        "v0.png": "f2c76841dbf9307845b300395d7e587ebccd24cbdd09dc71e88e5eec2f599329",
+        "v1.png": "9663626cd4ca1c32e855b7e5a23ee7d853bb2e215fa46be417a007e963189cfa",
+        "R.png": "cfd818439ecd97c62e06237b336c9de5c77cfe07cc3006911cdf89f801ed1a86",
+        "M.png": "831075fc6dd48600f1c4e67d844c5d565cb27df6cfdf722a2b2abd59925b834f",
+        "scene.json": "ae1d05e1da77263f6dd0da279958307741c75ae42c8847fc79baf29779cf4036",
+        "transcript_v0.txt": "2f44a897497431a2bfe9cd627fe90705b4a278a8522149e494d057a07048832e",
+        "transcript_v1.txt": "76cc0c28484959d69219d49c4e9485da6a45aa0b2215cb094456c6caf48b8d5d"
+      },
+      "crop_assets": {
+        "v0.png": "87000490af890856005341d68044fc9f8eed216cea56d1ec877e88b78eb4c894",
+        "v1.png": "3192c26a7cc025a54fcc9a83fd93028ec132c6b9a88a04bbf4342679ebb77447",
+        "R.png": "18d1767beb88e7bd9fd90ec0a6a5f9b96dc4ef0912738e68d26cf5e6f14faf68",
+        "M.png": "d0d5301309a7b624bf119393d87af11a7b45b2d87cfbdf8214a4fe283dd890c9"
+      },
+      "content_revision": 1,
+      "native_pair": "P7d982f441f82",
+      "native_render": "RVa137ed87cf53",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        974,
+        392,
+        1048,
+        438
+      ],
+      "roi_xyxy_in_crop": [
+        155,
+        169,
+        229,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-011",
+      "reservation_id": "TEST-011",
+      "source_family_id": "cs406-test100-v1:F011",
+      "source_content_id": "cs406-test100-v1:C011",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "co",
+        "có"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        86,
+        222,
+        470,
+        606
+      ],
+      "assets": {
+        "v0.png": "ead7d6c0c91d2e2c555d1825f1b1ca6b020ceb0b539f447877ca8de3b7b5314d",
+        "v1.png": "cd3f9664972e7af11b3c98976e4f3e5d09ad0056ae88dc0fbd37006a6f257b59",
+        "R.png": "802cb2f097fd98972e88c7fce46ad073da9a185a5913244e864b7c220bf1d0f2",
+        "M.png": "7f39b1431a1bc809a0a13d3dc3ce459113801d72bec46a7eed00abdcd510833a",
+        "scene.json": "181f07b9a7c2d80e4905a8945ebd138b972c5a02411f429489df769ed3f5a858",
+        "transcript_v0.txt": "25ab04cc9d72276a5b11b478670103b2eb9cb046a11cfb7f8a37362001d30255",
+        "transcript_v1.txt": "d072debfc9c78a7bfa53bbee061d9c7570423c66db6418708cf1351756983648"
+      },
+      "crop_assets": {
+        "v0.png": "2a6905afc83d54764a67876e20dd63cfbe474a2722d07923a3a74b05f6e8d677",
+        "v1.png": "adf479ec2d63ce496e3f61694f0bd341d696e10dbbb6909d568897a3eded323b",
+        "R.png": "9c67ff4eda18462efb9ed6198c8e50951fd0224ac567b56b258d13b384702f09",
+        "M.png": "6051541e9aa1f48d659c370c9c3c5d8af4304ce148efa878158ba61fa23d468f"
+      },
+      "content_revision": 1,
+      "native_pair": "Padc1c55ab3a1",
+      "native_render": "RV521d9eeeff00",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        257,
+        397,
+        299,
+        432
+      ],
+      "roi_xyxy_in_crop": [
+        171,
+        175,
+        213,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-012",
+      "reservation_id": "TEST-012",
+      "source_family_id": "cs406-test100-v1:F012",
+      "source_content_id": "cs406-test100-v1:C012",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "soi",
+        "sỏi"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        771,
+        62,
+        1155,
+        446
+      ],
+      "assets": {
+        "v0.png": "1d6918d963dbfd4b753ced21ba44df03532732dbd045f33481d1f18f972f7c7d",
+        "v1.png": "405dc93d1209af55c78f79d32db7b4117ab504a3eda0ccca9e830b60ef45dc0b",
+        "R.png": "c8b31989547be19f9fed41c91857781845249f66d8137d9a1194f7dfdf95471b",
+        "M.png": "8efb327ba43b48d6aaa253229e6f73ea6c97c5403e0433f04c86736a8a181b97",
+        "scene.json": "4d18e573dfa4479b867423fd319a8d9781a1485cf5ac03c9a06a91c1f51b387a",
+        "transcript_v0.txt": "e55868476f68ca97703672180a56a5411809002eebfd24532e3ed9595380c206",
+        "transcript_v1.txt": "668db456343fc81c33296b9edc53997b4578a9d9f5ce73c225fbd768a7a92518"
+      },
+      "crop_assets": {
+        "v0.png": "2b37d7d12ee26be61708305560217bb38b0aa7198dc72bf2bb4e4ff0e44ed5ef",
+        "v1.png": "ddc5a3eb9378b67f9cad38ec55b8b4f411b8ffdafdee880d5b769426fc7b797c",
+        "R.png": "583701feb412255f28d3e401e066dcf159649394af50f31c1c111168390e1568",
+        "M.png": "3ee7133dbe5767445de1aa6e1e96e3d269c3581a8633b730160963f9a67e40a1"
+      },
+      "content_revision": 1,
+      "native_pair": "Pb12a13087c58",
+      "native_render": "RVa2b20b39cbf4",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        936,
+        234,
+        990,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        165,
+        172,
+        219,
+        213
+      ]
+    },
+    {
+      "pair_id": "TEST-013",
+      "reservation_id": "TEST-013",
+      "source_family_id": "cs406-test100-v1:F013",
+      "source_content_id": "cs406-test100-v1:C013",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "cat",
+        "cát"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        0,
+        70,
+        384,
+        454
+      ],
+      "assets": {
+        "v0.png": "6d4c091a66ec52d8a09c56d9a966fd8c1030b281ec082d3b7c71dedf638d4247",
+        "v1.png": "e8cbff13fb12b3c9591c25e5e4dbb6167b7b693b6fb018e3555db1089aecc1b8",
+        "R.png": "cf4d692b286074c0cfb9720bd46ff2f5d73c044cd424a3b4411f2d1e4defd1d0",
+        "M.png": "a624741ae7a9ec66cf8c998991d0bfa51e8469dc0147d2921934e71c1ea5553c",
+        "scene.json": "c4df4db01afee581433b49a3798a97caacea8156141d52d94a332fa1953d2144",
+        "transcript_v0.txt": "f62ba7de3536e928f07cc60159da829e6d58e1460cef809dc3463f7a99c4abf5",
+        "transcript_v1.txt": "bb609fc00fb84179f4bf9bca22f42f58a18bc9f743ac4213f7d55fd812be82df"
+      },
+      "crop_assets": {
+        "v0.png": "48cdb5251e42dbd21747cba5b7a1913315f6d63d8aa4eafc3e0642c672322427",
+        "v1.png": "9f8b4b7431b30d96dc9ec32dea91ebfcf01534d59d0cc378b61f01054a607a86",
+        "R.png": "cb7731ef8616dc853242ac8077d19124ca70900ee359db62bc154a91ce4cd822",
+        "M.png": "ad6f97d77d3422470580f61284c1ae36eda6fc46e7ae39f966c53cd4249b5e60"
+      },
+      "content_revision": 1,
+      "native_pair": "P53addecee631",
+      "native_render": "RV48f85e5323bc",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        136,
+        239,
+        209,
+        285
+      ],
+      "roi_xyxy_in_crop": [
+        136,
+        169,
+        209,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-014",
+      "reservation_id": "TEST-014",
+      "source_family_id": "cs406-test100-v1:F014",
+      "source_content_id": "cs406-test100-v1:C014",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "ham",
+        "hàm"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        805,
+        222,
+        1189,
+        606
+      ],
+      "assets": {
+        "v0.png": "ec7b2a03569800c7bbc6a0937443e8300a4fafd543496329c67a40e5abb0e5eb",
+        "v1.png": "f2969cae0e0f1ebd9570188a670c6aadc4adc6922159541c8c11e124d28f16ea",
+        "R.png": "a46e8feae57428247e4268783e76f228b0d58e05db65b26cbcc24338ae4c4e45",
+        "M.png": "9b5bc442722ee3329cacc102815cbb4b154320da1506efab2a8164aca7734fc3",
+        "scene.json": "ac78a0c01cc070118c410ca94eed7811087c8c0f028411323d02dbc59577c859",
+        "transcript_v0.txt": "7a977ce02ac6b663b6471e8da98844aa53bd1c7d63c1699f081756d81e59aea7",
+        "transcript_v1.txt": "d7f18180776964aa94cccfe680358c11c5e5d664463770161bf2e3465eddf260"
+      },
+      "crop_assets": {
+        "v0.png": "31051618fd22362fbf665d791b8df49a08abc8c701c6bfb78704554c69a803cc",
+        "v1.png": "4cb834efb0ac92ce0ba9c783907af6c8480a7a00d3405b50bb46b0f0d97972a3",
+        "R.png": "affd55f75f744a136ea48b4abb021f65fa20a23c2993ab0d81c418be68a1a743",
+        "M.png": "560534fa0245e9e27b1fd2e0019e4b1ce24a9758cd25a59b2d71db9b15de3b87"
+      },
+      "content_revision": 1,
+      "native_pair": "P81659cd595f4",
+      "native_render": "RVf96567395c40",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        966,
+        396,
+        1028,
+        432
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        174,
+        223,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-015",
+      "reservation_id": "TEST-015",
+      "source_family_id": "cs406-test100-v1:F015",
+      "source_content_id": "cs406-test100-v1:C015",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "viên",
+        "viền"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        120,
+        202,
+        504,
+        586
+      ],
+      "assets": {
+        "v0.png": "0c05057a33e54cc38f5b118b4abda6d238af81cdf924d5e75592c2ff73ce7dd9",
+        "v1.png": "bc6dd418a46d13184ac34d6be87fa46ad6ae8b672d821b996f168dfc1e98d592",
+        "R.png": "0e0c025e68af24c63b33e2c6274dbb50827cfe5112ed6fb5578d1a0cd40bdafc",
+        "M.png": "3e59287d3777eeb912d15d55b458fc2735380002bb403879d9f1e19e3190e270",
+        "scene.json": "39792cfa602b48cca9340fe2dc6594843934caa2d25cf8701906dea24a2132cf",
+        "transcript_v0.txt": "23a6aa3cbfe8a14d3d86dee70fabe54b33f4983f81f4905261eb2cbdd2cb8142",
+        "transcript_v1.txt": "f3e3f1898b6468603d974d161f102062f2aae943abcfce346937b804ec65af87"
+      },
+      "crop_assets": {
+        "v0.png": "fd9cd416a22c74be179cc24f1aa368ae0c3ae3949a14d9a70ae951fbc55aca8f",
+        "v1.png": "6d7c2e6e531545d4ffae6b36cb26245c8d10b05c96f1e52ea4ecfab0d760715d",
+        "R.png": "540a87f5f387c6f3ebed5f43a2e18738df474c07202763757fbbd496aa711bd7",
+        "M.png": "29704ff54596cf0b1d90a18dd0eb182cfe3d3057adca14f912a8fd4dccf1ca15"
+      },
+      "content_revision": 1,
+      "native_pair": "P9239db87740f",
+      "native_render": "RV61790a7b147d",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        282,
+        376,
+        343,
+        413
+      ],
+      "roi_xyxy_in_crop": [
+        162,
+        174,
+        223,
+        211
+      ]
+    },
+    {
+      "pair_id": "TEST-016",
+      "reservation_id": "TEST-016",
+      "source_family_id": "cs406-test100-v1:F016",
+      "source_content_id": "cs406-test100-v1:C016",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "băng",
+        "bằng"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        570,
+        66,
+        954,
+        450
+      ],
+      "assets": {
+        "v0.png": "6695273f07b3fc799462c5c479a99369c50807acfb1d39a355f8ee5280a33b43",
+        "v1.png": "77beafafdc548c5c757a3d23e0f3e408c84aef0a26c1e84b8fcf41b06253984e",
+        "R.png": "a2adcc53b3e68f839559566b31aa84bc9ea81ed4baa4e302e18e9d5b8b9b3dd5",
+        "M.png": "53fd5538e09070997e644dc6f4ee517e788a35c1257756afb1fc2a72221f407b",
+        "scene.json": "f85f8f08cfd41ef42094f21cffdc52e9cfc82ed4b779463c01f9bcd7e7755d1a",
+        "transcript_v0.txt": "18ac33678e3be2dd29bd047748c8cafb3a9c603f0b7dd864a02b75a272967014",
+        "transcript_v1.txt": "31193b6a4b88972d5a489947e75fd2243e1dbbfaf768d113ca59c9f6ebbec799"
+      },
+      "crop_assets": {
+        "v0.png": "dfcd1d91ea781e9838d2d60b76d8e889e3444fbf4b24baee8908d8a5247db0f5",
+        "v1.png": "ef8228817839eaab24e54b4c9084d5cbc10e179295f5bb8ede1cf52e68cb00f9",
+        "R.png": "d2ae5502c71c523ac88dad97ffdc0c9b4ee1de363efce07c9656d05f6ac11daa",
+        "M.png": "42f95fe0a9efdcb73bf44452dffa3a3f991cd01d712b5db82fbf544e4e84ab4f"
+      },
+      "content_revision": 1,
+      "native_pair": "P61144ec893a4",
+      "native_render": "RV903afa6bf4d3",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        722,
+        233,
+        802,
+        284
+      ],
+      "roi_xyxy_in_crop": [
+        152,
+        167,
+        232,
+        218
+      ]
+    },
+    {
+      "pair_id": "TEST-017",
+      "reservation_id": "TEST-017",
+      "source_family_id": "cs406-test100-v1:F017",
+      "source_content_id": "cs406-test100-v1:C017",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "vai",
+        "vài"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        139,
+        62,
+        523,
+        446
+      ],
+      "assets": {
+        "v0.png": "3e086c67d562a45d98d1360b70f7a67c998876798ab8e446f3a04e81ae8e9c11",
+        "v1.png": "a53a57463636fea03963a378a4a1234553be3dcfefa1e477f6a18b8d72168cd6",
+        "R.png": "a5f89103342d9a405e9d5b587b5fe0f412ed9f44f3a7770b05364b12aeab4945",
+        "M.png": "3ca6da8008274945da39c40edbc0b83253ec6d99f8fbccdc7bea57b538be54b1",
+        "scene.json": "4a8e053b75390ce20a7ccc430ab1f4f56f3dadb56a7d5a531df6fe6f728e9e76",
+        "transcript_v0.txt": "0c9c00e5d566ce281aee4e8509cec4a534bda3417cbe5c71c258e371e7af0188",
+        "transcript_v1.txt": "85fc1dfaedc0354082452be7d0147c56abcc1976fc0498f437efab942a2f4e55"
+      },
+      "crop_assets": {
+        "v0.png": "29865a779c0ff8f8dbaab6668f7fe0f1f2bc12bf77edc939da97ecfc95991069",
+        "v1.png": "f40964bf3ffdcf23b1a64366257d686c814ab44f4026f832a710230bd840cf25",
+        "R.png": "36cdb3bc06dd9ccd7fec21d6807bd6d7a3ee6a334b45238dc788fae3c2295db8",
+        "M.png": "a1972048d976dc1aff5b1b11e443129c97b6820e6c6de99f56f06bdaa4615b1d"
+      },
+      "content_revision": 1,
+      "native_pair": "P2e89cb80ba1b",
+      "native_render": "RV3d27562a9fb0",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        303,
+        234,
+        359,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        164,
+        172,
+        220,
+        213
+      ]
+    },
+    {
+      "pair_id": "TEST-018",
+      "reservation_id": "TEST-018",
+      "source_family_id": "cs406-test100-v1:F018",
+      "source_content_id": "cs406-test100-v1:C018",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "rao",
+        "rào"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        896,
+        220,
+        1280,
+        604
+      ],
+      "assets": {
+        "v0.png": "4491857328cab3d829d4f3df333fd074371ff3de3bdc296a539fd5d809fd129e",
+        "v1.png": "91172fd2c6c5e7768fd1ee13879fcf0296e4ef9f85bdb18bba0864ef2e3484af",
+        "R.png": "6750981acfaa732bc24ef476acd2a19cb3158d6f8982a73f33d516e4a6d2acc4",
+        "M.png": "371b93236f8c614a36efefb6d5f4d4a103dfc0551a01be4e22eb7f4e691eaa80",
+        "scene.json": "426e441844580f6a53bc77c24a5da022ee7e31b99f20ba1ac1f55d946ceae722",
+        "transcript_v0.txt": "06ef11f56c03e61ef784d46812a36addf88a40e195e6efacc28530f0449732cf",
+        "transcript_v1.txt": "259f793451e0443a529b6a8066400e9c95e5c5ab9790aa2b1e51e3f2bcddcc5e"
+      },
+      "crop_assets": {
+        "v0.png": "7799305bb0284afe3897dd56a9e84ab78946abcb54e4318279997c332a716b7a",
+        "v1.png": "21e5e383b6a42d113afd0a484cac25c5e3f8ff518a804499c228e3713abddb23",
+        "R.png": "c380e7fbc28be5f9252399712c5242f3ae2d034f6e13e68626812684692dbcdf",
+        "M.png": "aa01e1d9fad22d5907e27bdfbf4b4f6e27a26e16acc9c44199fb0c020981d340"
+      },
+      "content_revision": 1,
+      "native_pair": "Pfb75e012105c",
+      "native_render": "RVae18dd9af7da",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1079,
+        392,
+        1139,
+        433
+      ],
+      "roi_xyxy_in_crop": [
+        183,
+        172,
+        243,
+        213
+      ]
+    },
+    {
+      "pair_id": "TEST-019",
+      "reservation_id": "TEST-019",
+      "source_family_id": "cs406-test100-v1:F019",
+      "source_content_id": "cs406-test100-v1:C019",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "kho",
+        "khó"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        0,
+        333,
+        384,
+        717
+      ],
+      "assets": {
+        "v0.png": "4e6260e277e705e5c9fe9550532115e9674eaad28b0c10c7381243791e6fcade",
+        "v1.png": "d4cc2340de7e693b2469fe6910a383c69b05653cc4303a9ebe2d54ba8356c51e",
+        "R.png": "93345383710bea857dd21283a9d11ae22685fb5a09711bab72f47a1c8bea539c",
+        "M.png": "6e56eda284d298dfb0bcc4151705706a7b7dd039aa4f17345556aba0b5d3de13",
+        "scene.json": "d16c8a371b96460d448e884a7a8c8440b21ad8483f059a5420dc193de713fa5e",
+        "transcript_v0.txt": "c763c8c2a129b05180c268288fc5b92966e79f46f30c5a19da0fce9062aedc3f",
+        "transcript_v1.txt": "15946fe7bb320fd309c81870bef4bf9480ca46d0ef609b47a222cef4200f759a"
+      },
+      "crop_assets": {
+        "v0.png": "f04f1f2785363d23a114561054fdee2543a30e0c450990f197ecdc3dd99e4893",
+        "v1.png": "391d67c9f99b15c2089af2bfed45bbde1f5f2fd52d6c63a2cd78f66e25b1eb4c",
+        "R.png": "4cd765bfa432c78e4d18a886de2ce8db6db84b378e2a91f06623544cdf32eaa4",
+        "M.png": "2bf1f6647a1642414aec954856b3798665e20205ad440f2764b04f92af7dcbde"
+      },
+      "content_revision": 1,
+      "native_pair": "Pc6c442e47d0f",
+      "native_render": "RV3aa11b16e8aa",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        137,
+        502,
+        210,
+        548
+      ],
+      "roi_xyxy_in_crop": [
+        137,
+        169,
+        210,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-020",
+      "reservation_id": "TEST-020",
+      "source_family_id": "cs406-test100-v1:F020",
+      "source_content_id": "cs406-test100-v1:C020",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "châm",
+        "chấm"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        573,
+        60,
+        957,
+        444
+      ],
+      "assets": {
+        "v0.png": "1c6e0a821f8a52d13ad3e6ee2d27f2b8202ad66b5e507f5e6ce8fafea7cf0b9b",
+        "v1.png": "1aa9dcc6d395dcc40722d719144062848fff46ffa246b922c8379d4b512e1bee",
+        "R.png": "72d8226544da65b7c7372f59eabd2a00cbdbf65ffe7b6af3d53c71ab279c1c04",
+        "M.png": "83762b08e4646567582de88d3be74ddfc882df31b8ea63d7b776da1eee8d87b3",
+        "scene.json": "47159e6657e7515eb2803922ca96f35ab6df04844b9c27c6c845f9df3e91aef1",
+        "transcript_v0.txt": "865332b26a33d62ecd04a2dac13cc73d97d83926a4706ba1604017aa2cf64e1d",
+        "transcript_v1.txt": "3d6deef9629c3b4628adb42b2a5ede7fd5a2fda9204c4ece8701d1b909ef1a33"
+      },
+      "crop_assets": {
+        "v0.png": "c705565042c8c84d484be0e82cc72944d4246d6761173d690b4ec1f1fc90fc70",
+        "v1.png": "c30b2101a352eea65de8049dbc4c1decd6bb6b283f26ce85c5634c190a58623c",
+        "R.png": "cd9665dd67282cebca0a3beb419f2de8abebb397d0a2f5c1f42e86f05a8994dc",
+        "M.png": "eb7e61c3c00fea7192482d68bb54795995cb9063db037a0f3883aea5b1257093"
+      },
+      "content_revision": 1,
+      "native_pair": "P5ed2b70b25f7",
+      "native_render": "RV084a5bff04c8",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        732,
+        232,
+        799,
+        272
+      ],
+      "roi_xyxy_in_crop": [
+        159,
+        172,
+        226,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-021",
+      "reservation_id": "TEST-021",
+      "source_family_id": "cs406-test100-v1:F021",
+      "source_content_id": "cs406-test100-v1:C021",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "nang",
+        "nàng"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        251,
+        68,
+        635,
+        452
+      ],
+      "assets": {
+        "v0.png": "6e9eb12eb1ecf615b9f7882051c710bfe58da00a5a65f911ec443be2e47c28c7",
+        "v1.png": "628472a8fad87ffa9d3de741b343d324749cad3c92b64ca190349d793521e943",
+        "R.png": "2132a58bece5a6311b77951d308a15b87f2493b7973088a01b2f42567c0f6e7d",
+        "M.png": "0cd99b3f41d5a9c6c090a7de6d216586360769769ab858d2a1b64a064af105df",
+        "scene.json": "1125ad04833c711f6a3f4d5f00dc9b1761d89e85afa671b85868da8614710522",
+        "transcript_v0.txt": "36034ee851ba538266907b49f25d6c6f670fc07da52b0b45e5f6aa7ef13469c8",
+        "transcript_v1.txt": "a7c839476c610b2a09297fc2c6e3d7274abac13ed9744358407ad2c15006f019"
+      },
+      "crop_assets": {
+        "v0.png": "68976f29857abc4644585556d6b3f39d94e2a85c3c6feae280ca82901ea1762e",
+        "v1.png": "be1dfbaa219d52d7a1912282bb1a20768d5ca510b4f3cb0b31a29ef51a29768b",
+        "R.png": "4ce7e33180e5f4508bd8a7191c61501289b8a2b3416654268a96e3bedd99d427",
+        "M.png": "9e011f76ea1f6af2cc7b3f6c8a7bec5ec5de37928ffb3883b05e343a6bf4c96c"
+      },
+      "content_revision": 1,
+      "native_pair": "P54b8e4f828cb",
+      "native_render": "RV914bb8f32321",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        395,
+        234,
+        491,
+        287
+      ],
+      "roi_xyxy_in_crop": [
+        144,
+        166,
+        240,
+        219
+      ]
+    },
+    {
+      "pair_id": "TEST-022",
+      "reservation_id": "TEST-022",
+      "source_family_id": "cs406-test100-v1:F022",
+      "source_content_id": "cs406-test100-v1:C022",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "mua",
+        "mùa"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        801,
+        220,
+        1185,
+        604
+      ],
+      "assets": {
+        "v0.png": "49c2e87b84484e9cc01edd63b395e7403149f5083bc4360202712a15133e3aa5",
+        "v1.png": "787f9ddbfdf67caa433637fa3c9c5b9bbb6bab5666aeb7bcf4f216986529ca02",
+        "R.png": "f1488adf0f6c6181e490d6425588d9a8ea7f45d496f466ced69f8ff3ebb6fb97",
+        "M.png": "69aa9a61b3e08b26795d696bf0383283df0fdd1eb16d63ef48684a9299ed6e9f",
+        "scene.json": "06314c732419689c64672dd6621b5efaa4af7a3788f9c91fc0e271b16fb7c481",
+        "transcript_v0.txt": "2ba80b3a673cdc9b38111f3b0e184b3c8df9100004bbd044540e5c4924801f4d",
+        "transcript_v1.txt": "774e423c8d16906d5a048777cbef9cecd63b3de5b28e92b5ee82b36e38e7fb4e"
+      },
+      "crop_assets": {
+        "v0.png": "90ec731ca6dd17d91046d2d348996bcad6bf68c6ed216489d304c25c90a2df14",
+        "v1.png": "8c66f7b2db849b0bd1cc27109a620b4c5b27b1750044b71c866c0c6944cfcfc5",
+        "R.png": "f9352b92f57cba77de6ac66051c4bc97da6d69a10cd44abe72b8815e6f4f5700",
+        "M.png": "ec553b08d7bf2efda85a0af439237227959da47ec986f29db6fc2917e326723d"
+      },
+      "content_revision": 1,
+      "native_pair": "P85dced180444",
+      "native_render": "RV401908e92914",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        957,
+        392,
+        1030,
+        433
+      ],
+      "roi_xyxy_in_crop": [
+        156,
+        172,
+        229,
+        213
+      ]
+    },
+    {
+      "pair_id": "TEST-023",
+      "reservation_id": "TEST-023",
+      "source_family_id": "cs406-test100-v1:F023",
+      "source_content_id": "cs406-test100-v1:C023",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "tru",
+        "trụ"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        60,
+        227,
+        444,
+        611
+      ],
+      "assets": {
+        "v0.png": "cf54e6469031a8c768ec271dcb537e95d97fb2d34dc99f6276bf5b371351fb58",
+        "v1.png": "c4240f006d171281ca6eaa494756c03442968329d935ec85013142091ad2373f",
+        "R.png": "c03730b87b6793f0c8ad17a7639f22a9c025295b19b6b49ddb975c957de941ee",
+        "M.png": "96cf020e6faacb2bc0bd92eab0ebe45869f61e9051359def188f87dba346af71",
+        "scene.json": "3d0a94a6eeeb8dd588d24924fd67679937beab2190c39e35ad884eb7631f8183",
+        "transcript_v0.txt": "5b2ebdc4fe5f5ececa17115e9c585aaf801973f3647cedf7088989ddbc913421",
+        "transcript_v1.txt": "06403d1e8d30555faff75ee39cd62e869b725c01c55a033f441260667f295bbf"
+      },
+      "crop_assets": {
+        "v0.png": "0329b27a54c750aa1f8a7da7db178b3f7726b80eab9701d74454eeb596e21027",
+        "v1.png": "aa844348e89d8be3e5b52a1ea06e91a284d8d929f302bb46c446b2f859f8e032",
+        "R.png": "55969705292f3f27f57e32770f1b0d89f7e1275ba5bc8122829acfcf89c68694",
+        "M.png": "9c801d2c4ca697ede0611443f180942288cd29e902e504035eebff0613c5f398"
+      },
+      "content_revision": 1,
+      "native_pair": "P77e240d2a476",
+      "native_render": "RV18266e91a33e",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        220,
+        395,
+        284,
+        444
+      ],
+      "roi_xyxy_in_crop": [
+        160,
+        168,
+        224,
+        217
+      ]
+    },
+    {
+      "pair_id": "TEST-024",
+      "reservation_id": "TEST-024",
+      "source_family_id": "cs406-test100-v1:F024",
+      "source_content_id": "cs406-test100-v1:C024",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "bung",
+        "bùng"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        784,
+        33,
+        1168,
+        417
+      ],
+      "assets": {
+        "v0.png": "129bab264e181b40620ced6c8a7ae5f7dabeeb81dcf9813e8819b3a580ac0b11",
+        "v1.png": "42d50641d9eab4532591815900ab3daf9d74abbda8983c622af2bac6c23c63db",
+        "R.png": "c6121e412a855e13c526bca85a1d1d5a9006566c01a057967c3dd3b4ea22ebb8",
+        "M.png": "a37a115c76e50ccb5388ecaffb65574214a4a804d959c58d12e8e16924aa0cd0",
+        "scene.json": "723eda7020aae2bb89f52e66674453b41d25f0968df16b070d05b3553b0b10f0",
+        "transcript_v0.txt": "ad7e0bfae6e2dcb89e884de1226ebe2cf6a9acdd02c809d40e52fa8a85ab06c1",
+        "transcript_v1.txt": "04dc88d507c8343ac547ef95d5d0f3b5aee96b47b2d340ade767ea6d2b96b6b1"
+      },
+      "crop_assets": {
+        "v0.png": "7736bd74e818638645b3b0780b2665739507fde3e9a909197bcbc5be7aaff83f",
+        "v1.png": "fcb44f241cc01eea29694c3d658e174e73d96916d49d1cf79654c69cb9be397c",
+        "R.png": "0d1f3e236110bca3c9185d0eef2814d3e411346e05ded84b92bf09dd076e8ec3",
+        "M.png": "a48e13142eb4d7c65cc7baffc33a9363343146c8d654d1f1f48e9abc9d1ab5ce"
+      },
+      "content_revision": 1,
+      "native_pair": "P93124615d9f6",
+      "native_render": "RVa6f6f941b3ef",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        935,
+        202,
+        1017,
+        248
+      ],
+      "roi_xyxy_in_crop": [
+        151,
+        169,
+        233,
+        215
+      ]
+    },
+    {
+      "pair_id": "TEST-025",
+      "reservation_id": "TEST-025",
+      "source_family_id": "cs406-test100-v1:F025",
+      "source_content_id": "cs406-test100-v1:C025",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "vi_tone",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "tra",
+        "trả"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        0,
+        61,
+        384,
+        445
+      ],
+      "assets": {
+        "v0.png": "9d30029e1c0375ec6ea5b2cdfad0f3afc4b628e1a70064d4a854771713ae8f73",
+        "v1.png": "cac7f1c29dd93881854de2d5ea79d1bff6fe17b0a58bd5bb84ce30ee983ca9e8",
+        "R.png": "1bb3a12004957e02cfc928562e1cafa39b4b9fd24e973c3f5e55b1ace93f921d",
+        "M.png": "c8524f65e961c0ad5d47ca01965d503017f0f64bf78b1c8e4e0c33b64c3f30af",
+        "scene.json": "bcff150bc67bdc0ba01d096919151e247ff79768b40bbbe2ed07b6d811c6019a",
+        "transcript_v0.txt": "ffe0cb1867bf979e36813af56d2d003c3a1b81a104cb856429342ad8c4091884",
+        "transcript_v1.txt": "75c92b5f4eba53160ae85916334ee6493a70faa319eb6745ea017d65566e40f7"
+      },
+      "crop_assets": {
+        "v0.png": "e20cf5d698d145e4e6e8e5f4e909df4d5b57c095df52006cee645e31cacbfcd3",
+        "v1.png": "a530fc7b13a35a98d62b2c28d9d38ec06cb5c58ade00840588c098bdc97780be",
+        "R.png": "a902c6171aa6eccf54336930d67e742b9769ceed1dc328871fc8a3e3805ccb59",
+        "M.png": "cd79187519a2f1effeb27573c2a3c207822364764d715ac9aaa67457ca7af98e"
+      },
+      "content_revision": 1,
+      "native_pair": "P84f2a8575458",
+      "native_render": "RVa8362b45ef1c",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        146,
+        234,
+        200,
+        272
+      ],
+      "roi_xyxy_in_crop": [
+        146,
+        173,
+        200,
+        211
+      ]
+    },
+    {
+      "pair_id": "TEST-026",
+      "reservation_id": "TEST-026",
+      "source_family_id": "cs406-test100-v1:F026",
+      "source_content_id": "cs406-test100-v1:C026",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "5.7",
+        "57"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        888,
+        210,
+        1272,
+        594
+      ],
+      "assets": {
+        "v0.png": "2f68171b6e60c57a51aeec6bb42b2cda100e6fe3e57045f187c7f5289006a6c4",
+        "v1.png": "5e77441127d2a1a9362ff60da7b20f4486eb1fbdd54f29511254603a91c0e784",
+        "R.png": "53974d95fb648887b95a51d0e7e717e34537ad9d3a3a293a37aeff345bd9876f",
+        "M.png": "368fa4177319498db25ecf45fe715e630dc0f417fd1c3ea28caa0b766dc53e94",
+        "scene.json": "ceae86ada1b7e5cc5947b3e8892a45d465f871066a532d2287369d84fa124c21",
+        "transcript_v0.txt": "f50f3ef616ae6bbace18749b7c0a05cdab6d78e1be9d0409f05071facc8620ae",
+        "transcript_v1.txt": "653238a4bd0875c2c831e0dcc571ca428e101434f5f7e363c75c9b808daf90c7"
+      },
+      "crop_assets": {
+        "v0.png": "e3b9c9b94d0b0ba1b9070d209ae557b07bbde214ebaaf8b3b2090dfe73111a38",
+        "v1.png": "8a78e19afc352d58d98a235ce3d7bf3ecc23489289281e02a77150233999c2cc",
+        "R.png": "31ce3c8747f2ffb5b274a74844b2ea738c28a72f621f7c931879a660c09335a1",
+        "M.png": "f90c40ef26db43501c391e4ceaeb1adeea6cbf5423a7d3b2ff70f4969ee70f2d"
+      },
+      "content_revision": 1,
+      "native_pair": "P9ca8a0c95588",
+      "native_render": "RV54fd54f734b0",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1043,
+        380,
+        1117,
+        424
+      ],
+      "roi_xyxy_in_crop": [
+        155,
+        170,
+        229,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-027",
+      "reservation_id": "TEST-027",
+      "source_family_id": "cs406-test100-v1:F027",
+      "source_content_id": "cs406-test100-v1:C027",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "3.14",
+        "314"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        114,
+        202,
+        498,
+        586
+      ],
+      "assets": {
+        "v0.png": "5f6b9f586d0216535f046fe2e7d63ff239622dcc86428b929ae35ee9b523ee6f",
+        "v1.png": "f380e50859748310ecfd3e07a73eb5e0d73b097b4be13c86bf55195dbd333d1e",
+        "R.png": "df9007c87e1e7f0c37e3ba17a5c0202b5c59236c3382d52edac4601742c84dc0",
+        "M.png": "8cc2bbbf763cee22cbfb0ba8740d1d5ea1b6e99d703b166d018002716f202eb5",
+        "scene.json": "ccb3e6a8b875e6d17b95719707f03a4fbf032141d70d29662ce881158f914bbc",
+        "transcript_v0.txt": "51fd3b14b15e8589f04990c5fabbbbc100e8a03f41c963b5c91f3f60a8042d5e",
+        "transcript_v1.txt": "fab6cfdb0064550a8aa4b737eba01320a8f0020fed6e0f8bff1cf62ecde01d66"
+      },
+      "crop_assets": {
+        "v0.png": "aa12357fa51076bef0cf5cbe5585b92724d1aedd1786cd4eaacdbc274a051253",
+        "v1.png": "55111c31153fdf1f8631707f6d35c33b555235db0c96cf893fb69e718a11ed90",
+        "R.png": "a973608b64f9c7fdf543e52e99dd44d8307ac3a1214ccacf6d2420430e53dfb2",
+        "M.png": "8005a4bc75ff4139ae8377fc6d46cbe6725f01c6189e939e444419c40d8bc66b"
+      },
+      "content_revision": 1,
+      "native_pair": "P1c3ef5ed22ad",
+      "native_render": "RV0fbadd581f75",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        268,
+        375,
+        345,
+        414
+      ],
+      "roi_xyxy_in_crop": [
+        154,
+        173,
+        231,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-028",
+      "reservation_id": "TEST-028",
+      "source_family_id": "cs406-test100-v1:F028",
+      "source_content_id": "cs406-test100-v1:C028",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "2.42",
+        "242"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        697,
+        63,
+        1081,
+        447
+      ],
+      "assets": {
+        "v0.png": "5de98f58b56c656c61b9ffbec67fd68b86c1a8ae1e465d883da5ad0d41cea148",
+        "v1.png": "539c6787170f6bc5d52d5d2857969960e5aa83a67e4e984c57accad40d62e0fa",
+        "R.png": "0f885ddff9eccd23bf4a48553d181cb4791681bddf567426d830b3c87cacc2b0",
+        "M.png": "15728a28df5f76b5b32f55a6d8dfe48b15d9d56e4b4bc6dd3d8a15b8aa0e8bf4",
+        "scene.json": "d2591c5199067ffa285365437ecf61f538c9d8cc9e391fd6e988e028c049fc04",
+        "transcript_v0.txt": "d7e599c14016a65b2080fc1b42105436d31e29b099cbc8f1fb462fbb94d8bc30",
+        "transcript_v1.txt": "908ea2f58caf297d8d9bee38901c83cf516703a85dfe70cb6e31c980364ebae1"
+      },
+      "crop_assets": {
+        "v0.png": "b67b905352a4b82ada42c7e4f59ceefe1e34afbc4abb6dc51f13b964af1296a4",
+        "v1.png": "31554b1a452d5fb721e375d9facf8d8c64ae41e462d3d1d6acc384a22a74ab82",
+        "R.png": "f6570bdd5848ac84233797a0dc6a2f146425f3704a17d2b1e02ad69003f0ca2c",
+        "M.png": "13a3a25f58ea8c28ea36b2567b38559e500ffee9c7fde06d2cce4db50ab98c0d"
+      },
+      "content_revision": 1,
+      "native_pair": "Pe622a047915f",
+      "native_render": "RVba721bc66326",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        852,
+        236,
+        927,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        155,
+        173,
+        230,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-029",
+      "reservation_id": "TEST-029",
+      "source_family_id": "cs406-test100-v1:F029",
+      "source_content_id": "cs406-test100-v1:C029",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "5.21",
+        "521"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        60,
+        64,
+        444,
+        448
+      ],
+      "assets": {
+        "v0.png": "7f4c683fea6719df0f51c434663585c83eb8d68411ea207d3c2dda8c2fdea051",
+        "v1.png": "6681425b815e65bdbc0e2e80932d5b102171037175ba35d3e9da12ab3fb136df",
+        "R.png": "b2a47aa5543a5ed994342ba22b3bff9a357c8810fec14bba3e713ed8d1f74d54",
+        "M.png": "39d8e93147b37d1a5b69a87b0931a83fb50a46e8a5c609aef1f9c2e175b4a5f3",
+        "scene.json": "722f0f6d27e4d4e867a2bc6af71cd025946df372fd2f91868127f2fbce60f73d",
+        "transcript_v0.txt": "ce7971dff11699838c898c5cfabeaff2792be8eba4f2403e5bea8b7bd4867c3d",
+        "transcript_v1.txt": "d9d330488b8a395594dc7dfffae1249fe462176310d6f81908fe93d79b6a98e6"
+      },
+      "crop_assets": {
+        "v0.png": "f00e5611a3cafca637c98e3d7c03039c4fea068f8a11c32279f53f400e3cc578",
+        "v1.png": "d059f78b8571a8ae0577282440ed5046095b085b62bc17f64ff591660ed14fac",
+        "R.png": "cbade708efb995254b58bc875cc9606c98ec0009f619fcd1cdb318b820dbf4bd",
+        "M.png": "bfc1947f014a00f323fc0a96b3ccc93487969025112ef671d939dea6bc51d150"
+      },
+      "content_revision": 1,
+      "native_pair": "P3b10fdb780f5",
+      "native_render": "RV8ee9b926d13b",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        221,
+        239,
+        283,
+        274
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        175,
+        223,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-030",
+      "reservation_id": "TEST-030",
+      "source_family_id": "cs406-test100-v1:F030",
+      "source_content_id": "cs406-test100-v1:C030",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "1.26",
+        "126"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        731,
+        203,
+        1115,
+        587
+      ],
+      "assets": {
+        "v0.png": "ce2b50424c87c092dba345303dd11cea9c61458ee5941a127c54cf8ac212c0f7",
+        "v1.png": "46a8d185f02fc5a24b8636f3f5c0fa21b41c396e2cd625aa2b024790c7031120",
+        "R.png": "543376093778f8b45b6f55b7cc14aee1b256f7a3a155c2f23d83c78d2c403439",
+        "M.png": "904c81d8c248e80be24fbdcd7cce562718a614580a828fffc39e4321ac8701dc",
+        "scene.json": "b2bb2ad1abf8ceb187f578117ee0853a058dc450554cc89f20bfdc342be40c5d",
+        "transcript_v0.txt": "3b24278dec5181f82166c8de4f240f217a74d04ea14b85b533da3c2936b6ae56",
+        "transcript_v1.txt": "e486f48f8fb813b54ce2356179c63ae191f40e1707b914dc712d7275ae76b36b"
+      },
+      "crop_assets": {
+        "v0.png": "3e2d126b68bfd5522628d86e9c667c3a5bc73293e94f6e669a583b224aeb9136",
+        "v1.png": "d4365fb689774cd42e078acbf5a36c8ab2408a882d9ea4313ed8ae1b5ee51983",
+        "R.png": "cbade708efb995254b58bc875cc9606c98ec0009f619fcd1cdb318b820dbf4bd",
+        "M.png": "a1b81fb096f85261fd3b072774a9e54e40b928ddfd6158fbc50ba45e9b378afe"
+      },
+      "content_revision": 1,
+      "native_pair": "Pde0d571105a8",
+      "native_render": "RVb38d882f40ea",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        892,
+        378,
+        954,
+        413
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        175,
+        223,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-031",
+      "reservation_id": "TEST-031",
+      "source_family_id": "cs406-test100-v1:F031",
+      "source_content_id": "cs406-test100-v1:C031",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "2.35",
+        "235"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        171,
+        205,
+        555,
+        589
+      ],
+      "assets": {
+        "v0.png": "4a8508ef6faa8bfa14bc5bda189138192e3bd5e477c5e5f0bc314b5952a96a3c",
+        "v1.png": "0ac7d9adbc0f2467e11d951aff7b4e93df16e0d8b901454a0b88d8d105f0ce4e",
+        "R.png": "1acaa7ba6ffeaa59869ae7cee9ec654fe37b2f05c08c7e38ccfaeb95f4c7804e",
+        "M.png": "c15559a5b8aa1744e2293b226f4e43726aaf73a3e379b834eeead9574f823579",
+        "scene.json": "9bac1ba393657e0cd1440d6a78114277104a2fe4f9ee7bb36332a395ddf481c9",
+        "transcript_v0.txt": "ec3c2f56ff13cfd694b64b80d2164ea7e2f67ebe355a9ce2870207e397acaf41",
+        "transcript_v1.txt": "109c87cafcb9cf288a082cf836a2ce0e80fdb3080944bf7a78c243119d52bc14"
+      },
+      "crop_assets": {
+        "v0.png": "3c55bf1be6556dc09a767bdf44818d114754ef10df4488d8e2d52e8426b72f80",
+        "v1.png": "95011da4feb083976a9f501696b57d6195b726265ab0bd8371f1cdb75ba33c8d",
+        "R.png": "3c18a0e4f0f3adb7b01ca79da0b1477095b90fcd0883d8a143e310d0b1dd4d0f",
+        "M.png": "512bb8d498aa30568549a1f541c21b4dfa03218604719f69308cfd16ee430e9f"
+      },
+      "content_revision": 1,
+      "native_pair": "Pc50a768cc400",
+      "native_render": "RVc8d7f8a26219",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        320,
+        376,
+        406,
+        419
+      ],
+      "roi_xyxy_in_crop": [
+        149,
+        171,
+        235,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-032",
+      "reservation_id": "TEST-032",
+      "source_family_id": "cs406-test100-v1:F032",
+      "source_content_id": "cs406-test100-v1:C032",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "8.12",
+        "812"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        685,
+        32,
+        1069,
+        416
+      ],
+      "assets": {
+        "v0.png": "b4cff5a748fcf74331aef05e61e8c5e5919dc9c5eefbe413ac049bcc62d6e836",
+        "v1.png": "930020047caf498d17c4a6ba8fd3c538fb6f388df97b7f44751480709af5d408",
+        "R.png": "c926b28a6134d77a98b90aa9ef292409faaabf6cca8eeb3164f26f1a63b6fad9",
+        "M.png": "e09d41c2f68dcfd7c9907434026fb01f269da3e12f0b335a141c2c604f984ca2",
+        "scene.json": "09caa6ad23741ca72fca27cb6d2e9870d5642ebbad94a5e82cd4d5aff809f296",
+        "transcript_v0.txt": "e6c470434b27dc04d69a91bb6735cb2155b031a62be11074e8845d0931929607",
+        "transcript_v1.txt": "ae14b34174ddceffe7cd975bca4832420a622cda5708545c072bcdec9debce76"
+      },
+      "crop_assets": {
+        "v0.png": "ebb1c97fa936e9d9cae76e90f6b5ca4d94aaa8a733594986edc4ed652a687c71",
+        "v1.png": "20cbf7d1dcd625bd0b3525f6a74e366298fd87c808323a8a29e47bba74922383",
+        "R.png": "cbade708efb995254b58bc875cc9606c98ec0009f619fcd1cdb318b820dbf4bd",
+        "M.png": "3c8c2c6bcbf251033ace5cb10462b8cc64e93814d2b544eb7f86d7ecd47e3e24"
+      },
+      "content_revision": 1,
+      "native_pair": "P9a62ab4b1da7",
+      "native_render": "RVe968bbe3629a",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        846,
+        207,
+        908,
+        242
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        175,
+        223,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-033",
+      "reservation_id": "TEST-033",
+      "source_family_id": "cs406-test100-v1:F033",
+      "source_content_id": "cs406-test100-v1:C033",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "2.16",
+        "216"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        122,
+        63,
+        506,
+        447
+      ],
+      "assets": {
+        "v0.png": "7dc3d45438f67bee44188ee407685c29acd47138df95ff009ab752d07cc8f907",
+        "v1.png": "75260c94b6dfa7dfcb996b6aa4f653110d8e21ed16160f18c69243a79d077e5b",
+        "R.png": "e01cf95698e77afc4ee14e0d88b6891af2505159ebf028785f52290a71912bc5",
+        "M.png": "947f0fe25fd0e5b193d5b833424d94b172619ed4e73c799820efc2b944c71972",
+        "scene.json": "d34ec2c52222425481a8a577d23354a20a4742aff7cd6646d13907c16f414463",
+        "transcript_v0.txt": "20e663811c8fbba237f11aa5f86da160f10063ff549476633dbe4d4cf622aff5",
+        "transcript_v1.txt": "7c26868075b48396ab7a2779eaf258da145d3fc2272ddbf447c4e10cfbb99773"
+      },
+      "crop_assets": {
+        "v0.png": "23e93bedc88de223d7a59e3f214371de63500563e401426b4dbf47f79c785a5a",
+        "v1.png": "61966533dfafa8451030991ed7fe5d884500aa1e10742f07058c30dfdd8197db",
+        "R.png": "1269d5a68aef2dda366fde1efc2bb9108762dc61d64497d40ceed37028a83ddd",
+        "M.png": "20b80ca68fc65939026bc51a1c74b32c0c24500458fabaaf985bed808e918883"
+      },
+      "content_revision": 1,
+      "native_pair": "P52b49b4ec1c2",
+      "native_render": "RVe2974fa403a4",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        276,
+        236,
+        352,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        154,
+        173,
+        230,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-034",
+      "reservation_id": "TEST-034",
+      "source_family_id": "cs406-test100-v1:F034",
+      "source_content_id": "cs406-test100-v1:C034",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "1.92",
+        "192"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        767,
+        329,
+        1151,
+        713
+      ],
+      "assets": {
+        "v0.png": "413d47a83b0de62f770ff9ada10fae277ac357eddf0d471d4829d8e23a47d524",
+        "v1.png": "ba17bc1bc6ab5c5bc64ecdc27c4d0de31c7d095f5e780cd298a96be40636de91",
+        "R.png": "802850d452e830a47467743ebc314b231cb63beb5b5a18854d20c59e7da8f538",
+        "M.png": "00c27768393d673db2adf0773f18a0fabba48d0fb9fa04126144c2c1c6f31ff2",
+        "scene.json": "ba03e5de57c5f9046a102f1f94cff212c83aef2224aa6851e17ef80a84ce120b",
+        "transcript_v0.txt": "fb44ccb6e6551b6a1011f12a4fbc5efdabe08f29aaaaa0faa4fa6ee974e82ce2",
+        "transcript_v1.txt": "cf49514e3aa024514591f1a8fc33a15b5f90e9f4121c66a33079540e4608993d"
+      },
+      "crop_assets": {
+        "v0.png": "c66cf598eff25c11e094c3161597138e4204a5f184e96e81ee109a793ba7d4bc",
+        "v1.png": "05fdb6625debcae1d9dd3988cebb67f4725c70f3b77db72c53e64f9c276a4a6f",
+        "R.png": "2bdb793512300e44b43cc1454cf856762cdbe38b76e1b0177b2ff167320c3e46",
+        "M.png": "10de29d23265de50cac9928a69eed5fa3bcfb88ff0a9121e9ac1ad00ba801441"
+      },
+      "content_revision": 1,
+      "native_pair": "P9c38f7a07d0f",
+      "native_render": "RV6f802b783acf",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        917,
+        500,
+        1002,
+        543
+      ],
+      "roi_xyxy_in_crop": [
+        150,
+        171,
+        235,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-035",
+      "reservation_id": "TEST-035",
+      "source_family_id": "cs406-test100-v1:F035",
+      "source_content_id": "cs406-test100-v1:C035",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "9.15",
+        "915"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        166,
+        205,
+        550,
+        589
+      ],
+      "assets": {
+        "v0.png": "a8338c4e8fb7eb1a1714a5f054ec46075f62bf6e55d10998bc4dd4d9974e3e3f",
+        "v1.png": "325312026fd938856b0da6a2d9b09f03d9d497ab50cba76152d1a9897bad6691",
+        "R.png": "850bb19bc7db033660429cbd67c23f339041153351c9dbabdc2bda0f1e2dff34",
+        "M.png": "1d54f87b5a0ed16bf4a15c864156e9ab2371c21b6337840e0350434ab27a0166",
+        "scene.json": "7205399f52bf281e0ed0d96c154b7fdf4c0859c40c9be5a77c545b13a1a2feaf",
+        "transcript_v0.txt": "39e8c860f1d8ac3780ddb4dd92ab69060fa2e6100ecaf9da9de730db70d89789",
+        "transcript_v1.txt": "9aa5085bdb9b696a81a97aeb950c9154b9734daee00348011a229bc305f37299"
+      },
+      "crop_assets": {
+        "v0.png": "e02fbaf95f39b6153d51bac8320d7395c14f7c425aa8040786f8b3e02922fd74",
+        "v1.png": "a4bf489106f9b05bea984f98ebe003c839cab8c99ce7e6cd9ad112cfda62e154",
+        "R.png": "3c18a0e4f0f3adb7b01ca79da0b1477095b90fcd0883d8a143e310d0b1dd4d0f",
+        "M.png": "4334f6c2bdb11b68fd86b7032e25d6f509e3723ce62f81202d0a3a1a1a2c3f41"
+      },
+      "content_revision": 1,
+      "native_pair": "Pfacccf90ea59",
+      "native_render": "RVd9053fc7b771",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        315,
+        376,
+        401,
+        419
+      ],
+      "roi_xyxy_in_crop": [
+        149,
+        171,
+        235,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-036",
+      "reservation_id": "TEST-036",
+      "source_family_id": "cs406-test100-v1:F036",
+      "source_content_id": "cs406-test100-v1:C036",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "3.56",
+        "356"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        782,
+        64,
+        1166,
+        448
+      ],
+      "assets": {
+        "v0.png": "91f5d962dfaefa1ad3af9ec3168aed7c5281ea94dc922904af83417eca57d9e9",
+        "v1.png": "1d99e72ee6ca7bac9ec14611d1cf999b98030161bfcdc076c5edcc2c73b791c9",
+        "R.png": "803b019b702ef4aa989fdc78856cf9215f9a5f2106c4f5234d71c94766fd35c9",
+        "M.png": "05cfcbcbf3a500273fbd71b4d4ec2e8b436cd36947cc3d05c4f1bba59d1b92af",
+        "scene.json": "70f299e33b429aa412d61e6ab2fa38fb61ac1ac95ea127def9617d1ea6f5418e",
+        "transcript_v0.txt": "29eeeabc9ed972064130526edfec177cb89d107bdb4211d9fe541db97f9c7348",
+        "transcript_v1.txt": "85bb64b9178592a05f2d31a2111b2b2f0ca02c591b3e45abd8069da13725aa9c"
+      },
+      "crop_assets": {
+        "v0.png": "693cf5267575ed603e4a940480c495c45de6aed2cfd0fb4dc19aeec827ec612a",
+        "v1.png": "966ed6eaef6c43e1f6173b3af69fd8017c2f4909c9995413964dde058df2ab34",
+        "R.png": "6211998cab00283cba2700d18b91f4449c2bd19d6660f128a6c4a98f61a95fa2",
+        "M.png": "33d86e88574572ca9354dbdc9dd9204355f528c98ae8db77c987a3d16698fae0"
+      },
+      "content_revision": 1,
+      "native_pair": "P996ccaaa7908",
+      "native_render": "RV38890a2fa5ae",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        933,
+        237,
+        1015,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        151,
+        173,
+        233,
+        211
+      ]
+    },
+    {
+      "pair_id": "TEST-037",
+      "reservation_id": "TEST-037",
+      "source_family_id": "cs406-test100-v1:F037",
+      "source_content_id": "cs406-test100-v1:C037",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "12.04",
+        "1204"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        17,
+        31,
+        401,
+        415
+      ],
+      "assets": {
+        "v0.png": "812cef09a649358e8eedae6485feba5c71c52a57c25733d121ec9fead6fb34dc",
+        "v1.png": "9f170ce6de3df2a2eeacb90b231dd16a3d3a2f4190129e937d234dda8925a09b",
+        "R.png": "83975e37f35c80cd5f3d3136ebe6c3c1fdcc1e9bbe87ce2683715a9350fa2001",
+        "M.png": "6a81ffca459de6db53fa59dc1ce530461cb2607711875db921f291e4f74b3483",
+        "scene.json": "9b27f088658ebfc8bb34dc941773552449862de824b686473653e1d5e1115d69",
+        "transcript_v0.txt": "39eb4cc94979f742fdf269d6b5082e4a88a9262cd5a35990726d052bb493c07d",
+        "transcript_v1.txt": "597227c0b39d2449a86e1f1840e138b4e5fc8c7074c4b9af5b365d196e799c5e"
+      },
+      "crop_assets": {
+        "v0.png": "0b760bf46bbcc5ca9706579fb112c8da3147b1eb6cc4cb44baf2f0e776302413",
+        "v1.png": "c67fbb8208d74cdee1eb1abe53c6a8557b927ded4d6935b4e6ad6e5d4e33db31",
+        "R.png": "cf79b9d623b18efa903cbf1f1a1cd203dad5ea5b69affe606d6d48a327226c25",
+        "M.png": "b213fa28f472a06cab3254efed969ec8b8a0d57de5ffcca74c8e9b21f48192bc"
+      },
+      "content_revision": 1,
+      "native_pair": "P439b8ed51a7f",
+      "native_render": "RV94cd3eb84c76",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        163,
+        204,
+        256,
+        243
+      ],
+      "roi_xyxy_in_crop": [
+        146,
+        173,
+        239,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-038",
+      "reservation_id": "TEST-038",
+      "source_family_id": "cs406-test100-v1:F038",
+      "source_content_id": "cs406-test100-v1:C038",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "1.75",
+        "175"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        795,
+        202,
+        1179,
+        586
+      ],
+      "assets": {
+        "v0.png": "6bbd33d8ba7a399d9fb7e914eb8db3d564d6aed6330f0d0286c9e59569434822",
+        "v1.png": "519313b49863357eadd9b355464fb6ffc751711f995441143887ff323ca9d681",
+        "R.png": "53e483e1461699c3ea44d77733aa0d514f01dd34e92a3a388ec054e41220c8f1",
+        "M.png": "f4d2b84127e113183fb0674a9a1b4d7e1d1ea4b10ad02a72b024cea8d5297a8e",
+        "scene.json": "0c330a4fd576c27f3405859b3e4895e5f09be7868f2a38db1e3b56501a35fbf1",
+        "transcript_v0.txt": "eda0aa4d083afe891e73f4c2f49282e60b6af8df591ce60092e8b8fdc91a09e8",
+        "transcript_v1.txt": "3dd5344af1a26490dd16422982a246a5b58ae6db90773e08d749fc8797b093cb"
+      },
+      "crop_assets": {
+        "v0.png": "e8b5f08e51138aea9e8aeb43f016d1c3c44e10308e5e5acbba735dca87fc731b",
+        "v1.png": "b9e9d3828068a8faadff5a03a3649bb530e3e624b946056cfc7a93fb14cf38ee",
+        "R.png": "f6570bdd5848ac84233797a0dc6a2f146425f3704a17d2b1e02ad69003f0ca2c",
+        "M.png": "61eb166164396dafb8c64554912a44a8bbc3d66c0ff12d26a630c55f9f185cb1"
+      },
+      "content_revision": 1,
+      "native_pair": "P94b9a1a94c79",
+      "native_render": "RV77c0f47c50d4",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        950,
+        375,
+        1025,
+        414
+      ],
+      "roi_xyxy_in_crop": [
+        155,
+        173,
+        230,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-039",
+      "reservation_id": "TEST-039",
+      "source_family_id": "cs406-test100-v1:F039",
+      "source_content_id": "cs406-test100-v1:C039",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "4.23",
+        "423"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        55,
+        202,
+        439,
+        586
+      ],
+      "assets": {
+        "v0.png": "e9958296d6eb9105a55cfd7d74bb8cf224ac1c83e5efcc6f4a63631323186d39",
+        "v1.png": "d7c86938b38ab8c56e9577e95462ec9ad3f44fe3fa5917f2fe8c100d1bee7163",
+        "R.png": "b3550f0f41fa005b452ab81421a8e331dfc9b5618dfd3bae07d1b2d9be0f688f",
+        "M.png": "5322fdfe1324e60b5318e242da883553eb38a25a389061b36b4321c214d3962f",
+        "scene.json": "a0a6263b7dfd689704f2e2a5a0ca6a0f6315de9ca0809aea96f48ac83fab8ac1",
+        "transcript_v0.txt": "c2a388fdaae2ae52c671039e3d41afacbccb1f889e0d937788f228951c975c3f",
+        "transcript_v1.txt": "37f489f472f0a8e8c1c2f509e9262b2c9b6b02a9f03a126b16bf484d3d446995"
+      },
+      "crop_assets": {
+        "v0.png": "a4fd9f062cc9c2f4f32abaf099ca12d7d9195c3f914567f7edb3746230a061c9",
+        "v1.png": "865053ab1f9686b7605ac3b1afbfaebdb5f104635d9e1004c4344d79cb9dd89f",
+        "R.png": "1269d5a68aef2dda366fde1efc2bb9108762dc61d64497d40ceed37028a83ddd",
+        "M.png": "fd952623aa409ce07198c5547dc3ae22253743f3ac21b4dc15dbc73f02cf774b"
+      },
+      "content_revision": 1,
+      "native_pair": "P72b66ed284c4",
+      "native_render": "RVdddb8a0b7d8d",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        209,
+        375,
+        285,
+        414
+      ],
+      "roi_xyxy_in_crop": [
+        154,
+        173,
+        230,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-040",
+      "reservation_id": "TEST-040",
+      "source_family_id": "cs406-test100-v1:F040",
+      "source_content_id": "cs406-test100-v1:C040",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "2.08",
+        "208"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        698,
+        64,
+        1082,
+        448
+      ],
+      "assets": {
+        "v0.png": "c0c4c041ce86d71d7254c104317a2a181d9780555a2a501af44cca2d33bff250",
+        "v1.png": "bbfadf38d7f11a415909875236a9a0b9983475e75ca8bad336f36f4ae2e0d862",
+        "R.png": "d99aa5aa7bf87695c93b405377653c86f49065c762fbd7ff89028e084dda508e",
+        "M.png": "c26731e7d0b35042c303f684b9fb23c485e5bd36fc19f4cad9ada370061d68dd",
+        "scene.json": "af6c2d6ba3bc261d1cbbc7355cbc99a5799a1105347fd92ed465fa43e19ecf68",
+        "transcript_v0.txt": "f450e267c2872d82e2c7f851ff680b35ac8a4caf4cc15b4971656823fd2dbb2f",
+        "transcript_v1.txt": "1a3089c1cc1ba32791f7db5e11b8aaea1a8d9af87bd2e4adf3af2c9ee9eaa8ba"
+      },
+      "crop_assets": {
+        "v0.png": "5256ba59b67bba4030b407afe303b32e7c610ab119b92165b217704c9fcfc90d",
+        "v1.png": "56bd726e03b688f9b61f2ff92141e07278bd97a1d9aae9b20b62f5befb47ea2a",
+        "R.png": "8fb56c7aa5b1b1186e60b5255813934b2f30ad21dd84fdc5804231ca779dbf74",
+        "M.png": "a17b9fba469e62c2e5e363e53ad3c74213f68884d2d90ff14e2deab789e1bd24"
+      },
+      "content_revision": 1,
+      "native_pair": "P52bae3207285",
+      "native_render": "RVf683d5b3290d",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        859,
+        239,
+        922,
+        274
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        175,
+        224,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-041",
+      "reservation_id": "TEST-041",
+      "source_family_id": "cs406-test100-v1:F041",
+      "source_content_id": "cs406-test100-v1:C041",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "4.17",
+        "417"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        0,
+        71,
+        384,
+        455
+      ],
+      "assets": {
+        "v0.png": "7128778f99c3036f417522eddf3d10adb00ef2e1b47f7e6c199ead4d0501ff70",
+        "v1.png": "f8c9992c46b3d110cec97b70f57aa588197f1e8e0ba579eac26df9a9b4f7d28e",
+        "R.png": "eafc5c063220ba3e4a58eddca59a0186f98ddae35b352997508e6f7de9bdb720",
+        "M.png": "b5aa2f627846634bd0cc330e49e3ac037ec9d5c86e40d8fc65bf616a9104bb12",
+        "scene.json": "f15b6fbbd6a0ac9bac313354cce9b99a1afab92b17f7174842c70e9407e0409b",
+        "transcript_v0.txt": "5ccb816bf02807d32fceb1eab2880bb1c1fefae900b069494722b1af3052a9e0",
+        "transcript_v1.txt": "3c33c73c0d46ed005b1f6e6ff6b5c4cb3a2d17e78c1c33a3c2ac137f6fb608a9"
+      },
+      "crop_assets": {
+        "v0.png": "8ab43a2b4920d994827db712ae0caa2fb739cffce51ede0dce59c96c9431c3a5",
+        "v1.png": "37a6d2b7402fd94454489f35a450d04d8e7215992b689d63512fc01f328f1f78",
+        "R.png": "5f3656552fbdbcb68e6143a477550d2606e283154fcc705286394374d62a00ee",
+        "M.png": "fd17fc92663161b757863ec2ac1a3c37dae65bbefc1b3ef039541c61ae31a53b"
+      },
+      "content_revision": 1,
+      "native_pair": "Pd90bfe3bc0a2",
+      "native_render": "RVb60c275f1ed6",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        113,
+        241,
+        207,
+        285
+      ],
+      "roi_xyxy_in_crop": [
+        113,
+        170,
+        207,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-042",
+      "reservation_id": "TEST-042",
+      "source_family_id": "cs406-test100-v1:F042",
+      "source_content_id": "cs406-test100-v1:C042",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "1.42",
+        "142"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        828,
+        203,
+        1212,
+        587
+      ],
+      "assets": {
+        "v0.png": "ca6f5033afc3e2a5568dd5950f7c7744d03002a0315d21314ff98b61ef4ae950",
+        "v1.png": "c8bc85116cabc30b08d5c8dc6c583f1795932b953979bb8b076d6be60c503a40",
+        "R.png": "42978553850a1828b8c5163daaf11aa6a11f0de7099ac36b90b482c53ce671e9",
+        "M.png": "e47b8f6fcea9b9751c44660f77c6b6507b8c2e7fca3e61deab82b54fe3e0f8a0",
+        "scene.json": "25e259882fc66f00df424517d486b576e5875de5d166dd44479ff32ab72ae5fb",
+        "transcript_v0.txt": "974d18604ab01206ec3796b1893557310aae145cb7845902a1b7a35e546f4004",
+        "transcript_v1.txt": "919389e2f87374d8c041fbca9fab17840248f76eb80c7863ed7d32875cc0b6a3"
+      },
+      "crop_assets": {
+        "v0.png": "c018f1ccb0c9d909a3adc0ade378f149f8ea2fb2d84ed7e19180500332bceaf4",
+        "v1.png": "189cf98d6d055810868d93ad4c9c2e97c45388af6b22059debfe7c68dabe927a",
+        "R.png": "b50141e4d393a1d1f336437a5b038a81dda94e862fbbd403bdec7e6fe976e3ba",
+        "M.png": "e3e24fef32f1f2cd8f63e3ec292a6847c7f755e423f0103aaaa07d9ab8a76080"
+      },
+      "content_revision": 1,
+      "native_pair": "P1a000c2d1812",
+      "native_render": "RV0fb84fab0df2",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        990,
+        378,
+        1051,
+        413
+      ],
+      "roi_xyxy_in_crop": [
+        162,
+        175,
+        223,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-043",
+      "reservation_id": "TEST-043",
+      "source_family_id": "cs406-test100-v1:F043",
+      "source_content_id": "cs406-test100-v1:C043",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "2.65",
+        "265"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        118,
+        222,
+        502,
+        606
+      ],
+      "assets": {
+        "v0.png": "9deb7e7149629d47fbc1cd18e484252beeb918931f57a86d427eda1603ded208",
+        "v1.png": "1f87e76e701bd76475dbd893049de57fd71e05136d097a08c559f7b0c3be9eaf",
+        "R.png": "fd1f1143cf191b9fab7e874b56e798ffb46d76cc13ae816af9483892328fce0b",
+        "M.png": "549214afda611fda21dbc0b4fe9918f3d9ca8c53ec40740b397eb4113a69f75d",
+        "scene.json": "83af2cee3fee43c9b12622cb7bb7cf4ff486702a55b6960e50610d7beefe95e5",
+        "transcript_v0.txt": "644114f9569e70199a6b7f9a58f379f13ae02b28fe76be3abe2f765235547019",
+        "transcript_v1.txt": "c355bb6503915dbfca3d1f9790d41c30be031e557ec220881093d0247ca0d596"
+      },
+      "crop_assets": {
+        "v0.png": "ef8bb3e5c2a97c9912860a8b713a69f73d0db150834b6c5ebac3ab1c777d013c",
+        "v1.png": "557fd5af8343f5beae4a57c60f5f8627d085916a639ac44b34fca940dcda82b3",
+        "R.png": "cbade708efb995254b58bc875cc9606c98ec0009f619fcd1cdb318b820dbf4bd",
+        "M.png": "ed0897911ef279b5736ea7e2a660d686b0a62c1a894742ffa254b1ef45b5e754"
+      },
+      "content_revision": 1,
+      "native_pair": "Pa82e09edb286",
+      "native_render": "RV299dec51a93e",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        279,
+        397,
+        341,
+        432
+      ],
+      "roi_xyxy_in_crop": [
+        161,
+        175,
+        223,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-044",
+      "reservation_id": "TEST-044",
+      "source_family_id": "cs406-test100-v1:F044",
+      "source_content_id": "cs406-test100-v1:C044",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "6.2",
+        "62"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        716,
+        64,
+        1100,
+        448
+      ],
+      "assets": {
+        "v0.png": "a6cbf04ff748d406fd69b6288875b5a02015150c215cccf1c3439051a7f70682",
+        "v1.png": "b97e477a4be53d5c25fd03c4f4c8636b6864e676e12108f3d4805b5e79d8ad87",
+        "R.png": "ab13f1162a5fd8c0a2a8acb41569e9b1874325a85a5ba36b3404b2f9691327ca",
+        "M.png": "8645d244aa8410c05749a65d954d1504ece63f361d8620395c65eee38810b28c",
+        "scene.json": "88230f374191e0686acab97a8d1747f19cf39f0aba0e4c45557d744c6ac6b06c",
+        "transcript_v0.txt": "952d772524f83e7f65d49fd956026ffd08ce246c1a624e5289e48d235f829634",
+        "transcript_v1.txt": "06872d52f437aa080ae6791adff80f9d856a29316d90ca17e73d7e984ba4cc50"
+      },
+      "crop_assets": {
+        "v0.png": "a080176256edc5d783a688ba1fefa38c2f0316552ab15d023bd3f1d34d5e8456",
+        "v1.png": "52a62278ae9daae446112dee131def579d53969606dab6af3acd3e50b3799877",
+        "R.png": "127c6c31850a23d018367120a9aeeed1266abc77b1095cfdafabb507e44291f5",
+        "M.png": "510f606251ba9781843f0478999d90ea6e2b50329674b587d0fdf757dc44667c"
+      },
+      "content_revision": 1,
+      "native_pair": "P54e964edf336",
+      "native_render": "RVd1b45658e6a4",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        884,
+        239,
+        933,
+        274
+      ],
+      "roi_xyxy_in_crop": [
+        168,
+        175,
+        217,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-045",
+      "reservation_id": "TEST-045",
+      "source_family_id": "cs406-test100-v1:F045",
+      "source_content_id": "cs406-test100-v1:C045",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "6.75",
+        "675"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        214,
+        67,
+        598,
+        451
+      ],
+      "assets": {
+        "v0.png": "ab8fbbe8cec4ea3d911c2c5550a67ebac904d6707b2ada2f1c30d6e7c0cb3b9f",
+        "v1.png": "240eda496c176b36f6418231f026e9acdc6c2cc27e80af53f1a80f231474f69a",
+        "R.png": "feea62f9c188623e98284ac0c810ad1e9ee8d873ca82ba7e4b1d8f90d2d48b6f",
+        "M.png": "b2270b29ef032b19e120569d362a0f28eb7591320dd295aa6de9b5473d71ae97",
+        "scene.json": "5a45ee7b5f7b9cf9609fa4f07ec16c1d5650f09982214360986594107068465a",
+        "transcript_v0.txt": "4e2ffd7b7052c5bacba9be84cc02312e34a36e23c321bc344ea0b60e3ddb92f8",
+        "transcript_v1.txt": "58fb686c3990a142986b7babaf9994f927680edc7326a9096063e141ba209c30"
+      },
+      "crop_assets": {
+        "v0.png": "98e932ad0e9c84b68275b752d218fd62740cdead2d8befd269c5133d606b5c35",
+        "v1.png": "f0eb6cd0c6d74006426df7dca23243e4c416a631bfa7909537a39814191f557f",
+        "R.png": "a7c7fae7b1a7c868c93de08b32366cc8709c2f346d6fb3b3df9884a2d3285afe",
+        "M.png": "a4359181fb01bcf04900a0ebb656b612d31c8547bf1f97f98b67a072c964cb56"
+      },
+      "content_revision": 1,
+      "native_pair": "P04a592c5a372",
+      "native_render": "RV620662cf1a99",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        366,
+        240,
+        447,
+        278
+      ],
+      "roi_xyxy_in_crop": [
+        152,
+        173,
+        233,
+        211
+      ]
+    },
+    {
+      "pair_id": "TEST-046",
+      "reservation_id": "TEST-046",
+      "source_family_id": "cs406-test100-v1:F046",
+      "source_content_id": "cs406-test100-v1:C046",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "10.6",
+        "106"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        890,
+        329,
+        1274,
+        713
+      ],
+      "assets": {
+        "v0.png": "c5bcaabeca94de70adefd90d1449288169d98c0270eed0087919e0b6b81add09",
+        "v1.png": "574037247990ffde54695382c722b2594a01bcd73688c2ab65fdd18575d2339b",
+        "R.png": "2a31ef20b77c26db1464c614be91c3934115ebdea96e162331f09f8af96fae45",
+        "M.png": "c006e38b852b2dffbe489253287f8763a9bb9a21805baafc0c13ea4550985d5a",
+        "scene.json": "cde34a245ede841a8f3e19fe5653806658889cc8592ba6dbd93d7c4639c8a6d3",
+        "transcript_v0.txt": "3c91d7bde3d4586f6fa284d86f8ef37e248f691a9757030335a65a3282d1afc1",
+        "transcript_v1.txt": "4390d05c39d263fbfcb6826a37498cf52407d155dede6ce75275f14d3a623745"
+      },
+      "crop_assets": {
+        "v0.png": "b238b43b5a132b2de35e7a502d38a91ebf508c3d38e6d5177bdd2e30acff9aa4",
+        "v1.png": "b0c175a1f166ed5b914b4b0b6283fbf0c83e3bb642e439d311871f4b1e58e3ea",
+        "R.png": "77c47e31a770749623e76c31dc6dcf6fb5db50ee79253d84ca725f4fac2928c8",
+        "M.png": "0980c4952aa763a980eaffef5feeb011fe5efbf1389d9d64d44341f06bfd0da8"
+      },
+      "content_revision": 1,
+      "native_pair": "P0bac09e73ed0",
+      "native_render": "RV0ded5b6735ed",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1036,
+        499,
+        1128,
+        543
+      ],
+      "roi_xyxy_in_crop": [
+        146,
+        170,
+        238,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-047",
+      "reservation_id": "TEST-047",
+      "source_family_id": "cs406-test100-v1:F047",
+      "source_content_id": "cs406-test100-v1:C047",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "3.45",
+        "345"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        155,
+        205,
+        539,
+        589
+      ],
+      "assets": {
+        "v0.png": "98a3b2bc9dc7032d0b40808d2ae937b6307e8212a514019bcbfddc6e18e9493a",
+        "v1.png": "ac25b0911d02bd32f458e3d9b0ca7a5484072a5ccbfa7fa149798f508de8e0e7",
+        "R.png": "dcd3e3c3702d43e747a43c8052f275e5994a208673f3e10ed6546b3fd9cec158",
+        "M.png": "3f670693d73c7ba29edff547e08f7b9b6e4e7ff29fb3eed4f8256beb16dbaf6a",
+        "scene.json": "dc399e4f5c5ad8690cdf85b04792eefce9b74a025276105d995da7ba93228b5b",
+        "transcript_v0.txt": "83de0fe25b2a4727af586123b2b26fff24766257e3343d7f90f0420769b9042b",
+        "transcript_v1.txt": "854f0a0f7906ce67daa821b6abfc0ec76ab5ff2a71cb791823be888c2688a3a3"
+      },
+      "crop_assets": {
+        "v0.png": "a851f2b81a26d405ac40a328cb4e0cfcd05812260dab4ee8a142b67cd50719ad",
+        "v1.png": "0d5e7d0b925ad36c780f126e4a2d3602d698a6377dc04bdea3c4483c1401e7d7",
+        "R.png": "3c18a0e4f0f3adb7b01ca79da0b1477095b90fcd0883d8a143e310d0b1dd4d0f",
+        "M.png": "7a13e3d9e800ecb542775f2320e237f170b1b7c37c6079ff5fa5f9d1cdb800c0"
+      },
+      "content_revision": 1,
+      "native_pair": "Pfd96f6cfdd8a",
+      "native_render": "RVadb3478d71af",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        304,
+        376,
+        390,
+        419
+      ],
+      "roi_xyxy_in_crop": [
+        149,
+        171,
+        235,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-048",
+      "reservation_id": "TEST-048",
+      "source_family_id": "cs406-test100-v1:F048",
+      "source_content_id": "cs406-test100-v1:C048",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "5.25",
+        "525"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        684,
+        63,
+        1068,
+        447
+      ],
+      "assets": {
+        "v0.png": "fb26dbcac3683d8e00445b4e3b1cc083011f90514f5bf51ca8ef020dcfb55579",
+        "v1.png": "333a3796f5b0d155bff82eada4436a9ca43de4acc4d377735592675079994303",
+        "R.png": "82da22ff765d84df89395dc4e5104d00fa99db60d1f7ae1fa636cadb1ded95d4",
+        "M.png": "32693077a5c436f56406c2caff0056291a15bd36ef74ad0f1f6d8b6b055783b8",
+        "scene.json": "a3319e59e439facc7fe1d576539fde62bec88a418be2bae03d16722e68bcea5c",
+        "transcript_v0.txt": "705a0fc0d85b847e7ea0cff60dc0e1e903e2223a6ba85482218098dc358312d7",
+        "transcript_v1.txt": "44cf2bb0e7f131e04d1811e3a25905850d31f272998bdada39bb7a8f062139bb"
+      },
+      "crop_assets": {
+        "v0.png": "d131c0d8a4ffdc6435a12a14547c7ec54c096ad09db2a79579766c7448e2d64e",
+        "v1.png": "ba0b2de114ce2aec59148a8b9bd734bc50edee3c7a588b17abe6b0053ef00475",
+        "R.png": "f6570bdd5848ac84233797a0dc6a2f146425f3704a17d2b1e02ad69003f0ca2c",
+        "M.png": "eff1d035c2770dacaf3e3ea4e8c5e56f8b9bdad09df163961b5b0ab3ed44ab01"
+      },
+      "content_revision": 1,
+      "native_pair": "Pa4e949b92cbd",
+      "native_render": "RV8548d2b0d832",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        839,
+        236,
+        914,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        155,
+        173,
+        230,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-049",
+      "reservation_id": "TEST-049",
+      "source_family_id": "cs406-test100-v1:F049",
+      "source_content_id": "cs406-test100-v1:C049",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "8.76",
+        "876"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        0,
+        63,
+        384,
+        447
+      ],
+      "assets": {
+        "v0.png": "14f01ed88f868c8ad6831ec9017f1dce3528fa92695d59fefab8db90f1094724",
+        "v1.png": "3a0ae040808029137d180a745067b7ad6dd2ac81967eff43f4f4fbecda825007",
+        "R.png": "64b7bcddcc8f99fc02dc3c40807dc25d986f8e1d36717244df791d147a607abe",
+        "M.png": "0858bea9f3ff1c565502bfb00ff17d6e12b68153a2c7bd78b49517c3c85d98a4",
+        "scene.json": "7b07ad693e1c7b837328290901a452d02e58335c5db1988108e5c5ff95a0e204",
+        "transcript_v0.txt": "5deaa43235d5f843c9fb5f19c00a5fbb13ac33040cafa6ab1351cd6ed7d00feb",
+        "transcript_v1.txt": "ca87303b52b4d8f7793b9c6bee419147547a4ba09eb4b65fe3fb0545bd837fc6"
+      },
+      "crop_assets": {
+        "v0.png": "9562617dad18abdc5fed65db53670a9cd4d5d6a8bad103c798d4c7145edb8a44",
+        "v1.png": "06c139c8e28eb7c3b41e340ddeda4a8c0a6d0961e33261c3d8689a0e98122e69",
+        "R.png": "61899bcd7f73f0fbf562733c68291df77b9fbffbd1f17521de8d497de2427391",
+        "M.png": "32756d4ace751d53da7ce57279d8bc686145d264e2ca8ef20bee45c539af2302"
+      },
+      "content_revision": 1,
+      "native_pair": "P465b738947c7",
+      "native_render": "RVb560c41a29c8",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        113,
+        238,
+        179,
+        272
+      ],
+      "roi_xyxy_in_crop": [
+        113,
+        175,
+        179,
+        209
+      ]
+    },
+    {
+      "pair_id": "TEST-050",
+      "reservation_id": "TEST-050",
+      "source_family_id": "cs406-test100-v1:F050",
+      "source_content_id": "cs406-test100-v1:C050",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "decimal",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "1.35",
+        "135"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        829,
+        205,
+        1213,
+        589
+      ],
+      "assets": {
+        "v0.png": "a96856e3f1e539bdca243d6bdce882a3a13ab82a0f548dde3fc31006ed1d049f",
+        "v1.png": "af2eb874d976bd88f83a928467787c974e2914c0ef214c02693c39d4f8d442b6",
+        "R.png": "69f58e277fc627e10f4dbedcf9f6e5816a5335db21841b15c5d7861571d6345c",
+        "M.png": "2d9e3de9bc6dbd0a34962fce9113eb7a391c22d6f404dccec71df6f882abd987",
+        "scene.json": "1a65d19a853c525f25f9aae86baa0e3f9499ce42ccd45acf50e272bec99d2f7a",
+        "transcript_v0.txt": "76ae773a3d6782ab9060b0cf74b129a8f0703e21360464940cadd219c2bf4b66",
+        "transcript_v1.txt": "1d91e5af31e3c53059cc3d8501fbb7d61d7bb020b6329c8f4cb87b05fae1f991"
+      },
+      "crop_assets": {
+        "v0.png": "ca52da786a7a85e1a1697d3b0909a7d0205b2895cc0859e1ee2d55b111dbc734",
+        "v1.png": "53aeefcc56bc2ff111071113e4b2b989a421fc78217ee766eed142bd419d35bd",
+        "R.png": "2bdb793512300e44b43cc1454cf856762cdbe38b76e1b0177b2ff167320c3e46",
+        "M.png": "512bb8d498aa30568549a1f541c21b4dfa03218604719f69308cfd16ee430e9f"
+      },
+      "content_revision": 1,
+      "native_pair": "P77d01af9820e",
+      "native_render": "RV1224cd157f87",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        979,
+        376,
+        1064,
+        419
+      ],
+      "roi_xyxy_in_crop": [
+        150,
+        171,
+        235,
+        214
+      ]
+    },
+    {
+      "pair_id": "TEST-051",
+      "reservation_id": "TEST-051",
+      "source_family_id": "cs406-test100-v1:F051",
+      "source_content_id": "cs406-test100-v1:C051",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        36,
+        296,
+        420,
+        680
+      ],
+      "assets": {
+        "v0.png": "05f557db8cae6814ea9754f5a27ffbed5b5444ad6c4160c00fad2f098b8aa0a7",
+        "v1.png": "32bc79a0b294031fd278918a510f5636fa10ee2d6e5b26e07619d11ed97b8cd5",
+        "R.png": "7b1f617e3a82b744670cc2c5b80d25d4f9deff8cf9b3694333ca84e39145f2ca",
+        "M.png": "cfee63c35b6a4c1694955fc10774283589c6b77077834cecef791b468a116b3d",
+        "scene.json": "4e37c7a6e1c025093586e07f0745fff62a595cc3b0a21c35f51f305ce72f2ac2",
+        "transcript_v0.txt": "7b098951efef2a46e85ac553219193a74363996cd94b52213cc948aea383e5b8",
+        "transcript_v1.txt": "3e1e304e966ca34bdbcb47985cc652059d13e0f8b19a9686afdfb58c610b0236"
+      },
+      "crop_assets": {
+        "v0.png": "5a9e40e2e6f31b3347825bb77dedda2f58388647c005466e4a7364ca885e0833",
+        "v1.png": "4fb0c874d507bbf9f43e80a14c775b39b43fad5fe71937f32ab8712984fed0eb",
+        "R.png": "a558aff7c77cdee63781cd524a97eab87d950f56b3440c7b7ecd838bcf0e6a33",
+        "M.png": "a45d8616aff49ba9d6b5582d0dd8e71822f040c7c1318177e900d0fb9077fe20"
+      },
+      "content_revision": 1,
+      "native_pair": "P568257361d4b",
+      "native_render": "RV00ad0eb1a7cc",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        212,
+        470,
+        245,
+        506
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        174,
+        209,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-052",
+      "reservation_id": "TEST-052",
+      "source_family_id": "cs406-test100-v1:F052",
+      "source_content_id": "cs406-test100-v1:C052",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 2,
+      "crop_xyxy": [
+        734,
+        68,
+        1118,
+        452
+      ],
+      "assets": {
+        "v0.png": "cc355aeb37b9d9301b7df30812866ff35121f75dfe89842903ebf7bffadda5cd",
+        "v1.png": "1baf0ebb2bcd185a172a9fad0653d7be814a93de201b1931d0fbe9e9eaae7f47",
+        "R.png": "b49b1e9e66c123ff33875bac363d4a5c4dfb762c136661717a6d6e5803a2d0d5",
+        "M.png": "2504914e8ab5015394e2db6638aa4aaac5ef22d24a6ee6345b80ccd3673935f9",
+        "scene.json": "814535bb5e91bef39e43eab44587856c89723858ad451281872519bb41057e6d",
+        "transcript_v0.txt": "27786e4bd5d955373c6a1e406114734559dcf5f6bf522d9a4230509d3547a01b",
+        "transcript_v1.txt": "06fa1eea66c33e31519c6e930f88fb22a570c9255e8d0d4432267d650a9726cc"
+      },
+      "crop_assets": {
+        "v0.png": "d837a7ed1f11056083269fd80ac25b11c45bce95bdec3b15472d83e24a0caaf5",
+        "v1.png": "3f90587277d6b9cf75df02fef3e45bb61b42996ed703bdb920c08d5a05e5c39d",
+        "R.png": "31762ebb09f00e771588d53505dc6ae16e60e7cbdfa4d4c1b0cb53a16dc93b30",
+        "M.png": "058d55c7d70ea4ec903b25073028fcbb65e1d76d9463f57f62cc4fe0225fd62b"
+      },
+      "content_revision": 2,
+      "native_pair": "Pf1d28367ed9b",
+      "native_render": "RVf9c2962e9601",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        906,
+        241,
+        947,
+        280
+      ],
+      "roi_xyxy_in_crop": [
+        172,
+        173,
+        213,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-053",
+      "reservation_id": "TEST-053",
+      "source_family_id": "cs406-test100-v1:F053",
+      "source_content_id": "cs406-test100-v1:C053",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        386,
+        65,
+        770,
+        449
+      ],
+      "assets": {
+        "v0.png": "aa3b0a7080ac9790c1ead7ab74bbda046969c4da67e3039245e9234538eb1112",
+        "v1.png": "01cc5537966c3946fc1bfc152da1e3dee7f17f3d44932e82ddcc47f67386d1c7",
+        "R.png": "d715b38cd849a18a648f8db43f70999d25a1f35f3a349f11604cc82b5f0762c2",
+        "M.png": "16c4e4703d943486192dfa0b3a2699ffe5747c79b8252ddf0c61e74c9e99f9cf",
+        "scene.json": "8c8d260f4494b76b26250e8dec15cb5a8070c811ce5a650c74dd2e7f6d8141fe",
+        "transcript_v0.txt": "823ebe52521bfe9f7d18e4246880804adc05a7dff2f5b92131f8a57ba23544f9",
+        "transcript_v1.txt": "ffc0d0772a252fa331dd821ef938565f3b45abdc6d15f46809148daf72d1169d"
+      },
+      "crop_assets": {
+        "v0.png": "c18e65333806d62a70fb1c2471b39291bf093e15e1e409b183d21e4aa56faca6",
+        "v1.png": "1b425fd065ff76cc513b90d3aa1c6d825a78269b9cc60df4999e718e13d09fb9",
+        "R.png": "9f31be8e1493ad04550d16e0ad26e60e17d7d0531fc54fe9cb2ecd9ff60eae25",
+        "M.png": "1a71f74bc9abbb171d08a50cab8a6e3888435f364ef4af28702eb05610eac401"
+      },
+      "content_revision": 1,
+      "native_pair": "P1cd0995e250a",
+      "native_render": "RVa5d5c8496442",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        559,
+        240,
+        597,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        175,
+        211,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-054",
+      "reservation_id": "TEST-054",
+      "source_family_id": "cs406-test100-v1:F054",
+      "source_content_id": "cs406-test100-v1:C054",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        896,
+        224,
+        1280,
+        608
+      ],
+      "assets": {
+        "v0.png": "68410ca5f7c083d272416873ff2c27693d3fea1d2c8aa4f28b07da5dc06fa1b4",
+        "v1.png": "d8bce459d00796316fa8cf25e4864e80e592d0e4c63ff69dacb61d566a933635",
+        "R.png": "897c2223b7880f0cb6e06d4206aebac41de4389ed40dc2ef8d01f410e29450e7",
+        "M.png": "198ce71da7701ae0c092c549ff60d287c00523d469e59f52679ca278d9e7dc6d",
+        "scene.json": "22e43135cb02fa1d98b56cff6547c11df727ec97ef3795820855ec74f5cca79f",
+        "transcript_v0.txt": "76574ed29be53aa3cc0b457da0e7940c329b9c155493a14c9393dc365794c9ab",
+        "transcript_v1.txt": "b6f010f20fddead08cac3b04e8736e7d46c2b0f097812b41c7db0e951885563c"
+      },
+      "crop_assets": {
+        "v0.png": "15d9b5f671b7498a20f62b8e7801cf9024754000fed67b221754dbb02c9684aa",
+        "v1.png": "c476c18444ffb2bc39ae874ef55bafdcd524c66db7e7c85992cde35c43a4147d",
+        "R.png": "80a61a01513044be01b77c43198d3e992de99df5756ec86a74f8a9cd947f8bb1",
+        "M.png": "f3877b077b67085072f9308acd0411d377a104019c0eeb78acdded8a155366d8"
+      },
+      "content_revision": 1,
+      "native_pair": "P703ca38b5209",
+      "native_render": "RV3b9319bcac4b",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1152,
+        400,
+        1185,
+        432
+      ],
+      "roi_xyxy_in_crop": [
+        256,
+        176,
+        289,
+        208
+      ]
+    },
+    {
+      "pair_id": "TEST-055",
+      "reservation_id": "TEST-055",
+      "source_family_id": "cs406-test100-v1:F055",
+      "source_content_id": "cs406-test100-v1:C055",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        305,
+        205,
+        689,
+        589
+      ],
+      "assets": {
+        "v0.png": "09dc9dff63d061a6d7bf006a8cb59658caccef97dfd4c7975d324329b71764d6",
+        "v1.png": "2c9a8d82c95dcdb640aa067f440ecaae4a13a1862cd3da20d9e318d100427759",
+        "R.png": "4baa26fd8b3731f5e326fb5fadc27e23ee506f3967aac5dd8c63ccf0dbb1d39c",
+        "M.png": "460c7395facd9db8a7cdb9729fdc41a4c66eb5f75e502f1f7ffef972753d3e76",
+        "scene.json": "8933e0aeab2dd01415b2c8ab2bd67d792df197a03cc3ce62b8a516703d425b52",
+        "transcript_v0.txt": "71d7b52c1fd11bcd2ddd2aae65af4349c263cc41b8475697215f4f78716bc3ab",
+        "transcript_v1.txt": "6c3f25840933b064130c94177ba7d9065c331d07b9c4d295e0833461f6a80035"
+      },
+      "crop_assets": {
+        "v0.png": "26cd0f86f3f0de32eebdc8c11e18df8d6af366968d66f9a6888f742e6032135f",
+        "v1.png": "6c48e13dc4176e77e32847cb1d372f535fa52e8a7dc365b0652a60a752ded067",
+        "R.png": "e0a66fc864c98077db57593131d7c9975ac2fe347a65484287de848d8ae9507d",
+        "M.png": "6ec16fe321097b4574c2ae3cfffcdbf52f6bb6200c904daf422384d24b531c16"
+      },
+      "content_revision": 1,
+      "native_pair": "Pa1dc8cb1751e",
+      "native_render": "RVc994310de0b1",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        481,
+        381,
+        514,
+        413
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        176,
+        209,
+        208
+      ]
+    },
+    {
+      "pair_id": "TEST-056",
+      "reservation_id": "TEST-056",
+      "source_family_id": "cs406-test100-v1:F056",
+      "source_content_id": "cs406-test100-v1:C056",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        823,
+        68,
+        1207,
+        452
+      ],
+      "assets": {
+        "v0.png": "4a865803d9e2705d52a34af9a395fcb6bbe35316891a27e9ad4bc2a036d71367",
+        "v1.png": "8988962fd1c035ff6b97c362e9019f1f54a9225a3afdc0542c505020ca901ce5",
+        "R.png": "f4712ff6e87ee511e2ac859dc67647c3de4802372291ea18d19ea8b5ccdab97b",
+        "M.png": "287ad4a73a4510ca0c41e0808ae312f4b02a22480cf6e5c6aff060a71fe5d4c0",
+        "scene.json": "47dddbdc4a5c15807d46223db9495b3e89b841f9b0f489f3da003ba3e02bf999",
+        "transcript_v0.txt": "b489538e00bd34653ce2c7e1e20bac9cb0e4a3eb117615e60d5f5613a839245c",
+        "transcript_v1.txt": "bdee3a47c12a791cf3eee3a551cea1da7cd9126d843f482ae717126e4e18f272"
+      },
+      "crop_assets": {
+        "v0.png": "cab4855ae2f051da0dbf5cbfa1571b26c286d85da74bc53ec03d5d313e9ab745",
+        "v1.png": "45fc28310f50b9b07d82dc04174fcdb19deca2699176beb9aa77df47df8639b4",
+        "R.png": "31762ebb09f00e771588d53505dc6ae16e60e7cbdfa4d4c1b0cb53a16dc93b30",
+        "M.png": "058d55c7d70ea4ec903b25073028fcbb65e1d76d9463f57f62cc4fe0225fd62b"
+      },
+      "content_revision": 1,
+      "native_pair": "P6213b1c25b02",
+      "native_render": "RVb867d323dbe3",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        995,
+        241,
+        1036,
+        280
+      ],
+      "roi_xyxy_in_crop": [
+        172,
+        173,
+        213,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-057",
+      "reservation_id": "TEST-057",
+      "source_family_id": "cs406-test100-v1:F057",
+      "source_content_id": "cs406-test100-v1:C057",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        269,
+        68,
+        653,
+        452
+      ],
+      "assets": {
+        "v0.png": "c1f337c2e66547df738ad0ba6bcf047f515ec189629dfa686e712b39575b43c6",
+        "v1.png": "5c628f1ff60b52060881ff61710c7d8af51abb29b4f752f1e6e34a186df03d57",
+        "R.png": "839752fce3ec063647c4cfbad75ec0593d883606343d779753e42cd4c4b0c832",
+        "M.png": "2248b459bfe999d4e40560cf774d9aadf77539bba4e88ab1f66889591d8a9598",
+        "scene.json": "5b38ebb61a286e21fb0ac66f70ef105ba58bd62b7f5dd85766a8e1d220358f00",
+        "transcript_v0.txt": "eac7bfe431fc984500dab253f40b2efb4e6f1777975a1313d7a2409bf8e863d4",
+        "transcript_v1.txt": "5f8b3fe356f9e7bb7c1b27c96073edd93a29298bc3a24fd437f1bb6b24cab04e"
+      },
+      "crop_assets": {
+        "v0.png": "3f0366868dacef622237eb9b1c949ad4eba2b6cfdcd8cc264da2978150bafaeb",
+        "v1.png": "0351444a2ecb96f1f58886d145899e86decf58e5a080bea66dc06e70f984cdef",
+        "R.png": "31762ebb09f00e771588d53505dc6ae16e60e7cbdfa4d4c1b0cb53a16dc93b30",
+        "M.png": "058d55c7d70ea4ec903b25073028fcbb65e1d76d9463f57f62cc4fe0225fd62b"
+      },
+      "content_revision": 1,
+      "native_pair": "P0233d48d6e66",
+      "native_render": "RVf4bb37283561",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        441,
+        241,
+        482,
+        280
+      ],
+      "roi_xyxy_in_crop": [
+        172,
+        173,
+        213,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-058",
+      "reservation_id": "TEST-058",
+      "source_family_id": "cs406-test100-v1:F058",
+      "source_content_id": "cs406-test100-v1:C058",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 2,
+      "crop_xyxy": [
+        671,
+        231,
+        1055,
+        615
+      ],
+      "assets": {
+        "v0.png": "5ce20552b65f7aaba6486a13621927afb45adbcf4146a078870114ba012c1135",
+        "v1.png": "93f132997190a6a9b8a6474b2bc3e927159529f922c9e1ae4199b3e251984115",
+        "R.png": "2094540f45edda6eb431c0e7090db76aea8259a5bf49f1c12912f39510bb0d01",
+        "M.png": "a539494b1acfa0a606f99831ab2de1af24add1cdfa7846272a12380601f5d65a",
+        "scene.json": "f04e725891140d9674e0804cedde9f5e04552dbeacb9ced40a2d584385eebf17",
+        "transcript_v0.txt": "10b8b5825ad0e33ec54eefae14142263dd4d2f2d3c152a9fe919e0a77f63ee61",
+        "transcript_v1.txt": "bc1ff59165e2fbc8f2d93a78928546ae73dfebfa9a67b1d06412d47518000a22"
+      },
+      "crop_assets": {
+        "v0.png": "e9aa80b59deaadbb886bcbe0d34ec700dbcbc29018e870a6dd99c3a7cb289dfb",
+        "v1.png": "d6a05870616df0f98b749e86d6d78ff517a7a99c7a4e512a9bd33de405eca6fb",
+        "R.png": "d303ce83de262971db49809c85ea276f6c2108096cdf4383979998f7115652c2",
+        "M.png": "26ab71b8ec6d094d68588f22e453ec8352cdf88bccb4a92a1df0ec06482b63f6"
+      },
+      "content_revision": 2,
+      "native_pair": "P49ed4229b2eb",
+      "native_render": "RV43f08dd41554",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        845,
+        403,
+        881,
+        443
+      ],
+      "roi_xyxy_in_crop": [
+        174,
+        172,
+        210,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-059",
+      "reservation_id": "TEST-059",
+      "source_family_id": "cs406-test100-v1:F059",
+      "source_content_id": "cs406-test100-v1:C059",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        196,
+        224,
+        580,
+        608
+      ],
+      "assets": {
+        "v0.png": "a7999c79c91d9729c379e6d664bafac1ec8ff972ef61bb9e3c2e9db702c60dc6",
+        "v1.png": "045f63a86c152770215cb3c13ddec20f96a064aad91af18ae47e09ed87da19dc",
+        "R.png": "167d9476148a61f3c52ea173cab796c9cd409ebcd9658a870393321670951ca4",
+        "M.png": "e4c71fdd41a811486c2789fc65be079b21c7366324ab6f6ee15779288e88e1a3",
+        "scene.json": "f5fe62881ce5cfad279db4e783b8b0ce4b3ce46878f86268dcbdaed143e702eb",
+        "transcript_v0.txt": "f40ce37a8e43c47cc0903193ec521f98d4efb990b843b6fd4910205e46de93ee",
+        "transcript_v1.txt": "4948c7168996a765d5d71e417406bc5d16963d83a59db24872b8fed783c3264e"
+      },
+      "crop_assets": {
+        "v0.png": "7ede3df485fb9b7d5d1049303df71af1ed6995eef3cc7250d965a134768a500a",
+        "v1.png": "5c6e671e6788bbf8b876153ca6d14d924d113c2d2240bd002ef7f99c13ef2e25",
+        "R.png": "e0a66fc864c98077db57593131d7c9975ac2fe347a65484287de848d8ae9507d",
+        "M.png": "6ec16fe321097b4574c2ae3cfffcdbf52f6bb6200c904daf422384d24b531c16"
+      },
+      "content_revision": 1,
+      "native_pair": "Pf4c81de8f2ac",
+      "native_render": "RV71769c066672",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        372,
+        400,
+        405,
+        432
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        176,
+        209,
+        208
+      ]
+    },
+    {
+      "pair_id": "TEST-060",
+      "reservation_id": "TEST-060",
+      "source_family_id": "cs406-test100-v1:F060",
+      "source_content_id": "cs406-test100-v1:C060",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        795,
+        34,
+        1179,
+        418
+      ],
+      "assets": {
+        "v0.png": "090130a31a9ae2bcd333cdce9d16e7e98f86d781eda376339e8c9a7dbd919bd0",
+        "v1.png": "3f2a7d1578bdb02df1133a9281a02d211e2588b23c136a9b210eefb6a3029edf",
+        "R.png": "befa9c9fe08295d9a3525937dbe680f9358ddc2f4558a880f67f1309746d2738",
+        "M.png": "a348c6f9269925c5e1774991bf5279648320bc7667e266f6432629b048ec66c9",
+        "scene.json": "e3213955fe4226c5f96d83e7857f4cc485cedffe1ad31531fb6dc7bc505c3459",
+        "transcript_v0.txt": "71cfe69163fd16a3240a1a72e2e796fca5769572efa7d10dd89ada360ea3d1b3",
+        "transcript_v1.txt": "c93401f303010f6e4b2c417034a9b46465aa1498dbe88e434ca267404bebc11f"
+      },
+      "crop_assets": {
+        "v0.png": "cfa84e08c27c519e1208e0404a8aa0dd9cc4b808ba3589e7c4a18af629c4ac6a",
+        "v1.png": "17b9730463d46b861855c5a5c1c32b5b5715c07f96a5df4919b4928fbe638a5f",
+        "R.png": "e0a66fc864c98077db57593131d7c9975ac2fe347a65484287de848d8ae9507d",
+        "M.png": "6ec16fe321097b4574c2ae3cfffcdbf52f6bb6200c904daf422384d24b531c16"
+      },
+      "content_revision": 1,
+      "native_pair": "Pdb206b822775",
+      "native_render": "RV4b9603c419de",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        971,
+        210,
+        1004,
+        242
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        176,
+        209,
+        208
+      ]
+    },
+    {
+      "pair_id": "TEST-061",
+      "reservation_id": "TEST-061",
+      "source_family_id": "cs406-test100-v1:F061",
+      "source_content_id": "cs406-test100-v1:C061",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        186,
+        66,
+        570,
+        450
+      ],
+      "assets": {
+        "v0.png": "7cca65dd5bb675de031fa89bdba76b9e3d306d4649ebe35c216dde556cc885c3",
+        "v1.png": "c142b1f426230420ba7d78cb790e3b6997db294244a97cce1f75c700c805ed7a",
+        "R.png": "854b7fd42eb01e4108e4143017f26fdaaa2142968f90a3c02bb4ee831ada128c",
+        "M.png": "98cd0bb3fac420a4a4b5f847a891ccee3e71f17010a2a53fa49d6d3eb1156c47",
+        "scene.json": "0933824788774a9a64f53fd52dcb70723c239b4b3340dba5741a717916d95776",
+        "transcript_v0.txt": "24e3d2b5b1a9689dc2e2cbcaf8e9a0ca969bf2925f3ed30f6dcd96c9c4da2149",
+        "transcript_v1.txt": "abaaaa36dbdc9d6d801f96b7ef39609683f12e7b6d0837b276fa4a50365bd5c1"
+      },
+      "crop_assets": {
+        "v0.png": "0903c7ae930fc9140b914f5dcab232b2165f5f0dc1abec99d3e0e18515a8b4bc",
+        "v1.png": "4125190d6371d0f11c19732b3dac621bcfff34ef931b9111bd68338f5166e567",
+        "R.png": "c9cca7fe178ef69efbce6c49220b2ced0f36068ef5f50411194014771c3f8e75",
+        "M.png": "45ea97617516199538c12176b8b46335dfd9433e3d188266043f6adc18d1ec1d"
+      },
+      "content_revision": 1,
+      "native_pair": "P36262a895c01",
+      "native_render": "RV58dc6639af6d",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        363,
+        241,
+        393,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        175,
+        207,
+        209
+      ]
+    },
+    {
+      "pair_id": "TEST-062",
+      "reservation_id": "TEST-062",
+      "source_family_id": "cs406-test100-v1:F062",
+      "source_content_id": "cs406-test100-v1:C062",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "lt_le",
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        896,
+        328,
+        1280,
+        712
+      ],
+      "assets": {
+        "v0.png": "27d38c4bc71aad7038b0796c60597856c5559c5ece454a0c4586c7741145d5f9",
+        "v1.png": "db6756b3e5b8557a1ab7f3c5c44d36cb7c116b180ca629921e917c622f580663",
+        "R.png": "9b6b341b6219b3c911528b3bf296c4b67c2bbb7a1860b8cbd62e07e558fcd027",
+        "M.png": "2ebb440d905c81190d0576117968274513e8843ff084f7cdcbc10b8b13f1a3cd",
+        "scene.json": "19334ee4581a682d2016acdd5d5516042c1fcdcf3b25e045108f123a8ca6e5bf",
+        "transcript_v0.txt": "12add49b392ad7b788f618c53cf7cc773c1fa12218d9fdf372ee5e1162f17ea3",
+        "transcript_v1.txt": "4becc92f1580d53043726ab97b9c41f1c57091bd669934517101c4d41a8e62c7"
+      },
+      "crop_assets": {
+        "v0.png": "c93f180da04b9f5980423749fe137576ee497d80425e44f7bc42c4e2160d6858",
+        "v1.png": "15499e7baa24f28942854802e0778e254387566b491ad6fbf911b09aa84e40ec",
+        "R.png": "6e0f72de1de331f2232265ded4c8079df38b5200870cf88b1c39ccf3750a1b8b",
+        "M.png": "0320d8a75f63b76349a95de0bb529698412cda5ac9ec05f8e825813581022dc4"
+      },
+      "content_revision": 1,
+      "native_pair": "Pb6f814f49c7b",
+      "native_render": "RV5b41a8bf6e57",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1079,
+        503,
+        1117,
+        538
+      ],
+      "roi_xyxy_in_crop": [
+        183,
+        175,
+        221,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-063",
+      "reservation_id": "TEST-063",
+      "source_family_id": "cs406-test100-v1:F063",
+      "source_content_id": "cs406-test100-v1:C063",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        252,
+        204,
+        636,
+        588
+      ],
+      "assets": {
+        "v0.png": "44e836345007f1e0c630fe12d77cdc13c3c10d1fdb4e90d1f03f68ffe67033a7",
+        "v1.png": "461b909d58948800e99fa7b683979dd1973444bf4eced08a62e2756351177500",
+        "R.png": "cc69ab6373377e2e085a40f2005e88d7b8c4babd821e4837185503419e85583a",
+        "M.png": "07fc7c4eaa042e7b99d22e5217996d176666e6620c0332a92158c93e2bc8b7ed",
+        "scene.json": "3e0a90a7002a27661770a6b06c4cd974aa3ff40e177ffe166ce00a0677a9aaab",
+        "transcript_v0.txt": "9f0514f3733df245659b855b12ae735932a2bc6393366495a283e84012b8487f",
+        "transcript_v1.txt": "d58f883f9468ec5ef460c544b868acf57eb071a2b176e82d325448ec304618eb"
+      },
+      "crop_assets": {
+        "v0.png": "189b6740e27a9c7585647e556d6437fd40630d493ee92e526b8fc75109d32216",
+        "v1.png": "5e388fca14855b0580cf05b13cd835f009b55da14c195fbb028b43e8582eb07a",
+        "R.png": "9f31be8e1493ad04550d16e0ad26e60e17d7d0531fc54fe9cb2ecd9ff60eae25",
+        "M.png": "8671530a5a1be516118e6dc9d5029fdfb00000b8cdab0a9755582c3565c6b345"
+      },
+      "content_revision": 1,
+      "native_pair": "P32d820563ec9",
+      "native_render": "RV5dc9c292554d",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        425,
+        379,
+        463,
+        414
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        175,
+        211,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-064",
+      "reservation_id": "TEST-064",
+      "source_family_id": "cs406-test100-v1:F064",
+      "source_content_id": "cs406-test100-v1:C064",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 2,
+      "crop_xyxy": [
+        665,
+        64,
+        1049,
+        448
+      ],
+      "assets": {
+        "v0.png": "e32831a7fc3065eeb711168675a2adc5767197beb63d2c592c88275130cb74ca",
+        "v1.png": "c28e64349674ea1c147636f6a45c60d690d078b432ec8cfe2322958c634fe6e1",
+        "R.png": "e97b656d1ca611bdcef95d092bab1f09fed5ab20a978f3f287c3b6d799ada729",
+        "M.png": "6eeb278d460110b43f833042e2f4b01ce6da5ed8644b653de2068cdd5f9114bb",
+        "scene.json": "cb593ed19d2392c4d0afa98288cba0f64818e00d9e0ae77ca08346c659ad61a0",
+        "transcript_v0.txt": "6cbd3639f7d21aebc480ab8993e980be131a49d586be60574a3a26ecc0e58eff",
+        "transcript_v1.txt": "895aec08e80019219a60915702ac4e10d12bc308f8bfbd8a6e25da0d510470fb"
+      },
+      "crop_assets": {
+        "v0.png": "77cbfc28e2fb1a076d49ca3dc79a8415c805bdc8ca4a936b548e2b7bd63eab48",
+        "v1.png": "5a8d7299774ad92fa3e4d35850c51bd92c9fb2f5ffcaea8c7bb4c9a6df27ebdc",
+        "R.png": "c9cca7fe178ef69efbce6c49220b2ced0f36068ef5f50411194014771c3f8e75",
+        "M.png": "78244a54ecfd85dbbfad7b80f0ac04dd7e3864868410bd684c379b16b7bdddc2"
+      },
+      "content_revision": 2,
+      "native_pair": "P6cc5d7207bfa",
+      "native_render": "RV0b5bbafdce1e",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        842,
+        239,
+        872,
+        273
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        175,
+        207,
+        209
+      ]
+    },
+    {
+      "pair_id": "TEST-065",
+      "reservation_id": "TEST-065",
+      "source_family_id": "cs406-test100-v1:F065",
+      "source_content_id": "cs406-test100-v1:C065",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        83,
+        73,
+        467,
+        457
+      ],
+      "assets": {
+        "v0.png": "61b9760a1ca1a274b50ee55007cf82f5672e7216e2bab77f4b5c9e9dbec913d1",
+        "v1.png": "8871f393fed68998320cf49e08dc919452122a338abf5a85b7dd00349d2f20ff",
+        "R.png": "5e7a34d74f6ad2455736cfc34a8f651e25e28653996a6521cff5ec6965bf26c4",
+        "M.png": "fdda44b75f9e97acad559e97e000ce63b0bb74aa34be27cfa19de25c29ae6e59",
+        "scene.json": "491a98d120c08b367337d4fc0f03a70bae923782645953e774be49f1025b29e3",
+        "transcript_v0.txt": "91d1db25f44f5a7f7868937e0d0ef0f2a4b340abf9fa2598b877ad7b9a3837a2",
+        "transcript_v1.txt": "e0dfc7413674cd4fcd80ec6018b7e0d5dcc0d0e788a6e81e387848e3cc65e023"
+      },
+      "crop_assets": {
+        "v0.png": "fe03db7cdd0f9196f4f25d9471a057fd282786c89ef1616dc7ec7764af8de472",
+        "v1.png": "3247fc685eb448d6ff6be0e4d49c2e13464f6ec938ccfef1195f1c78be63e4e2",
+        "R.png": "d303ce83de262971db49809c85ea276f6c2108096cdf4383979998f7115652c2",
+        "M.png": "f17c03fb5499e99f41c5d38f35c486a18a657137b0015bbf5f731580d2eb6a9d"
+      },
+      "content_revision": 1,
+      "native_pair": "Pc66429bbe7ca",
+      "native_render": "RVc1831973931a",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        257,
+        245,
+        293,
+        285
+      ],
+      "roi_xyxy_in_crop": [
+        174,
+        172,
+        210,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-066",
+      "reservation_id": "TEST-066",
+      "source_family_id": "cs406-test100-v1:F066",
+      "source_content_id": "cs406-test100-v1:C066",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        854,
+        223,
+        1238,
+        607
+      ],
+      "assets": {
+        "v0.png": "778b977c29e5e75386ace98f1321b23ec6831182bf6c00c917764d109464e172",
+        "v1.png": "2f4a66d7d624f774abf7a054d0a4150d8c429c8be19bc08689deb07904284389",
+        "R.png": "96113382d1782faca27787c0f7c7ba4de6de18edfbd767929d98a34427998fe0",
+        "M.png": "06260a189730972dd13fd89482c2dc8c89e16fe392d76bc26262e588d87c3eac",
+        "scene.json": "5293b5b12294b3ed4d8138ca29e08a0765b1cc6b5a4cb818aa538b119393334a",
+        "transcript_v0.txt": "abbe706f80d6d60608cd4f8116273a479cad8931dc91451d5ad996efa7631e16",
+        "transcript_v1.txt": "16b1e8471f541272f4b0f8101c98fa43feaaff524df5d1cd5a78d3b9928b1d7b"
+      },
+      "crop_assets": {
+        "v0.png": "c6e2d73f2c656de67de32cd2517f6d9a1bc2386f90e6d97b3e0b99563568611d",
+        "v1.png": "9738ecf743880b20215688e5191f736fdd1471c25aaf8f8d6bfec4ea35f7b3d3",
+        "R.png": "a558aff7c77cdee63781cd524a97eab87d950f56b3440c7b7ecd838bcf0e6a33",
+        "M.png": "a90b75072329e5f27091ece5c3bf4532f44860daffd693e9a2cae523a1887e16"
+      },
+      "content_revision": 1,
+      "native_pair": "P265f99669c90",
+      "native_render": "RV0e42b73b153d",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        1030,
+        397,
+        1063,
+        433
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        174,
+        209,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-067",
+      "reservation_id": "TEST-067",
+      "source_family_id": "cs406-test100-v1:F067",
+      "source_content_id": "cs406-test100-v1:C067",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        290,
+        205,
+        674,
+        589
+      ],
+      "assets": {
+        "v0.png": "fdc099afb054a336c3e8e04ccac450d40b606051da078562426a95ec5ff28348",
+        "v1.png": "8600d3eca778fa6ba2ae0525aa8243bf0c13f1e3bf254d9cb57a6640337ae429",
+        "R.png": "2139739fbd5d2616fbc651689d2285e52a30ecbd62ff35940d2c22ce6c40217d",
+        "M.png": "68ae7f234cb981453d80ed7e2948d0019a4a450468944a7eb209486fbe0b8797",
+        "scene.json": "04a9c202d9701fccae4cda416abd05f890ffeeacffc529f567b10382e4e11834",
+        "transcript_v0.txt": "afe91cfa454f43cd621f039b331dd1388d21a637970a86c8380b840456f3faf6",
+        "transcript_v1.txt": "c8fd1740fbaf737973298819ef1cfbc64843be9721570d41d700f23ca4208490"
+      },
+      "crop_assets": {
+        "v0.png": "b3dcb60977a9397c72e52c6b4e6e13fb89af4d01552d7cbffcdea871c21bf13d",
+        "v1.png": "ffbe2ed9e457c4d28df7803abf65320d5182453e20035a4d2045f2542919e8b5",
+        "R.png": "e0a66fc864c98077db57593131d7c9975ac2fe347a65484287de848d8ae9507d",
+        "M.png": "daca55490525dc66cf15ced150ea64692682cc3d18a82131c83741ff89560e15"
+      },
+      "content_revision": 1,
+      "native_pair": "P45069d42a3d4",
+      "native_render": "RVee1781275886",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        466,
+        381,
+        499,
+        413
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        176,
+        209,
+        208
+      ]
+    },
+    {
+      "pair_id": "TEST-068",
+      "reservation_id": "TEST-068",
+      "source_family_id": "cs406-test100-v1:F068",
+      "source_content_id": "cs406-test100-v1:C068",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        801,
+        33,
+        1185,
+        417
+      ],
+      "assets": {
+        "v0.png": "0256662e1150b9f5637e4e145607478a24f4c0bc614be905bed186a4bb260daf",
+        "v1.png": "64c6e5c120c978b0659c81a4a778c7cda0dc7d8540a1fb8e4af500d103458592",
+        "R.png": "6a0ee478f07b351ca29f14897650be7b32389c17c2cfcaa800d3953f33ca588c",
+        "M.png": "517cf4be01a7cb2cf3cb97b55f107c0ec8d008fff1fd87b78765f29db7b55128",
+        "scene.json": "c4189e5501cd3261808e07dbc43185cf5822fd5bd82b654682299fde8ec13422",
+        "transcript_v0.txt": "1054400a2c797627920727537abec1b848c9e48562544db7c6721468b186a9e1",
+        "transcript_v1.txt": "91d4e280b94acbdfddf14da2c16c063293c4180f92ce5f0b30b570da63188aca"
+      },
+      "crop_assets": {
+        "v0.png": "c41e87666efd54620793f8f88dc7f9811018f8d08cb94685cc6cb6924102fcc5",
+        "v1.png": "5df76c99d64e273b48c83df6bd7ba29a06bb485b83273a3038bd3dda738ef36f",
+        "R.png": "9f31be8e1493ad04550d16e0ad26e60e17d7d0531fc54fe9cb2ecd9ff60eae25",
+        "M.png": "8671530a5a1be516118e6dc9d5029fdfb00000b8cdab0a9755582c3565c6b345"
+      },
+      "content_revision": 1,
+      "native_pair": "Pe88b38636b93",
+      "native_render": "RV8f532aa049d6",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        974,
+        208,
+        1012,
+        243
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        175,
+        211,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-069",
+      "reservation_id": "TEST-069",
+      "source_family_id": "cs406-test100-v1:F069",
+      "source_content_id": "cs406-test100-v1:C069",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        195,
+        65,
+        579,
+        449
+      ],
+      "assets": {
+        "v0.png": "64874dc4c069741ea0d094372caff88d0d4558d50c3b52b824d4713b4645e179",
+        "v1.png": "b49ab2358c4557dd72c6b95c750139e7c1c38a20e14f883e08a9e53cdf7dee39",
+        "R.png": "76c9f382c6d776654c0d5c03cdacb52b42854459c3b4f8e205ab860df4a2fe0b",
+        "M.png": "51c1c168654fcec48389b4594ad47c79fb29ac495d6e102ab5966dbb45fccbe5",
+        "scene.json": "67635adfb03494ee6a8be3086444e2f0196199a58f000a64e5ee680393186a70",
+        "transcript_v0.txt": "896d1566889ba8ff2cd03c3f6791baeae25eb0922a70250638d0d8667f676d63",
+        "transcript_v1.txt": "5b5f3acbe44236cc756843b889e0891ccea037b8255491c60cf50a533e762a7a"
+      },
+      "crop_assets": {
+        "v0.png": "d31daa7e4f186c09f01d2b0bbbfe5a0eb3c98a443524b0fb78d364fc96fb30cc",
+        "v1.png": "8d60b6ef2ae97f0ed3bbc48453111e4fa61bf4cf928a49d8ef763aa1013c6e70",
+        "R.png": "9f31be8e1493ad04550d16e0ad26e60e17d7d0531fc54fe9cb2ecd9ff60eae25",
+        "M.png": "8671530a5a1be516118e6dc9d5029fdfb00000b8cdab0a9755582c3565c6b345"
+      },
+      "content_revision": 1,
+      "native_pair": "P383ab63e206a",
+      "native_render": "RV4ab85cd1cc4e",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        368,
+        240,
+        406,
+        275
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        175,
+        211,
+        210
+      ]
+    },
+    {
+      "pair_id": "TEST-070",
+      "reservation_id": "TEST-070",
+      "source_family_id": "cs406-test100-v1:F070",
+      "source_content_id": "cs406-test100-v1:C070",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 3,
+      "crop_xyxy": [
+        84,
+        336,
+        468,
+        720
+      ],
+      "assets": {
+        "v0.png": "b180a9851267e585c3ddcd455a45ba844e115f6516e01a3947d9a1c896df56c1",
+        "v1.png": "2c47d135ced3b82256033bb2da1cd814379420bf0459c75f041f10d7f0066e2c",
+        "R.png": "640623e3f4bc9f19720b83a9bbb8594e7c848d90a1361ea7cc31c941d8ea6457",
+        "M.png": "522acd69f921f0864f1a8d6e5da2b466af6c4a8129e3c99383c9eb83602ac785",
+        "scene.json": "4dfb7cdd1c3a50a65d1a4e3b487af98ab0fa43ec501bbfc24ca75c7eff069d6e",
+        "transcript_v0.txt": "1a4f6abf3bf6e57d5bc291830ecb0cdd76ade0b7d5dd4ed45f4b96807f85855d",
+        "transcript_v1.txt": "740e3a56bf34648e05ac4855451d3214a2589f06f2165452f5e0eb103f1f8b79"
+      },
+      "crop_assets": {
+        "v0.png": "44a3063d6edab0018ab11d38fb268ee851d0dcd455de696f842ebeac970de3f0",
+        "v1.png": "53c1a47084ee64f51fa81110a927d6f1340df2b370010f8a5d071b9e911f2ab3",
+        "R.png": "9ea0eddb4391e7d8323fb075ba888399af52fc09c151f27f2fe963bd4b213693",
+        "M.png": "d93c702bc2e3bb0eb43d88bee159ca4c085965489f8260f7063a52eeed619cda"
+      },
+      "content_revision": 2,
+      "native_pair": "P53e5c17c3408",
+      "native_render": "RV65e9e49d30e7",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        260,
+        532,
+        293,
+        568
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        196,
+        209,
+        232
+      ]
+    },
+    {
+      "pair_id": "TEST-071",
+      "reservation_id": "TEST-071",
+      "source_family_id": "cs406-test100-v1:F071",
+      "source_content_id": "cs406-test100-v1:C071",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        200,
+        224,
+        584,
+        608
+      ],
+      "assets": {
+        "v0.png": "14d56906f964be5d37c422387a9ed1c3beff3431043249ac68fb3946c2939a01",
+        "v1.png": "4bb766cd03e8be7c47062e163f238cba68aa554875b1fe03b51952a339dd4145",
+        "R.png": "74412c80aff1eebcb9d1315af91c9a08eb66b61faf73546e14eaf3a1e544d941",
+        "M.png": "915668448d022a795cbe3ec2758b84de6aac0a23dde6a4920cafc2f6963bfcd3",
+        "scene.json": "2d05038837ba33692215781e0d656555fb1052d56a2e9f947ebb406f96f0adb4",
+        "transcript_v0.txt": "f18f0c5f6264d94988aa1718eebe2ea114cda65307ed0ef5b8f11348beff6601",
+        "transcript_v1.txt": "41086a185be9837413ca4a5550ba8dbcdce152154c6d5f4812c5951b6ae742d4"
+      },
+      "crop_assets": {
+        "v0.png": "9bb9b66fd017edd6297409d9699b36fc5c8d10a9fb615210f7ad8029bee859d6",
+        "v1.png": "9422a593d098e16ef96b05df7dd8f29c9fbe4007832087e5b5c95a7dd75202c6",
+        "R.png": "c9cca7fe178ef69efbce6c49220b2ced0f36068ef5f50411194014771c3f8e75",
+        "M.png": "78244a54ecfd85dbbfad7b80f0ac04dd7e3864868410bd684c379b16b7bdddc2"
+      },
+      "content_revision": 1,
+      "native_pair": "P3e6d327664b3",
+      "native_render": "RV980fe9baeda7",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        377,
+        399,
+        407,
+        433
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        175,
+        207,
+        209
+      ]
+    },
+    {
+      "pair_id": "TEST-072",
+      "reservation_id": "TEST-072",
+      "source_family_id": "cs406-test100-v1:F072",
+      "source_content_id": "cs406-test100-v1:C072",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        796,
+        68,
+        1180,
+        452
+      ],
+      "assets": {
+        "v0.png": "67b756366c6568b4fdb3036b0e30a5d06b7ac68553502648b87161d0c3619b10",
+        "v1.png": "81dfdaa011d00360d8c867314d3c6315731c02e1a67a60085b7b89ccbe5c3a67",
+        "R.png": "5f056dc69dcfea9663d7c0b5fa498dba2eeba036743ab8f685db4c48c867e3f1",
+        "M.png": "2047d52ccfeb4ae083d8ef2d720bff0e3b14a447c968ac48dff580ecfd2ea7ed",
+        "scene.json": "6125bcaab44f336f2d92dbfd96cde387a3a56ff2b34407295a3fdfe9bf5bf02f",
+        "transcript_v0.txt": "7a722fb300bfac25274a0bc4760eba575f31b6e5b3b8b8febe0320502993dc8d",
+        "transcript_v1.txt": "2315dcb704072b709e2afbd45876a094a255177512d57fa6310dfaa0cea5f41f"
+      },
+      "crop_assets": {
+        "v0.png": "8d51956dc45792524dfd3ed287542123c2445ed3a392e1ca650822f7ca336012",
+        "v1.png": "1900038adcf47a5d1e047876ab0d221aaadf0b5f0e9ea0084ca6e1767699a4d0",
+        "R.png": "31762ebb09f00e771588d53505dc6ae16e60e7cbdfa4d4c1b0cb53a16dc93b30",
+        "M.png": "1aa4327489e83598989940321dd602486f65a16d4809d100c71a78b955994443"
+      },
+      "content_revision": 1,
+      "native_pair": "P0835c3e3717a",
+      "native_render": "RV322a0d3d7b76",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        968,
+        241,
+        1009,
+        280
+      ],
+      "roi_xyxy_in_crop": [
+        172,
+        173,
+        213,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-073",
+      "reservation_id": "TEST-073",
+      "source_family_id": "cs406-test100-v1:F073",
+      "source_content_id": "cs406-test100-v1:C073",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        226,
+        41,
+        610,
+        425
+      ],
+      "assets": {
+        "v0.png": "1be932c18c75bcc09e9652ecb36ab5c17aa0e527aae839d38ade42dd1f2b6d0c",
+        "v1.png": "5968534734d2afe6cd6bf05ff783a784d8a1a986af4f1677d906a3d72726483f",
+        "R.png": "3a79758263825d26c2d98c60b4de6dafa06d6e737588097e1a7427ee88b39623",
+        "M.png": "579e6177e6050ef76dcf89df230ae57e51d69048bdbd36c47a52f96dc3940795",
+        "scene.json": "cd8ab7efa9ef3b4ac44e572ccee29ca87ccb02a33c4b1d3f1b072c3b62386892",
+        "transcript_v0.txt": "342d05cff47b2366aef293ee920f45cfd8646798a2e29169a8bc0c86c4caf4a1",
+        "transcript_v1.txt": "984fb347bfce2154c8bbd7cbeb14a04b320c3ef6d77d58e121af21d1595cb92d"
+      },
+      "crop_assets": {
+        "v0.png": "75f9f70ba75b937473c367950f4e9e72cf272701846ca3fc3f5424e70d4622c8",
+        "v1.png": "7aacf4ffe6674c39ac4209e1c4b97850c6b8a23e1c237e9f0d066e7c3fa12ec9",
+        "R.png": "d303ce83de262971db49809c85ea276f6c2108096cdf4383979998f7115652c2",
+        "M.png": "f17c03fb5499e99f41c5d38f35c486a18a657137b0015bbf5f731580d2eb6a9d"
+      },
+      "content_revision": 1,
+      "native_pair": "Pffc007321cdb",
+      "native_render": "RV416fe8799481",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        400,
+        213,
+        436,
+        253
+      ],
+      "roi_xyxy_in_crop": [
+        174,
+        172,
+        210,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-074",
+      "reservation_id": "TEST-074",
+      "source_family_id": "cs406-test100-v1:F074",
+      "source_content_id": "cs406-test100-v1:C074",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        758,
+        207,
+        1142,
+        591
+      ],
+      "assets": {
+        "v0.png": "66ff6bab3976a4f3973d17eafb0c37b8ebce16dbc3ef27b901b9b863c2c80af7",
+        "v1.png": "934a146f670565d633a3ec324dc88f01b7b80dace4d54e83218fb3b4ddbc674a",
+        "R.png": "ebfe46721840a388de056209e5fef8c413408b550bf86897d0b2630158b5a34a",
+        "M.png": "7788840ca240b2d33c1f092e95575796f3c29c86a161136e4efceff71495bcde",
+        "scene.json": "3596e358bf99e617e85d00b79bf3c11556a91ed977ab8b6b9e21632a23fd2b93",
+        "transcript_v0.txt": "e39a16a63c83052418246c5c680d336eca66c59304dd2148152f32d0b473671e",
+        "transcript_v1.txt": "ceecfd33d9a7c0c49685b43d62e1423b6282f052f421b1c18902a9f0d5aa955d"
+      },
+      "crop_assets": {
+        "v0.png": "9cfdbb6af8055cd97dd6874b0ad838efe6459fbb77182f3d24a675d1c6b14a15",
+        "v1.png": "b9fc405a14ee2796d1f14b38be27fd110051a7864e9af813ef4f6f695c39f9e3",
+        "R.png": "31762ebb09f00e771588d53505dc6ae16e60e7cbdfa4d4c1b0cb53a16dc93b30",
+        "M.png": "1aa4327489e83598989940321dd602486f65a16d4809d100c71a78b955994443"
+      },
+      "content_revision": 1,
+      "native_pair": "P662a430a34c5",
+      "native_render": "RV93ff78bca550",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        930,
+        380,
+        971,
+        419
+      ],
+      "roi_xyxy_in_crop": [
+        172,
+        173,
+        213,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-075",
+      "reservation_id": "TEST-075",
+      "source_family_id": "cs406-test100-v1:F075",
+      "source_content_id": "cs406-test100-v1:C075",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "compare",
+      "subtype": "gt_ge",
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        228,
+        226,
+        612,
+        610
+      ],
+      "assets": {
+        "v0.png": "59752d18e0271562041e050a383172dfaa05a663355758ae42163fb05df503c3",
+        "v1.png": "4aee3dadd005c747b6b21451ca4efd382e40393307db5957caaa9d7d4a085205",
+        "R.png": "a4b207b9d4e7b53af62fe389eb1fe932d517f579b629ca4cb08325b69efd7ea3",
+        "M.png": "573593df56c1c9c68723f334eb5d2ea42a74f7c048ddcdaab89e004b2db16778",
+        "scene.json": "d1676227731c0dc9fa371d3f14fe7215f627be4a4f92667cd6ab9e2ef8b154d0",
+        "transcript_v0.txt": "49755d3717cdc86ba5755fd2a93e148d55408c999e96347491471efcf6498585",
+        "transcript_v1.txt": "e2a44b236444472d2f149ef4fdeee847a7ab632d3fafd092d938e7fd7d1ef892"
+      },
+      "crop_assets": {
+        "v0.png": "f6173e7f3c11be7cc14915e3277fba75125e2e6c4df80e2b52aabb1357730a32",
+        "v1.png": "e5750dca6d901b033e4fc9b69bc52912bc993e3b3026c6d746f71b6bfa4dd5e6",
+        "R.png": "31762ebb09f00e771588d53505dc6ae16e60e7cbdfa4d4c1b0cb53a16dc93b30",
+        "M.png": "1aa4327489e83598989940321dd602486f65a16d4809d100c71a78b955994443"
+      },
+      "content_revision": 1,
+      "native_pair": "P74a024ba4155",
+      "native_render": "RV77d6e473d752",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        400,
+        399,
+        441,
+        438
+      ],
+      "roi_xyxy_in_crop": [
+        172,
+        173,
+        213,
+        212
+      ]
+    },
+    {
+      "pair_id": "TEST-076",
+      "reservation_id": "TEST-076",
+      "source_family_id": "cs406-test100-v1:F076",
+      "source_content_id": "cs406-test100-v1:C076",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        558,
+        34,
+        942,
+        418
+      ],
+      "assets": {
+        "v0.png": "e477357c33a5cc10532d1808779380a3eb72a2435ca35166f5a4b4ffcdd02ec4",
+        "v1.png": "34af31df9f79eeb7a47c9ecc960ecc1b67e5738d9cc044c4acb69c0a98b62082",
+        "R.png": "b7343ee3b9a753257d4c48d4947fa1a4e79e1b05cdcaba2f32cace95ef3fd259",
+        "M.png": "2e7e59cecc11f7a9a0a2b3cfeb533d5feaf60dfe686bfb3eeec403bdc9b25488",
+        "scene.json": "bbdc08fe84ff7a246115527ad90f1f94b2a765a08c544fe91c5193b1d362d45f",
+        "transcript_v0.txt": "51694a1b86c21bffacb1567cea3aab012f6d7bd51b26e3cdbc3b653c988510b8",
+        "transcript_v1.txt": "fba9d9556c81904ad277ec9fddbc31faf46a5d9d46f49fc77715335e3079ae98"
+      },
+      "crop_assets": {
+        "v0.png": "afd32946381d531cb9e5b167449679952774a60aecc197b275c1ed09e2943a32",
+        "v1.png": "b9b304771b1330652083debbffa392cbbd4989b48001c5601c6e6525d2b86123",
+        "R.png": "a8e07c780163efd938fb34d03df6354a983bc329a3399c0ddecbbae8811fa2e1",
+        "M.png": "3db3610fc02dc5fc3d660d19957996260cce4ca7ae51c1c35538cbc262f8c8cf"
+      },
+      "content_revision": 1,
+      "native_pair": "P475b5fb59916",
+      "native_render": "RVa1be52e5dce7",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        733,
+        212,
+        768,
+        241
+      ],
+      "roi_xyxy_in_crop": [
+        175,
+        178,
+        210,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-077",
+      "reservation_id": "TEST-077",
+      "source_family_id": "cs406-test100-v1:F077",
+      "source_content_id": "cs406-test100-v1:C077",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        97,
+        32,
+        481,
+        416
+      ],
+      "assets": {
+        "v0.png": "d7acff24be0b16685016d4109ad844b242402d2e3045e316f24565177e9a6100",
+        "v1.png": "66225fa3d89a708fe7e7d7c95faf40b2a164c5e568cb8c2e479b4c5789b984b1",
+        "R.png": "2fc10b5cebcd4e2b8cae2fcf8bbe4b708817d9eeabf2c19ec7246d979846fade",
+        "M.png": "11b3e03d97ddf9721c129c8809a95c8a6acb89decafce8663e1885f6e8d10af4",
+        "scene.json": "52592225d28834f23dfa315d4e7339fffccb1a276500a179caf5a723808253f3",
+        "transcript_v0.txt": "f477cc16522301869f788ffcac0d5c702aa9290511f38efdf2976df508f98b17",
+        "transcript_v1.txt": "5c9faf2f8f75fb523e09e6ff17cad1a15301475267ef3e5c96f0d720bcc831ed"
+      },
+      "crop_assets": {
+        "v0.png": "4a036071dfa59ef17902ecd002abad41835ad073e62439418ddf6c1fa8601d07",
+        "v1.png": "44ad866040494fb15c0635ca37a02238605952d2fd3ab6d9fa8db127701dc514",
+        "R.png": "6b7f3ecaeb67676718241d0b7bff90f53042bc94cf4558ef9fd647dc58e6e02b",
+        "M.png": "2cabb32edd17837ce89eeaedb0e2be0d4df7ee268999833543f11ca497c14756"
+      },
+      "content_revision": 1,
+      "native_pair": "P7ddcc9a4a5a3",
+      "native_render": "RV7f492cca4fc1",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        270,
+        211,
+        309,
+        238
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        179,
+        212,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-078",
+      "reservation_id": "TEST-078",
+      "source_family_id": "cs406-test100-v1:F078",
+      "source_content_id": "cs406-test100-v1:C078",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        766,
+        224,
+        1150,
+        608
+      ],
+      "assets": {
+        "v0.png": "4458381c87d3cd96e98197d1ef121186c56f36e78accf1eca787bb02d2ff5cfc",
+        "v1.png": "3b529302b8ffa246d1f81893d47fc5c916682470057161a0531e3b4ecf58617a",
+        "R.png": "1d95d02ef04e93a61db56099af02c2cff6c6db639b6471bc0c4c44c41852d492",
+        "M.png": "2c570e87d8de5c019ed627aab3a9f77bb0813d17e065f90f7291061c7e8e923c",
+        "scene.json": "d33f2d620347cd9fa3c85abc6f75a4c4e17e873819a3ef74cbba5ec2504d8471",
+        "transcript_v0.txt": "c1e37d8a94ecc9049a296513afd2ee89e30904b35b6e11e441f33da2958d4139",
+        "transcript_v1.txt": "7b18c546946a4c790d9d4f720b81f70278c520e751714977db168318fe0b11ae"
+      },
+      "crop_assets": {
+        "v0.png": "d4c0c9041a62759565362a110aa5a812209dc721a895ba036faae279c108561f",
+        "v1.png": "91f339a0e90fc8bb0bc4021e2525be8e18e33bfab85df7fc2c5c13f53dcfecaa",
+        "R.png": "425a12bc7025b6e82ede1e968c3a95d4f2fd403f6d0d7428be6145f8aadae08d",
+        "M.png": "912aaae4855b868bf11f3e97bf3fe630fee029df08f5c105ea36e0518434cfd7"
+      },
+      "content_revision": 1,
+      "native_pair": "Pfc6fedbd851c",
+      "native_render": "RVbf54a7e019b4",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        941,
+        403,
+        976,
+        429
+      ],
+      "roi_xyxy_in_crop": [
+        175,
+        179,
+        210,
+        205
+      ]
+    },
+    {
+      "pair_id": "TEST-079",
+      "reservation_id": "TEST-079",
+      "source_family_id": "cs406-test100-v1:F079",
+      "source_content_id": "cs406-test100-v1:C079",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        12,
+        203,
+        396,
+        587
+      ],
+      "assets": {
+        "v0.png": "fd11b284a50ce1b04b436eb14004e9c488ebed4b19fa8d98ac858e2d5a11fbf1",
+        "v1.png": "91c5fa3a50cc0e22ee4a9a1c0332f52398e8c5e19535dc5fd7497f365972f395",
+        "R.png": "157c013a1e4b5d2db840cece03f008076bb1251a43456a957cd2991ae64b463e",
+        "M.png": "40c47f91d0fde9e22d73ee0e872de31890fa89db876cc504bffbf20eeaf11af7",
+        "scene.json": "5ed28f94145f97bff20c8eb7a243fd4c4ca05e47cf47296f3afea5a3e384340f",
+        "transcript_v0.txt": "cf982c02a9729d5b55acfee3e3c09475586238b7353b5b5c1b47f6975e2a2c0b",
+        "transcript_v1.txt": "2bb92e4649e5c677efeea854362451d00bf8aedc6ef6a5107c4d7acce35720ad"
+      },
+      "crop_assets": {
+        "v0.png": "60b36a8b798eced7fac59b9d30610eb2a55e0b43adb7d6d32e330c2b81e9a7f4",
+        "v1.png": "a45c65ac84f469fdd3daf8e2c25edfe34cdacea52de412a643c9bb4ca26fdb8a",
+        "R.png": "6b7f3ecaeb67676718241d0b7bff90f53042bc94cf4558ef9fd647dc58e6e02b",
+        "M.png": "2cabb32edd17837ce89eeaedb0e2be0d4df7ee268999833543f11ca497c14756"
+      },
+      "content_revision": 1,
+      "native_pair": "P72635cfd50e8",
+      "native_render": "RV47b93a35c113",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        185,
+        382,
+        224,
+        409
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        179,
+        212,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-080",
+      "reservation_id": "TEST-080",
+      "source_family_id": "cs406-test100-v1:F080",
+      "source_content_id": "cs406-test100-v1:C080",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        666,
+        66,
+        1050,
+        450
+      ],
+      "assets": {
+        "v0.png": "bc5b3763c695dc1b0e9f9d5ddbf12d2e261c1be92b3159bc38a2361fb0402562",
+        "v1.png": "b48207d0bb5e36aa4abd9be649149f8f3bced8299d83d25b6da881ddb364c959",
+        "R.png": "7b8bde1bf3facbca283a3bd9ba5b60f3b9265243c1bf9d554884700f8cfffac9",
+        "M.png": "d9dafdce362575fb62d4f571d7ccd916b6a794a15aa02ef7767301bd6ab9d1e2",
+        "scene.json": "c2a4763ab5e2d3c8e8f3b29eda93317389a93ffc9846719a489c28699af69e0d",
+        "transcript_v0.txt": "c9eb80ae6c58943b1e4d5c82f5d6013a1af103f900e64d6697d0406ecaf75707",
+        "transcript_v1.txt": "a6303c2bf183a4a3ec311e1342fcf2d346356464bdd189205b9c014999998d87"
+      },
+      "crop_assets": {
+        "v0.png": "7c68da01483067d363ea2ab420c6712afc5109f4e9bcb3f8833695ee57176a0e",
+        "v1.png": "3315f25dfc09bbde5dc1a79d67dec1079bebcebd30cb5c12fbbfdc2c1dba23a8",
+        "R.png": "75ab3454844d857065921661b31287a2bc32a36e76261bec60b9086a98b20f0f",
+        "M.png": "7ccee306ae89884fa0e57b46ecc0bd9d01e421c210951183964c2f7bd3772e9a"
+      },
+      "content_revision": 1,
+      "native_pair": "Pc3876b117720",
+      "native_render": "RVdc4de722a83e",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        842,
+        245,
+        875,
+        272
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        179,
+        209,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-081",
+      "reservation_id": "TEST-081",
+      "source_family_id": "cs406-test100-v1:F081",
+      "source_content_id": "cs406-test100-v1:C081",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B01",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        27,
+        71,
+        411,
+        455
+      ],
+      "assets": {
+        "v0.png": "6a744d02e0bfcfd611ef50f75789cef5c16ce9fcfb730bd2d01f3a144d846df1",
+        "v1.png": "ae143df9ed4c5ea0cba503842bd96dafc119da42a46b38848df3c08bff51d1f9",
+        "R.png": "ef50b1fecde203dfce0383348928961725d6349569b5d375269e0f88b311e08a",
+        "M.png": "d8705a7bc93aa8d8e0b3ecc6334f85d88d685adb0ca4740a709de65d6863146a",
+        "scene.json": "6d2ac8a7e028ed2cbed6a669ccf42b4570fd9ae04c288bff07d373741310024d",
+        "transcript_v0.txt": "ec6e08bf6ca66605c2182f2e7ccfbfdaaeac57ba45365bec87ecd1fff28184b3",
+        "transcript_v1.txt": "fcc9797f9899b51f736003b799f889fc78ed7fdebe5d8d9e9fb99b7d1b9642f2"
+      },
+      "crop_assets": {
+        "v0.png": "6bf4d02846fb6ce0b703e90ff26d49d5c4e9cd40219978252b17c7f715ad526d",
+        "v1.png": "37bea3cb0f4760c45326a46909f2b044237f0f10290a8ff5bf13bb6134513806",
+        "R.png": "a8e07c780163efd938fb34d03df6354a983bc329a3399c0ddecbbae8811fa2e1",
+        "M.png": "3db3610fc02dc5fc3d660d19957996260cce4ca7ae51c1c35538cbc262f8c8cf"
+      },
+      "content_revision": 1,
+      "native_pair": "Pa52339f4e368",
+      "native_render": "RV08c7b9703bcf",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        202,
+        249,
+        237,
+        278
+      ],
+      "roi_xyxy_in_crop": [
+        175,
+        178,
+        210,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-082",
+      "reservation_id": "TEST-082",
+      "source_family_id": "cs406-test100-v1:F082",
+      "source_content_id": "cs406-test100-v1:C082",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        623,
+        325,
+        1007,
+        709
+      ],
+      "assets": {
+        "v0.png": "9c82dc74f92768851fd7977e3d8f524aff3b9da1d52d156837aeab6fcd5b50ab",
+        "v1.png": "3054f15e8940026163509847adaf599939d9548b4e6b87a03565d7091495e6f2",
+        "R.png": "80cdbea4e22a8d59257b5ea52299784864c42e7dd421a081f59cf6f3c39eeeda",
+        "M.png": "f026d4362ccf542d75a707ba8ac2d4a2e40cf98200632325ac7de3f621558bf7",
+        "scene.json": "95d15f1cf50e52dc91193bb6c69d431065e71839baac6d1deec96ddb4783499b",
+        "transcript_v0.txt": "5e89cf5056aaedc536ed2c8213585a7f124a0d52cc2171e7a4cb8ef46c5f0f0b",
+        "transcript_v1.txt": "17777360926b7b4a35eaa6b135ff4a7a0de06cb9094dbe720791ed89cf8a1878"
+      },
+      "crop_assets": {
+        "v0.png": "5a97b097f1685219e63eacca4bcdc1f2189c0797fccbed8be0eea9f36ec69439",
+        "v1.png": "4a7077bb360559600ffd2e7edfbe934896e4582e75ca2371bb3ef0356c6839ba",
+        "R.png": "dd7664f442083c08fd4c1da891bcf011bca8d353b0ca9d745c156b355aefb942",
+        "M.png": "e85721295f60e3c8355e820c59c3b0e84b43ab80f3e35d215128cfd789d0adf0"
+      },
+      "content_revision": 1,
+      "native_pair": "Pd888cc6ee727",
+      "native_render": "RV2fbafbc10ed4",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        800,
+        504,
+        830,
+        531
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        179,
+        207,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-083",
+      "reservation_id": "TEST-083",
+      "source_family_id": "cs406-test100-v1:F083",
+      "source_content_id": "cs406-test100-v1:C083",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        25,
+        205,
+        409,
+        589
+      ],
+      "assets": {
+        "v0.png": "2f600c709b52054a748d9c1f959edfa4cffc38fc2cc4a7019dcb994264bb2bae",
+        "v1.png": "26e6f148dd9bc377fde0aa7a5ced15a6bee26b60d2513f2f8f1b59bab42936b3",
+        "R.png": "79d8be9791a8fedd7ef43fc6e4ed32f06e049643e5e278e07da4a9fc4ec23470",
+        "M.png": "276dbde163127627c901ffb2d93a5570b354cacb36003ff6307a5363bb5fcb44",
+        "scene.json": "439d9c2c2cc7942ed75d9a7198a9bb74072f6e79dd5cd85eb994a9b11085b68d",
+        "transcript_v0.txt": "d7c2f8bafb894f0c8dc4d431addcf09788bcc119faf67cd944bd9626e959224b",
+        "transcript_v1.txt": "c8de9f82d6eb2625c7b8b3c3bace825a669534fcf345569a205de277abdcd676"
+      },
+      "crop_assets": {
+        "v0.png": "45deec4e51ddbd8eba0240fe2318358844fb10930dcec296149ed03abf06d619",
+        "v1.png": "b2d7b9d59eada0c2cee06c52bad4b8c22ba8d0e6031db4474fafc2e79e1c6dfc",
+        "R.png": "75ab3454844d857065921661b31287a2bc32a36e76261bec60b9086a98b20f0f",
+        "M.png": "7ccee306ae89884fa0e57b46ecc0bd9d01e421c210951183964c2f7bd3772e9a"
+      },
+      "content_revision": 1,
+      "native_pair": "P510cc179fab3",
+      "native_render": "RV2620ae25d3c7",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        201,
+        384,
+        234,
+        411
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        179,
+        209,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-084",
+      "reservation_id": "TEST-084",
+      "source_family_id": "cs406-test100-v1:F084",
+      "source_content_id": "cs406-test100-v1:C084",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        654,
+        62,
+        1038,
+        446
+      ],
+      "assets": {
+        "v0.png": "9e682a7d3cdcfb3e94dfcf51463ccbf4158a1dc1b2f37ae1ed1ae6ec0afc7b32",
+        "v1.png": "c040634e0743de65cace100347baaa52e10c0ecbdedc32d550f9660232982eec",
+        "R.png": "9ef4d2f8bf4928ca261c3a9a58b4af0b5587598204280ed6ed1ea646b3da43e7",
+        "M.png": "fa0bbbb3dcbeb849c08189b6b46e3669101e6235b26aca8e5b57e5a753aaa417",
+        "scene.json": "850339b550db72aac556a46bf93f32daededa73079e02e89dd168a190aff4c65",
+        "transcript_v0.txt": "f3fee5c795bf70670d7879c73064791aefdb217bcb121f713a2a4b4a13c81597",
+        "transcript_v1.txt": "02aefd9d60bcef23bc4644972c38c50e02f403eb264aca7233336b0da1d26ae5"
+      },
+      "crop_assets": {
+        "v0.png": "0065c4ca12542873640aca558289ee274d6d71167d8c5fba1d142ab07220f70f",
+        "v1.png": "5992fe6d7b126c689a2ce2a0aafac42198fa420bc8ec3b30804bbd77b3940d87",
+        "R.png": "dd7664f442083c08fd4c1da891bcf011bca8d353b0ca9d745c156b355aefb942",
+        "M.png": "e85721295f60e3c8355e820c59c3b0e84b43ab80f3e35d215128cfd789d0adf0"
+      },
+      "content_revision": 1,
+      "native_pair": "P8363ba4c6f1c",
+      "native_render": "RV6957466ebc40",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        831,
+        241,
+        861,
+        268
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        179,
+        207,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-085",
+      "reservation_id": "TEST-085",
+      "source_family_id": "cs406-test100-v1:F085",
+      "source_content_id": "cs406-test100-v1:C085",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        101,
+        62,
+        485,
+        446
+      ],
+      "assets": {
+        "v0.png": "15bb31988a3c878588264f9376dbf88bceb334c6a2216adcb0600f3ea551e75f",
+        "v1.png": "fea31354a947cdd970704ac317ff934719010e42c5bbc435d4808e8a9c4f8e8f",
+        "R.png": "6c278c5defa34eb6d61c3e8f9774ae05243db7af3906b0a17bedbd5981c2764e",
+        "M.png": "4814c35155c96f8157293649b75d4f01a9da6b54bb2dfbb781195f976dc821ea",
+        "scene.json": "5b1a13a0ee5292b47810647e030cc54eea35898976699c348e4ae1f75508c3c8",
+        "transcript_v0.txt": "b611feeb8043983f7cccb34b5c5aeebe2860d32136a41b6123bd9c5052f3c5ed",
+        "transcript_v1.txt": "29273652d5c4b89cc41b2ed737c97c9355dab79b872bafb426f3519b8d5dd800"
+      },
+      "crop_assets": {
+        "v0.png": "ba5c63e5fbd1c8eed4794c8dbd76db158850e260455ade9e5886de011c716bbd",
+        "v1.png": "8456b50f141f824cc0c1aaf971f98a1f27446d6a4bb9f30bb6f3fdbaa120c819",
+        "R.png": "dd7664f442083c08fd4c1da891bcf011bca8d353b0ca9d745c156b355aefb942",
+        "M.png": "e85721295f60e3c8355e820c59c3b0e84b43ab80f3e35d215128cfd789d0adf0"
+      },
+      "content_revision": 1,
+      "native_pair": "P3be875de483c",
+      "native_render": "RV39f5ab691df2",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        278,
+        241,
+        308,
+        268
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        179,
+        207,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-086",
+      "reservation_id": "TEST-086",
+      "source_family_id": "cs406-test100-v1:F086",
+      "source_content_id": "cs406-test100-v1:C086",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        779,
+        256,
+        1163,
+        640
+      ],
+      "assets": {
+        "v0.png": "562c21417b8b75c7d1e48f16330c873a51f6cde10b1b87735efba064b85ca7ee",
+        "v1.png": "5d671299780aef463ec2534f5a0f9e34927be491194aa75ef36f5fb841a791de",
+        "R.png": "2960c8cab82658f42b43e66b9ad7cea5ccd7fbf59cf979fee388c4ac07baf393",
+        "M.png": "d8f7a06ec9261957a634b18c7293bc30749179ab83a13c01dfe1e3069454279e",
+        "scene.json": "7fc35f81ba7267b3afb3954e1287e2a7d3806de8749944d546d1fa9844ed857a",
+        "transcript_v0.txt": "54fbf89987cbc0c3b6914d6c32b1e9896be08364e777e92ec3faf53334406019",
+        "transcript_v1.txt": "c642a3f5e9b5900b4f40f04239f1f54fbf724ece2d6d8b69a0e3e4499add1a92"
+      },
+      "crop_assets": {
+        "v0.png": "89192881fea7c0d511952284a267869ce0325fcf3de81b67ec1d78e45c599a0c",
+        "v1.png": "6186929f1f10329e4ab7eafb52ff5026353a4816c93a7429bc407608d85058c3",
+        "R.png": "75ab3454844d857065921661b31287a2bc32a36e76261bec60b9086a98b20f0f",
+        "M.png": "7ccee306ae89884fa0e57b46ecc0bd9d01e421c210951183964c2f7bd3772e9a"
+      },
+      "content_revision": 1,
+      "native_pair": "P921cec79a246",
+      "native_render": "RV3075c4d86caa",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        955,
+        435,
+        988,
+        462
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        179,
+        209,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-087",
+      "reservation_id": "TEST-087",
+      "source_family_id": "cs406-test100-v1:F087",
+      "source_content_id": "cs406-test100-v1:C087",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B02",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        59,
+        226,
+        443,
+        610
+      ],
+      "assets": {
+        "v0.png": "e4ade87b5cb108078695c63e1e57e022a76306c5a9e0dc7dcb408587ca80bea8",
+        "v1.png": "b93e67f0a816240e771dc8bbfe3acbabbc28e507944cfb8ba8b75255613dcb92",
+        "R.png": "0c74440be0d326697b729c3e97ba0aa3a0e0422c78c650b2b5cf319f14bd3f9a",
+        "M.png": "bbfd8dd4722dc21410a4231ebe96d0991ac38feaa8d5020df07388336389736d",
+        "scene.json": "42e638d95d836634dc531c3034a5cf04073bc7908df8298386d82f49e594c702",
+        "transcript_v0.txt": "8b19945452dd9042806f023d2ec624eb3ad8410129bc0725f15f1c1bac543f74",
+        "transcript_v1.txt": "e370165a0ddbd1cd6e0440789d14a72fa84fe7bfbe1f46615904be3c0d2d160b"
+      },
+      "crop_assets": {
+        "v0.png": "9089f9f1f5635003676e23ebe1834f15fe5fadc89f8d6137a388479d95fe520f",
+        "v1.png": "fc35c11c66bca06d2eef06657b8c10f6d61acf6a1eae32b83e09e801032f6e18",
+        "R.png": "1b970630c9a1fa466a93b8a9513768267cd4c9d722912f620c81cf1f6a516deb",
+        "M.png": "cbca36e3684c02cf5efcd0317ff4ec6a0214b594128afcaf4e32a16880531042"
+      },
+      "content_revision": 1,
+      "native_pair": "Peb7ffe95cfbb",
+      "native_render": "RV35d5f08244be",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        230,
+        403,
+        273,
+        433
+      ],
+      "roi_xyxy_in_crop": [
+        171,
+        177,
+        214,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-088",
+      "reservation_id": "TEST-088",
+      "source_family_id": "cs406-test100-v1:F088",
+      "source_content_id": "cs406-test100-v1:C088",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        682,
+        36,
+        1066,
+        420
+      ],
+      "assets": {
+        "v0.png": "7810e9430c7b7a38786f4246b6fe18ccbfebe20600afa81afe21886dd0dd9c52",
+        "v1.png": "6202278081e70c28569ea48f2efc22025357dc28147fd6abe95f3fa8b2b08943",
+        "R.png": "638f4b20c00ae306e42a175ecce56029bd20c2e7e51d9bfd985d45e21ba412a9",
+        "M.png": "c074ef801a158e9ef05fcf2b2d1aabb790c9c7d953b36bf27d33cf90ff8f2df0",
+        "scene.json": "5463a09f9ea0ed19649c7a2a895c4b665aad4804bccf770e4639b5dcb25b146a",
+        "transcript_v0.txt": "90b52cdf824177659d4abf02ec6ba7c442028ee3995c59cd7063346404762993",
+        "transcript_v1.txt": "6d6588f0f3ac9f4cc4927f766b65ba8e0a833a204c05579e842f3a7d3ade7d05"
+      },
+      "crop_assets": {
+        "v0.png": "219cab27919cc5ba1d823452b33d18c603c0be1ff4c6eb6e1da0c0b151dd6208",
+        "v1.png": "58a894c5251376134e38782e91af7097c7c29811519d5f6393a01cdb56730b45",
+        "R.png": "1b970630c9a1fa466a93b8a9513768267cd4c9d722912f620c81cf1f6a516deb",
+        "M.png": "cbca36e3684c02cf5efcd0317ff4ec6a0214b594128afcaf4e32a16880531042"
+      },
+      "content_revision": 1,
+      "native_pair": "Pe551efdc5b1a",
+      "native_render": "RV2b28ea72e434",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        853,
+        213,
+        896,
+        243
+      ],
+      "roi_xyxy_in_crop": [
+        171,
+        177,
+        214,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-089",
+      "reservation_id": "TEST-089",
+      "source_family_id": "cs406-test100-v1:F089",
+      "source_content_id": "cs406-test100-v1:C089",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        105,
+        66,
+        489,
+        450
+      ],
+      "assets": {
+        "v0.png": "b75fcd883697a1ee34afb36d4b76dd87a272c568d7c290e220c63be7e0417ff0",
+        "v1.png": "1eb1709bbc690274fdd6e5ba9590489de1e0a2b82da2a1f10c0a739d36f649e2",
+        "R.png": "22f221b59078fe589b2535a0eb979599450a9c33d89bc20f34336ad630681d1a",
+        "M.png": "d7b4d09cadd05d82f99be3543a0d536d8201e0fa3b52ec361ed4131bc5c54617",
+        "scene.json": "075c119567cde026f270daf0e58d06783e87c30c64f5dfa526c0870d9763ca28",
+        "transcript_v0.txt": "36be5c3eb46f101400d66b85c5fc86e25e7c4f29420200374a112c4c10346067",
+        "transcript_v1.txt": "54374ef47a4612c05aee6da91cae8825e05b30cc1fa0878e16851106ff15b327"
+      },
+      "crop_assets": {
+        "v0.png": "45db83aa3190ba785637cd641468b718b8ce84b19ecbd7ad9e39fab52673ad13",
+        "v1.png": "a9209a83e138601a68bc3df654748ae68b890a40af59b0f705cd2f6688b47700",
+        "R.png": "425a12bc7025b6e82ede1e968c3a95d4f2fd403f6d0d7428be6145f8aadae08d",
+        "M.png": "912aaae4855b868bf11f3e97bf3fe630fee029df08f5c105ea36e0518434cfd7"
+      },
+      "content_revision": 1,
+      "native_pair": "Pb030683ddb9e",
+      "native_render": "RVb69f422aca8f",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        280,
+        245,
+        315,
+        271
+      ],
+      "roi_xyxy_in_crop": [
+        175,
+        179,
+        210,
+        205
+      ]
+    },
+    {
+      "pair_id": "TEST-090",
+      "reservation_id": "TEST-090",
+      "source_family_id": "cs406-test100-v1:F090",
+      "source_content_id": "cs406-test100-v1:C090",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        795,
+        226,
+        1179,
+        610
+      ],
+      "assets": {
+        "v0.png": "a1cc8818a87639e1b7e6d6b13d1f73622ac8533b0a285d57a06bc898e808ac7f",
+        "v1.png": "2b75bd2561db3c70a50b0a02fc22d6a3e1981eeba38672578034a0491a35a626",
+        "R.png": "a891176f7d251dfdf2f2bfcf30fff732fee9a1576aafb222c7f0623c2a4dcb11",
+        "M.png": "5deabab170082aab1ea54ce0528715986e4e9ff5a4ebb60a941786e5463e4e87",
+        "scene.json": "432427442a55f2b3d3affbf6c670753a6b6a5e4ba3dbf61636531ff333d25aaf",
+        "transcript_v0.txt": "40546fba9a71c22c1e54d0eb65c4d86aea2dd7495f35f397257f3d8a3794fbff",
+        "transcript_v1.txt": "92ff8e4f9bbf0f934c21dfe340c5a68fb2ec23f60744329347de03ca2fa1c49d"
+      },
+      "crop_assets": {
+        "v0.png": "61f5dd0f84470d5deb44df27bc369397b8f08a307912a7d7220f6d9d63d07642",
+        "v1.png": "60404548642cf52f5fd026f0eebe6f67caa2b8f0f25266392efa529da809e32c",
+        "R.png": "1b970630c9a1fa466a93b8a9513768267cd4c9d722912f620c81cf1f6a516deb",
+        "M.png": "cbca36e3684c02cf5efcd0317ff4ec6a0214b594128afcaf4e32a16880531042"
+      },
+      "content_revision": 1,
+      "native_pair": "P93ae9860d55b",
+      "native_render": "RVf373c49e1c1e",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        966,
+        403,
+        1009,
+        433
+      ],
+      "roi_xyxy_in_crop": [
+        171,
+        177,
+        214,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-091",
+      "reservation_id": "TEST-091",
+      "source_family_id": "cs406-test100-v1:F091",
+      "source_content_id": "cs406-test100-v1:C091",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        161,
+        202,
+        545,
+        586
+      ],
+      "assets": {
+        "v0.png": "b12b6f05e608d3efb504a5257368383eae8f199fab7a55659cb19afa168823fc",
+        "v1.png": "f510c58d7c241e8a6f49ab414024e1e150603efe1e9a1ee1ec4ad1b520c4f9c4",
+        "R.png": "64d3824dd79cca795017ed300fda8e1b72f24fe41d3e3c255e32835f8dd372e3",
+        "M.png": "c3aab3569d771855c9a3f2e6979f852c143185ee7e65aeec9bef612d5ed3b6be",
+        "scene.json": "16b4cf14db1cd3c6c1470c60d78194ff08f9008c19dff279ae8ebdaef71fb400",
+        "transcript_v0.txt": "26b4a4236b52fab911fe09130a66508fb5414606807ee0a116d891e7472d562a",
+        "transcript_v1.txt": "5f3c7bd1e198eeef3bab9cf6f9441576126a3576129511b79da4252ecce5bee8"
+      },
+      "crop_assets": {
+        "v0.png": "183e41e329a84d8683f74779e4f2c13d7bb4b149925ac18544b55e14d9a9038d",
+        "v1.png": "352f5700de1ff5ee25ffe81bd9f157460082a348970804c98fd9b9b2855c4f81",
+        "R.png": "75ab3454844d857065921661b31287a2bc32a36e76261bec60b9086a98b20f0f",
+        "M.png": "7ccee306ae89884fa0e57b46ecc0bd9d01e421c210951183964c2f7bd3772e9a"
+      },
+      "content_revision": 1,
+      "native_pair": "P59ae9a8b41cd",
+      "native_render": "RVedeec9433f35",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        337,
+        381,
+        370,
+        408
+      ],
+      "roi_xyxy_in_crop": [
+        176,
+        179,
+        209,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-092",
+      "reservation_id": "TEST-092",
+      "source_family_id": "cs406-test100-v1:F092",
+      "source_content_id": "cs406-test100-v1:C092",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        643,
+        62,
+        1027,
+        446
+      ],
+      "assets": {
+        "v0.png": "6854d413e5a65bae229445dfac4f5f6cdf4f7a4ba5ee173d63afb9954fbb31cc",
+        "v1.png": "585e9f716fe551bd537e678151260366f8b6020dc8edd458d738f6756be6c9ef",
+        "R.png": "2da4bc9403822c7c24139274f7322c668dd510fe7dd37fdc6ae7d50362875c7a",
+        "M.png": "af9027868c43818695d19cef9a0e2a902b6b7f22d09253a67738a98ba0c9cee6",
+        "scene.json": "260ebef00e39dd915640d7ee796a7319a6b00badc5bd055d69566d03860e383a",
+        "transcript_v0.txt": "7549566499acb4761b29c2dc2731f53df1ffe6da6a7bf835c46d8dc5398f1543",
+        "transcript_v1.txt": "b46e6e9d6785a80c4e127e7e27b3eb029d51eeddc741064ea383b5b8406055c1"
+      },
+      "crop_assets": {
+        "v0.png": "d41addc33d2dbe8495644682fbd6eb465e0834acb7444b8d9076217e601e66b5",
+        "v1.png": "1a2164d1e406386d91e34d171cd1cee78b60e59e225bb09206777b39a748c5b3",
+        "R.png": "dd7664f442083c08fd4c1da891bcf011bca8d353b0ca9d745c156b355aefb942",
+        "M.png": "e85721295f60e3c8355e820c59c3b0e84b43ab80f3e35d215128cfd789d0adf0"
+      },
+      "content_revision": 1,
+      "native_pair": "P87f890ab0e73",
+      "native_render": "RVa879e206027c",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        820,
+        241,
+        850,
+        268
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        179,
+        207,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-093",
+      "reservation_id": "TEST-093",
+      "source_family_id": "cs406-test100-v1:F093",
+      "source_content_id": "cs406-test100-v1:C093",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B03",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        71,
+        66,
+        455,
+        450
+      ],
+      "assets": {
+        "v0.png": "9160e796858a890ff0ac185f874b3de53ea99c6ee3fd4b1c225ae7cfb6fdb091",
+        "v1.png": "927368bd3142a2d6d042a72bc5adfc967da1592d871b47994ad798687e48747c",
+        "R.png": "e9d142bf63e4cdb3b1d4cc23e8b871216b23f5e098cc6fb23f50b981fa801b79",
+        "M.png": "e8050415e1fe641b83d357655e31dcaeec43bcc656b1a7ea229325a48486f3d6",
+        "scene.json": "7bbd36e57979e0082c9c2646a6d5acdaee9a0f3db7ec2dccde90e903370dcfb2",
+        "transcript_v0.txt": "4b756328a70f4460dd76c95a807716c29f9e0a4b2fb7e5194f35be37e3981f57",
+        "transcript_v1.txt": "443d7bdc4e0c9c08bc998df47cb8fa7a36443a6ff92328c46ee2cf9a48aad166"
+      },
+      "crop_assets": {
+        "v0.png": "4c128061894f3aba920860759e49565228832c56f7598394468df17a2490f51e",
+        "v1.png": "083551adfec09d10e5a3e430dd177ebe2b7fb0847aa38b375322f3f0c319bb01",
+        "R.png": "425a12bc7025b6e82ede1e968c3a95d4f2fd403f6d0d7428be6145f8aadae08d",
+        "M.png": "912aaae4855b868bf11f3e97bf3fe630fee029df08f5c105ea36e0518434cfd7"
+      },
+      "content_revision": 1,
+      "native_pair": "P639f5aea52ed",
+      "native_render": "RV4480dfaf681a",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        246,
+        245,
+        281,
+        271
+      ],
+      "roi_xyxy_in_crop": [
+        175,
+        179,
+        210,
+        205
+      ]
+    },
+    {
+      "pair_id": "TEST-094",
+      "reservation_id": "TEST-094",
+      "source_family_id": "cs406-test100-v1:F094",
+      "source_content_id": "cs406-test100-v1:C094",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        635,
+        222,
+        1019,
+        606
+      ],
+      "assets": {
+        "v0.png": "b088eb6ca93978cd4ec75d7619f5ed6b71031d1b4dd0e4b8f9a872c70beadb0a",
+        "v1.png": "3a6490b93c66173542b1c815963eb7945e7430f5edf7dde2add2190d8319b3c6",
+        "R.png": "2a3219d315fbeb4f8f23fab0fe86ea569d34347abbdf8d62e7a8acc5e0d7d015",
+        "M.png": "3959e7037c125c0d7121b9f5e454020e1ed9aaeddb17335f5b269bb14896f72d",
+        "scene.json": "0b19d079deb7720a6a5a33a3a84ed7322af6dce5e936ed44e98d8b2346affe95",
+        "transcript_v0.txt": "a0a7d224041353ccb87cfd07a5cb67dd95af37f1137be47040664e80c54d6a74",
+        "transcript_v1.txt": "3301d3446e9644363493c268cbacfd8de685938afd15aed9a9ba5b679418274b"
+      },
+      "crop_assets": {
+        "v0.png": "bdb4589f132d1ead0148c5a8a20e92ee522bca069e7d35475854f1d875a1ff74",
+        "v1.png": "681dc554134428aabf6ab5e80acbf71a07174a019f8b348328077f2ee320a63a",
+        "R.png": "6b7f3ecaeb67676718241d0b7bff90f53042bc94cf4558ef9fd647dc58e6e02b",
+        "M.png": "2cabb32edd17837ce89eeaedb0e2be0d4df7ee268999833543f11ca497c14756"
+      },
+      "content_revision": 1,
+      "native_pair": "Pfb969648d2ab",
+      "native_render": "RVf3211ee8c483",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        808,
+        401,
+        847,
+        428
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        179,
+        212,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-095",
+      "reservation_id": "TEST-095",
+      "source_family_id": "cs406-test100-v1:F095",
+      "source_content_id": "cs406-test100-v1:C095",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        88,
+        331,
+        472,
+        715
+      ],
+      "assets": {
+        "v0.png": "90d371f849d9a5a4eaeb156660d90e3ae9cc0d4a1056856e775f9fbfe2726663",
+        "v1.png": "10b9390658480a2d040272689b0e92e200f388a2e4b3cfe7a32fe34c6a787eb9",
+        "R.png": "ae5a38e34aa33647da427561c8c304ee7957c537f1159e98f331537aea02991e",
+        "M.png": "25e38eb3e8fb1ca1783260e5e1e2c473f8ba673a19a59b8bf210f8f13ca38ed4",
+        "scene.json": "63f7c4deb643af0dfe0f35cff30d32ee9e041665571c1cd796781ce1ab171df2",
+        "transcript_v0.txt": "c7935b42c7299aaef934b934eb5dd889aa65b57d8d3d978cee3a750ff8cdd2c0",
+        "transcript_v1.txt": "90091aeb91fe92b8679e144e415b7c2d3d8c9d90c6615ffe604aaa5c1dda8dba"
+      },
+      "crop_assets": {
+        "v0.png": "cb2b0523a3ad61f3c06159c4aae3d9f21b78948b77e504ae45df55d590a3e8ff",
+        "v1.png": "8371a4efbd3bd175ba6a946d669459b2bb30b8d4886018c0609abc6847fcf72b",
+        "R.png": "1b970630c9a1fa466a93b8a9513768267cd4c9d722912f620c81cf1f6a516deb",
+        "M.png": "cbca36e3684c02cf5efcd0317ff4ec6a0214b594128afcaf4e32a16880531042"
+      },
+      "content_revision": 1,
+      "native_pair": "Pf64d143f0f85",
+      "native_render": "RV41ccda118390",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        259,
+        508,
+        302,
+        538
+      ],
+      "roi_xyxy_in_crop": [
+        171,
+        177,
+        214,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-096",
+      "reservation_id": "TEST-096",
+      "source_family_id": "cs406-test100-v1:F096",
+      "source_content_id": "cs406-test100-v1:C096",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        660,
+        32,
+        1044,
+        416
+      ],
+      "assets": {
+        "v0.png": "a285c4e34111e723405932e850814fa03650ce903cbcdd301eb4eb4a50ce2ce8",
+        "v1.png": "31091a6f1f9a0e18e7389274c0e9b21599ebf2773ba292312cde2b179758d1b3",
+        "R.png": "f42a8b01b27d0b2145a4f7b31c0e09d5e9bc55f3359f5026724fc4626a1f7343",
+        "M.png": "eaf8a345aeebd7b96fd0cf92621ce3f64454907ccc52806e113871717d314ac7",
+        "scene.json": "a2418787ea742d34cdb8574bbed13b6563216ccc1a113b73afee71626ffefd2a",
+        "transcript_v0.txt": "408cfa2153ff31685c00027cd63b17391ae680b4872921f1214109c6c99d276a",
+        "transcript_v1.txt": "c4f986da3b873fe40b7a297799b4164ddef04e20f5915b21efb1fa54dfa1ff45"
+      },
+      "crop_assets": {
+        "v0.png": "67bb434c8da2475c6138df1fb1225272a45dfca31f281e1baf3223af8930cc4a",
+        "v1.png": "3c8b2776de629ad3b744f82de9681074b46187311c053da2997bc4e8b70f5dab",
+        "R.png": "dd7664f442083c08fd4c1da891bcf011bca8d353b0ca9d745c156b355aefb942",
+        "M.png": "e85721295f60e3c8355e820c59c3b0e84b43ab80f3e35d215128cfd789d0adf0"
+      },
+      "content_revision": 1,
+      "native_pair": "Pc0a1c8256bfc",
+      "native_render": "RVf43e0f9d16f3",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        837,
+        211,
+        867,
+        238
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        179,
+        207,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-097",
+      "reservation_id": "TEST-097",
+      "source_family_id": "cs406-test100-v1:F097",
+      "source_content_id": "cs406-test100-v1:C097",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        106,
+        36,
+        490,
+        420
+      ],
+      "assets": {
+        "v0.png": "c15e58c5e19969354c8459429872ea82eedfdcad7f15af3e377e4605b71947bf",
+        "v1.png": "40b5a8c81c0fda96a1fd95e5a49854ecbdeb8639edbdffc9ee79b1d99b3207d2",
+        "R.png": "157160bd1265268e8b7ab75fe0a2bce5547daf84ec4fffa22243a4427b91416c",
+        "M.png": "39eb9dab01ac7ef26ced8aaf2b829761a4c9096907a014ecb5064ef081a2297b",
+        "scene.json": "89baf2d45fd8d89a4691214efefeb371385af766e8e2e53d095c6fdbe35c26f9",
+        "transcript_v0.txt": "8194ab549114ca35b0507bb10711df84ceb5ccc935b1d0cec9a1c830be576659",
+        "transcript_v1.txt": "a3ef96a46f6ed3ed65ce5d424bc2042cdfbd0791171ede97c84edd7b57e8d077"
+      },
+      "crop_assets": {
+        "v0.png": "ba86285b595e2f696777f4bddc696e7593c1f5eba92e221693c8f3392a66b105",
+        "v1.png": "25681e3c256322b8fe48f192dc46219bdf68cb7d4793343886c37d05f03f353a",
+        "R.png": "1b970630c9a1fa466a93b8a9513768267cd4c9d722912f620c81cf1f6a516deb",
+        "M.png": "cbca36e3684c02cf5efcd0317ff4ec6a0214b594128afcaf4e32a16880531042"
+      },
+      "content_revision": 1,
+      "native_pair": "P572fb59af0a8",
+      "native_render": "RV7d949bf123c3",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        277,
+        213,
+        320,
+        243
+      ],
+      "roi_xyxy_in_crop": [
+        171,
+        177,
+        214,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-098",
+      "reservation_id": "TEST-098",
+      "source_family_id": "cs406-test100-v1:F098",
+      "source_content_id": "cs406-test100-v1:C098",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        623,
+        201,
+        1007,
+        585
+      ],
+      "assets": {
+        "v0.png": "48e171391b6ec8aa53f3a13bfeca3d3c03c4c699e20818b3984c39d54c320146",
+        "v1.png": "e788ffffd3ec73eab39403d26021016f66817dd01ade4a140b2298e958becce6",
+        "R.png": "dda362a58103824d130aaacd1a5a06fd151fd2b59b9f64c8a77a55da0d85bfac",
+        "M.png": "1323f9878d8cb4a9a19d6584149a4eb82eac82402cf98758c128578a4a773ad3",
+        "scene.json": "2771319616a7dfd67cf125ffd404cc04e31c24452a896844b8d9af6c58ddbc4e",
+        "transcript_v0.txt": "22c91b932aedcdb11e3356c7711b1a3b3ebc7926991a3309c8cfe644826c0a32",
+        "transcript_v1.txt": "75fe8516b0084cd533980b29ef6f76deda96321a9eca8104741e94efb62ff44c"
+      },
+      "crop_assets": {
+        "v0.png": "c59eb48ba8ce03a2ebad55173f5c2c4e357dd86afffec7e585550c2b1a6c7432",
+        "v1.png": "018c184c3dc5726bcd0ab69c5d468d60fc8865faae0d69653d1615e34df25cd4",
+        "R.png": "dd7664f442083c08fd4c1da891bcf011bca8d353b0ca9d745c156b355aefb942",
+        "M.png": "e85721295f60e3c8355e820c59c3b0e84b43ab80f3e35d215128cfd789d0adf0"
+      },
+      "content_revision": 1,
+      "native_pair": "P426d27f65078",
+      "native_render": "RV4377f74a06d6",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        800,
+        380,
+        830,
+        407
+      ],
+      "roi_xyxy_in_crop": [
+        177,
+        179,
+        207,
+        206
+      ]
+    },
+    {
+      "pair_id": "TEST-099",
+      "reservation_id": "TEST-099",
+      "source_family_id": "cs406-test100-v1:F099",
+      "source_content_id": "cs406-test100-v1:C099",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        104,
+        229,
+        488,
+        613
+      ],
+      "assets": {
+        "v0.png": "062ca1f8cd766ea619e6c347d4e1c7786d7ca984ffe52d625128cef8706815f6",
+        "v1.png": "c56babeed86646172f2d43f7ce4d155d3616f1c43589597209e7c92f000d0b84",
+        "R.png": "2ce79b71875581d954dc725b0a0f45479086a0cb20e172346789d3556adb07e2",
+        "M.png": "3629348d9d2b1a21defd9270ef8443541a868a16307febd6981d26bc78284cd7",
+        "scene.json": "9e85a40057224740cddce2ae2e8cfb87e032ed1f47fccc812982808ecc64b3b6",
+        "transcript_v0.txt": "219d5309e7bc799ec6d07ce4ea5d614bd35592ad02048d4e01b8f86ac45d10f5",
+        "transcript_v1.txt": "a567c8af265a913c91a6d2b6ebdcb85c844332e8340a0640fa25f9b6decc8c8b"
+      },
+      "crop_assets": {
+        "v0.png": "0381fc63e7aff065684e5ba3182af033d72df72cf6c74dadf102539a38d26265",
+        "v1.png": "249e7aa9495330fcf3d2e9ad90deeaf80e8218122860d388c0d97c216ae07ac8",
+        "R.png": "a8e07c780163efd938fb34d03df6354a983bc329a3399c0ddecbbae8811fa2e1",
+        "M.png": "3db3610fc02dc5fc3d660d19957996260cce4ca7ae51c1c35538cbc262f8c8cf"
+      },
+      "content_revision": 1,
+      "native_pair": "P29e930d89496",
+      "native_render": "RV72a7e6425ed3",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        279,
+        407,
+        314,
+        436
+      ],
+      "roi_xyxy_in_crop": [
+        175,
+        178,
+        210,
+        207
+      ]
+    },
+    {
+      "pair_id": "TEST-100",
+      "reservation_id": "TEST-100",
+      "source_family_id": "cs406-test100-v1:F100",
+      "source_content_id": "cs406-test100-v1:C100",
+      "related_family_ids": [],
+      "aliases": [],
+      "group": "operator",
+      "subtype": null,
+      "capture_batch": "B04",
+      "split": "test",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "render_revision": 1,
+      "crop_xyxy": [
+        713,
+        64,
+        1097,
+        448
+      ],
+      "assets": {
+        "v0.png": "e50dec9d786a18808e4b178059f766a23ba4147ce98ead3037432acdbb2ffa54",
+        "v1.png": "0514e6afe3204d648ffe16674fb8d2d31b880bf38addbf4c7c9fc320194bb97a",
+        "R.png": "a57876be1f51481eff8cdc00610fa1a50c4ed0d8a3b8ff7dbdfb012e276a907a",
+        "M.png": "910f289660a9be2fe1e282174b336444c86ae0bb615d0da4e4ade98528a40b90",
+        "scene.json": "f204e5d165c6209042519fda84582ec3cf0fa8779d3ab15f9bc86eedf013a458",
+        "transcript_v0.txt": "a17a7bca0a6af0a9c9e9bda0b45f92bca32312de3fde8031c5a1ea4db633ac48",
+        "transcript_v1.txt": "e6c337af4bbbac30e87c5fe7fb35dfdf9da8aa69a999344de75998f3595df5bc"
+      },
+      "crop_assets": {
+        "v0.png": "55319b03b2380b7eff67c457ffec407894ee8a4f05e26e5458a92cbbc793f51c",
+        "v1.png": "52a2f0b74b1fb2020a9a76ea03feff3b5a58e4023f1192d6dd45fb479dcc7585",
+        "R.png": "6b7f3ecaeb67676718241d0b7bff90f53042bc94cf4558ef9fd647dc58e6e02b",
+        "M.png": "2cabb32edd17837ce89eeaedb0e2be0d4df7ee268999833543f11ca497c14756"
+      },
+      "content_revision": 1,
+      "native_pair": "Pc01adc388646",
+      "native_render": "RV7b280123b9ef",
+      "variant_order": [
+        "v0",
+        "v1"
+      ],
+      "roi_bbox": [
+        886,
+        243,
+        925,
+        270
+      ],
+      "roi_xyxy_in_crop": [
+        173,
+        179,
+        212,
+        206
+      ]
+    }
+  ],
+  "release_role": "real_test",
+  "native_phase": "pilot",
+  "native_export_sha256": "8481935323373ab745254ed631f7c47fda4206c4c91237db82dfa6067ded354d"
+}

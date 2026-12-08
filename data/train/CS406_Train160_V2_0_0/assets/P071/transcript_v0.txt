@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tỷ lệ lỗi từ trong tập OCR
+WER tính từ tổng chèn, xóa và thay thế trên độ dài tham chiếu, có thể vượt 100% khi nhiều từ chèn.
+def word_error_rate(s, d, i, n):
+    return 100 * (s + d + i) / n
+Căn từ
+Đếm lỗi
+Tính WER
+Dùng văn bản tham chiếu 400 từ, tính tổng lỗi
+tương ứng và dựng trường hợp nhiều lần chèn.
+Bản ghi thô báo WER 8.25%.
+WER tính số phép thay, xóa và chèn cần thiết
+sau căn chỉnh ở cấp từ. Khi hệ thống lặp nhiều
+câu, số từ chèn có thể vượt số từ chuẩn. Vì vậy
+WER thô có thể lớn hơn 100%.
+Thành phần
+Ký hiệu
+Vai trò
+Thay, xóa, chèn
+S, D, I
+Tử số
+Từ tham chiếu
+N = 400
+Mẫu số
+WER
+100(S+D+I)/N
+%
+Trình bày thứ tự kiểm: Căn từ → Đếm lỗi → Tính
+WER.
+Dùng chính sách tách từ giống nhau cho dữ
+liệu đo và tham chiếu. Từ tổng lỗi đã tính,
+dựng một ví dụ thiên về lỗi chèn mà không
+thay đổi N. Ghi rõ cách phát hiện đoạn bị lặp
+trước khi giải thích báo cáo.

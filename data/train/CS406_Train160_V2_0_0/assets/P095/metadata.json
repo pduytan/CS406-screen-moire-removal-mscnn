@@ -1,0 +1,697 @@
+{
+  "pair_id": "P095",
+  "target_values": [
+    "mở",
+    "mỡ"
+  ],
+  "target_anchor": {
+    "x": 299,
+    "baseline_y": 281,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      300,
+      259,
+      331,
+      281
+    ],
+    [
+      300,
+      262,
+      331,
+      281
+    ]
+  ],
+  "allowed_target_bbox": [
+    300,
+    259,
+    331,
+    281
+  ],
+  "roi_bbox": [
+    290,
+    249,
+    341,
+    291
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTên trạng thái trong máy hữu hạn\nTên là mã do thiết kế chọn, còn chuyển trạng thái phụ thuộc sự kiện và bảng chuyển.\ndef next_state(table, state, event):\n    return table.get((state, event))\nNhận sự kiện\nTra chuyển\nGhi trạng thái\nDùng tên trạng thái “{target}”.\nBảng chuyển lưu cặp trạng thái hiện tại và sự\nkiện. Tên hiển thị dùng để đối chiếu, còn ID nội\nbộ dùng làm khóa truy vết. Khi đổi cách hiển\nthị, giữ bản ánh xạ với đúng dấu của tên ban\nđầu.\nTrình bày thứ tự kiểm: Nhận sự kiện → Tra\nchuyển → Ghi trạng thái.\nBước\nSự kiện\nViệc cần lưu\n1\nBắt đầu\nID trạng thái mới\n2\nXác nhận\nID trước và sau\n3\nQuay lại\nID sau chuyển\nTạo chuỗi ba sự kiện rồi vết lại trạng thái bằng\nmã chính xác, kể cả khi giao diện đặt tên gần\ngiống.\nTạo hai trạng thái có tên gần giống nhưng\nchuyển khác nhau với cùng một sự kiện. Đọc\nlại log theo thứ tự ba bước và ghi trạng thái\nnếu có sự kiện không hợp lệ. Chỉ ra trường nào\ncho phép biết chính xác trạng thái đã đi qua.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        974,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        424,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        191,
+        626,
+        228
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        259,
+        350,
+        286
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        306,
+        620,
+        447
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        473,
+        556,
+        529
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        295,
+        1237,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        404,
+        1239,
+        549
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tên trạng thái trong máy hữu hạn",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        42,
+        612,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tên là mã do thiết kế chọn, còn chuyển trạng thái phụ thuộc sự kiện và bảng chuyển.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        974,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def next_state(table, state, event):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        423,
+        147
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return table.get((state, event))",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        424,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Nhận sự kiện",
+      "x": 35,
+      "baseline_y": 216,
+      "bbox": [
+        36,
+        202,
+        149,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tra chuyển",
+      "x": 245,
+      "baseline_y": 216,
+      "bbox": [
+        244,
+        201,
+        344,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi trạng thái",
+      "x": 455,
+      "baseline_y": 216,
+      "bbox": [
+        456,
+        202,
+        577,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng tên trạng thái “",
+      "x": 31,
+      "baseline_y": 281,
+      "bbox": [
+        33,
+        261,
+        297,
+        286
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 331,
+      "baseline_y": 281,
+      "bbox": [
+        333,
+        263,
+        350,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bảng chuyển lưu cặp trạng thái hiện tại và sự",
+      "x": 31,
+      "baseline_y": 327,
+      "bbox": [
+        33,
+        306,
+        604,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiện. Tên hiển thị dùng để đối chiếu, còn ID nội",
+      "x": 31,
+      "baseline_y": 357,
+      "bbox": [
+        33,
+        336,
+        620,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bộ dùng làm khóa truy vết. Khi đổi cách hiển",
+      "x": 31,
+      "baseline_y": 387,
+      "bbox": [
+        33,
+        366,
+        591,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thị, giữ bản ánh xạ với đúng dấu của tên ban",
+      "x": 31,
+      "baseline_y": 417,
+      "bbox": [
+        31,
+        397,
+        594,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đầu.",
+      "x": 31,
+      "baseline_y": 447,
+      "bbox": [
+        32,
+        427,
+        84,
+        447
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Nhận sự kiện → Tra",
+      "x": 31,
+      "baseline_y": 494,
+      "bbox": [
+        30,
+        473,
+        556,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuyển → Ghi trạng thái.",
+      "x": 31,
+      "baseline_y": 524,
+      "bbox": [
+        32,
+        503,
+        339,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bước",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        134,
+        710,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sự kiện",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        920,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần lưu",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        133,
+        1172,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        663,
+        173,
+        672,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bắt đầu",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        170,
+        923,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ID trạng thái mới",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        172,
+        1218,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        672,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xác nhận",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        847,
+        210,
+        939,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ID trước và sau",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1199,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        673,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quay lại",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        928,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ID sau chuyển",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        247,
+        1191,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tạo chuỗi ba sự kiện rồi vết lại trạng thái bằng",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        295,
+        1237,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mã chính xác, kể cả khi giao diện đặt tên gần",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        657,
+        326,
+        1224,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giống.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        656,
+        357,
+        731,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tạo hai trạng thái có tên gần giống nhưng",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        654,
+        404,
+        1182,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuyển khác nhau với cùng một sự kiện. Đọc",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        433,
+        1217,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại log theo thứ tự ba bước và ghi trạng thái",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        657,
+        464,
+        1200,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nếu có sự kiện không hợp lệ. Chỉ ra trường nào",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        494,
+        1239,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cho phép biết chính xác trạng thái đã đi qua.",
+      "x": 655,
+      "baseline_y": 544,
+      "bbox": [
+        656,
+        524,
+        1218,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5190538194444444,
+    "coverage_70_80": false,
+    "M_pixels": 45,
+    "R_pixels": 2142,
+    "visible_word_count": 212,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      412,
+      432
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Nhận sự kiện",
+      "Tra chuyển",
+      "Ghi trạng thái"
+    ],
+    "table": {
+      "headers": [
+        "Bước",
+        "Sự kiện",
+        "Việc cần lưu"
+      ],
+      "rows": [
+        [
+          "1",
+          "Bắt đầu",
+          "ID trạng thái mới"
+        ],
+        [
+          "2",
+          "Xác nhận",
+          "ID trước và sau"
+        ],
+        [
+          "3",
+          "Quay lại",
+          "ID sau chuyển"
+        ]
+      ]
+    },
+    "analysis": "Bảng chuyển lưu cặp trạng thái hiện tại và sự kiện. Tên hiển thị dùng để đối chiếu, còn ID nội bộ dùng làm khóa truy vết. Khi đổi cách hiển thị, giữ bản ánh xạ với đúng dấu của tên ban đầu.",
+    "detail": "Tạo hai trạng thái có tên gần giống nhưng chuyển khác nhau với cùng một sự kiện. Đọc lại log theo thứ tự ba bước và ghi trạng thái nếu có sự kiện không hợp lệ. Chỉ ra trường nào cho phép biết chính xác trạng thái đã đi qua.",
+    "intro": "Tên là mã do thiết kế chọn, còn chuyển trạng thái phụ thuộc sự kiện và bảng chuyển.",
+    "figure": "mapping",
+    "concept": "Tạo chuỗi ba sự kiện rồi vết lại trạng thái bằng mã chính xác, kể cả khi giao diện đặt tên gần giống.",
+    "task": "Dùng tên trạng thái “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Nhận sự kiện → Tra chuyển → Ghi trạng thái.",
+    "code": "def next_state(table, state, event):\n    return table.get((state, event))\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "ec3dc389097692a501f6184aad5ca693fe4c4bea0856143259235c59c750e0b9",
+    "v1.png": "6b7084b7efa16b3c0d27d21f3de662790870368b1d8a2c4997f70457aa2bdf11",
+    "R.png": "5d33f5e4119174f72f959bba900da6dd026b66f2d3271b136681e81e756a7a98",
+    "M.png": "7943e31c4b1cec7eba1ee40d40e63ff3296cec19c557152ef6929a0b1b57b152",
+    "common_canvas.png": "c7b9956483e3c8951cb3bc277f7a7c4f12693542c1f4d30cff52e92734b72296",
+    "target_alpha_v0.png": "bf2c457b7337a6475877e0ef26285b5de5021f0e85710217a0bd9c175f5f3052",
+    "target_alpha_v1.png": "b0915857d739546fbdb828b7ae286f428398db4b57d360bad67963acecfccf01",
+    "transcript_v0.txt": "99a4490d637d79afc557cea331b07d8a048daf6281a8c14864f75ca712c0b4cf",
+    "transcript_v1.txt": "9e8f017d4ee1aebdca578664556b1425fead8632d27649804336237bc7eda3a2"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F095",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    123,
+    78,
+    507,
+    462
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

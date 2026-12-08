@@ -1,0 +1,661 @@
+{
+  "pair_id": "P141",
+  "target_values": [
+    "4.8",
+    "48"
+  ],
+  "target_anchor": {
+    "x": 897,
+    "baseline_y": 458,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      897,
+      443,
+      928,
+      458
+    ],
+    [
+      897,
+      443,
+      922,
+      458
+    ]
+  ],
+  "allowed_target_bbox": [
+    897,
+    443,
+    928,
+    458
+  ],
+  "roi_bbox": [
+    887,
+    433,
+    938,
+    468
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKhối lượng riêng suy từ thể tích\nKhối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ.\nCân mẫu\nĐọc thể tích\nTính riêng\nMẫu giả định đồng nhất và khối lượng 12 g đã trừ\nbì. Chia khối lượng cho thể tích theo đề, rồi ghi\nkết quả bằng g/cm³. Khi làm tròn, giữ đủ chữ số\ntrung gian để so hai phương án.\nNếu đo bằng chất lỏng dâng lên, thể tích mẫu\nbằng hiệu hai số đọc cùng đơn vị. Bọt khí bám\nngoài có thể làm thể tích đo tăng. Trong báo cáo\nghi cả cách đo và giả định mẫu đồng nhất để\nngười đọc hiểu phạm vi phép tính.\nMục\nGiá trị\nĐơn vị\nKhối lượng\n12\ng\nThể tích\nTheo đề\ncm³\nKhối lượng riêng\nCần tính\ng/cm³\nDùng mẫu có khối lượng 12 g để tính khối\nlượng riêng theo g/cm³. Nêu đại lượng cần\nđo lại nếu kết quả khác giá trị tham chiếu.\nDữ kiện cần phân tích\nThể tích mẫu là {target} cm³.\nTrình bày thứ tự kiểm: Cân mẫu → Đọc thể\ntích → Tính riêng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1026,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        42,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        232,
+        653,
+        349
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        369,
+        641,
+        516
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        295,
+        1223,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        404,
+        991,
+        458
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        483,
+        1227,
+        540
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Khối lượng riêng suy từ thể tích",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        566,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Khối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1026,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cân mẫu",
+      "x": 41,
+      "baseline_y": 194,
+      "bbox": [
+        42,
+        178,
+        121,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc thể tích",
+      "x": 294,
+      "baseline_y": 194,
+      "bbox": [
+        294,
+        179,
+        402,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính riêng",
+      "x": 567,
+      "baseline_y": 194,
+      "bbox": [
+        566,
+        180,
+        655,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mẫu giả định đồng nhất và khối lượng 12 g đã trừ",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        232,
+        653,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bì. Chia khối lượng cho thể tích theo đề, rồi ghi",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        263,
+        616,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết quả bằng g/cm³. Khi làm tròn, giữ đủ chữ số",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        33,
+        293,
+        629,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trung gian để so hai phương án.",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        31,
+        323,
+        430,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu đo bằng chất lỏng dâng lên, thể tích mẫu",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        33,
+        369,
+        606,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bằng hiệu hai số đọc cùng đơn vị. Bọt khí bám",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        33,
+        400,
+        611,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngoài có thể làm thể tích đo tăng. Trong báo cáo",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        430,
+        641,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ghi cả cách đo và giả định mẫu đồng nhất để",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        32,
+        459,
+        599,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "người đọc hiểu phạm vi phép tính.",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        33,
+        490,
+        459,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mục",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        741,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        947,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        135,
+        1136,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khối lượng",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        171,
+        806,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        911,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "g",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        177,
+        1084,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thể tích",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        700,
+        209,
+        780,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        886,
+        209,
+        967,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cm³",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1110,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khối lượng riêng",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        247,
+        864,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        247,
+        970,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "g/cm³",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1130,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng mẫu có khối lượng 12 g để tính khối",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        697,
+        295,
+        1218,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lượng riêng theo g/cm³. Nêu đại lượng cần",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        327,
+        1222,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đo lại nếu kết quả khác giá trị tham chiếu.",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        696,
+        357,
+        1223,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 423,
+      "bbox": [
+        697,
+        404,
+        935,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thể tích mẫu là ",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        694,
+        436,
+        888,
+        458
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " cm³.",
+      "x": 929,
+      "baseline_y": 458,
+      "bbox": [
+        938,
+        440,
+        991,
+        458
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Cân mẫu → Đọc thể",
+      "x": 695,
+      "baseline_y": 505,
+      "bbox": [
+        694,
+        483,
+        1227,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tích → Tính riêng.",
+      "x": 695,
+      "baseline_y": 535,
+      "bbox": [
+        695,
+        515,
+        911,
+        540
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5004730902777778,
+    "coverage_70_80": false,
+    "M_pixels": 202,
+    "R_pixels": 1785,
+    "visible_word_count": 209,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      399,
+      423
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Cân mẫu",
+      "Đọc thể tích",
+      "Tính riêng"
+    ],
+    "table": {
+      "headers": [
+        "Mục",
+        "Giá trị",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Khối lượng",
+          "12",
+          "g"
+        ],
+        [
+          "Thể tích",
+          "Theo đề",
+          "cm³"
+        ],
+        [
+          "Khối lượng riêng",
+          "Cần tính",
+          "g/cm³"
+        ]
+      ]
+    },
+    "analysis": "Mẫu giả định đồng nhất và khối lượng 12 g đã trừ bì. Chia khối lượng cho thể tích theo đề, rồi ghi kết quả bằng g/cm³. Khi làm tròn, giữ đủ chữ số trung gian để so hai phương án.",
+    "detail": "Nếu đo bằng chất lỏng dâng lên, thể tích mẫu bằng hiệu hai số đọc cùng đơn vị. Bọt khí bám ngoài có thể làm thể tích đo tăng. Trong báo cáo ghi cả cách đo và giả định mẫu đồng nhất để người đọc hiểu phạm vi phép tính.",
+    "intro": "Khối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ.",
+    "figure": "sequence",
+    "concept": "Dùng mẫu có khối lượng 12 g để tính khối lượng riêng theo g/cm³. Nêu đại lượng cần đo lại nếu kết quả khác giá trị tham chiếu.",
+    "task": "Thể tích mẫu là {target} cm³.",
+    "practice": "Trình bày thứ tự kiểm: Cân mẫu → Đọc thể tích → Tính riêng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4208c8c0528fd5758a00b23e4e5066d24ef9391d87f909562d87bfa13475377f",
+    "v1.png": "b2d7527d2a124a6de1a95b241cc21bd85c796e5c97a4003da72dc0ac44fd897f",
+    "R.png": "105240868d26947d59b922320273f1e4eda5712dde7d5f5cf9ea861ccf015663",
+    "M.png": "16c62fc03a19c4c5240fdaeaef51c052203ae1a6c231c3bb982934c3f1a00292",
+    "common_canvas.png": "bec2282033b7f6ec0d49e99b5a0d7a4da02d48aad1a5e9b141baafd93534ee4a",
+    "target_alpha_v0.png": "b38318ff3c778c8b26a5a1f9041e68333843b74d1cb1252091e074ee78e79b45",
+    "target_alpha_v1.png": "84e5cc3cf1c14a307c344445a3d133974a9e1d0fa2fb5d4ce2f30a0210735a74",
+    "transcript_v0.txt": "67c01780f643bca67a52b8ac4374916946bb153ce26e4c666a98b58d4b764c76",
+    "transcript_v1.txt": "a6f7c179f64f4834086911fd45722ac9e1db17ddac9fe425a60b670ed93a965c"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F141",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    720,
+    258,
+    1104,
+    642
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

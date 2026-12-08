@@ -1,0 +1,607 @@
+{
+  "pair_id": "P003",
+  "pair_revision": 1,
+  "source_family_id": "cs406-pilot40-contextual:F003",
+  "source_content_id": "cs406-pilot40-contextual:C003",
+  "title": "Ghi nhận một điều kiện đầu vào",
+  "topic": "Biểu diễn điều kiện trong bài toán",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "dark_input_condition",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 389,
+    "baseline_y": 305,
+    "align": "left"
+  },
+  "transcript_template": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nGhi nhận một điều kiện đầu vào\nMột bài toán có thể bắt đầu từ điều kiện được cung cấp. Trang này chỉ ghi nhận đầu vào; chưa\nđưa ra nghiệm, đáp án hoặc kết luận về biên.\nDòng điều kiện cần lưu\nĐiều kiện đầu vào: x {target}8\nBiến x biểu diễn đại lượng đang xét. Hãy giữ nguyên\nquan hệ xuất hiện trong dòng điều kiện trước khi\nchuyển sang bước xử lý tiếp theo. Dòng này là dữ\nkiện, không phải một kết luận đã được chứng minh.\nTách ghi nhận và suy luận\nGhi nhận cho biết dữ kiện đang có. Suy luận cần thêm\nyêu cầu của bài toán. Không tự bổ sung một nét vào ký\nhiệu chỉ vì quen với cách viết khác.\nTrình tự đọc dữ kiện\n01 · Nhận diện\nXác định biến và ký hiệu. Chú ý\ntoàn bộ hình nét, kể cả các nét\nngắn nằm gần nhau.\n02 · Ghi lại\nChép đúng dòng đầu vào. Giữ thứ\ntự các thành phần, không suy\nngược từ một đáp án giả định.\n03 · Đối chiếu\nĐọc lại trước khi diễn giải. Chỉ tiếp\ntục khi bản ghi phản ánh đúng dữ\nkiện đã nhận.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P003/v0.png",
+      "transcript_path": "pairs/P003/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        392,
+        286,
+        413,
+        303
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P003/v1.png",
+      "transcript_path": "pairs/P003/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        392,
+        286,
+        413,
+        305
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    392,
+    286,
+    413,
+    305
+  ],
+  "roi_bbox": [
+    382,
+    276,
+    423,
+    315
+  ],
+  "roi_path": "pairs/P003/R.png",
+  "delta_mask_path": "pairs/P003/M.png",
+  "common_runs": [
+    {
+      "text": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 48,
+      "baseline_y": 36,
+      "bbox": [
+        49,
+        21,
+        424,
+        39
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Ghi nhận một điều kiện đầu vào",
+      "x": 48,
+      "baseline_y": 87,
+      "bbox": [
+        49,
+        58,
+        596,
+        94
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một bài toán có thể bắt đầu từ điều kiện được cung cấp. Trang này chỉ ghi nhận đầu vào; chưa",
+      "x": 48,
+      "baseline_y": 152,
+      "bbox": [
+        50,
+        130,
+        1188,
+        157
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đưa ra nghiệm, đáp án hoặc kết luận về biên.",
+      "x": 48,
+      "baseline_y": 184,
+      "bbox": [
+        49,
+        163,
+        598,
+        189
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dòng điều kiện cần lưu",
+      "x": 48,
+      "baseline_y": 252,
+      "bbox": [
+        50,
+        231,
+        343,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện đầu vào: x ",
+      "x": 48,
+      "baseline_y": 305,
+      "bbox": [
+        48,
+        278,
+        378,
+        311
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "8",
+      "x": 430,
+      "baseline_y": 305,
+      "bbox": [
+        432,
+        282,
+        449,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Biến x biểu diễn đại lượng đang xét. Hãy giữ nguyên",
+      "x": 48,
+      "baseline_y": 364,
+      "bbox": [
+        50,
+        342,
+        725,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "quan hệ xuất hiện trong dòng điều kiện trước khi",
+      "x": 48,
+      "baseline_y": 399,
+      "bbox": [
+        49,
+        378,
+        678,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chuyển sang bước xử lý tiếp theo. Dòng này là dữ",
+      "x": 48,
+      "baseline_y": 434,
+      "bbox": [
+        49,
+        412,
+        690,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "kiện, không phải một kết luận đã được chứng minh.",
+      "x": 48,
+      "baseline_y": 469,
+      "bbox": [
+        50,
+        448,
+        710,
+        474
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Tách ghi nhận và suy luận",
+      "x": 48,
+      "baseline_y": 557,
+      "bbox": [
+        47,
+        536,
+        384,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ghi nhận cho biết dữ kiện đang có. Suy luận cần thêm",
+      "x": 48,
+      "baseline_y": 598,
+      "bbox": [
+        49,
+        577,
+        703,
+        603
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "yêu cầu của bài toán. Không tự bổ sung một nét vào ký",
+      "x": 48,
+      "baseline_y": 630,
+      "bbox": [
+        48,
+        608,
+        719,
+        635
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "hiệu chỉ vì quen với cách viết khác.",
+      "x": 48,
+      "baseline_y": 662,
+      "bbox": [
+        50,
+        641,
+        472,
+        667
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Trình tự đọc dữ kiện",
+      "x": 800,
+      "baseline_y": 252,
+      "bbox": [
+        799,
+        231,
+        1057,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "01 · Nhận diện",
+      "x": 810,
+      "baseline_y": 300,
+      "bbox": [
+        811,
+        281,
+        986,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Xác định biến và ký hiệu. Chú ý",
+      "x": 810,
+      "baseline_y": 335,
+      "bbox": [
+        810,
+        316,
+        1158,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "toàn bộ hình nét, kể cả các nét",
+      "x": 810,
+      "baseline_y": 361,
+      "bbox": [
+        810,
+        342,
+        1153,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ngắn nằm gần nhau.",
+      "x": 810,
+      "baseline_y": 387,
+      "bbox": [
+        812,
+        367,
+        1035,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "02 · Ghi lại",
+      "x": 810,
+      "baseline_y": 435,
+      "bbox": [
+        811,
+        417,
+        940,
+        440
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Chép đúng dòng đầu vào. Giữ thứ",
+      "x": 810,
+      "baseline_y": 470,
+      "bbox": [
+        811,
+        451,
+        1182,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tự các thành phần, không suy",
+      "x": 810,
+      "baseline_y": 496,
+      "bbox": [
+        810,
+        477,
+        1137,
+        501
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ngược từ một đáp án giả định.",
+      "x": 810,
+      "baseline_y": 522,
+      "bbox": [
+        812,
+        504,
+        1139,
+        527
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "03 · Đối chiếu",
+      "x": 810,
+      "baseline_y": 570,
+      "bbox": [
+        811,
+        549,
+        977,
+        570
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Đọc lại trước khi diễn giải. Chỉ tiếp",
+      "x": 810,
+      "baseline_y": 605,
+      "bbox": [
+        810,
+        586,
+        1187,
+        610
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tục khi bản ghi phản ánh đúng dữ",
+      "x": 810,
+      "baseline_y": 631,
+      "bbox": [
+        810,
+        613,
+        1183,
+        636
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện đã nhận.",
+      "x": 810,
+      "baseline_y": 657,
+      "bbox": [
+        812,
+        639,
+        958,
+        662
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        21,
+        424,
+        39
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        58,
+        596,
+        94
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        130,
+        1188,
+        189
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        50,
+        231,
+        343,
+        257
+      ]
+    },
+    {
+      "type": "math",
+      "bbox": [
+        48,
+        273,
+        449,
+        311
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        342,
+        725,
+        474
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        47,
+        536,
+        384,
+        562
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        48,
+        577,
+        719,
+        667
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        799,
+        231,
+        1057,
+        257
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        811,
+        281,
+        986,
+        305
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        810,
+        316,
+        1158,
+        392
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        811,
+        417,
+        940,
+        440
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        810,
+        451,
+        1182,
+        527
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        811,
+        549,
+        977,
+        570
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        810,
+        586,
+        1187,
+        662
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": null,
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P003/scene.json",
+    "notes": "Fixed original educational content. Diagrams authored as deterministic Pillow primitives, CC0-1.0. No solved answer, physical bound or solution shading determines the target. Family relationship reviewed against P001 and the other three original scenes; no related family declared."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P003/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P003/target_alpha_v0.png",
+        "sources/P003/target_alpha_v1.png"
+      ],
+      "target_color": "#edf3f8"
+    },
+    "cs406.partC": {
+      "pair_id": "P003",
+      "layout_coverage": 0.40756944444444443,
+      "coverage_method": "union of measured paragraph/table/figure content blocks; excludes background and decorative borders",
+      "word_count": 216,
+      "drawn_text_runs": 28,
+      "table_cells": 0,
+      "target_font_px": 32,
+      "body_font_px": [
+        24,
+        26
+      ],
+      "title_font_px": 34,
+      "M_pixels": 239,
+      "R_bbox": [
+        382,
+        276,
+        423,
+        315
+      ]
+    }
+  }
+}

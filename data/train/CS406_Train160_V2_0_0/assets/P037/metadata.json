@@ -1,0 +1,754 @@
+{
+  "pair_id": "P037",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F037",
+  "source_content_id": "cs406-pilot40-contextual:C037",
+  "title": "Gán nhãn tập dữ liệu văn bản",
+  "topic": "Định nghĩa nhãn như chuỗi ký hiệu; tách dữ liệu, nhãn và dự đoán khi đánh giá phân loại.",
+  "context_type": "prose_slide",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_ban",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "soft_mint",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 966,
+    "baseline_y": 422,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nGán nhãn tập dữ liệu văn bản\nMột tập dữ liệu phân loại cần quy ước nhãn rõ ràng và tách văn bản đầu vào khỏi nhãn tham chiếu. Ví dụ ở\nđây nói về quản trị nhãn của một bài học độc lập, không cung cấp dữ liệu train cho mô hình khử moiré của\ncollection này.\nHướng dẫn\nGán độc lập\nRà bất đồng\nLưu phiên bản\nNhãn lớp là một mã do bài toán quy định; ý nghĩa của mã phải\nnằm trong tài liệu hướng dẫn gán nhãn. Hai người có thể dùng\nhai chuỗi khác nhau cho cùng một khái niệm nếu không thống\nnhất quy ước. Ngoài văn bản và nhãn, nên lưu định danh tài\nliệu, phiên bản hướng dẫn và người gán để tìm lại căn cứ khi\ncó bất đồng.\nBảng phân biệt đầu vào, nhãn tham chiếu và dự đoán. Khi\nđánh giá một mô hình, không đọc nhãn tham chiếu như một\nphần văn bản đầu vào nếu thiết kế không cho phép. Sự tách\nbiệt theo tài liệu hoặc họ nguồn giúp tránh rò rỉ giữa các vai\ntrò dữ liệu. Tên file hoặc thư mục không thay thế một manifest\ncó thể kiểm về vai trò và nguồn của từng bản ghi.\nTrường\nAi tạo\nDùng để làm gì\nVăn bản\nNguồn dữ liệu\nĐầu vào\nNhãn tham\nchiếu\nNgười gán theo\nquy ước\nĐối chiếu\nDự đoán\nMô hình đã chạy\nĐánh giá\nDữ kiện cần phân tích\nNhãn lớp được quy ước là “{target}”. Hãy coi đây là một\nchuỗi mã của bài tập và mô tả cách lưu nó cùng các\ntrường dữ liệu. Không suy nghĩa lớp chỉ từ việc chuỗi\nmã giống một từ trong ngôn ngữ tự nhiên. Chưa có\nđầu ra dự đoán của bộ phân loại trên slide.\nBài tập: viết hướng dẫn cho hai lớp, kèm ví dụ và một\ntrường hợp mơ hồ. Cho hai người gán độc lập và giữ\nquyết định trước phân xử. Khi sửa quy ước, tăng phiên\nbản và ghi những bản cần rà. Không thay nhãn theo\ndự đoán chỉ để tăng điểm đánh giá.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P037/v0.png",
+      "transcript_path": "pairs/P037/transcript_v0.txt",
+      "target_text": "ban",
+      "target_ink_bbox": [
+        968,
+        402,
+        1014,
+        422
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P037/v1.png",
+      "transcript_path": "pairs/P037/transcript_v1.txt",
+      "target_text": "bán",
+      "target_ink_bbox": [
+        968,
+        401,
+        1014,
+        422
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    968,
+    401,
+    1014,
+    422
+  ],
+  "roi_bbox": [
+    958,
+    391,
+    1024,
+    432
+  ],
+  "roi_path": "pairs/P037/R.png",
+  "delta_mask_path": "pairs/P037/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Gán nhãn tập dữ liệu văn bản",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        41,
+        539,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một tập dữ liệu phân loại cần quy ước nhãn rõ ràng và tách văn bản đầu vào khỏi nhãn tham chiếu. Ví dụ ở",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1206,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đây nói về quản trị nhãn của một bài học độc lập, không cung cấp dữ liệu train cho mô hình khử moiré của",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1202,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "collection này.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        139,
+        188,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hướng dẫn",
+      "x": 35,
+      "baseline_y": 203,
+      "bbox": [
+        36,
+        187,
+        131,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gán độc lập",
+      "x": 371,
+      "baseline_y": 203,
+      "bbox": [
+        372,
+        189,
+        478,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Rà bất đồng",
+      "x": 35,
+      "baseline_y": 253,
+      "bbox": [
+        36,
+        238,
+        143,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu phiên bản",
+      "x": 371,
+      "baseline_y": 253,
+      "bbox": [
+        372,
+        239,
+        496,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn lớp là một mã do bài toán quy định; ý nghĩa của mã phải",
+      "x": 31,
+      "baseline_y": 304,
+      "bbox": [
+        32,
+        288,
+        656,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nằm trong tài liệu hướng dẫn gán nhãn. Hai người có thể dùng",
+      "x": 31,
+      "baseline_y": 329,
+      "bbox": [
+        32,
+        311,
+        657,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hai chuỗi khác nhau cho cùng một khái niệm nếu không thống",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        32,
+        337,
+        658,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhất quy ước. Ngoài văn bản và nhãn, nên lưu định danh tài",
+      "x": 31,
+      "baseline_y": 379,
+      "bbox": [
+        32,
+        362,
+        633,
+        383
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liệu, phiên bản hướng dẫn và người gán để tìm lại căn cứ khi",
+      "x": 31,
+      "baseline_y": 404,
+      "bbox": [
+        32,
+        387,
+        639,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "có bất đồng.",
+      "x": 31,
+      "baseline_y": 429,
+      "bbox": [
+        32,
+        412,
+        155,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bảng phân biệt đầu vào, nhãn tham chiếu và dự đoán. Khi",
+      "x": 31,
+      "baseline_y": 463,
+      "bbox": [
+        32,
+        446,
+        613,
+        467
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đánh giá một mô hình, không đọc nhãn tham chiếu như một",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        32,
+        471,
+        635,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phần văn bản đầu vào nếu thiết kế không cho phép. Sự tách",
+      "x": 31,
+      "baseline_y": 513,
+      "bbox": [
+        32,
+        496,
+        636,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biệt theo tài liệu hoặc họ nguồn giúp tránh rò rỉ giữa các vai",
+      "x": 31,
+      "baseline_y": 538,
+      "bbox": [
+        32,
+        521,
+        632,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trò dữ liệu. Tên file hoặc thư mục không thay thế một manifest",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        31,
+        546,
+        660,
+        567
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "có thể kiểm về vai trò và nguồn của từng bản ghi.",
+      "x": 31,
+      "baseline_y": 588,
+      "bbox": [
+        32,
+        571,
+        530,
+        592
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trường",
+      "x": 701,
+      "baseline_y": 204,
+      "bbox": [
+        700,
+        188,
+        770,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ai tạo",
+      "x": 887,
+      "baseline_y": 204,
+      "bbox": [
+        887,
+        189,
+        945,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng để làm gì",
+      "x": 1073,
+      "baseline_y": 204,
+      "bbox": [
+        1074,
+        187,
+        1225,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Văn bản",
+      "x": 701,
+      "baseline_y": 242,
+      "bbox": [
+        701,
+        226,
+        782,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nguồn dữ liệu",
+      "x": 887,
+      "baseline_y": 242,
+      "bbox": [
+        888,
+        225,
+        1026,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu vào",
+      "x": 1073,
+      "baseline_y": 242,
+      "bbox": [
+        1073,
+        225,
+        1156,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhãn tham",
+      "x": 701,
+      "baseline_y": 280,
+      "bbox": [
+        702,
+        264,
+        811,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chiếu",
+      "x": 701,
+      "baseline_y": 305,
+      "bbox": [
+        702,
+        288,
+        754,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Người gán theo",
+      "x": 887,
+      "baseline_y": 280,
+      "bbox": [
+        888,
+        264,
+        1041,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quy ước",
+      "x": 887,
+      "baseline_y": 305,
+      "bbox": [
+        888,
+        289,
+        966,
+        309
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 1073,
+      "baseline_y": 280,
+      "bbox": [
+        1073,
+        263,
+        1166,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dự đoán",
+      "x": 701,
+      "baseline_y": 342,
+      "bbox": [
+        702,
+        326,
+        783,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mô hình đã chạy",
+      "x": 887,
+      "baseline_y": 342,
+      "bbox": [
+        888,
+        326,
+        1052,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đánh giá",
+      "x": 1073,
+      "baseline_y": 342,
+      "bbox": [
+        1073,
+        326,
+        1163,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 386,
+      "bbox": [
+        697,
+        367,
+        935,
+        391
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trường dữ liệu. Không suy nghĩa lớp chỉ từ việc chuỗi",
+      "x": 695,
+      "baseline_y": 471,
+      "bbox": [
+        695,
+        455,
+        1223,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mã giống một từ trong ngôn ngữ tự nhiên. Chưa có",
+      "x": 695,
+      "baseline_y": 496,
+      "bbox": [
+        696,
+        479,
+        1206,
+        500
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đầu ra dự đoán của bộ phân loại trên slide.",
+      "x": 695,
+      "baseline_y": 521,
+      "bbox": [
+        696,
+        504,
+        1124,
+        525
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: viết hướng dẫn cho hai lớp, kèm ví dụ và một",
+      "x": 695,
+      "baseline_y": 555,
+      "bbox": [
+        696,
+        538,
+        1233,
+        559
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trường hợp mơ hồ. Cho hai người gán độc lập và giữ",
+      "x": 695,
+      "baseline_y": 580,
+      "bbox": [
+        695,
+        563,
+        1217,
+        584
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quyết định trước phân xử. Khi sửa quy ước, tăng phiên",
+      "x": 695,
+      "baseline_y": 605,
+      "bbox": [
+        696,
+        588,
+        1240,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bản và ghi những bản cần rà. Không thay nhãn theo",
+      "x": 695,
+      "baseline_y": 630,
+      "bbox": [
+        696,
+        613,
+        1219,
+        634
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dự đoán chỉ để tăng điểm đánh giá.",
+      "x": 695,
+      "baseline_y": 655,
+      "bbox": [
+        696,
+        638,
+        1051,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1206,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        178,
+        668,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        288,
+        658,
+        433
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        446,
+        660,
+        592
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        367,
+        1223,
+        525
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        538,
+        1240,
+        659
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P037/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P037/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P037/target_alpha_v0.png",
+        "sources/P037/target_alpha_v1.png"
+      ],
+      "target_color": "#253d35"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7199294704861111,
+        "coverage_70_80": true,
+        "M_pixels": 20,
+        "R_pixels": 2706,
+        "visible_word_count": 374,
+        "drawn_text_runs": 47,
+        "table_cells": 12,
+        "column_heights": [
+          422,
+          489
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Gán nhãn tập dữ liệu văn bản",
+      "actual_layout_template": "table_workflow"
+    }
+  }
+}

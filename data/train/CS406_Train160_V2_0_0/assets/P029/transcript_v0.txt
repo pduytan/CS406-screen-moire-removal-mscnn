@@ -1,0 +1,50 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tuần tự hóa chuỗi bằng JSON
+JSON biểu diễn dữ liệu thành văn bản có cấu trúc để lưu hoặc trao đổi. Việc mã hóa một ký tự bằng escape
+không đồng nghĩa thay nội dung của chuỗi. Ví dụ dưới dùng một đối tượng nhỏ và kiểm phép đọc lại mà không
+in sẵn giá trị của mục từ.
+import json
+payload = {"term": "nở"}
+wire = json.dumps(payload, ensure_ascii=False)
+restored = json.loads(wire)
+assert restored == payload
+Object
+json.dumps
+Văn bản
+json.loads
+Một object JSON có các tên thuộc tính là chuỗi; kiểu dữ
+liệu của giá trị được xác định theo cú pháp. Trong Python,
+dict và văn bản JSON là hai đối tượng khác nhau. Cần tuần
+tự hóa bằng thư viện thay vì ghép chuỗi thủ công để tránh
+lỗi dấu nháy hoặc dấu gạch chéo. Trước khi lưu thành tệp
+byte, còn phải chọn một encoding phù hợp như UTF-8.
+Đoạn mã tạo văn bản JSON rồi đọc lại. Hãy đối chiếu nội
+dung của trường term sau hai bước này và giải thích vai
+trò của ensure_ascii. Không sửa một dấu thanh trong dữ
+liệu đầu vào chỉ vì hình thức escape của một bản ghi trông
+khác cách hiển thị trực tiếp.
+Giai đoạn
+Đối tượng
+Cần kiểm
+Trước dumps
+dict Python
+Tên và kiểu trường
+Sau dumps
+Chuỗi JSON
+Cú pháp, encoding
+Sau loads
+Dữ liệu đọc lại
+Giá trị tương
+đương
+Một phép round trip giữ dữ liệu không bảo đảm mọi bộ mã
+hóa tạo cùng thứ tự thuộc tính hoặc khoảng trắng. Đối
+chiếu byte cần quy định thêm định dạng và encoding. Với
+dữ liệu không tin cậy, kiểm cấu trúc và giới hạn kích
+thước; parse được JSON chưa chứng minh các trường có
+đúng ý nghĩa ứng dụng.
+Bài tập: thêm một trường chuỗi có dấu nháy và một trường
+là danh sách. Lưu, đọc lại và kiểm kiểu từng trường. So
+văn bản có escape Unicode với văn bản hiện ký tự trực
+tiếp sau khi parse, rồi giải thích sự khác nhau giữa bằng
+nhau về dữ liệu và giống nhau về byte. Không dùng eval
+để thay json.loads khi đọc văn bản JSON.

@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Thông lượng ghi bộ đệm tuyến tính
+Thông lượng trung bình dùng lượng dữ liệu hoàn thành chia thời gian, kể cả khoảng nghỉ giữa các lần ghi.
+Gửi chunk
+Ghi đệm
+Xả
+Tính thời gian ghi 120 MB và giải thích vì sao kích
+thước chunk khác có thể thay đổi thời gian đo.
+Dữ kiện cần phân tích
+Thông lượng duy trì là 24 MB/s.
+Nếu có bộ đệm, đo từ lúc ghi yêu cầu đầu đến khi
+phần cuối thực sự được xả. So hai kích thước
+chunk trong cùng điều kiện bộ nhớ và thiết bị. Ghi
+riêng mép đầu và mép cuối để tránh đánh đồng
+tốc độ đỉnh với tốc độ duy trì.
+Khối lượng
+Giá trị
+Đơn vị
+Tổng dữ liệu
+120
+MB
+Chunk nhỏ
+4
+MB
+Chunk lớn
+12
+MB
+Với thông lượng duy trì cố định, thời gian lý
+tưởng bằng khối lượng chia thông lượng.
+Bảng dùng MB nhất quán. Chunk chỉ thay
+đổi cách chia cùng khối lượng và số lần gọi,
+nên hãy tính riêng chi phí tổ chức ghi.
+Trình bày thứ tự kiểm: Gửi chunk → Ghi
+đệm → Xả.

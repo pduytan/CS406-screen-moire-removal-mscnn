@@ -1,0 +1,697 @@
+{
+  "pair_id": "P070",
+  "target_values": [
+    "thơ",
+    "thờ"
+  ],
+  "target_anchor": {
+    "x": 955,
+    "baseline_y": 318,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      956,
+      299,
+      1003,
+      318
+    ],
+    [
+      956,
+      298,
+      1003,
+      318
+    ]
+  ],
+  "allowed_target_bbox": [
+    956,
+    298,
+    1003,
+    318
+  ],
+  "roi_bbox": [
+    946,
+    288,
+    1013,
+    328
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nQuy tắc nối dòng trong lời thoại\nXuống dòng trên màn hình có thể do bố cục chứ không biểu diễn hết câu. Dấu tiếng Việt vẫn thuộc về chữ.\nfrom unicodedata import normalize\ndef join_line(a, b):\n    return normalize('NFC', a + ' ' + b)\nĐọc dòng 1\nĐọc dòng 2\nNối NFC\nViết hai dòng mô phỏng lời thoại, thử nối dòng\nvà kiểm lại từ cuối bằng so chuỗi NFC.\nXuống dòng do chiều rộng trang có thể bỏ khi\nnối câu liên tục. Xuống dòng giữa hai người nói\ncần một quy ước riêng. Chuẩn hóa Unicode\nsau khi nối để so khóa văn bản với bản tham\nchiếu.\nDòng\nQuy tắc\nGhi chú\n1\nGiữ nguyên\nĐầu lời thoại\n2\nBỏ xuống dòng\nCuối đoạn\nKết quả\nSo NFC\nGiữ dấu\nTừ ở cuối đoạn trích là “{target}”.\nTrình bày thứ tự kiểm: Đọc dòng 1 → Đọc dòng\n2 → Nối NFC.\nViết hai dòng có một khoảng ngắt giữa hai từ,\nnối bằng đúng một khoảng trắng. Kiểm lại từ ở\ncuối bằng chuỗi NFC. Giữ bản chụp và văn bản\ntrước nối để thấy thao tác nào thay đổi dấu\ncâu hoặc khoảng trắng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1212,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        468,
+        197
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        249,
+        610,
+        290
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        326,
+        612,
+        381
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        402,
+        620,
+        543
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        298,
+        1022,
+        323
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        343,
+        1238,
+        394
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        420,
+        1241,
+        566
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Quy tắc nối dòng trong lời thoại",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        573,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Xuống dòng trên màn hình có thể do bố cục chứ không biểu diễn hết câu. Dấu tiếng Việt vẫn thuộc về chữ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1212,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "from unicodedata import normalize",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        393,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "def join_line(a, b):",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        32,
+        155,
+        247,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return normalize('NFC', a + ' ' + b)",
+      "x": 31,
+      "baseline_y": 194,
+      "bbox": [
+        76,
+        180,
+        468,
+        197
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc dòng 1",
+      "x": 40,
+      "baseline_y": 286,
+      "bbox": [
+        40,
+        272,
+        141,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc dòng 2",
+      "x": 277,
+      "baseline_y": 286,
+      "bbox": [
+        277,
+        272,
+        378,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nối NFC",
+      "x": 540,
+      "baseline_y": 286,
+      "bbox": [
+        541,
+        271,
+        610,
+        286
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Viết hai dòng mô phỏng lời thoại, thử nối dòng",
+      "x": 31,
+      "baseline_y": 346,
+      "bbox": [
+        31,
+        326,
+        612,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và kiểm lại từ cuối bằng so chuỗi NFC.",
+      "x": 31,
+      "baseline_y": 376,
+      "bbox": [
+        31,
+        354,
+        507,
+        381
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Xuống dòng do chiều rộng trang có thể bỏ khi",
+      "x": 31,
+      "baseline_y": 423,
+      "bbox": [
+        31,
+        402,
+        605,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nối câu liên tục. Xuống dòng giữa hai người nói",
+      "x": 31,
+      "baseline_y": 453,
+      "bbox": [
+        33,
+        433,
+        620,
+        458
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cần một quy ước riêng. Chuẩn hóa Unicode",
+      "x": 31,
+      "baseline_y": 483,
+      "bbox": [
+        32,
+        462,
+        572,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sau khi nối để so khóa văn bản với bản tham",
+      "x": 31,
+      "baseline_y": 513,
+      "bbox": [
+        32,
+        492,
+        590,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu.",
+      "x": 31,
+      "baseline_y": 543,
+      "bbox": [
+        32,
+        523,
+        105,
+        543
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dòng",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        134,
+        712,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy tắc",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        132,
+        924,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1127,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        663,
+        173,
+        672,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ nguyên",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        172,
+        962,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu lời thoại",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1051,
+        171,
+        1177,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        672,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bỏ xuống dòng",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        209,
+        997,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối đoạn",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        209,
+        1150,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kết quả",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        247,
+        737,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So NFC",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        918,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ dấu",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        247,
+        1128,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ ở cuối đoạn trích là “",
+      "x": 655,
+      "baseline_y": 318,
+      "bbox": [
+        654,
+        298,
+        953,
+        323
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1003,
+      "baseline_y": 318,
+      "bbox": [
+        1005,
+        300,
+        1022,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc dòng 1 → Đọc dòng",
+      "x": 655,
+      "baseline_y": 364,
+      "bbox": [
+        654,
+        343,
+        1238,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "2 → Nối NFC.",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        656,
+        374,
+        813,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Viết hai dòng có một khoảng ngắt giữa hai từ,",
+      "x": 655,
+      "baseline_y": 441,
+      "bbox": [
+        655,
+        420,
+        1228,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nối bằng đúng một khoảng trắng. Kiểm lại từ ở",
+      "x": 655,
+      "baseline_y": 471,
+      "bbox": [
+        657,
+        450,
+        1241,
+        476
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cuối bằng chuỗi NFC. Giữ bản chụp và văn bản",
+      "x": 655,
+      "baseline_y": 501,
+      "bbox": [
+        656,
+        479,
+        1240,
+        506
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước nối để thấy thao tác nào thay đổi dấu",
+      "x": 655,
+      "baseline_y": 531,
+      "bbox": [
+        655,
+        510,
+        1197,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "câu hoặc khoảng trắng.",
+      "x": 655,
+      "baseline_y": 561,
+      "bbox": [
+        656,
+        540,
+        949,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5402376302083334,
+    "coverage_70_80": false,
+    "M_pixels": 15,
+    "R_pixels": 2680,
+    "visible_word_count": 211,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      431,
+      449
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc dòng 1",
+      "Đọc dòng 2",
+      "Nối NFC"
+    ],
+    "table": {
+      "headers": [
+        "Dòng",
+        "Quy tắc",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "1",
+          "Giữ nguyên",
+          "Đầu lời thoại"
+        ],
+        [
+          "2",
+          "Bỏ xuống dòng",
+          "Cuối đoạn"
+        ],
+        [
+          "Kết quả",
+          "So NFC",
+          "Giữ dấu"
+        ]
+      ]
+    },
+    "analysis": "Xuống dòng do chiều rộng trang có thể bỏ khi nối câu liên tục. Xuống dòng giữa hai người nói cần một quy ước riêng. Chuẩn hóa Unicode sau khi nối để so khóa văn bản với bản tham chiếu.",
+    "detail": "Viết hai dòng có một khoảng ngắt giữa hai từ, nối bằng đúng một khoảng trắng. Kiểm lại từ ở cuối bằng chuỗi NFC. Giữ bản chụp và văn bản trước nối để thấy thao tác nào thay đổi dấu câu hoặc khoảng trắng.",
+    "intro": "Xuống dòng trên màn hình có thể do bố cục chứ không biểu diễn hết câu. Dấu tiếng Việt vẫn thuộc về chữ.",
+    "figure": "sequence",
+    "concept": "Viết hai dòng mô phỏng lời thoại, thử nối dòng và kiểm lại từ cuối bằng so chuỗi NFC.",
+    "task": "Từ ở cuối đoạn trích là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đọc dòng 1 → Đọc dòng 2 → Nối NFC.",
+    "code": "from unicodedata import normalize\ndef join_line(a, b):\n    return normalize('NFC', a + ' ' + b)\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "cfdea83d620ac88e242f3d8054556648562c58dfe154f259ce816e3c84be27fc",
+    "v1.png": "745e54535494abf906152fefb953a3097107ae8e141563969893ac5acf6e207d",
+    "R.png": "6cacd7ac4d1b2f6b82ab41666996d78694f85162d3a7e4e990481221f8c7c995",
+    "M.png": "df3a71b0f4847fe151d4f5742420ffa079bc0781ba72e67d8c197a60c23e8354",
+    "common_canvas.png": "0776aad21d04ff3ebe52b98e265fa7392f211a5477612dcd72d40fa5d2e43b0e",
+    "target_alpha_v0.png": "2130bb1f697792cd2d2d81a6a9ac7ea359171b615b23f736b0e0f9a0124b585d",
+    "target_alpha_v1.png": "94c88c48f2246e1acdfcf7af49bdb0e9ac22c7d63affa89df107a036822af479",
+    "transcript_v0.txt": "aece90ef1cdfaa63d48d06cd9448415c9fe71117d0c7ca05f45b09af4793ec05",
+    "transcript_v1.txt": "74ad75b615977fe418343110a6c21367b829d1d89d1eede91a26eef29008ef54"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F070",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    787,
+    116,
+    1171,
+    500
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

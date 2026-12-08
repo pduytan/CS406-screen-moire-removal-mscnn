@@ -1,0 +1,29 @@
+TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR
+Ghi từ chỉ hoạt động trong mục lục phỏng vấn
+Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong
+danh mục có thể đi với nhiều đoạn.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A11
+Phút 4
+Phần mở
+A15
+Phút 13
+Đoạn giữa
+A22
+Phút 26
+Phần kết
+Việc cần làm
+Dùng mã đoạn để truy câu dẫn, sao chép
+chuỗi quan sát được và ghi trạng thái khi ngữ
+cảnh chưa đủ để giải nghĩa. Nhóm phiên âm
+giữ một bản chép nguyên và một bản có chú
+giải. Cả hai trỏ về cùng mã đoạn và phút xuất
+hiện để người duyệt có thể nghe lại.
+Đoạn cấu hình
+label = "khó"
+Đối chiếu phép đo hoặc bản ghi
+Nếu cùng từ xuất hiện trong phần mở và kết, ghi hai mốc thời gian. Mỗi dòng chương trình
+dùng khóa đoạn để đưa kết quả trở về bản ghi.

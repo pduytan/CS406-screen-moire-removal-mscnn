@@ -1,0 +1,43 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Giữ hệ số DCT có tần số thấp
+Tổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối.
+k = 5
+k = 6
+k = 7
+k = 6
+k = 7
+k = 8
+k = 7
+k = 8
+k = 9
+Tô nhạt các ô trên đường chéo k = 6
+Dữ kiện cần phân tích
+Giữ hệ số khi chỉ số đường chéo k ≤ 6.
+Mỗi hệ số mang cặp chỉ số hàng và cột.
+Đường chéo ứng với tổng chỉ số không đổi.
+Với khối lớn hơn, có thể xuất hiện nhiều vị
+trí thuộc cùng đường chéo. Tạo mask để
+thấy điều kiện tại mốc có tác động cùng lúc
+lên nhiều hệ số, sau đó đọc mask theo hàng
+để đối chiếu bằng tay.
+Ô minh họa
+Chỉ số hàng
+Chỉ số cột
+A
+2
+3
+B
+3
+3
+C
+3
+4
+Liệt kê những ô có k bằng 5, 6, 7 được giữ theo
+điều kiện. Không dùng biên độ làm tiêu chí.
+Dùng thông tin hàng và cột làm đầu vào cho
+mask. Ô B ở đúng đường chéo mốc. Chỉ giải thích
+thao tác chọn theo chỉ số tại bước này, sau đó
+mới khảo sát cách biến đổi ngược thay đổi ảnh khi
+đặt các hệ số bị loại bằng không.
+Trình bày thứ tự kiểm: Chọn khối → Tính k → Lập
+mask.

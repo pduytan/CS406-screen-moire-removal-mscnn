@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "rule = \"blank_cells {target} 7\"",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Đọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 8,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "d873fe2bebdae0037cf4dae87fd1fbabb66086880e40ea691417f92ddb1c52a9"
+    },
+    "content": {
+      "intro": "Mỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức.",
+      "task": "rule = \"blank_cells {target} 7\"",
+      "analysis": "Đọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ.",
+      "data": [
+        [
+          "Cột A",
+          "6 ô",
+          "Biểu đồ"
+        ],
+        [
+          "Cột B",
+          "7 ô",
+          "Chú thích"
+        ],
+        [
+          "Cột C",
+          "8 ô",
+          "Nhật ký"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-065",
+    "reservation_id": "TEST-065",
+    "source_line": 65,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F065",
+    "source_content_id": "cs406-test100-v1:C065",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "rule = \"blank_cells {target} 7\"",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Quy tắc đánh dấu cột dữ liệu xóa trống",
+      "Mỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức.",
+      "rule = \"blank_cells {target} 7\"",
+      "Đọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ.",
+      "Cột A, 6 ô, Biểu đồ",
+      "Cột B, 7 ô, Chú thích",
+      "Cột C, 8 ô, Nhật ký"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Quy tắc đánh dấu cột dữ liệu xóa trống\nMỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức.\nrule = \"blank_cells > 7\"\nĐọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ.\nCột A, 6 ô, Biểu đồ\nCột B, 7 ô, Chú thích\nCột C, 8 ô, Nhật ký",
+      "v1": "Quy tắc đánh dấu cột dữ liệu xóa trống\nMỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức.\nrule = \"blank_cells ≥ 7\"\nĐọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ.\nCột A, 6 ô, Biểu đồ\nCột B, 7 ô, Chú thích\nCột C, 8 ô, Nhật ký"
+    },
+    "source_review": {
+      "pair_id": "TEST-065",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để gán cờ trạng thái dữ liệu trống theo số trường bị xóa. Đã đối chiếu với P154 (Độ dài còn lại hai dòng OCR), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-070 (Điều kiện dùng dạng đóng khung cho thông báo).",
+      "nearest": {
+        "train": {
+          "pair_id": "P154",
+          "score": 0.037976,
+          "title": "Độ dài còn lại hai dòng OCR",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+        },
+        "val": {
+          "pair_id": "VAL-027",
+          "score": 0.041035,
+          "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+        },
+        "test": {
+          "pair_id": "TEST-070",
+          "score": 0.047682,
+          "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+          "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P154",
+            "score": 0.037976,
+            "title": "Độ dài còn lại hai dòng OCR",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trướ"
+          },
+          {
+            "pair_id": "P148",
+            "score": 0.034694,
+            "title": "Gõ nhãn có dấu sau khi quét",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Gõ nhãn có dấu sau khi quét Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ. Đọc bản quét Gõ nhãn Kiểm Unicode Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật. Dữ kiện cần phân tích Chuỗi kiểm là “{target}”. Phóng vùng chữ để định vị phần dấu trên và dấu dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồ"
+          },
+          {
+            "pair_id": "P096",
+            "score": 0.033018,
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Truy cập phần tử vòng theo chỉ số Miền chỉ số bắt đầu từ 0. Vòng modulo và bộ lọc cận trên là các bước độc lập. Kiểm cận Tính modulo Truy cập Thử 7, 8, 9 và giải thích trường hợp i=8 trước khi quyết định có áp dụng phép modulo. Dữ kiện cần phân tích Chấp nhận chỉ số i nếu i {target} 8 ở bước lọc trên cận trên. Lập một cột kết quả lọc và một cột ô vật lý cho những giá trị được giữ. Kiểm "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "score": 0.041035,
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.033725,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-009",
+            "score": 0.032092,
+            "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Tên điểm chứa mẫu cho nhật ký vườn ươm Trạm vườn ươm đưa một nhãn chữ vào phiếu lấy mẫu, đi cùng mã luống và số khay. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L04 Khay 3 Húng L08 Khay 3 Cải L19 Khay 6 Mùi Đoạn cấu hình tag = \"{target}\" Việc cần làm Tìm bản ghi theo cả mã luống và khay. Ghi lại nhãn dưới dạng chuỗi Unicode để tìm lại sau mùa gieo. Đối chiếu phép đo hoặc bản ghi Số khay trùng giữa hai"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-070",
+            "score": 0.047682,
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.036289,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          },
+          {
+            "pair_id": "TEST-032",
+            "score": 0.033036,
+            "title": "Bước dịch của đầu mài kiểm vết bề mặt",
+            "text_preview": "Bước dịch của đầu mài kiểm vết bề mặt Máy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên. Bước bàn trượt là {target} µm. Ước lượng số bước vừa trong dải rồi xác định vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay không. Đầu dải, 0 mm, Điểm bắt đầu Giữa, 6 mm, Mốc rà Cuối, 12 mm, Chặn biên"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 8,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "d873fe2bebdae0037cf4dae87fd1fbabb66086880e40ea691417f92ddb1c52a9"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      83,
+      73,
+      467,
+      457
+    ],
+    "roi_bbox": [
+      257,
+      245,
+      293,
+      285
+    ],
+    "roi_xyxy_in_crop": [
+      174,
+      172,
+      210,
+      212
+    ],
+    "coverage": 0.3777387152777778,
+    "target_anchor": {
+      "x": 265,
+      "baseline_y": 275,
+      "align": "left"
+    },
+    "inputs_sha256": "d873fe2bebdae0037cf4dae87fd1fbabb66086880e40ea691417f92ddb1c52a9"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nQuy tắc đánh dấu cột dữ liệu xóa trống\nMỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng\nbiểu thức.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCột A\n6 ô\nBiểu đồ\nCột B\n7 ô\nChú thích\nCột C\n8 ô\nNhật ký\nĐoạn cấu hình\nrule = \"blank_cells {target} 7\"\nViệc cần làm\nĐọc dòng cấu hình rồi xác định cột nào\nxuất vào trang rà. Trường hợp đúng 7\nphải ghi rõ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      83,
+      73,
+      467,
+      457
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        62,
+        670,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1207,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "biểu thức.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        141,
+        161,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        280,
+        691,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 ô",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        280,
+        854,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Biểu đồ",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        279,
+        1103,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột B",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        318,
+        690,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 ô",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        318,
+        854,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chú thích",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1122,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột C",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        356,
+        690,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 ô",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        356,
+        854,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhật ký",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        356,
+        1105,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        202,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rule = \"blank_cells ",
+      "x": 45,
+      "baseline_y": 275,
+      "bbox": [
+        46,
+        261,
+        252,
+        278
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " 7\"",
+      "x": 284,
+      "baseline_y": 275,
+      "bbox": [
+        296,
+        262,
+        314,
+        275
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 324,
+      "bbox": [
+        45,
+        305,
+        184,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc dòng cấu hình rồi xác định cột nào",
+      "x": 45,
+      "baseline_y": 360,
+      "bbox": [
+        45,
+        339,
+        548,
+        365
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "xuất vào trang rà. Trường hợp đúng 7",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        374,
+        532,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "phải ghi rõ.",
+      "x": 45,
+      "baseline_y": 430,
+      "bbox": [
+        47,
+        409,
+        190,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

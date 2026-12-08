@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tỷ lệ hoàn thành trên dashboard
+Giá trị 0–100 biểu diễn phần trăm, không phải tỷ lệ 0–1. Cần giữ đơn vị ở schema và báo cáo.
+Đếm hoàn tất
+Chia tổng
+Hiển thị %
+Giữ cùng mẫu số khi so hai nhóm trong bài, sau
+đó lập thêm một trường hợp nhóm có tổng khác.
+Khi bảng hiển thị phần trăm, việc nhân tỷ lệ thô
+với một trăm chỉ dành cho lớp trình bày. Tách đó
+khỏi bước tính số tác vụ.
+Đặt một quy tắc đếm trước khi lập tỷ lệ. Mỗi tác
+vụ xuất hiện một lần và được tính theo trạng thái
+tại giờ chốt. Nếu một tác vụ được mở lại sau giờ
+này, lần đo mới có thể dùng trạng thái khác. Lập
+thêm cột thời điểm chốt để hai người tái lập được
+cùng tỷ lệ từ cùng bảng dữ liệu.
+Trường
+Giá trị
+Mục đích
+Tổng tác vụ
+2500
+Mẫu số
+Hoàn tất
+Cần tính
+Tử số
+Tỷ lệ
+Theo đề
+Đơn vị %
+Dùng tổng 2500 tác vụ, đổi sang tỷ lệ và
+suy số hoàn thành. Kiểm khác biệt nếu đọc
+nhầm thang đo.
+Dữ kiện cần phân tích
+Tỷ lệ ghi ở cột phần trăm là 9.2%.
+Trình bày thứ tự kiểm: Đếm hoàn tất → Chia
+tổng → Hiển thị %.

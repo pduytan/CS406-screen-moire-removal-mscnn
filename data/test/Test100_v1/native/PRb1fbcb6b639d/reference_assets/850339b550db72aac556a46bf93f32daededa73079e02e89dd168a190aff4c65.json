@@ -1,0 +1,557 @@
+{
+  "design": {
+    "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "label = \"fall_tick {target} rise_tick\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 12,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "dc60dd380c95c038b75156652e0b0f943bcf355f78b09d173e89ac0cd0a0beb7"
+    },
+    "content": {
+      "intro": "Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn.",
+      "task": "label = \"fall_tick {target} rise_tick\"",
+      "analysis": "Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được.",
+      "data": [
+        [
+          "Xung A",
+          "34 tick",
+          "32 tick"
+        ],
+        [
+          "Xung B",
+          "49 tick",
+          "49 tick"
+        ],
+        [
+          "Xung C",
+          "61 tick",
+          "58 tick"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-084",
+    "reservation_id": "TEST-084",
+    "source_line": 84,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F084",
+    "source_content_id": "cs406-test100-v1:C084",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "label = \"fall_tick {target} rise_tick\"",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "code_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+      "Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn.",
+      "label = \"fall_tick {target} rise_tick\"",
+      "Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được.",
+      "Xung A, 34 tick, 32 tick",
+      "Xung B, 49 tick, 49 tick",
+      "Xung C, 61 tick, 58 tick"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt\nThiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn.\nlabel = \"fall_tick - rise_tick\"\nĐọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được.\nXung A, 34 tick, 32 tick\nXung B, 49 tick, 49 tick\nXung C, 61 tick, 58 tick",
+      "v1": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt\nThiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn.\nlabel = \"fall_tick = rise_tick\"\nĐọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được.\nXung A, 34 tick, 32 tick\nXung B, 49 tick, 49 tick\nXung C, 61 tick, 58 tick"
+    },
+    "source_review": {
+      "pair_id": "TEST-084",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc hiệu hai dấu thời gian cạnh lên và cạnh xuống của một xung ngắt. Đã đối chiếu với P066 (Đối chiếu hai điện thế nút), VAL-034 (Mẫu xuất dòng so hai độ dài bản in), TEST-087 (Đối chiếu chu kỳ con lắc ở các đầu treo). Đã thay bài so hai bộ đếm xác nhận cache sau khi đọc VAL-035. Bản hiện tại tính khoảng thời gian giữa hai cạnh của một xung ngắt.",
+      "nearest": {
+        "train": {
+          "pair_id": "P066",
+          "score": 0.045903,
+          "title": "Đối chiếu hai điện thế nút",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai điện thế nút Điện thế đo theo cùng nút chuẩn, còn hiệu điện thế chỉ phụ thuộc sai khác giữa hai nút. Nút V₁ Mốc chung Nút V₂ Thử (5,5), (0,0), (5,0) V rồi phân biệt hiệu điện thế và điện thế tuyệt đối theo chuẩn. Trình bày thứ tự kiểm: Nút V₁ → Mốc chung → Nút V₂. Đo từng nút so với cùng điểm nối tham chiếu trên mạch giả định. Ghi cực tính và giá trị chỉ báo để có thể kiểm"
+        },
+        "val": {
+          "pair_id": "VAL-034",
+          "score": 0.036835,
+          "title": "Mẫu xuất dòng so hai độ dài bản in",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mẫu xuất dòng so hai độ dài bản in Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 67 mm 63 mm B 72 mm 72 mm C 65 mm 69 mm Việc cần làm Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu. Đoạn cấu hình display = \"left {target} right\" Đối "
+        },
+        "test": {
+          "pair_id": "TEST-087",
+          "score": 0.043698,
+          "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+          "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P066",
+            "score": 0.045903,
+            "title": "Đối chiếu hai điện thế nút",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai điện thế nút Điện thế đo theo cùng nút chuẩn, còn hiệu điện thế chỉ phụ thuộc sai khác giữa hai nút. Nút V₁ Mốc chung Nút V₂ Thử (5,5), (0,0), (5,0) V rồi phân biệt hiệu điện thế và điện thế tuyệt đối theo chuẩn. Trình bày thứ tự kiểm: Nút V₁ → Mốc chung → Nút V₂. Đo từng nút so với cùng điểm nối tham chiếu trên mạch giả định. Ghi cực tính và giá trị chỉ báo để có thể kiểm"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.044782,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P147",
+            "score": 0.040202,
+            "title": "Đối chiếu hai dòng điện nhánh",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai dòng điện nhánh Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước. e₁ e₂ x y Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng. Quy ước mũi tên trước khi đọc dòng. Số âm biểu diễn chiều ngược mũi tên. Hai dòng của mỗi ca đo tại cùng thời điểm. Thay giá trị vào biểu thức được giao rồi ghi"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-034",
+            "score": 0.036835,
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mẫu xuất dòng so hai độ dài bản in Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 67 mm 63 mm B 72 mm 72 mm C 65 mm 69 mm Việc cần làm Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu. Đoạn cấu hình display = \"left {target} right\" Đối "
+          },
+          {
+            "pair_id": "VAL-031",
+            "score": 0.034735,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-011",
+            "score": 0.033912,
+            "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hiệu chỉnh tốc độ tua phim thí nghiệm Một phim quay đều 240 khung mỗi giây được đọc lại để xác định trình tự đổ của ba lá chắn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Mở 120 Lá 1 Giao 360 Lá 2 Dừng 720 Lá 3 Việc cần làm So thời gian phát của đoạn 720 khung với thời gian quay gốc. Ghi hệ số tua và phân biệt thời gian hiện trên trình xem. Dữ kiện của bài Tốc độ tua thử là {target} khung/s. Đ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-087",
+            "score": 0.043698,
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+          },
+          {
+            "pair_id": "TEST-059",
+            "score": 0.037626,
+            "title": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu",
+            "text_preview": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu Bộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài theo mẫu. Duyệt cửa sổ khi độ dài W {target} 96 mẫu. Áp điều kiện cho 95, 96, 97. Với cửa được chọn, xác định còn đệm ở hai mép nếu nhịp nằm giữa. A, 95 mẫu, Mốc 12 B, 96 mẫu, Mốc 18 C, 97 mẫu, Mốc 24"
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.036277,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 12,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "dc60dd380c95c038b75156652e0b0f943bcf355f78b09d173e89ac0cd0a0beb7"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      654,
+      62,
+      1038,
+      446
+    ],
+    "roi_bbox": [
+      831,
+      241,
+      861,
+      268
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.40798502604166664,
+    "target_anchor": {
+      "x": 840,
+      "baseline_y": 262,
+      "align": "left"
+    },
+    "inputs_sha256": "dc60dd380c95c038b75156652e0b0f943bcf355f78b09d173e89ac0cd0a0beb7"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nDòng so dấu thời gian của hai cạnh tín hiệu ngắt\nThiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên\ncùng bộ đếm và chưa qua điểm tràn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nXung A\n34 tick\n32 tick\nXung B\n49 tick\n49 tick\nXung C\n61 tick\n58 tick\nĐoạn cấu hình\nlabel = \"fall_tick {target} rise_tick\"\nViệc cần làm\nĐọc biểu thức để tính độ dài theo tick hoặc\nkiểm hai cạnh cùng mốc. Khi độ dài bằng 0,\nxem log thô để xác định cả hai cạnh có ghi\nđược.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      654,
+      62,
+      1038,
+      446
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        62,
+        824,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1222,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "cùng bộ đếm và chưa qua điểm tràn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        141,
+        487,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xung A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        124,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "34 tick",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        304,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "32 tick",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        281,
+        488,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xung B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        51,
+        319,
+        123,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "49 tick",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        235,
+        319,
+        304,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "49 tick",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        419,
+        319,
+        488,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xung C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        51,
+        357,
+        123,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "61 tick",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        304,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "58 tick",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        357,
+        488,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        788,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"fall_tick ",
+      "x": 631,
+      "baseline_y": 262,
+      "bbox": [
+        632,
+        248,
+        829,
+        265
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " rise_tick\"",
+      "x": 852,
+      "baseline_y": 262,
+      "bbox": [
+        864,
+        248,
+        970,
+        265
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 313,
+      "bbox": [
+        631,
+        294,
+        770,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc biểu thức để tính độ dài theo tick hoặc",
+      "x": 631,
+      "baseline_y": 349,
+      "bbox": [
+        631,
+        327,
+        1185,
+        354
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "kiểm hai cạnh cùng mốc. Khi độ dài bằng 0,",
+      "x": 631,
+      "baseline_y": 384,
+      "bbox": [
+        633,
+        361,
+        1195,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "xem log thô để xác định cả hai cạnh có ghi",
+      "x": 631,
+      "baseline_y": 419,
+      "bbox": [
+        631,
+        397,
+        1182,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "được.",
+      "x": 631,
+      "baseline_y": 454,
+      "bbox": [
+        632,
+        434,
+        700,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

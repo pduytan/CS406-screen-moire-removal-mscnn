@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ khóa vùng là “{target}”.",
+    "target_values": [
+      "co",
+      "có"
+    ],
+    "learning_goal": "Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 25,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "7f8add72fedd9c4b12b0ee3ef170d421759cf3a7a633918eb1e058e965570f8e"
+    },
+    "content": {
+      "intro": "Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý.",
+      "task": "Từ khóa vùng là “{target}”.",
+      "analysis": "Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất.",
+      "data": [
+        [
+          "X04",
+          "Nhóm 1",
+          "Lần 1"
+        ],
+        [
+          "X12",
+          "Nhóm 1",
+          "Lần 2"
+        ],
+        [
+          "X16",
+          "Nhóm 2",
+          "Lần 3"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-011",
+    "reservation_id": "TEST-011",
+    "source_line": 11,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F011",
+    "source_content_id": "cs406-test100-v1:C011",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Từ khóa vùng là “{target}”.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Khóa chữ của vùng phiếu đồng thiết kế",
+      "Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý.",
+      "Từ khóa vùng là “{target}”.",
+      "Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất.",
+      "X04, Nhóm 1, Lần 1",
+      "X12, Nhóm 1, Lần 2",
+      "X16, Nhóm 2, Lần 3"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Khóa chữ của vùng phiếu đồng thiết kế\nPhiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý.\nTừ khóa vùng là “co”.\nĐọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất.\nX04, Nhóm 1, Lần 1\nX12, Nhóm 1, Lần 2\nX16, Nhóm 2, Lần 3",
+      "v1": "Khóa chữ của vùng phiếu đồng thiết kế\nPhiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý.\nTừ khóa vùng là “có”.\nĐọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất.\nX04, Nhóm 1, Lần 1\nX12, Nhóm 1, Lần 2\nX16, Nhóm 2, Lần 3"
+    },
+    "source_review": {
+      "pair_id": "TEST-011",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để truy vùng trên phiếu đồng thiết kế theo khóa chép lại. Đã đối chiếu với P061 (Chú giải mẫu vật trong ảnh hiển vi), VAL-003 (Phiếu mã hóa mẩu chuyện đi tàu), TEST-006 (Chép dòng địa danh trên bản khắc gỗ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P061",
+          "score": 0.038433,
+          "title": "Chú giải mẫu vật trong ảnh hiển vi",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chú giải mẫu vật trong ảnh hiển vi Mã mẫu liên kết ảnh, vật kính và thước chuẩn dù tên mã không mô tả thành phần vật liệu. Trục quang học Đổi vật kính giả định và ghi mục phải cập nhật; kiểm cách tránh nhập nhầm mã khi mở lại ảnh. Một mẫu có thể được ghi nhiều ảnh bằng các vật kính khác nhau. Mã mẫu dùng để nối hồ sơ, còn thước đo ảnh phụ thuộc hiệu chuẩn của thiết bị ở chế độ chụp. Lưu"
+        },
+        "val": {
+          "pair_id": "VAL-003",
+          "score": 0.043238,
+          "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+        },
+        "test": {
+          "pair_id": "TEST-006",
+          "score": 0.036897,
+          "title": "Chép dòng địa danh trên bản khắc gỗ",
+          "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P061",
+            "score": 0.038433,
+            "title": "Chú giải mẫu vật trong ảnh hiển vi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chú giải mẫu vật trong ảnh hiển vi Mã mẫu liên kết ảnh, vật kính và thước chuẩn dù tên mã không mô tả thành phần vật liệu. Trục quang học Đổi vật kính giả định và ghi mục phải cập nhật; kiểm cách tránh nhập nhầm mã khi mở lại ảnh. Một mẫu có thể được ghi nhiều ảnh bằng các vật kính khác nhau. Mã mẫu dùng để nối hồ sơ, còn thước đo ảnh phụ thuộc hiệu chuẩn của thiết bị ở chế độ chụp. Lưu"
+          },
+          {
+            "pair_id": "P101",
+            "score": 0.035757,
+            "title": "Mã nhóm cuộn dây kiểm nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã nhóm cuộn dây kiểm nghiệm Nhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn. Gán nhãn Ghi thiết lập Đo cuộn Nhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn. Số vòng, chiều quấn và tần số đo phải giữ trường riêng. Khi đối chiếu cảm kháng giữa các phiếu, chọn cùng tần số thử và ghi điều kiện mạch đo. Lập một bảng ghi thêm giá trị cảm kháng với "
+          },
+          {
+            "pair_id": "P155",
+            "score": 0.035635,
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-003",
+            "score": 0.043238,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-006",
+            "score": 0.035248,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.031862,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-006",
+            "score": 0.036897,
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+          },
+          {
+            "pair_id": "TEST-002",
+            "score": 0.034319,
+            "title": "Tên biến thể trong kho hoa văn",
+            "text_preview": "Tên biến thể trong kho hoa văn Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt. Nhãn hoa văn kỳ này là “{target}”. Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh. H11, Sợi dọc, Ô 4 H17, Sợi ngang, Ô 2 H19, Sợi xiên, Ô 7"
+          },
+          {
+            "pair_id": "TEST-003",
+            "score": 0.032609,
+            "title": "Chú giải màu trên bản đồ đường ẩm",
+            "text_preview": "Chú giải màu trên bản đồ đường ẩm Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu. Tên mục chú giải là “{target}”. Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu. D01, Xanh nhạt, Mức 1 D08, Xanh vừa, Mức 2 D11, Xanh đậm, Mức 3"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 25,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "7f8add72fedd9c4b12b0ee3ef170d421759cf3a7a633918eb1e058e965570f8e"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      86,
+      222,
+      470,
+      606
+    ],
+    "roi_bbox": [
+      257,
+      397,
+      299,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      175,
+      213,
+      210
+    ],
+    "coverage": 0.4641471354166667,
+    "target_anchor": {
+      "x": 266,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "7f8add72fedd9c4b12b0ee3ef170d421759cf3a7a633918eb1e058e965570f8e"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nKhóa chữ của vùng phiếu đồng thiết kế\nPhiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều\nhàng để nối bản góp ý.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nX04\nNhóm 1\nLần 1\nX12\nNhóm 1\nLần 2\nX16\nNhóm 2\nLần 3\nĐọc các mốc trong bảng\nX04\nX12\nX16\nViệc cần làm\nĐọc từ khóa cùng ID vùng và ghi riêng các\nlựa chọn. Khi gộp số liệu, chỉ gộp theo mã\nvùng đã thống nhất.\nĐiều kiện hoặc biểu thức\nTừ khóa vùng là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      86,
+      222,
+      470,
+      606
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Khóa chữ của vùng phiếu đồng thiết kế",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        672,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1213,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "hàng để nối bản góp ý.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        141,
+        320,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "X04",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        722,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhóm 1",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        280,
+        943,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần 1",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1104,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "X12",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        683,
+        319,
+        721,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhóm 1",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        318,
+        943,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần 2",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        317,
+        1104,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "X16",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        683,
+        357,
+        722,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhóm 2",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        356,
+        943,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần 3",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        355,
+        1105,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "X04",
+      "x": 709,
+      "baseline_y": 465,
+      "bbox": [
+        709,
+        451,
+        746,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "X12",
+      "x": 709,
+      "baseline_y": 531,
+      "bbox": [
+        709,
+        517,
+        745,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "X16",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1143,
+        540,
+        1179,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc từ khóa cùng ID vùng và ghi riêng các",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        45,
+        236,
+        592,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lựa chọn. Khi gộp số liệu, chỉ gộp theo mã",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        271,
+        584,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "vùng đã thống nhất.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        45,
+        306,
+        305,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        319,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ khóa vùng là “",
+      "x": 45,
+      "baseline_y": 422,
+      "bbox": [
+        44,
+        402,
+        264,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 290,
+      "baseline_y": 422,
+      "bbox": [
+        292,
+        404,
+        309,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

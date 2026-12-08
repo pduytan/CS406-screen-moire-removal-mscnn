@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Tỷ lệ ghi trong ô là {target}%.",
+    "target_values": [
+      "2.65",
+      "265"
+    ],
+    "learning_goal": "Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 2,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "100c1f43bbf9c9284e222d0e54bcc33d9e27426203ac4c9a5225aeaa196d0ed5"
+    },
+    "content": {
+      "intro": "Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt.",
+      "task": "Tỷ lệ ghi trong ô là {target}%.",
+      "analysis": "Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu.",
+      "data": [
+        [
+          "Kỳ A",
+          "20.000",
+          "Giữ mẫu"
+        ],
+        [
+          "Kỳ B",
+          "12.600",
+          "Ca khác"
+        ],
+        [
+          "Kỳ C",
+          "8.400",
+          "Ca khác"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-043",
+    "reservation_id": "TEST-043",
+    "source_line": 43,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F043",
+    "source_content_id": "cs406-test100-v1:C043",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Tỷ lệ ghi trong ô là {target}%.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+      "Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt.",
+      "Tỷ lệ ghi trong ô là {target}%.",
+      "Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu.",
+      "Kỳ A, 20.000, Giữ mẫu",
+      "Kỳ B, 12.600, Ca khác",
+      "Kỳ C, 8.400, Ca khác"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên\nBảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt.\nTỷ lệ ghi trong ô là 2.65%.\nĐọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu.\nKỳ A, 20.000, Giữ mẫu\nKỳ B, 12.600, Ca khác\nKỳ C, 8.400, Ca khác",
+      "v1": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên\nBảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt.\nTỷ lệ ghi trong ô là 265%.\nĐọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu.\nKỳ A, 20.000, Giữ mẫu\nKỳ B, 12.600, Ca khác\nKỳ C, 8.400, Ca khác"
+    },
+    "source_review": {
+      "pair_id": "TEST-043",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính đóng góp của phiếu có trọng số hội viên. Đã đối chiếu với P118 (Lọc số phiếu chờ xử lý), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-033 (Suất thưởng theo số mục duyệt trong bảng chấm).",
+      "nearest": {
+        "train": {
+          "pair_id": "P118",
+          "score": 0.037136,
+          "title": "Lọc số phiếu chờ xử lý",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và ho"
+        },
+        "val": {
+          "pair_id": "VAL-028",
+          "score": 0.041621,
+          "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-033",
+          "score": 0.051262,
+          "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+          "text_preview": "Suất thưởng theo số mục duyệt trong bảng chấm Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản. Mỗi mục được tính {target} điểm. Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục. A, 4 mục, Kỳ 2 B, 9 mục, Kỳ 2 C, 12 mục, Kỳ 2"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P118",
+            "score": 0.037136,
+            "title": "Lọc số phiếu chờ xử lý",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và ho"
+          },
+          {
+            "pair_id": "P159",
+            "score": 0.035862,
+            "title": "Tiêu hao vật tư theo giờ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tiêu hao vật tư theo giờ Suất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời. Đọc suất dùng Nhân số giờ Đổi đơn vị Nhân suất tiêu hao trong đề với 8 giờ. Đổi tồn đầu từ kg sang g trước khi so kết quả. Nếu tồn đầu thấp hơn mức dự kiến, tính số giờ vận hành có thể đáp ứng với giả định suất tiêu hao đều. Suất dùng trung bình có thể thay đổi nếu thiết bị c"
+          },
+          {
+            "pair_id": "P066",
+            "score": 0.035091,
+            "title": "Đối chiếu hai điện thế nút",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai điện thế nút Điện thế đo theo cùng nút chuẩn, còn hiệu điện thế chỉ phụ thuộc sai khác giữa hai nút. Nút V₁ Mốc chung Nút V₂ Thử (5,5), (0,0), (5,0) V rồi phân biệt hiệu điện thế và điện thế tuyệt đối theo chuẩn. Trình bày thứ tự kiểm: Nút V₁ → Mốc chung → Nút V₂. Đo từng nút so với cùng điểm nối tham chiếu trên mạch giả định. Ghi cực tính và giá trị chỉ báo để có thể kiểm"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "score": 0.041621,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.038445,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.036938,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-033",
+            "score": 0.051262,
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "text_preview": "Suất thưởng theo số mục duyệt trong bảng chấm Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản. Mỗi mục được tính {target} điểm. Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục. A, 4 mục, Kỳ 2 B, 9 mục, Kỳ 2 C, 12 mục, Kỳ 2"
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.037756,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          },
+          {
+            "pair_id": "TEST-037",
+            "score": 0.035461,
+            "title": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm",
+            "text_preview": "Ghi khoảng tăng khối lượng trong thí nghiệm hút ẩm Một thẻ vật liệu khô có khối lượng ban đầu 2,0 g. Sau ca hút ẩm, sổ ghi khối lượng tăng theo mg. Mẫu tăng {target} mg sau ca thử. Tính khối lượng cuối và tỷ lệ tăng phần trăm. Giữ số đầy đủ đến bước cuối của phép tính. Ban đầu, 2,0 g, Khô Tăng, Theo đề, Sau ca Cuối, Cần tính, Đã hút ẩm"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 2,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "100c1f43bbf9c9284e222d0e54bcc33d9e27426203ac4c9a5225aeaa196d0ed5"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      118,
+      222,
+      502,
+      606
+    ],
+    "roi_bbox": [
+      279,
+      397,
+      341,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      175,
+      223,
+      210
+    ],
+    "coverage": 0.38377278645833335,
+    "target_anchor": {
+      "x": 288,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "100c1f43bbf9c9284e222d0e54bcc33d9e27426203ac4c9a5225aeaa196d0ed5"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nTỷ lệ pha phiếu có trọng số trong phép tính hội viên\nBảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể\nvượt 100% khi thu nhiều đợt.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nKỳ A\n20.000\nGiữ mẫu\nKỳ B\n12.600\nCa khác\nKỳ C\n8.400\nCa khác\nViệc cần làm\nĐọc ô về một giá trị số rồi ước lượng số phiếu\ntừ 20.000 người. Đối chiếu số bổ sung với số\nphiếu ban đầu.\nDữ kiện của bài\nTỷ lệ ghi trong ô là {target}%.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      118,
+      222,
+      502,
+      606
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        874,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1183,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "vượt 100% khi thu nhiều đợt.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        391,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        280,
+        728,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20.000",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        937,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ mẫu",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        280,
+        1134,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        318,
+        727,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12.600",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        869,
+        319,
+        937,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca khác",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1130,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        356,
+        727,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8.400",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        357,
+        924,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca khác",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1130,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc ô về một giá trị số rồi ước lượng số phiếu",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        45,
+        236,
+        632,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "từ 20.000 người. Đối chiếu số bổ sung với số",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        45,
+        270,
+        622,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "phiếu ban đầu.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        47,
+        306,
+        237,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        47,
+        369,
+        215,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tỷ lệ ghi trong ô là ",
+      "x": 45,
+      "baseline_y": 422,
+      "bbox": [
+        44,
+        402,
+        279,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "%.",
+      "x": 333,
+      "baseline_y": 422,
+      "bbox": [
+        334,
+        404,
+        363,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

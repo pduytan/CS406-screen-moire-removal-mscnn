@@ -1,0 +1,648 @@
+{
+  "pair_id": "P159",
+  "target_values": [
+    "2.15",
+    "215"
+  ],
+  "target_anchor": {
+    "x": 900,
+    "baseline_y": 434,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      902,
+      411,
+      968,
+      434
+    ],
+    [
+      902,
+      411,
+      958,
+      434
+    ]
+  ],
+  "allowed_target_bbox": [
+    902,
+    411,
+    968,
+    434
+  ],
+  "roi_bbox": [
+    892,
+    401,
+    978,
+    444
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTiêu hao vật tư theo giờ\nSuất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời.\nĐọc suất dùng\nNhân số giờ\nĐổi đơn vị\nNhân suất tiêu hao trong đề với 8 giờ. Đổi tồn đầu\ntừ kg sang g trước khi so kết quả. Nếu tồn đầu\nthấp hơn mức dự kiến, tính số giờ vận hành có thể\nđáp ứng với giả định suất tiêu hao đều.\nSuất dùng trung bình có thể thay đổi nếu thiết bị\nchuyển chế độ. Khi có nhiều chế độ trong một ca,\nghi riêng thời lượng và mức tiêu hao của từng\nđoạn. Đối chiếu lượng xuất kho thực với ước lượng\nvà ghi trường hợp phải cấp thêm.\nMục\nGiá trị\nĐơn vị\nCa làm\n8\ngiờ\nSuất dùng\nTheo đề\ng/h\nTồn đầu\n1\nkg\nTính tiêu hao trong 8 giờ và báo thời lượng\nnếu có 1 kg vật tư.\nDữ kiện cần phân tích\nSuất tiêu hao là {target} g/h.\nTrình bày thứ tự kiểm: Đọc suất dùng →\nNhân số giờ → Đổi đơn vị.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        952,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        233,
+        664,
+        349
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        370,
+        659,
+        516
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        297,
+        1228,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        374,
+        1024,
+        439
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        460,
+        1191,
+        516
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tiêu hao vật tư theo giờ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        42,
+        441,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Suất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        952,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc suất dùng",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        40,
+        179,
+        168,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhân số giờ",
+      "x": 296,
+      "baseline_y": 194,
+      "bbox": [
+        297,
+        179,
+        401,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đổi đơn vị",
+      "x": 565,
+      "baseline_y": 194,
+      "bbox": [
+        565,
+        179,
+        655,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhân suất tiêu hao trong đề với 8 giờ. Đổi tồn đầu",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        233,
+        657,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "từ kg sang g trước khi so kết quả. Nếu tồn đầu",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        31,
+        264,
+        611,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thấp hơn mức dự kiến, tính số giờ vận hành có thể",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        31,
+        293,
+        664,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đáp ứng với giả định suất tiêu hao đều.",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        32,
+        324,
+        521,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Suất dùng trung bình có thể thay đổi nếu thiết bị",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        32,
+        370,
+        645,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuyển chế độ. Khi có nhiều chế độ trong một ca,",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        32,
+        400,
+        652,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ghi riêng thời lượng và mức tiêu hao của từng",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        32,
+        431,
+        603,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoạn. Đối chiếu lượng xuất kho thực với ước lượng",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        32,
+        461,
+        659,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và ghi trường hợp phải cấp thêm.",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        31,
+        491,
+        448,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mục",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        741,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        947,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        135,
+        1136,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca làm",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        172,
+        769,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        899,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giờ",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1105,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Suất dùng",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        209,
+        803,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        886,
+        209,
+        967,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "g/h",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1104,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tồn đầu",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        700,
+        247,
+        780,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        898,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kg",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1096,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tính tiêu hao trong 8 giờ và báo thời lượng",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        297,
+        1228,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nếu có 1 kg vật tư.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        327,
+        929,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 393,
+      "bbox": [
+        697,
+        374,
+        935,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Suất tiêu hao là ",
+      "x": 695,
+      "baseline_y": 434,
+      "bbox": [
+        696,
+        414,
+        891,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " g/h.",
+      "x": 970,
+      "baseline_y": 434,
+      "bbox": [
+        979,
+        415,
+        1024,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc suất dùng →",
+      "x": 695,
+      "baseline_y": 481,
+      "bbox": [
+        694,
+        460,
+        1191,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhân số giờ → Đổi đơn vị.",
+      "x": 695,
+      "baseline_y": 511,
+      "bbox": [
+        697,
+        490,
+        1012,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.48112738715277775,
+    "coverage_70_80": false,
+    "M_pixels": 604,
+    "R_pixels": 3698,
+    "visible_word_count": 200,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      399,
+      399
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc suất dùng",
+      "Nhân số giờ",
+      "Đổi đơn vị"
+    ],
+    "table": {
+      "headers": [
+        "Mục",
+        "Giá trị",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Ca làm",
+          "8",
+          "giờ"
+        ],
+        [
+          "Suất dùng",
+          "Theo đề",
+          "g/h"
+        ],
+        [
+          "Tồn đầu",
+          "1",
+          "kg"
+        ]
+      ]
+    },
+    "analysis": "Nhân suất tiêu hao trong đề với 8 giờ. Đổi tồn đầu từ kg sang g trước khi so kết quả. Nếu tồn đầu thấp hơn mức dự kiến, tính số giờ vận hành có thể đáp ứng với giả định suất tiêu hao đều.",
+    "detail": "Suất dùng trung bình có thể thay đổi nếu thiết bị chuyển chế độ. Khi có nhiều chế độ trong một ca, ghi riêng thời lượng và mức tiêu hao của từng đoạn. Đối chiếu lượng xuất kho thực với ước lượng và ghi trường hợp phải cấp thêm.",
+    "intro": "Suất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời.",
+    "figure": "sequence",
+    "concept": "Tính tiêu hao trong 8 giờ và báo thời lượng nếu có 1 kg vật tư.",
+    "task": "Suất tiêu hao là {target} g/h.",
+    "practice": "Trình bày thứ tự kiểm: Đọc suất dùng → Nhân số giờ → Đổi đơn vị."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "35c4496fcad4f2fb6ff5f001222aaf9ae2f4c559db817614c31d909d42f9b446",
+    "v1.png": "52b75a35565bb3a444216ff0376eccc09d5f442e7608eed2de1c1ccf0ed9b690",
+    "R.png": "cc79e86182411d0c718fa9daef450cd6eb12b7617b99f86014d2c6c3362faff9",
+    "M.png": "800871dfc9f71601ac0846ee45a39277edab16fbf8ecdc73ad293450a0f7c0bb",
+    "common_canvas.png": "976721f869ad440ea76810b931dba3f40d980d7b965b6b828e2f2d001f79bb95",
+    "target_alpha_v0.png": "7896037759563fc3fcc072ac8d268ad79ac5847f34425826dba5f3d9a31ff51a",
+    "target_alpha_v1.png": "34bd661c9349bd00c020d4b789762912e93cb3a71977b08b9159885050a05fcc",
+    "transcript_v0.txt": "19ce059fec944f4b72f7c8e95708a30560c12e1b6d44c022e52d4d5e42dcdc24",
+    "transcript_v1.txt": "41b7b22fcfef29cf0edb5ac2343b9a410a7885ab76ebe5f7630b3b9fc9938954"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F159",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    743,
+    230,
+    1127,
+    614
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

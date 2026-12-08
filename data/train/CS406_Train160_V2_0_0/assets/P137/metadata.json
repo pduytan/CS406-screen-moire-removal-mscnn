@@ -1,0 +1,661 @@
+{
+  "pair_id": "P137",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 405,
+    "baseline_y": 248,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      407,
+      233,
+      425,
+      247
+    ],
+    [
+      407,
+      233,
+      425,
+      248
+    ]
+  ],
+  "allowed_target_bbox": [
+    407,
+    233,
+    425,
+    248
+  ],
+  "roi_bbox": [
+    397,
+    223,
+    435,
+    258
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐánh giá tuổi bản chụp dữ liệu\nSnapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh.\nĐọc mốc lưu\nTính tuổi\nRà hạn\nDữ kiện cần phân tích\nCho dùng snapshot khi tuổi a {target} 30 phút.\nTuổi được tính từ lúc ghi xong snapshot đến\nlúc cần đọc. Chuyển cả hai thời điểm sang\ncùng thang và dùng số phút chưa làm tròn\nkhi so với biên. Nếu tuổi âm, làm rõ mốc\nthời gian trước khi đưa bản đó vào bảng.\nTrình bày thứ tự kiểm: Đọc mốc lưu → Tính\ntuổi → Rà hạn.\nBản chụp\nTuổi\nMốc cần xét\nA\n29 phút\nTrước biên\nB\n30 phút\nTại biên\nC\n31 phút\nSau biên\nDùng a bằng 29, 30, 31 phút, ghi quyết định bằng\nbảng. Kiểm riêng trường hợp đồng hồ quay lùi.\nDùng thời gian trôi qua từ đồng hồ đơn điệu khi\nthực hiện trong cùng tiến trình. Kiểm riêng\nsnapshot ở phút thứ 30 và ghi cách hiểu biên vào\nkết quả. Khi cần kiểm nội dung bản chụp, đọc\nthêm hash dữ liệu và mã định dạng đã lưu.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        959,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        539,
+        253
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        273,
+        581,
+        419
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        440,
+        562,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        617,
+        296,
+        1245,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        374,
+        1236,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đánh giá tuổi bản chụp dữ liệu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        39,
+        557,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        959,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc mốc lưu",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        134,
+        147,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính tuổi",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        231,
+        134,
+        309,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Rà hạn",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        135,
+        491,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 212,
+      "bbox": [
+        33,
+        193,
+        271,
+        217
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cho dùng snapshot khi tuổi a ",
+      "x": 31,
+      "baseline_y": 248,
+      "bbox": [
+        32,
+        227,
+        396,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 30 phút.",
+      "x": 427,
+      "baseline_y": 248,
+      "bbox": [
+        436,
+        228,
+        539,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tuổi được tính từ lúc ghi xong snapshot đến",
+      "x": 31,
+      "baseline_y": 294,
+      "bbox": [
+        30,
+        273,
+        581,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lúc cần đọc. Chuyển cả hai thời điểm sang",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        33,
+        303,
+        560,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng thang và dùng số phút chưa làm tròn",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        32,
+        334,
+        566,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi so với biên. Nếu tuổi âm, làm rõ mốc",
+      "x": 31,
+      "baseline_y": 384,
+      "bbox": [
+        33,
+        363,
+        535,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thời gian trước khi đưa bản đó vào bảng.",
+      "x": 31,
+      "baseline_y": 414,
+      "bbox": [
+        31,
+        394,
+        538,
+        419
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc mốc lưu → Tính",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        30,
+        440,
+        562,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tuổi → Rà hạn.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        31,
+        470,
+        209,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bản chụp",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        134,
+        715,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tuổi",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        818,
+        133,
+        860,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc cần xét",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        133,
+        1156,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "29 phút",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        172,
+        898,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trước biên",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1035,
+        172,
+        1140,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 phút",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        210,
+        898,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tại biên",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1035,
+        210,
+        1114,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31 phút",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        248,
+        898,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau biên",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        248,
+        1122,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng a bằng 29, 30, 31 phút, ghi quyết định bằng",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        617,
+        296,
+        1245,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bảng. Kiểm riêng trường hợp đồng hồ quay lùi.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        617,
+        326,
+        1198,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng thời gian trôi qua từ đồng hồ đơn điệu khi",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        617,
+        374,
+        1209,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thực hiện trong cùng tiến trình. Kiểm riêng",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        615,
+        403,
+        1149,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "snapshot ở phút thứ 30 và ghi cách hiểu biên vào",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        433,
+        1236,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết quả. Khi cần kiểm nội dung bản chụp, đọc",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        463,
+        1188,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thêm hash dữ liệu và mã định dạng đã lưu.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        615,
+        494,
+        1152,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.51416015625,
+    "coverage_70_80": false,
+    "M_pixels": 178,
+    "R_pixels": 1330,
+    "visible_word_count": 207,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc mốc lưu",
+      "Tính tuổi",
+      "Rà hạn"
+    ],
+    "table": {
+      "headers": [
+        "Bản chụp",
+        "Tuổi",
+        "Mốc cần xét"
+      ],
+      "rows": [
+        [
+          "A",
+          "29 phút",
+          "Trước biên"
+        ],
+        [
+          "B",
+          "30 phút",
+          "Tại biên"
+        ],
+        [
+          "C",
+          "31 phút",
+          "Sau biên"
+        ]
+      ]
+    },
+    "analysis": "Tuổi được tính từ lúc ghi xong snapshot đến lúc cần đọc. Chuyển cả hai thời điểm sang cùng thang và dùng số phút chưa làm tròn khi so với biên. Nếu tuổi âm, làm rõ mốc thời gian trước khi đưa bản đó vào bảng.",
+    "detail": "Dùng thời gian trôi qua từ đồng hồ đơn điệu khi thực hiện trong cùng tiến trình. Kiểm riêng snapshot ở phút thứ 30 và ghi cách hiểu biên vào kết quả. Khi cần kiểm nội dung bản chụp, đọc thêm hash dữ liệu và mã định dạng đã lưu.",
+    "intro": "Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh.",
+    "figure": "mapping",
+    "concept": "Dùng a bằng 29, 30, 31 phút, ghi quyết định bằng bảng. Kiểm riêng trường hợp đồng hồ quay lùi.",
+    "task": "Cho dùng snapshot khi tuổi a {target} 30 phút.",
+    "practice": "Trình bày thứ tự kiểm: Đọc mốc lưu → Tính tuổi → Rà hạn."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "57c2d97c78b92cfdc44016d70358ab7cf068195d37b8451327e7e98a4fe16b32",
+    "v1.png": "0312a2eb447114c849781230fc20e673167786e11c3175744a5aed637f104cd0",
+    "R.png": "46283344979908ffe9fc3d9b51911e169a39cfa643c3477d7e344b5e089c790d",
+    "M.png": "b244dc434e52baf12e975e00ef30064fbbf94345ae125ffe3e15ac1ffb1e668a",
+    "common_canvas.png": "bd68f5a354b758d05ae67bb61db48f757371d24f51f3f968edd84bb76b5b018b",
+    "target_alpha_v0.png": "893b1ae1c3544747a800a5dd297ab2067b9ed895e40df15c1886b0a7712c8f2c",
+    "target_alpha_v1.png": "b1514454cce8b527af0a42ab0db8b5c89f0b082d85cd9d8abe511d69976f5c22",
+    "transcript_v0.txt": "c2d4e7ac0cc5b4f86fb3ca87eaafdb8e90491e7cbe213a4a444d9d3140165f7a",
+    "transcript_v1.txt": "da7d205e93998cdcd2b40a42002c1abd4dc9041b9830b8d5b4444a62a9b18d05"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F137",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    224,
+    48,
+    608,
+    432
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

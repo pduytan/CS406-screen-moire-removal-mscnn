@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu hai số lỗi dấu
+Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau.
+Ghép vị trí chữ
+Đếm lỗi
+So hai lần
+Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và
+chỉ ra cách đối chiếu lỗi theo vị trí.
+Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm
+lỗi → So hai lần.
+Giữ thêm danh sách vị trí lỗi bên cạnh số đếm.
+Hai lượt có thể sai tại chỗ khác nhau dù số lỗi
+bằng nhau. Khi tổng hợp, báo riêng số vị trí sai
+chung và số lỗi chỉ xuất hiện trong một lượt để
+biết cần rà đoạn nào.
+Mẫu
+Lần 1
+Lần 2
+A
+2 lỗi
+2 lỗi
+B
+0 lỗi
+0 lỗi
+C
+0 lỗi
+1 lỗi
+Dữ kiện cần phân tích
+Điều kiện là e₁ = e₂ = 0.
+Cả hai lượt dùng cùng ảnh gốc và cùng quy
+tắc tính lỗi dấu. Đối chiếu văn bản theo từng vị
+trí đã căn trước khi đếm. Thay số đếm vào biểu
+thức của đề và ghi kết quả cho mỗi mẫu.

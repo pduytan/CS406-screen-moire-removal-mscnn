@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-040",
+    "reservation_id": "VAL-040",
+    "source_family_id": "cs406-val40-v1:F040",
+    "source_content_id": "cs406-val40-v1:C040",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước before.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "label = \"after {target} before\"",
+    "presentation": "code",
+    "palette": "soft_mint",
+    "font_id": "mono",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 40,
+    "content": {
+      "intro": "Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB.",
+      "task": "label = \"after {target} before\"",
+      "analysis": "Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước before.",
+      "detail": "Đọc giá trị sau khi tệp được thu hồi nếu khảo sát rò bộ nhớ. Mỗi hàng dùng cùng phương pháp đo và cùng mô tả thao tác.",
+      "data": [
+        [
+          "A",
+          "24 MiB",
+          "20 MiB"
+        ],
+        [
+          "B",
+          "28 MiB",
+          "28 MiB"
+        ],
+        [
+          "C",
+          "17 MiB",
+          "21 MiB"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      613,
+      39,
+      997,
+      423
+    ],
+    "roi_bbox": [
+      788,
+      217,
+      823,
+      246
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      178,
+      210,
+      207
+    ],
+    "coverage": 0.46081922743055553,
+    "target_anchor": {
+      "x": 796,
+      "baseline_y": 243,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nChuỗi biểu thức cho hai lần đo bộ nhớ tiến trình\nTiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n24 MiB\n20 MiB\nB\n28 MiB\n28 MiB\nC\n17 MiB\n21 MiB\nĐoạn cấu hình\nlabel = \"after {target} before\"\nViệc cần làm\nĐọc chuỗi báo trên màn hình rồi áp dụng\nbiểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ\ntự after đứng trước before.\nĐối chiếu phép đo hoặc bản ghi\nĐọc giá trị sau khi tệp được thu hồi nếu khảo sát rò bộ nhớ. Mỗi hàng dùng cùng phương pháp\nđo và cùng mô tả thao tác.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      613,
+      39,
+      997,
+      423
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        805,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1170,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24 MiB",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        249,
+        303,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 MiB",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        249,
+        487,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28 MiB",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        303,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "28 MiB",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        287,
+        487,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "17 MiB",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        325,
+        303,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "21 MiB",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        325,
+        487,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        631,
+        178,
+        788,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"after ",
+      "x": 631,
+      "baseline_y": 243,
+      "bbox": [
+        632,
+        229,
+        785,
+        243
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " before\"",
+      "x": 815,
+      "baseline_y": 243,
+      "bbox": [
+        827,
+        229,
+        900,
+        243
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 292,
+      "bbox": [
+        631,
+        273,
+        770,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc chuỗi báo trên màn hình rồi áp dụng",
+      "x": 631,
+      "baseline_y": 328,
+      "bbox": [
+        631,
+        306,
+        1159,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ",
+      "x": 631,
+      "baseline_y": 363,
+      "bbox": [
+        633,
+        341,
+        1218,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tự after đứng trước before.",
+      "x": 631,
+      "baseline_y": 398,
+      "bbox": [
+        631,
+        377,
+        975,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 450,
+      "bbox": [
+        45,
+        431,
+        392,
+        455
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc giá trị sau khi tệp được thu hồi nếu khảo sát rò bộ nhớ. Mỗi hàng dùng cùng phương pháp",
+      "x": 45,
+      "baseline_y": 485,
+      "bbox": [
+        45,
+        463,
+        1227,
+        490
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đo và cùng mô tả thao tác.",
+      "x": 45,
+      "baseline_y": 519,
+      "bbox": [
+        46,
+        499,
+        381,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

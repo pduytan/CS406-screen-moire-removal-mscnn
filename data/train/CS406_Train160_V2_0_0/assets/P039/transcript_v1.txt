@@ -1,0 +1,46 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Ràng buộc trọng lượng trong tối ưu
+Một bài toán chọn vật phẩm có thể dùng biến nhị phân để mô tả lựa chọn. Điều kiện tổng trọng lượng giới hạn
+những phương án được phép xét. Bảng chứa dữ liệu đầu vào minh họa, chưa đánh dấu một bộ vật phẩm được
+chọn.
+Vật A
+Vật B
+Vật C
+Bảng dùng ba vật với dữ kiện cố định; bạn tự chọn W và
+lập các phương án theo quy tắc. Phân biệt biến nhị phân
+với một mô hình cho phép chọn một phần vật phẩm vì hai
+miền quyết định khác nhau. Khi dùng số thực cho trọng
+lượng, việc làm tròn và dung sai cần được công bố; không
+thay điều kiện toán học chỉ vì một bộ giải dùng một quy
+ước số khác.
+Bài tập: liệt kê toàn bộ phương án cho bảng nhỏ, tính
+riêng tổng trọng lượng và tổng giá trị rồi kiểm khả thi
+trước khi so mục tiêu. Giữ cả phương án không chọn vật
+nào. Sau đó thảo luận vì sao chiến lược chọn theo giá trị
+lớn nhất trước chưa chắc cho nghiệm tối ưu trong mô hình
+nhị phân. Không chọn W sau khi nhìn kết quả để chỉ giữ
+các ca dễ phân biệt.
+Vật phẩm
+w_i (kg)
+v_i (điểm)
+A
+2
+6
+B
+3
+8
+C
+5
+11
+Với mỗi vật phẩm i, đặt z_i bằng một khi chọn và bằng
+không khi không chọn. Trọng lượng w_i dương và giá trị
+v_i là các dữ kiện riêng. Một ràng buộc trọng lượng không
+tự xác định phương án tối ưu; cần thêm mục tiêu như tối
+đa tổng giá trị. Không cộng số lượng vật phẩm thay cho
+tổng trọng lượng khi các vật có khối lượng khác nhau.
+Dữ kiện cần phân tích
+Điều kiện: Σ w_i z_i ≤ W. W là giới hạn dương trong cùng
+đơn vị với w_i. Hãy kiểm một phương án có tổng đúng
+bằng W trước khi quyết định có nhận nó không. Chưa có
+giới hạn số hoặc phương án đáp án khiến một biến thể
+mặc nhiên đúng hay sai.

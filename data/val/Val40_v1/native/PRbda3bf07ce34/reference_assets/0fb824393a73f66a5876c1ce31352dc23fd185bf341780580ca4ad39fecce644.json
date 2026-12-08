@@ -1,0 +1,423 @@
+{
+  "design": {
+    "pair_id": "VAL-017",
+    "reservation_id": "VAL-017",
+    "source_family_id": "cs406-val40-v1:F017",
+    "source_content_id": "cs406-val40-v1:C017",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Chu kỳ bánh quay chụp stroboscope",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng.",
+    "target_values": [
+      "9.2",
+      "92"
+    ],
+    "target_slot": "{target} s/vòng",
+    "presentation": "table",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 17,
+    "content": {
+      "intro": "Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây.",
+      "task": "{target} s/vòng",
+      "analysis": "Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng.",
+      "detail": "Đồng hồ bắt đầu ở lần dấu trắng đi qua cửa. Cần giữ mốc kết thúc dùng cùng vị trí để kiểm một bảng khác.",
+      "data": [
+        [
+          "A",
+          "0 s",
+          "Bắt đầu"
+        ],
+        [
+          "B",
+          "460 s",
+          "Mốc giữa"
+        ],
+        [
+          "C",
+          "920 s",
+          "Mốc cuối"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      34,
+      384,
+      418
+    ],
+    "roi_bbox": [
+      37,
+      205,
+      103,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      37,
+      171,
+      103,
+      214
+    ],
+    "coverage": 0.4399956597222222,
+    "target_anchor": {
+      "x": 45,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nChu kỳ bánh quay chụp stroboscope\nDấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n0 s\nBắt đầu\nB\n460 s\nMốc giữa\nC\n920 s\nMốc cuối\nÔ cần đọc\n{target} s/vòng\nViệc cần làm\nTính số vòng đầy đủ trong 920 giây khi\ngiả định chu kỳ ổn định. Chỉ ra phần dư\nnếu khoảng đo không chứa trọn vòng.\nĐối chiếu phép đo hoặc bản ghi\nĐồng hồ bắt đầu ở lần dấu trắng đi qua cửa. Cần giữ mốc kết thúc dùng cùng vị trí để kiểm\nmột bảng khác.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      34,
+      384,
+      418
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chu kỳ bánh quay chụp stroboscope",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        65,
+        626,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1140,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        637,
+        249,
+        651,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 s",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        249,
+        852,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bắt đầu",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        246,
+        1103,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        650,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "460 s",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        823,
+        287,
+        878,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc giữa",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        285,
+        1116,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        650,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "920 s",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        325,
+        878,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc cuối",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        323,
+        1113,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        46,
+        176,
+        153,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": " s/vòng",
+      "x": 95,
+      "baseline_y": 238,
+      "bbox": [
+        104,
+        218,
+        184,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính số vòng đầy đủ trong 920 giây khi",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        44,
+        309,
+        551,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giả định chu kỳ ổn định. Chỉ ra phần dư",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        46,
+        343,
+        553,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nếu khoảng đo không chứa trọn vòng.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        47,
+        379,
+        535,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đồng hồ bắt đầu ở lần dấu trắng đi qua cửa. Cần giữ mốc kết thúc dùng cùng vị trí để kiểm",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        45,
+        466,
+        1188,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một bảng khác.",
+      "x": 45,
+      "baseline_y": 521,
+      "bbox": [
+        47,
+        501,
+        238,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

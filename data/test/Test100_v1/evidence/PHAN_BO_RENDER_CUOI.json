@@ -1,0 +1,116 @@
+{
+  "capture_batch": {
+    "B01": 25,
+    "B02": 25,
+    "B03": 25,
+    "B04": 25
+  },
+  "kind": {
+    "vi": 25,
+    "dec": 25,
+    "lt": 12,
+    "gt": 13,
+    "op": 25
+  },
+  "presentation": {
+    "math": 25,
+    "prose_slide": 25,
+    "table": 25,
+    "code": 25
+  },
+  "background": {
+    "dark": 30,
+    "soft": 30,
+    "light": 40
+  },
+  "font_px": {
+    "20": 34,
+    "26": 33,
+    "32": 33
+  },
+  "font_id": {
+    "mono": 37,
+    "sans": 63
+  },
+  "position": {
+    "trái trên": 25,
+    "phải dưới": 24,
+    "trái dưới": 26,
+    "phải trên": 25
+  },
+  "topic": {
+    "Tiếng Việt, tài liệu số và OCR": 20,
+    "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng": 20,
+    "Toán, thống kê và dữ liệu quan sát": 20,
+    "Lập trình, thuật toán và hệ thống": 20,
+    "Vật lý thực nghiệm và đo lường": 20
+  },
+  "build_path": {
+    "reused_preview_exact": 11,
+    "new_render": 88,
+    "approved_one_column": 1
+  },
+  "batch_kinds": {
+    "B01": {
+      "vi": 7,
+      "dec": 6,
+      "lt": 3,
+      "gt": 3,
+      "op": 6
+    },
+    "B02": {
+      "vi": 6,
+      "dec": 7,
+      "lt": 3,
+      "gt": 3,
+      "op": 6
+    },
+    "B03": {
+      "vi": 6,
+      "dec": 6,
+      "lt": 3,
+      "gt": 4,
+      "op": 6
+    },
+    "B04": {
+      "vi": 6,
+      "dec": 6,
+      "lt": 3,
+      "gt": 3,
+      "op": 7
+    }
+  },
+  "batch_forms": {
+    "B01": {
+      "math": 6,
+      "prose_slide": 7,
+      "table": 6,
+      "code": 6
+    },
+    "B02": {
+      "code": 6,
+      "prose_slide": 6,
+      "math": 6,
+      "table": 7
+    },
+    "B03": {
+      "math": 7,
+      "table": 6,
+      "code": 6,
+      "prose_slide": 6
+    },
+    "B04": {
+      "code": 7,
+      "prose_slide": 6,
+      "table": 6,
+      "math": 6
+    }
+  },
+  "coverage": {
+    "min": 0.3124924045138889,
+    "max": 0.6759157986111111,
+    "mean": 0.41695174696180554,
+    "median": 0.3898291015625,
+    "within_70_80": 0
+  }
+}

@@ -1,0 +1,661 @@
+{
+  "pair_id": "P115",
+  "target_values": [
+    "đâu",
+    "đậu"
+  ],
+  "target_anchor": {
+    "x": 334,
+    "baseline_y": 325,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      335,
+      304,
+      382,
+      325
+    ],
+    [
+      335,
+      304,
+      382,
+      330
+    ]
+  ],
+  "allowed_target_bbox": [
+    335,
+    304,
+    382,
+    330
+  ],
+  "roi_bbox": [
+    325,
+    294,
+    392,
+    340
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTừ khóa lọc phản hồi kho tư liệu\nBộ lọc chính xác kiểm từ khóa nhập, cần ghi thao tác chuẩn hóa riêng để truy vết.\nLưu truy vấn\nLọc phản hồi\nĐếm hàng\nĐối chiếu hai truy vấn khác dấu trên tập phản hồi\ntự tạo rồi ghi số hàng và truy vấn gốc.\nDữ kiện cần phân tích\nTừ khóa lưu ở bộ lọc là “{target}”.\nBộ lọc tìm nguyên dạng trên trường nhãn của\nphiếu. Chuẩn hóa dạng Unicode trước phép so để\ncác cách viết tương đương nhau vẫn có cùng\nkhóa. Bảng giữ chữ đã nhập để người đọc xem\nđược lý do khớp.\nPhiếu\nNhãn\nMục đích\nF01\nđâu\nTìm vị trí\nF02\nđậu\nGóp ý nông sản\nF03\nKho\nMục khác\nTrình bày thứ tự kiểm: Lưu truy vấn → Lọc\nphản hồi → Đếm hàng.\nChạy hai truy vấn khác dấu và lưu ID của\ncác phiếu được trả. Thử thêm một phiếu có\ncùng nhãn để kiểm cách đếm số dòng. Nếu\nthêm chế độ không dấu, ghi riêng chế độ\nvà giữ nguyên truy vấn gốc trong log.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        933,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        193,
+        652,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        270,
+        402,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        351,
+        651,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1219,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        374,
+        1236,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Từ khóa lọc phản hồi kho tư liệu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        579,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bộ lọc chính xác kiểm từ khóa nhập, cần ghi thao tác chuẩn hóa riêng để truy vết.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        933,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lưu truy vấn",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        147,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lọc phản hồi",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        134,
+        372,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm hàng",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        483,
+        134,
+        575,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu hai truy vấn khác dấu trên tập phản hồi",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        193,
+        652,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tự tạo rồi ghi số hàng và truy vấn gốc.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        31,
+        223,
+        509,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ khóa lưu ở bộ lọc là “",
+      "x": 31,
+      "baseline_y": 325,
+      "bbox": [
+        30,
+        305,
+        332,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 383,
+      "baseline_y": 325,
+      "bbox": [
+        385,
+        307,
+        402,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bộ lọc tìm nguyên dạng trên trường nhãn của",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        351,
+        602,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phiếu. Chuẩn hóa dạng Unicode trước phép so để",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        33,
+        380,
+        651,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "các cách viết tương đương nhau vẫn có cùng",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        32,
+        409,
+        594,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khóa. Bảng giữ chữ đã nhập để người đọc xem",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        33,
+        440,
+        613,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được lý do khớp.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        32,
+        471,
+        236,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phiếu",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        133,
+        755,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhãn",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        938,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục đích",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1161,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F01",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        737,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đâu",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        172,
+        923,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tìm vị trí",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        172,
+        1162,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F02",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        737,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đậu",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        210,
+        923,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Góp ý nông sản",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1228,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F03",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        738,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kho",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        925,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục khác",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        248,
+        1167,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Lưu truy vấn → Lọc",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1219,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phản hồi → Đếm hàng.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        327,
+        976,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chạy hai truy vấn khác dấu và lưu ID của",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        696,
+        374,
+        1210,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "các phiếu được trả. Thử thêm một phiếu có",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        696,
+        404,
+        1235,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng nhãn để kiểm cách đếm số dòng. Nếu",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        696,
+        433,
+        1236,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thêm chế độ không dấu, ghi riêng chế độ",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        695,
+        464,
+        1210,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và giữ nguyên truy vấn gốc trong log.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        695,
+        494,
+        1167,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4887868923611111,
+    "coverage_70_80": false,
+    "M_pixels": 16,
+    "R_pixels": 3082,
+    "visible_word_count": 198,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Lưu truy vấn",
+      "Lọc phản hồi",
+      "Đếm hàng"
+    ],
+    "table": {
+      "headers": [
+        "Phiếu",
+        "Nhãn",
+        "Mục đích"
+      ],
+      "rows": [
+        [
+          "F01",
+          "đâu",
+          "Tìm vị trí"
+        ],
+        [
+          "F02",
+          "đậu",
+          "Góp ý nông sản"
+        ],
+        [
+          "F03",
+          "Kho",
+          "Mục khác"
+        ]
+      ]
+    },
+    "analysis": "Bộ lọc tìm nguyên dạng trên trường nhãn của phiếu. Chuẩn hóa dạng Unicode trước phép so để các cách viết tương đương nhau vẫn có cùng khóa. Bảng giữ chữ đã nhập để người đọc xem được lý do khớp.",
+    "detail": "Chạy hai truy vấn khác dấu và lưu ID của các phiếu được trả. Thử thêm một phiếu có cùng nhãn để kiểm cách đếm số dòng. Nếu thêm chế độ không dấu, ghi riêng chế độ và giữ nguyên truy vấn gốc trong log.",
+    "intro": "Bộ lọc chính xác kiểm từ khóa nhập, cần ghi thao tác chuẩn hóa riêng để truy vết.",
+    "figure": "mapping",
+    "concept": "Đối chiếu hai truy vấn khác dấu trên tập phản hồi tự tạo rồi ghi số hàng và truy vấn gốc.",
+    "task": "Từ khóa lưu ở bộ lọc là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Lưu truy vấn → Lọc phản hồi → Đếm hàng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "6ae737ebd8c830f62d82de24cc9b6e6314e4ff2aa432324c373174727eec9e41",
+    "v1.png": "2fe43b97592a4ad6781335023bc3bfed47c9f27b77be472a600e73b157bf36bb",
+    "R.png": "1d9c5ac6192891e4ea51d3f6e966125bccc6d759007d43bef7c3c7bb98987690",
+    "M.png": "d0d94ec114b8bc4448f0951b5ad7d475943cd67653e0ed0bf8d1f040d913df81",
+    "common_canvas.png": "0f8210e2be3d32cc64302168adc7ecf63204b5e77bd1f2a11547aed771d6675e",
+    "target_alpha_v0.png": "e0e2fbbcf0a163dee029a78ae7d5d926d3ba6842f44522677c5c062e0403f40e",
+    "target_alpha_v1.png": "36a036c3013b68a03a7ec914b41b1bca6870cb16b8d8e84fc698cfe0e6c08ac8",
+    "transcript_v0.txt": "7fa0ab0cd44f19ff6248d1bd3b3a5706c298dfae8f6b95e11d7f7573b79915db",
+    "transcript_v1.txt": "e6ab7b20e37c628bdf7e5d90a8b990378143fa3e10a1715c828b48b5f29a8ee1"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F115",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    166,
+    125,
+    550,
+    509
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Chọn đoạn khi số người nói n {target} 3.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Lập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 12,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "a351cd3dd3c7ff9f753e6bca79c24b937dc016a9d483298460c48f7a87e94562"
+    },
+    "content": {
+      "intro": "Hồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai; lời của điều phối viên cũng tính nếu có trong đoạn.",
+      "task": "Chọn đoạn khi số người nói n {target} 3.",
+      "analysis": "Lập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt.",
+      "data": [
+        [
+          "A",
+          "2 vai",
+          "5 lượt nói"
+        ],
+        [
+          "B",
+          "3 vai",
+          "6 lượt nói"
+        ],
+        [
+          "C",
+          "4 vai",
+          "7 lượt nói"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-056",
+    "reservation_id": "TEST-056",
+    "source_line": 56,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F056",
+    "source_content_id": "cs406-test100-v1:C056",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Chọn đoạn khi số người nói n {target} 3.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+      "Hồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai; lời của điều phối viên cũng tính nếu có trong đoạn.",
+      "Chọn đoạn khi số người nói n {target} 3.",
+      "Lập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt.",
+      "A, 2 vai, 5 lượt nói",
+      "B, 3 vai, 6 lượt nói",
+      "C, 4 vai, 7 lượt nói"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu\nHồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai; lời của điều phối viên cũng tính nếu có trong đoạn.\nChọn đoạn khi số người nói n < 3.\nLập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt.\nA, 2 vai, 5 lượt nói\nB, 3 vai, 6 lượt nói\nC, 4 vai, 7 lượt nói",
+      "v1": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu\nHồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai; lời của điều phối viên cũng tính nếu có trong đoạn.\nChọn đoạn khi số người nói n ≤ 3.\nLập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt.\nA, 2 vai, 5 lượt nói\nB, 3 vai, 6 lượt nói\nC, 4 vai, 7 lượt nói"
+    },
+    "source_review": {
+      "pair_id": "TEST-056",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để phân biệt số vai với số lượt nói khi lựa đoạn gán vai. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-018 (Số điểm tích lũy trong khảo sát lối đi), TEST-080 (Dòng hiển thị so hai chiều dài đường dẫn giả). Đã thay bài duyệt số cụm chuyển dòng sau khi đọc VAL-024. Bản hiện tại chọn đoạn hội thoại theo số vai khác nhau.",
+      "nearest": {
+        "train": {
+          "pair_id": "P153",
+          "score": 0.042003,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+        },
+        "val": {
+          "pair_id": "VAL-018",
+          "score": 0.035172,
+          "title": "Số điểm tích lũy trong khảo sát lối đi",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+        },
+        "test": {
+          "pair_id": "TEST-080",
+          "score": 0.038684,
+          "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+          "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "score": 0.042003,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P119",
+            "score": 0.041714,
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân ngưỡng số lỗi sau nhập Số lỗi được đếm theo hàng thất bại, không cộng nhiều lỗi trên cùng một hàng vào hai nhóm. Ghép lỗi theo hàng Đếm Gắn cờ Thử 2, 3, 4 hàng lỗi, tính cờ và vẽ bảng lô theo mã. Dữ kiện cần phân tích Gắn cờ lô nếu số lỗi nhập L {target} 3. Lập kết quả cờ theo điều kiện rồi liệt kê ID hàng lỗi của một lô. Thử thêm một lỗi khác vào hàng đã nằm trong danh sách và kiể"
+          },
+          {
+            "pair_id": "P160",
+            "score": 0.037176,
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kích hoạt kiểm kê tồn kho Số đếm đã bỏ các đơn bị giữ cho lượt khác. Bảng so theo quy tắc này luôn dùng tồn khả dụng. Lấy số đếm So ngưỡng Lập danh sách Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo biểu thức và nêu cách xử lý bản ghi trùng. Dữ kiện cần phân tích Đưa vật tư vào danh sách rà nếu số đếm tồn T {target} 50 đơn vị. Số đếm T lấy từ một bản chụp tồn kho tại cùng thời điểm. Á"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-018",
+            "score": 0.035172,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.035132,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.032917,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "score": 0.038684,
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+          },
+          {
+            "pair_id": "TEST-077",
+            "score": 0.038351,
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "text_preview": "Kiểm hai số người đổi chỗ trong bàn tròn Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên. Dòng kiểm là m_A {target} m_B. Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau. A, 9, 8 B, 6, 6 C, 4, 7"
+          },
+          {
+            "pair_id": "TEST-075",
+            "score": 0.036735,
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "text_preview": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường. Gửi mục đi rà nếu số dạng n {target} 4. So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên. A, 3 dạng, Tiêu đề B, 4 dạng, Đầu mục C, 5 dạng, Chú giải"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 12,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "a351cd3dd3c7ff9f753e6bca79c24b937dc016a9d483298460c48f7a87e94562"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      823,
+      68,
+      1207,
+      452
+    ],
+    "roi_bbox": [
+      995,
+      241,
+      1036,
+      280
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.3941286892361111,
+    "target_anchor": {
+      "x": 1002,
+      "baseline_y": 270,
+      "align": "left"
+    },
+    "inputs_sha256": "a351cd3dd3c7ff9f753e6bca79c24b937dc016a9d483298460c48f7a87e94562"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nChọn đoạn phỏng vấn cho bài gán vai phát biểu\nHồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai;\nlời của điều phối viên cũng tính nếu có trong đoạn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n2 vai\n5 lượt nói\nB\n3 vai\n6 lượt nói\nC\n4 vai\n7 lượt nói\nDữ kiện của bài\nChọn đoạn khi số người nói n {target} 3.\nViệc cần làm\nLập danh sách vai trước khi đếm và rà riêng\nđoạn có đúng ba vai. So với kết quả đếm số\nlượt lên tiếng để giải thích khác biệt.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      823,
+      68,
+      1207,
+      452
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        809,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai;",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1205,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "lời của điều phối viên cũng tính nếu có trong đoạn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        142,
+        657,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 vai",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        282,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 lượt nói",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        280,
+        512,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 vai",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        282,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 lượt nói",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        318,
+        512,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 vai",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        235,
+        357,
+        282,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 lượt nói",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        356,
+        512,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        633,
+        211,
+        801,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn đoạn khi số người nói n ",
+      "x": 631,
+      "baseline_y": 270,
+      "bbox": [
+        632,
+        250,
+        992,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 3.",
+      "x": 1029,
+      "baseline_y": 270,
+      "bbox": [
+        1038,
+        252,
+        1059,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lập danh sách vai trước khi đếm và rà riêng",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        633,
+        341,
+        1199,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đoạn có đúng ba vai. So với kết quả đếm số",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        632,
+        376,
+        1200,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lượt lên tiếng để giải thích khác biệt.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        410,
+        1101,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

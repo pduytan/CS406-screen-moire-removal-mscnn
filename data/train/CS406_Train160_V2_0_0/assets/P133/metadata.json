@@ -1,0 +1,700 @@
+{
+  "pair_id": "P133",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 194,
+    "baseline_y": 275,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      195,
+      267,
+      203,
+      269
+    ],
+    [
+      196,
+      263,
+      214,
+      270
+    ]
+  ],
+  "allowed_target_bbox": [
+    195,
+    263,
+    214,
+    270
+  ],
+  "roi_bbox": [
+    185,
+    253,
+    224,
+    280
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKiểm hệ hai hàm khả năng\nMột dữ kiện bất khả dĩ có thể cho khả năng bằng không trong mô hình, nhưng hai khả năng bằng nhau có thể\ncùng dương.\nCố định quan sát\nTính hai khả năng\nĐối chiếu\nDữ kiện cần phân tích\nXét giá trị L₁ {target} L₂ = 0 trong một mô hình rời rạc.\nTrình bày thứ tự kiểm: Cố định quan sát → Tính\nhai khả năng → Đối chiếu.\nCa B có thể xuất hiện khi quan sát nằm ngoài\nmiền hỗ trợ của cả hai mô hình. Tách tình huống\nđó khi giải thích sức phân biệt giữa hai giả thuyết.\nKhi cần so mô hình từ nhiều mẫu độc lập, ghi rõ\nquy tắc gộp và giữ nguyên tập quan sát cho cả\nhai mô hình.\nCa\nL₁\nL₂\nA\n0.25\n0.25\nB\n0\n0\nC\n0.20\n0.10\nThử 0.25 và 0.25, rồi 0 và 0. Phân biệt điều\nkiện bằng nhau với điều kiện bất khả dĩ\ntheo cả hai mô hình.\nTại mỗi dòng, hai giá trị là xác suất của\ncùng quan sát theo hai giả thuyết rời rạc.\nChọn biểu thức của đề và áp vào từng\ndòng. Với biểu thức hiệu, giữ dấu khi tính.\nVới chuỗi đẳng thức, kiểm cả hai quan hệ.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1241,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        151,
+        668,
+        188
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        220,
+        636,
+        280
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        300,
+        618,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        377,
+        659,
+        548
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        324,
+        1236,
+        404
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        429,
+        1220,
+        576
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Kiểm hệ hai hàm khả năng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        489,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một dữ kiện bất khả dĩ có thể cho khả năng bằng không trong mô hình, nhưng hai khả năng bằng nhau có thể",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1241,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cùng dương.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        112,
+        166,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cố định quan sát",
+      "x": 35,
+      "baseline_y": 176,
+      "bbox": [
+        36,
+        161,
+        186,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính hai khả năng",
+      "x": 259,
+      "baseline_y": 176,
+      "bbox": [
+        258,
+        162,
+        417,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 483,
+      "baseline_y": 176,
+      "bbox": [
+        483,
+        161,
+        566,
+        176
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 239,
+      "bbox": [
+        33,
+        220,
+        271,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét giá trị L₁ ",
+      "x": 31,
+      "baseline_y": 275,
+      "bbox": [
+        31,
+        255,
+        185,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " L₂ = 0 trong một mô hình rời rạc.",
+      "x": 216,
+      "baseline_y": 275,
+      "bbox": [
+        226,
+        255,
+        636,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Cố định quan sát → Tính",
+      "x": 31,
+      "baseline_y": 321,
+      "bbox": [
+        30,
+        300,
+        618,
+        326
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai khả năng → Đối chiếu.",
+      "x": 31,
+      "baseline_y": 351,
+      "bbox": [
+        33,
+        331,
+        353,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca B có thể xuất hiện khi quan sát nằm ngoài",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        32,
+        377,
+        600,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "miền hỗ trợ của cả hai mô hình. Tách tình huống",
+      "x": 31,
+      "baseline_y": 428,
+      "bbox": [
+        33,
+        406,
+        639,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đó khi giải thích sức phân biệt giữa hai giả thuyết.",
+      "x": 31,
+      "baseline_y": 458,
+      "bbox": [
+        32,
+        438,
+        659,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi cần so mô hình từ nhiều mẫu độc lập, ghi rõ",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        33,
+        466,
+        630,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quy tắc gộp và giữ nguyên tập quan sát cho cả",
+      "x": 31,
+      "baseline_y": 518,
+      "bbox": [
+        32,
+        497,
+        622,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai mô hình.",
+      "x": 31,
+      "baseline_y": 548,
+      "bbox": [
+        33,
+        528,
+        185,
+        548
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 701,
+      "baseline_y": 177,
+      "bbox": [
+        702,
+        162,
+        726,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L₁",
+      "x": 887,
+      "baseline_y": 177,
+      "bbox": [
+        888,
+        162,
+        905,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L₂",
+      "x": 1073,
+      "baseline_y": 177,
+      "bbox": [
+        1074,
+        162,
+        1091,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 215,
+      "bbox": [
+        701,
+        200,
+        715,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.25",
+      "x": 887,
+      "baseline_y": 215,
+      "bbox": [
+        888,
+        200,
+        930,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.25",
+      "x": 1073,
+      "baseline_y": 215,
+      "bbox": [
+        1074,
+        200,
+        1116,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 253,
+      "bbox": [
+        702,
+        238,
+        714,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 253,
+      "bbox": [
+        888,
+        238,
+        899,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 253,
+      "bbox": [
+        1074,
+        238,
+        1085,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 291,
+      "bbox": [
+        702,
+        276,
+        714,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.20",
+      "x": 887,
+      "baseline_y": 291,
+      "bbox": [
+        888,
+        276,
+        931,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.10",
+      "x": 1073,
+      "baseline_y": 291,
+      "bbox": [
+        1074,
+        276,
+        1117,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thử 0.25 và 0.25, rồi 0 và 0. Phân biệt điều",
+      "x": 695,
+      "baseline_y": 344,
+      "bbox": [
+        694,
+        324,
+        1236,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiện bằng nhau với điều kiện bất khả dĩ",
+      "x": 695,
+      "baseline_y": 374,
+      "bbox": [
+        697,
+        353,
+        1190,
+        379
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "theo cả hai mô hình.",
+      "x": 695,
+      "baseline_y": 404,
+      "bbox": [
+        695,
+        384,
+        950,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tại mỗi dòng, hai giá trị là xác suất của",
+      "x": 695,
+      "baseline_y": 451,
+      "bbox": [
+        694,
+        429,
+        1188,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng quan sát theo hai giả thuyết rời rạc.",
+      "x": 695,
+      "baseline_y": 481,
+      "bbox": [
+        696,
+        461,
+        1213,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chọn biểu thức của đề và áp vào từng",
+      "x": 695,
+      "baseline_y": 511,
+      "bbox": [
+        696,
+        490,
+        1171,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng. Với biểu thức hiệu, giữ dấu khi tính.",
+      "x": 695,
+      "baseline_y": 541,
+      "bbox": [
+        696,
+        520,
+        1219,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với chuỗi đẳng thức, kiểm cả hai quan hệ.",
+      "x": 695,
+      "baseline_y": 571,
+      "bbox": [
+        695,
+        549,
+        1220,
+        576
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.6031282552083334,
+    "coverage_70_80": false,
+    "M_pixels": 76,
+    "R_pixels": 1053,
+    "visible_word_count": 230,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      409,
+      432
+    ],
+    "body_start": 151
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Cố định quan sát",
+      "Tính hai khả năng",
+      "Đối chiếu"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "L₁",
+        "L₂"
+      ],
+      "rows": [
+        [
+          "A",
+          "0.25",
+          "0.25"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "0.20",
+          "0.10"
+        ]
+      ]
+    },
+    "analysis": "Tại mỗi dòng, hai giá trị là xác suất của cùng quan sát theo hai giả thuyết rời rạc. Chọn biểu thức của đề và áp vào từng dòng. Với biểu thức hiệu, giữ dấu khi tính. Với chuỗi đẳng thức, kiểm cả hai quan hệ.",
+    "detail": "Ca B có thể xuất hiện khi quan sát nằm ngoài miền hỗ trợ của cả hai mô hình. Tách tình huống đó khi giải thích sức phân biệt giữa hai giả thuyết. Khi cần so mô hình từ nhiều mẫu độc lập, ghi rõ quy tắc gộp và giữ nguyên tập quan sát cho cả hai mô hình.",
+    "intro": "Một dữ kiện bất khả dĩ có thể cho khả năng bằng không trong mô hình, nhưng hai khả năng bằng nhau có thể cùng dương.",
+    "figure": "mapping",
+    "concept": "Thử 0.25 và 0.25, rồi 0 và 0. Phân biệt điều kiện bằng nhau với điều kiện bất khả dĩ theo cả hai mô hình.",
+    "task": "Xét giá trị L₁ {target} L₂ = 0 trong một mô hình rời rạc.",
+    "practice": "Trình bày thứ tự kiểm: Cố định quan sát → Tính hai khả năng → Đối chiếu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "ed6f3856e5c8a9f411e4694f056f1470bf116e87a6078f2e60d2b68ca2083e50",
+    "v1.png": "a2c1fb61129e74b0cc03bf01b3120cd8abc7e4fce49aaef9267f6682322a4659",
+    "R.png": "8ee2e7742b197d12e9c16435bcebaf22631d59d14df862c07de880990dfc1dcc",
+    "M.png": "88a37cb751e1ddd440476ccf84321e6e485359bcf528b22b5516cc3e2ec3a06d",
+    "common_canvas.png": "cb986fc11dbc93bab18a834f0a2b0590bdecee79d494ae0e5f8bfee55f067308",
+    "target_alpha_v0.png": "2cfa07424fc1492bc486e067a5926715491582a6a62e79c1aab84656dd29c301",
+    "target_alpha_v1.png": "8db08abfc4d6f68cb62d0e0fac140a1cc6bacee9f48cfc9e9cddae89b7bc889c",
+    "transcript_v0.txt": "423d8eebc91da7b8493b3fdaf01787c0a210733951d6b36d4b6b01c2b8690eb7",
+    "transcript_v1.txt": "fd5107020bce32c50cd7dc4177d0a29a74db938b0e324ea09ad21dd9b7717c3b"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F133",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    12,
+    74,
+    396,
+    458
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

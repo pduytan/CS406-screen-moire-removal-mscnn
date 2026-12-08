@@ -1,0 +1,723 @@
+{
+  "pair_id": "P111",
+  "target_values": [
+    "5.5",
+    "55"
+  ],
+  "target_anchor": {
+    "x": 363,
+    "baseline_y": 311,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      365,
+      287,
+      418,
+      311
+    ],
+    [
+      365,
+      287,
+      399,
+      311
+    ]
+  ],
+  "allowed_target_bbox": [
+    365,
+    287,
+    418,
+    311
+  ],
+  "roi_bbox": [
+    355,
+    277,
+    428,
+    321
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNgưỡng chiều rộng dấu khi căn bbox\nBBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel.\nfrom math import floor, ceil\ndef cover_pixels(x, width):\n    return floor(x), ceil(x + width)\nĐọc tọa độ thực\nBao ngoài\nĐếm pixel\nBề rộng vùng phân tích là {target} px trên ảnh đã\nquy đổi.\nTọa độ sau phép quy đổi thường là số thực.\nLấy chiều rộng để tính mép phải trong cùng hệ\ntọa độ rồi mới làm tròn hai mép. Khung pixel\ndùng quy ước nửa mở nên chiều rộng bằng\nhiệu hai cận nguyên.\nTrình bày thứ tự kiểm: Đọc tọa độ thực → Bao\nngoài → Đếm pixel.\nThành phần\nGiá trị\nQuy ước\nMép trái\n10.25 px\nLàm tròn xuống\nMép phải\nTrái + rộng\nLàm tròn lên\nKhung pixel\nTự tính\nNửa mở\nCho mép trái x = 10.25 px. Tính mép phải rồi\nlàm tròn mép trái xuống và mép phải lên. Tính\nchiều rộng pixel của khung thu được.\nĐối chiếu vị trí nét đầu và nét cuối với khung\nđã bao. Nếu khung chạm biên ảnh, ghi thao\ntác chặn cận thành bước riêng. Thử tính bằng\ncách làm tròn chiều rộng trước để giải thích vì\nsao có thể bỏ mất pixel ở một phía.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1039,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        424,
+        197
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        216,
+        626,
+        253
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        287,
+        611,
+        346
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        367,
+        621,
+        513
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        534,
+        599,
+        590
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        297,
+        1236,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        404,
+        1233,
+        549
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Ngưỡng chiều rộng dấu khi căn bbox",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        665,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1039,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "from math import floor, ceil",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        338,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "def cover_pixels(x, width):",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        32,
+        155,
+        324,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return floor(x), ceil(x + width)",
+      "x": 31,
+      "baseline_y": 194,
+      "bbox": [
+        76,
+        180,
+        424,
+        197
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc tọa độ thực",
+      "x": 35,
+      "baseline_y": 241,
+      "bbox": [
+        35,
+        227,
+        177,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bao ngoài",
+      "x": 245,
+      "baseline_y": 241,
+      "bbox": [
+        246,
+        227,
+        333,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm pixel",
+      "x": 455,
+      "baseline_y": 241,
+      "bbox": [
+        455,
+        226,
+        546,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bề rộng vùng phân tích là ",
+      "x": 31,
+      "baseline_y": 311,
+      "bbox": [
+        33,
+        291,
+        354,
+        316
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " px trên ảnh đã",
+      "x": 420,
+      "baseline_y": 311,
+      "bbox": [
+        430,
+        291,
+        611,
+        316
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quy đổi.",
+      "x": 31,
+      "baseline_y": 341,
+      "bbox": [
+        32,
+        320,
+        130,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tọa độ sau phép quy đổi thường là số thực.",
+      "x": 31,
+      "baseline_y": 388,
+      "bbox": [
+        30,
+        367,
+        572,
+        393
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lấy chiều rộng để tính mép phải trong cùng hệ",
+      "x": 31,
+      "baseline_y": 418,
+      "bbox": [
+        33,
+        397,
+        621,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tọa độ rồi mới làm tròn hai mép. Khung pixel",
+      "x": 31,
+      "baseline_y": 448,
+      "bbox": [
+        31,
+        428,
+        588,
+        453
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng quy ước nửa mở nên chiều rộng bằng",
+      "x": 31,
+      "baseline_y": 478,
+      "bbox": [
+        32,
+        457,
+        570,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hiệu hai cận nguyên.",
+      "x": 31,
+      "baseline_y": 508,
+      "bbox": [
+        33,
+        488,
+        292,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc tọa độ thực → Bao",
+      "x": 31,
+      "baseline_y": 555,
+      "bbox": [
+        30,
+        534,
+        599,
+        560
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngoài → Đếm pixel.",
+      "x": 31,
+      "baseline_y": 585,
+      "bbox": [
+        33,
+        565,
+        269,
+        590
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thành phần",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        133,
+        779,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        907,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy ước",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1133,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mép trái",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        172,
+        741,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10.25 px",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        936,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Làm tròn xuống",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        171,
+        1207,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mép phải",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        210,
+        751,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trái + rộng",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        846,
+        210,
+        958,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Làm tròn lên",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1175,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung pixel",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        779,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự tính",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        846,
+        248,
+        916,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nửa mở",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1129,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cho mép trái x = 10.25 px. Tính mép phải rồi",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        656,
+        297,
+        1220,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "làm tròn mép trái xuống và mép phải lên. Tính",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        657,
+        327,
+        1236,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiều rộng pixel của khung thu được.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        656,
+        357,
+        1120,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu vị trí nét đầu và nét cuối với khung",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        655,
+        404,
+        1217,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đã bao. Nếu khung chạm biên ảnh, ghi thao",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        434,
+        1204,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tác chặn cận thành bước riêng. Thử tính bằng",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        655,
+        463,
+        1227,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cách làm tròn chiều rộng trước để giải thích vì",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        656,
+        493,
+        1233,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sao có thể bỏ mất pixel ở một phía.",
+      "x": 655,
+      "baseline_y": 544,
+      "bbox": [
+        656,
+        523,
+        1096,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5671549479166667,
+    "coverage_70_80": false,
+    "M_pixels": 355,
+    "R_pixels": 3212,
+    "visible_word_count": 232,
+    "drawn_text_runs": 39,
+    "table_cells": 12,
+    "column_heights": [
+      473,
+      432
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc tọa độ thực",
+      "Bao ngoài",
+      "Đếm pixel"
+    ],
+    "table": {
+      "headers": [
+        "Thành phần",
+        "Giá trị",
+        "Quy ước"
+      ],
+      "rows": [
+        [
+          "Mép trái",
+          "10.25 px",
+          "Làm tròn xuống"
+        ],
+        [
+          "Mép phải",
+          "Trái + rộng",
+          "Làm tròn lên"
+        ],
+        [
+          "Khung pixel",
+          "Tự tính",
+          "Nửa mở"
+        ]
+      ]
+    },
+    "analysis": "Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải trong cùng hệ tọa độ rồi mới làm tròn hai mép. Khung pixel dùng quy ước nửa mở nên chiều rộng bằng hiệu hai cận nguyên.",
+    "detail": "Đối chiếu vị trí nét đầu và nét cuối với khung đã bao. Nếu khung chạm biên ảnh, ghi thao tác chặn cận thành bước riêng. Thử tính bằng cách làm tròn chiều rộng trước để giải thích vì sao có thể bỏ mất pixel ở một phía.",
+    "intro": "BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel.",
+    "figure": "mapping",
+    "concept": "Cho mép trái x = 10.25 px. Tính mép phải rồi làm tròn mép trái xuống và mép phải lên. Tính chiều rộng pixel của khung thu được.",
+    "task": "Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi.",
+    "practice": "Trình bày thứ tự kiểm: Đọc tọa độ thực → Bao ngoài → Đếm pixel.",
+    "code": "from math import floor, ceil\ndef cover_pixels(x, width):\n    return floor(x), ceil(x + width)\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "97c393a98e03bd471d9470f032852ee86d18cdf297928fd467a2465e585a24ca",
+    "v1.png": "94228445589ef11f4523b19cafac9ae14eb482bbdb084a5d76049acbce501e6c",
+    "R.png": "19c9489eb72e4ba972e28c8d1cbd979a3f6ce6763b2066d7636e5c121ce94908",
+    "M.png": "b123d21fd53f8819e4b3ab76be0f3f493217408f00fbdae28da39438dca9cb2f",
+    "common_canvas.png": "04f90bf9b92abc4d0090f543ba94111a99907e456e906d48ceebc4c0ece437fa",
+    "target_alpha_v0.png": "ec8e82ef965c241ebb5d43ff1a2d33fe84392400ba20d5a07f4f9e72f2a12c5c",
+    "target_alpha_v1.png": "e04c162afd088e56273a358feeb1e8ff66c8b8484a1a7f4323deb634aac56b9a",
+    "transcript_v0.txt": "26e00bf40e1ee5b96040d540233765a1e8a89c646141bb291554b058f89bf8e3",
+    "transcript_v1.txt": "7f8f83fb02ae3036ffd9632a8c4cabc1439e0ee3e1283b1d19564b4d487512ad"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F111",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    199,
+    107,
+    583,
+    491
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

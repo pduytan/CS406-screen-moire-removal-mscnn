@@ -1,0 +1,666 @@
+{
+  "pair_id": "P051",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 1055,
+    "baseline_y": 466,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1056,
+      453,
+      1066,
+      464
+    ],
+    [
+      1056,
+      454,
+      1066,
+      467
+    ]
+  ],
+  "allowed_target_bbox": [
+    1056,
+    453,
+    1066,
+    467
+  ],
+  "roi_bbox": [
+    1046,
+    443,
+    1076,
+    477
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTập mức của đa thức một biến\nĐánh giá đa thức tại từng ứng viên, rồi mới đối chiếu bất đẳng thức ở dòng điều kiện.\nq(x) = x²\nx\nCác điểm đánh dấu trên đồ thị là giá trị của đa\nthức tại các số nguyên. Với q(x)=x², tính giá trị\ntrên cả bảy số nguyên trong miền. Hai số đối\nnhau cho cùng giá trị nên tiện kiểm lại bảng.\nSau khi tính q(x), dùng dòng điều kiện để đánh\ndấu từng x. Tách đầu ra tập x khỏi tập các giá\ntrị q(x) đã đạt. Nhấn mạnh hai điểm bằng mốc\n4 đều cần xử lý theo biến thể đang đọc.\nx\nq(x)\nXét\n−3\n9\nTự quyết\n−2\n4\nĐúng mốc\n0\n0\nTự quyết\n2\n4\nĐúng mốc\nDùng q(x)=x² và miền x từ −3 đến 3. Phân\nbiệt q(x) với x ở trường hợp bằng 4.\nDữ kiện cần phân tích\nXét nghiệm x nguyên thỏa q(x) {target} 4.\nTrình bày thứ tự kiểm: Tính q(x) → So ngưỡng\n→ Ghi tập.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        968,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        70,
+        138,
+        610,
+        269
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        294,
+        620,
+        410
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        431,
+        620,
+        547
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        314
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        335,
+        1192,
+        390
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        412,
+        1097,
+        471
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        492,
+        1223,
+        548
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tập mức của đa thức một biến",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        554,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Đánh giá đa thức tại từng ứng viên, rồi mới đối chiếu bất đẳng thức ở dòng điều kiện.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        83,
+        968,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "q(x) = x²",
+      "x": 74,
+      "baseline_y": 155,
+      "bbox": [
+        75,
+        141,
+        157,
+        159
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "x",
+      "x": 600,
+      "baseline_y": 252,
+      "bbox": [
+        600,
+        242,
+        610,
+        252
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Các điểm đánh dấu trên đồ thị là giá trị của đa",
+      "x": 31,
+      "baseline_y": 315,
+      "bbox": [
+        32,
+        294,
+        614,
+        320
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thức tại các số nguyên. Với q(x)=x², tính giá trị",
+      "x": 31,
+      "baseline_y": 345,
+      "bbox": [
+        31,
+        325,
+        620,
+        350
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trên cả bảy số nguyên trong miền. Hai số đối",
+      "x": 31,
+      "baseline_y": 375,
+      "bbox": [
+        31,
+        355,
+        593,
+        380
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhau cho cùng giá trị nên tiện kiểm lại bảng.",
+      "x": 31,
+      "baseline_y": 405,
+      "bbox": [
+        33,
+        384,
+        591,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Sau khi tính q(x), dùng dòng điều kiện để đánh",
+      "x": 31,
+      "baseline_y": 452,
+      "bbox": [
+        32,
+        431,
+        620,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu từng x. Tách đầu ra tập x khỏi tập các giá",
+      "x": 31,
+      "baseline_y": 482,
+      "bbox": [
+        32,
+        462,
+        608,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trị q(x) đã đạt. Nhấn mạnh hai điểm bằng mốc",
+      "x": 31,
+      "baseline_y": 512,
+      "bbox": [
+        31,
+        491,
+        613,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "4 đều cần xử lý theo biến thể đang đọc.",
+      "x": 31,
+      "baseline_y": 542,
+      "bbox": [
+        32,
+        521,
+        529,
+        547
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "x",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        661,
+        139,
+        673,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "q(x)",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        135,
+        887,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xét",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        134,
+        1085,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "−3",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        663,
+        173,
+        690,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        859,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự quyết",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        171,
+        1140,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "−2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        663,
+        211,
+        689,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        847,
+        211,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        209,
+        1153,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        673,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        859,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự quyết",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        247,
+        1140,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 661,
+      "baseline_y": 302,
+      "bbox": [
+        662,
+        287,
+        672,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 847,
+      "baseline_y": 302,
+      "bbox": [
+        847,
+        287,
+        859,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1051,
+        285,
+        1153,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng q(x)=x² và miền x từ −3 đến 3. Phân",
+      "x": 655,
+      "baseline_y": 355,
+      "bbox": [
+        657,
+        335,
+        1192,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "biệt q(x) với x ở trường hợp bằng 4.",
+      "x": 655,
+      "baseline_y": 385,
+      "bbox": [
+        657,
+        364,
+        1100,
+        390
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 431,
+      "bbox": [
+        657,
+        412,
+        895,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét nghiệm x nguyên thỏa q(x) ",
+      "x": 655,
+      "baseline_y": 466,
+      "bbox": [
+        655,
+        446,
+        1045,
+        471
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 4.",
+      "x": 1067,
+      "baseline_y": 466,
+      "bbox": [
+        1076,
+        448,
+        1097,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tính q(x) → So ngưỡng",
+      "x": 655,
+      "baseline_y": 513,
+      "bbox": [
+        654,
+        492,
+        1223,
+        518
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Ghi tập.",
+      "x": 655,
+      "baseline_y": 543,
+      "bbox": [
+        656,
+        523,
+        781,
+        548
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5422536892361111,
+    "coverage_70_80": false,
+    "M_pixels": 81,
+    "R_pixels": 1020,
+    "visible_word_count": 188,
+    "drawn_text_runs": 35,
+    "table_cells": 15,
+    "column_heights": [
+      430,
+      431
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tính q(x)",
+      "So ngưỡng",
+      "Ghi tập"
+    ],
+    "table": {
+      "headers": [
+        "x",
+        "q(x)",
+        "Xét"
+      ],
+      "rows": [
+        [
+          "−3",
+          "9",
+          "Tự quyết"
+        ],
+        [
+          "−2",
+          "4",
+          "Đúng mốc"
+        ],
+        [
+          "0",
+          "0",
+          "Tự quyết"
+        ],
+        [
+          "2",
+          "4",
+          "Đúng mốc"
+        ]
+      ]
+    },
+    "analysis": "Các điểm đánh dấu trên đồ thị là giá trị của đa thức tại các số nguyên. Với q(x)=x², tính giá trị trên cả bảy số nguyên trong miền. Hai số đối nhau cho cùng giá trị nên tiện kiểm lại bảng.",
+    "detail": "Sau khi tính q(x), dùng dòng điều kiện để đánh dấu từng x. Tách đầu ra tập x khỏi tập các giá trị q(x) đã đạt. Nhấn mạnh hai điểm bằng mốc 4 đều cần xử lý theo biến thể đang đọc.",
+    "intro": "Đánh giá đa thức tại từng ứng viên, rồi mới đối chiếu bất đẳng thức ở dòng điều kiện.",
+    "figure": "parabola_5a",
+    "concept": "Dùng q(x)=x² và miền x từ −3 đến 3. Phân biệt q(x) với x ở trường hợp bằng 4.",
+    "task": "Xét nghiệm x nguyên thỏa q(x) {target} 4.",
+    "practice": "Trình bày thứ tự kiểm: Tính q(x) → So ngưỡng → Ghi tập."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "39a39467b88357def13514eddfc8dee121c854319b474667b1e0870da3b0e6d3",
+    "v1.png": "7ba276b3f67379788136984ddea25da6f75bea1dc1f09ec29ea983e8924753fc",
+    "R.png": "682576a90266e9aeb56b9c07802c9f84c27ed25892f4e172e62fdb08f5764b8c",
+    "M.png": "61aac0fc5a4e31e6eac92ec2c7e88a6fde4e9c2af438211139c09893a46f68e1",
+    "common_canvas.png": "674ef304d62ea4d6edc854419935d62ad3653498cfb01bf31d4f0f29c81bedc5",
+    "target_alpha_v0.png": "6c68bb3dbf15b6012c53db812a8773df5b13581ab02085e55ab3b899833fef59",
+    "target_alpha_v1.png": "f0b9bb0f3a9ee07c77cf747fc1e440ceb4067a78b4a70870e314bfd570e742d3",
+    "transcript_v0.txt": "40d41de1d53033faa370c01498236878c534c116475b6177472b04ae0e33d942",
+    "transcript_v1.txt": "b86b133108d47ef07f6d3b5dffef9fe29f77eb5356870202e44620eea22148b2"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F051",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    869,
+    268,
+    1253,
+    652
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

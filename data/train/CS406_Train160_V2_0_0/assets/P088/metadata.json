@@ -1,0 +1,687 @@
+{
+  "pair_id": "P088",
+  "target_values": [
+    "4.5",
+    "45"
+  ],
+  "target_anchor": {
+    "x": 1051,
+    "baseline_y": 459,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1052,
+      441,
+      1097,
+      459
+    ],
+    [
+      1052,
+      441,
+      1081,
+      459
+    ]
+  ],
+  "allowed_target_bbox": [
+    1052,
+    441,
+    1097,
+    459
+  ],
+  "roi_bbox": [
+    1042,
+    431,
+    1107,
+    469
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSai số tuyệt đối của trung bình mẫu\nBán độ rộng đo khoảng cách từ ước lượng tâm đến mỗi cận, không phải số quan sát.\nĐặt tâm\nTrừ bán rộng\nCộng bán rộng\nLấy tâm trừ và cộng cùng một bán độ rộng để\ndựng hai cận đối xứng. Sau khi tính, kiểm\ntrung điểm của hai cận và khoảng cách từ tâm\nđến từng cận. Cả tâm và bán độ rộng cùng\nđơn vị kPa.\nKhi gọi đây là khoảng tin cậy, cần biết mức tin\ncậy và cách ước lượng sai số từ mẫu hoặc mô\nhình. Hai số cận tự chúng không xác định\nnhững thông tin này. Ghi rõ đang mô tả\nkhoảng báo cáo hay đã có đầy đủ cơ sở suy\nluận.\nMục\nKý hiệu\nĐơn vị\nTâm\nx̄ = 100\nkPa\nBán độ rộng\nh theo đề\nkPa\nHai cận\nx̄ − h / x̄ + h\nkPa\nDùng tâm 100 kPa để tính cận, rồi giải thích\nthông tin nào còn thiếu để gọi đây là khoảng\ntin cậy.\nDữ kiện cần phân tích\nBán độ rộng khoảng báo cáo là {target} kPa.\nTrình bày thứ tự kiểm: Đặt tâm → Trừ bán rộng\n→ Cộng bán rộng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        954,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        192,
+        616,
+        338
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        360,
+        611,
+        535
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        296,
+        1215,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        404,
+        1157,
+        464
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        484,
+        1238,
+        540
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Sai số tuyệt đối của trung bình mẫu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        39,
+        643,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bán độ rộng đo khoảng cách từ ước lượng tâm đến mỗi cận, không phải số quan sát.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        954,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đặt tâm",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        135,
+        107,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Trừ bán rộng",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        244,
+        135,
+        358,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cộng bán rộng",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        135,
+        585,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lấy tâm trừ và cộng cùng một bán độ rộng để",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        192,
+        609,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dựng hai cận đối xứng. Sau khi tính, kiểm",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        222,
+        551,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trung điểm của hai cận và khoảng cách từ tâm",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        31,
+        252,
+        616,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đến từng cận. Cả tâm và bán độ rộng cùng",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        32,
+        283,
+        567,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đơn vị kPa.",
+      "x": 31,
+      "baseline_y": 333,
+      "bbox": [
+        32,
+        314,
+        166,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi gọi đây là khoảng tin cậy, cần biết mức tin",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        360,
+        611,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cậy và cách ước lượng sai số từ mẫu hoặc mô",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        32,
+        388,
+        601,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hình. Hai số cận tự chúng không xác định",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        33,
+        420,
+        550,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "những thông tin này. Ghi rõ đang mô tả",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        33,
+        450,
+        528,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khoảng báo cáo hay đã có đầy đủ cơ sở suy",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        33,
+        480,
+        577,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "luận.",
+      "x": 31,
+      "baseline_y": 530,
+      "bbox": [
+        33,
+        510,
+        91,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mục",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        135,
+        701,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        920,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        135,
+        1114,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tâm",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        660,
+        172,
+        703,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x̄ = 100",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        847,
+        173,
+        926,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kPa",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1086,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bán độ rộng",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        210,
+        781,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "h theo đề",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        209,
+        942,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kPa",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1086,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai cận",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        734,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x̄ − h / x̄ + h",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        847,
+        249,
+        972,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kPa",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1086,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng tâm 100 kPa để tính cận, rồi giải thích",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        296,
+        1206,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thông tin nào còn thiếu để gọi đây là khoảng",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        655,
+        326,
+        1215,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tin cậy.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        655,
+        357,
+        746,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 423,
+      "bbox": [
+        657,
+        404,
+        895,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bán độ rộng khoảng báo cáo là ",
+      "x": 655,
+      "baseline_y": 459,
+      "bbox": [
+        657,
+        439,
+        1042,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " kPa.",
+      "x": 1099,
+      "baseline_y": 459,
+      "bbox": [
+        1109,
+        440,
+        1157,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đặt tâm → Trừ bán rộng",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        654,
+        484,
+        1238,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Cộng bán rộng.",
+      "x": 655,
+      "baseline_y": 535,
+      "bbox": [
+        656,
+        515,
+        874,
+        540
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5429242621527778,
+    "coverage_70_80": false,
+    "M_pixels": 231,
+    "R_pixels": 2470,
+    "visible_word_count": 217,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      418,
+      423
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đặt tâm",
+      "Trừ bán rộng",
+      "Cộng bán rộng"
+    ],
+    "table": {
+      "headers": [
+        "Mục",
+        "Ký hiệu",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Tâm",
+          "x̄ = 100",
+          "kPa"
+        ],
+        [
+          "Bán độ rộng",
+          "h theo đề",
+          "kPa"
+        ],
+        [
+          "Hai cận",
+          "x̄ − h / x̄ + h",
+          "kPa"
+        ]
+      ]
+    },
+    "analysis": "Lấy tâm trừ và cộng cùng một bán độ rộng để dựng hai cận đối xứng. Sau khi tính, kiểm trung điểm của hai cận và khoảng cách từ tâm đến từng cận. Cả tâm và bán độ rộng cùng đơn vị kPa.",
+    "detail": "Khi gọi đây là khoảng tin cậy, cần biết mức tin cậy và cách ước lượng sai số từ mẫu hoặc mô hình. Hai số cận tự chúng không xác định những thông tin này. Ghi rõ đang mô tả khoảng báo cáo hay đã có đầy đủ cơ sở suy luận.",
+    "intro": "Bán độ rộng đo khoảng cách từ ước lượng tâm đến mỗi cận, không phải số quan sát.",
+    "figure": "mapping",
+    "concept": "Dùng tâm 100 kPa để tính cận, rồi giải thích thông tin nào còn thiếu để gọi đây là khoảng tin cậy.",
+    "task": "Bán độ rộng khoảng báo cáo là {target} kPa.",
+    "practice": "Trình bày thứ tự kiểm: Đặt tâm → Trừ bán rộng → Cộng bán rộng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "966cbe06ab933b45af98e5fb2eef159baacce386ae23be5da16a9340521950e1",
+    "v1.png": "bd482c3ab140f73827a19124c89406db0031461c445e0c713a5a5dc08cfd626c",
+    "R.png": "d73bab1f01225dc70cbca064f6c03fc8a01e05118c4c7c669bb7e6542744b5c6",
+    "M.png": "b126ff3263f90b3ff835ba8ccdef3ced9eebd40fb2fdfeac03092d34db6e037d",
+    "common_canvas.png": "4e209ea50455b510c2d8642f3a562834a0ac00aaa36af27baadbf5fa5cc47c89",
+    "target_alpha_v0.png": "a8fbc34012825d9e4d0269c6ca0069307c5dfbc58df5c500da41fe1eed522821",
+    "target_alpha_v1.png": "bc8c50fe4f94cdbc78baa5e12052cf04c5e87e6e84e2e6c7cc2beb42400dbfe5",
+    "transcript_v0.txt": "d86fa1db0d2f24cfdbba5ddeeddf32725485d589984226d42f2f625d58b99b2c",
+    "transcript_v1.txt": "32b2928c9aaaa5bd8dcff2ed5d65092e063254db0148ab163705d81f5a298709"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F088",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    882,
+    258,
+    1266,
+    642
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

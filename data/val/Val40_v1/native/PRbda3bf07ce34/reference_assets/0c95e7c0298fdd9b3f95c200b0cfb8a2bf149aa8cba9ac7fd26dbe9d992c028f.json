@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-031",
+    "reservation_id": "VAL-031",
+    "source_family_id": "cs406-val40-v1:F031",
+    "source_content_id": "cs406-val40-v1:C031",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Đối chiếu cao độ hai phao trong ống nước",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Xét dòng h_A {target} h_B.",
+    "presentation": "prose_slide",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 31,
+    "content": {
+      "intro": "Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao.",
+      "task": "Xét dòng h_A {target} h_B.",
+      "analysis": "Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi.",
+      "detail": "Thử lần đọc thứ hai sau khi gõ nhẹ thành ống. Ghi trị số riêng của từng phao cạnh kết quả để rà lại.",
+      "data": [
+        [
+          "A",
+          "18 mm",
+          "18 mm"
+        ],
+        [
+          "B",
+          "19 mm",
+          "14 mm"
+        ],
+        [
+          "C",
+          "14 mm",
+          "19 mm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      35,
+      205,
+      419,
+      589
+    ],
+    "roi_bbox": [
+      210,
+      384,
+      245,
+      410
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.4522243923611111,
+    "target_anchor": {
+      "x": 220,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nĐối chiếu cao độ hai phao trong ống nước\nHai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n18 mm\n18 mm\nB\n19 mm\n14 mm\nC\n14 mm\n19 mm\nViệc cần làm\nNếu là hiệu, tính giá trị bằng milimét. Nếu là\nquan hệ, ghi kết quả đúng hay sai dựa trên\nhai số đã ghi.\nDữ kiện của bài\nXét dòng h_A {target} h_B.\nĐối chiếu phép đo hoặc bản ghi\nThử lần đọc thứ hai sau khi gõ nhẹ thành ống. Ghi trị số riêng của từng phao cạnh kết quả để\nrà lại.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      35,
+      205,
+      419,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu cao độ hai phao trong ống nước",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        713,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1174,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        683,
+        249,
+        697,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 mm",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        869,
+        249,
+        936,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 mm",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1053,
+        249,
+        1120,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        696,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 mm",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        869,
+        287,
+        936,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "14 mm",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1053,
+        287,
+        1120,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        696,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "14 mm",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        869,
+        325,
+        936,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 mm",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1053,
+        325,
+        1120,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu là hiệu, tính giá trị bằng milimét. Nếu là",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        47,
+        202,
+        614,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "quan hệ, ghi kết quả đúng hay sai dựa trên",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        46,
+        239,
+        603,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hai số đã ghi.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        274,
+        217,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        47,
+        350,
+        215,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét dòng h_A ",
+      "x": 45,
+      "baseline_y": 403,
+      "bbox": [
+        45,
+        383,
+        212,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " h_B.",
+      "x": 237,
+      "baseline_y": 403,
+      "bbox": [
+        247,
+        384,
+        297,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 459,
+      "bbox": [
+        45,
+        440,
+        392,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thử lần đọc thứ hai sau khi gõ nhẹ thành ống. Ghi trị số riêng của từng phao cạnh kết quả để",
+      "x": 45,
+      "baseline_y": 494,
+      "bbox": [
+        44,
+        473,
+        1215,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rà lại.",
+      "x": 45,
+      "baseline_y": 528,
+      "bbox": [
+        47,
+        508,
+        113,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "pair_id": "P121",
+  "target_values": [
+    "vẻ",
+    "vẽ"
+  ],
+  "target_anchor": {
+    "x": 299,
+    "baseline_y": 253,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      300,
+      227,
+      336,
+      253
+    ],
+    [
+      300,
+      228,
+      336,
+      253
+    ]
+  ],
+  "allowed_target_bbox": [
+    300,
+    227,
+    336,
+    253
+  ],
+  "roi_bbox": [
+    290,
+    217,
+    346,
+    263
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChú giải lớp phủ ảnh\nLớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc.\nẢnh gốc\nVùng chú giải\nBản hiển thị\nDữ kiện cần phân tích\nĐặt nhãn lớp phủ là “{target}”.\nKhi kiểm, tách hai lần thao tác. Trước hết\nbật lớp phủ để tìm vùng chú giải. Tiếp theo\ntắt lớp và kiểm ảnh gốc vẫn cùng kích\nthước, kênh màu và dữ liệu. Tên lớp chỉ\nxuất hiện trong bảng quản lý lớp, kể cả khi\nvùng chú giải đang bị ẩn.\nTrình bày thứ tự kiểm: Ảnh gốc → Vùng chú\ngiải → Bản hiển thị.\nTrạng thái\nRaster gốc\nLớp phủ\nTắt\nGiữ nguyên\nẨn\nBật\nGiữ nguyên\nHiện\nTách tên lớp khỏi nội dung ảnh rồi thử đối chiếu\nnhãn có dấu ở hai trạng thái bật và tắt.\nMột trình xem đặt vùng sáng bán trong suốt ở nơi\ncần chú ý. Khi xuất ảnh gốc, trình xem chỉ đọc dữ\nliệu ảnh. Khi xuất bản có chú giải, chương trình\nkết hợp ảnh với lớp phủ. Hãy lập tên riêng cho hai\nnút xuất để người dùng chọn đúng dữ liệu. Xem\nlại ảnh xuất ở chế độ bỏ lớp phủ trước khi bàn\ngiao.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        996,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        193,
+        357,
+        258
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        279,
+        572,
+        455
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        473,
+        573,
+        532
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        238
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        259,
+        1213,
+        314
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        336,
+        1240,
+        541
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chú giải lớp phủ ảnh",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        41,
+        384,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Lớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        996,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ảnh gốc",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        132,
+        106,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Vùng chú giải",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        232,
+        135,
+        352,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bản hiển thị",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        134,
+        535,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 212,
+      "bbox": [
+        33,
+        193,
+        271,
+        217
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đặt nhãn lớp phủ là “",
+      "x": 31,
+      "baseline_y": 253,
+      "bbox": [
+        31,
+        233,
+        297,
+        258
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 338,
+      "baseline_y": 253,
+      "bbox": [
+        340,
+        235,
+        357,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi kiểm, tách hai lần thao tác. Trước hết",
+      "x": 31,
+      "baseline_y": 300,
+      "bbox": [
+        33,
+        279,
+        547,
+        303
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bật lớp phủ để tìm vùng chú giải. Tiếp theo",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        33,
+        309,
+        572,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tắt lớp và kiểm ảnh gốc vẫn cùng kích",
+      "x": 31,
+      "baseline_y": 360,
+      "bbox": [
+        31,
+        338,
+        507,
+        365
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thước, kênh màu và dữ liệu. Tên lớp chỉ",
+      "x": 31,
+      "baseline_y": 390,
+      "bbox": [
+        31,
+        370,
+        526,
+        395
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xuất hiện trong bảng quản lý lớp, kể cả khi",
+      "x": 31,
+      "baseline_y": 420,
+      "bbox": [
+        31,
+        399,
+        567,
+        425
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vùng chú giải đang bị ẩn.",
+      "x": 31,
+      "baseline_y": 450,
+      "bbox": [
+        31,
+        429,
+        348,
+        455
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ảnh gốc → Vùng chú",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        30,
+        473,
+        573,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giải → Bản hiển thị.",
+      "x": 31,
+      "baseline_y": 527,
+      "bbox": [
+        32,
+        506,
+        270,
+        532
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trạng thái",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        620,
+        134,
+        722,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Raster gốc",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        133,
+        924,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lớp phủ",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1115,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tắt",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        620,
+        170,
+        653,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ nguyên",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        172,
+        934,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ẩn",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1036,
+        167,
+        1061,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bật",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        210,
+        655,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ nguyên",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        210,
+        934,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hiện",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        210,
+        1080,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu",
+      "x": 615,
+      "baseline_y": 279,
+      "bbox": [
+        614,
+        259,
+        1213,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhãn có dấu ở hai trạng thái bật và tắt.",
+      "x": 615,
+      "baseline_y": 309,
+      "bbox": [
+        617,
+        288,
+        1106,
+        314
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một trình xem đặt vùng sáng bán trong suốt ở nơi",
+      "x": 615,
+      "baseline_y": 356,
+      "bbox": [
+        617,
+        336,
+        1238,
+        361
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cần chú ý. Khi xuất ảnh gốc, trình xem chỉ đọc dữ",
+      "x": 615,
+      "baseline_y": 386,
+      "bbox": [
+        616,
+        366,
+        1240,
+        391
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "liệu ảnh. Khi xuất bản có chú giải, chương trình",
+      "x": 615,
+      "baseline_y": 416,
+      "bbox": [
+        617,
+        396,
+        1207,
+        421
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết hợp ảnh với lớp phủ. Hãy lập tên riêng cho hai",
+      "x": 615,
+      "baseline_y": 446,
+      "bbox": [
+        617,
+        426,
+        1240,
+        451
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nút xuất để người dùng chọn đúng dữ liệu. Xem",
+      "x": 615,
+      "baseline_y": 476,
+      "bbox": [
+        617,
+        455,
+        1215,
+        481
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại ảnh xuất ở chế độ bỏ lớp phủ trước khi bàn",
+      "x": 615,
+      "baseline_y": 506,
+      "bbox": [
+        617,
+        486,
+        1190,
+        511
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giao.",
+      "x": 615,
+      "baseline_y": 536,
+      "bbox": [
+        616,
+        517,
+        674,
+        541
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5386924913194444,
+    "coverage_70_80": false,
+    "M_pixels": 50,
+    "R_pixels": 2576,
+    "visible_word_count": 225,
+    "drawn_text_runs": 35,
+    "table_cells": 9,
+    "column_heights": [
+      415,
+      424
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ảnh gốc",
+      "Vùng chú giải",
+      "Bản hiển thị"
+    ],
+    "table": {
+      "headers": [
+        "Trạng thái",
+        "Raster gốc",
+        "Lớp phủ"
+      ],
+      "rows": [
+        [
+          "Tắt",
+          "Giữ nguyên",
+          "Ẩn"
+        ],
+        [
+          "Bật",
+          "Giữ nguyên",
+          "Hiện"
+        ]
+      ]
+    },
+    "analysis": "Khi kiểm, tách hai lần thao tác. Trước hết bật lớp phủ để tìm vùng chú giải. Tiếp theo tắt lớp và kiểm ảnh gốc vẫn cùng kích thước, kênh màu và dữ liệu. Tên lớp chỉ xuất hiện trong bảng quản lý lớp, kể cả khi vùng chú giải đang bị ẩn.",
+    "detail": "Một trình xem đặt vùng sáng bán trong suốt ở nơi cần chú ý. Khi xuất ảnh gốc, trình xem chỉ đọc dữ liệu ảnh. Khi xuất bản có chú giải, chương trình kết hợp ảnh với lớp phủ. Hãy lập tên riêng cho hai nút xuất để người dùng chọn đúng dữ liệu. Xem lại ảnh xuất ở chế độ bỏ lớp phủ trước khi bàn giao.",
+    "intro": "Lớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc.",
+    "figure": "mapping",
+    "concept": "Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu nhãn có dấu ở hai trạng thái bật và tắt.",
+    "task": "Đặt nhãn lớp phủ là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Ảnh gốc → Vùng chú giải → Bản hiển thị."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "a89f6f84aa68fd36063a6242efb6bbc697e1a86fc99298602767b5dc6d69977b",
+    "v1.png": "044ad19113aa27968a2143d5194c70b1c3b1075311d3a9da7ff08276e383797b",
+    "R.png": "3a48d2e24b7c3628b56eb456bf2d0076363c52042cfdefe2686b338f0af8b794",
+    "M.png": "655196bf4685a0af3d7ee256e3839328c8419e90554f6e709d89eff4ab7ae675",
+    "common_canvas.png": "aea413f1b467587150d6f5fe60743cfdf5b5bf8ad09a3d78fbfb1dd833291c7c",
+    "target_alpha_v0.png": "8c54a3c781793b65e5cd801dfd30e5ca567234ebbe3e0ead1cfcdbd0743729d1",
+    "target_alpha_v1.png": "c82e699f28ef05311f55e743f523904b50b60213707e32dd8a143b95968949d7",
+    "transcript_v0.txt": "ed21576a102dc1fdee02ed826415c4ab91eaecc84ca3fb1644ca667e178633f7",
+    "transcript_v1.txt": "aecad8bd59559ab8b916f2635ffd93e5d06ca0e0f8c1104c109afda4a37e62d2"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F121",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    126,
+    48,
+    510,
+    432
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

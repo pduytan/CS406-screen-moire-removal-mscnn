@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Chiều rộng vùng nối của dải bìa in",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Bề rộng chồng mép là {target} mm.",
+    "target_values": [
+      "2.35",
+      "235"
+    ],
+    "learning_goal": "Tính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 19,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "334be8e12be4e9a202178eeb48091eeb206941efce291f551235784a160d8451"
+    },
+    "content": {
+      "intro": "Khi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một lần.",
+      "task": "Bề rộng chồng mép là {target} mm.",
+      "analysis": "Tính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng.",
+      "data": [
+        [
+          "Ảnh trái",
+          "270 mm",
+          "Đầu bìa"
+        ],
+        [
+          "Ảnh phải",
+          "270 mm",
+          "Cuối bìa"
+        ],
+        [
+          "Chồng",
+          "Theo đề",
+          "Đếm một lần"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-031",
+    "reservation_id": "TEST-031",
+    "source_line": 31,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F031",
+    "source_content_id": "cs406-test100-v1:C031",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Bề rộng chồng mép là {target} mm.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chiều rộng vùng nối của dải bìa in",
+      "Khi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một lần.",
+      "Bề rộng chồng mép là {target} mm.",
+      "Tính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng.",
+      "Ảnh trái, 270 mm, Đầu bìa",
+      "Ảnh phải, 270 mm, Cuối bìa",
+      "Chồng, Theo đề, Đếm một lần"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chiều rộng vùng nối của dải bìa in\nKhi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một lần.\nBề rộng chồng mép là 2.35 mm.\nTính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng.\nẢnh trái, 270 mm, Đầu bìa\nẢnh phải, 270 mm, Cuối bìa\nChồng, Theo đề, Đếm một lần",
+      "v1": "Chiều rộng vùng nối của dải bìa in\nKhi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một lần.\nBề rộng chồng mép là 235 mm.\nTính bề rộng sau nối. Ghi phần ảnh nào đóng góp cho cả hai đầu vùng chồng.\nẢnh trái, 270 mm, Đầu bìa\nẢnh phải, 270 mm, Cuối bìa\nChồng, Theo đề, Đếm một lần"
+    },
+    "source_review": {
+      "pair_id": "TEST-031",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để xác định mép ghép khi hai dải bìa in trùng nhau. Đã đối chiếu với P111 (Ngưỡng chiều rộng dấu khi căn bbox), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-047 (Mật độ điểm in thử cho sơ đồ tường).",
+      "nearest": {
+        "train": {
+          "pair_id": "P111",
+          "score": 0.031337,
+          "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng chiều rộng dấu khi căn bbox BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel. from math import floor, ceil def cover_pixels(x, width): return floor(x), ceil(x + width) Đọc tọa độ thực Bao ngoài Đếm pixel Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi. Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải tr"
+        },
+        "val": {
+          "pair_id": "VAL-014",
+          "score": 0.025,
+          "title": "Căn lề cho thẻ mục lục cỡ lớn",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+        },
+        "test": {
+          "pair_id": "TEST-047",
+          "score": 0.03657,
+          "title": "Mật độ điểm in thử cho sơ đồ tường",
+          "text_preview": "Mật độ điểm in thử cho sơ đồ tường Một dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều dài rồi làm tròn. Mật độ in thiết lập là {target} điểm/mm. Tính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn. Dải đủ, 70 mm, Chuẩn Dải con, 35 mm, Cắt đôi Mốc lề, 10 mm, Khoảng trắng"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P111",
+            "score": 0.031337,
+            "title": "Ngưỡng chiều rộng dấu khi căn bbox",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng chiều rộng dấu khi căn bbox BBox suy ra trong tọa độ liên tục có thể có chiều rộng không nguyên trước khi ánh xạ pixel. from math import floor, ceil def cover_pixels(x, width): return floor(x), ceil(x + width) Đọc tọa độ thực Bao ngoài Đếm pixel Bề rộng vùng phân tích là {target} px trên ảnh đã quy đổi. Tọa độ sau phép quy đổi thường là số thực. Lấy chiều rộng để tính mép phải tr"
+          },
+          {
+            "pair_id": "P076",
+            "score": 0.031108,
+            "title": "Tốc độ tải bàn giao số liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tốc độ tải bàn giao số liệu Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng. Chốt đầu Đếm nhận Chốt cuối Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn tất và mô tả ảnh hưởng của một lượt retry. Mức tải được tính bằng số bản ghi hoàn tất chia số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ đếm một bản ghi thành công theo quy tắc của báo cáo. Lượt gọi"
+          },
+          {
+            "pair_id": "P119",
+            "score": 0.027397,
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân ngưỡng số lỗi sau nhập Số lỗi được đếm theo hàng thất bại, không cộng nhiều lỗi trên cùng một hàng vào hai nhóm. Ghép lỗi theo hàng Đếm Gắn cờ Thử 2, 3, 4 hàng lỗi, tính cờ và vẽ bảng lô theo mã. Dữ kiện cần phân tích Gắn cờ lô nếu số lỗi nhập L {target} 3. Lập kết quả cờ theo điều kiện rồi liệt kê ID hàng lỗi của một lô. Thử thêm một lỗi khác vào hàng đã nằm trong danh sách và kiể"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "score": 0.025,
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.024951,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.021955,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-047",
+            "score": 0.03657,
+            "title": "Mật độ điểm in thử cho sơ đồ tường",
+            "text_preview": "Mật độ điểm in thử cho sơ đồ tường Một dải giấy kiểm có chiều ngang 70 mm. Trình vẽ tạo lượng điểm bằng mật độ nhân với chiều dài rồi làm tròn. Mật độ in thiết lập là {target} điểm/mm. Tính số điểm của dải và số điểm một nửa dải. So hai cách dựa trên giá trị chưa làm tròn. Dải đủ, 70 mm, Chuẩn Dải con, 35 mm, Cắt đôi Mốc lề, 10 mm, Khoảng trắng"
+          },
+          {
+            "pair_id": "TEST-068",
+            "score": 0.031214,
+            "title": "Chọn lớp học theo trung điểm đoạn điểm",
+            "text_preview": "Chọn lớp học theo trung điểm đoạn điểm Báo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải. Chọn lớp nếu trung điểm m {target} 52. Tính m theo bảng, so theo ký hiệu và chỉ ra lớp nằm đúng mốc. Giữ cả hai đầu dải trong báo cáo. A, 40, 60 B, 44, 60 C, 50, 58"
+          },
+          {
+            "pair_id": "TEST-012",
+            "score": 0.029915,
+            "title": "Nhãn đọc trên biển một làn ảnh pano",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Nhãn đọc trên biển một làn ảnh pano Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B I21 Lệch 18 px Ảnh trái I24 Lệch 43 px Ảnh giữa I28 Lệch 59 px Ảnh phải Dữ kiện của bài Nhãn trên vạch pano là “{target}”. Việc cần làm Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 19,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "334be8e12be4e9a202178eeb48091eeb206941efce291f551235784a160d8451"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      171,
+      205,
+      555,
+      589
+    ],
+    "roi_bbox": [
+      320,
+      376,
+      406,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      149,
+      171,
+      235,
+      214
+    ],
+    "coverage": 0.3669032118055556,
+    "target_anchor": {
+      "x": 328,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "inputs_sha256": "334be8e12be4e9a202178eeb48091eeb206941efce291f551235784a160d8451"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nChiều rộng vùng nối của dải bìa in\nKhi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một\nlần.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nẢnh trái\n270 mm\nĐầu bìa\nẢnh phải\n270 mm\nCuối bìa\nChồng\nTheo đề\nĐếm một lần\nViệc cần làm\nTính bề rộng sau nối. Ghi phần ảnh nào đóng\ngóp cho cả hai đầu vùng chồng.\nDữ kiện của bài\nBề rộng chồng mép là {target} mm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      171,
+      205,
+      555,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chiều rộng vùng nối của dải bìa in",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        588,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Khi nối hai ảnh hiển thị bìa dài, mỗi ảnh có chiều ngang thực 270 mm, vùng chồng được tính một",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1217,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "lần.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        142,
+        86,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh trái",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        276,
+        761,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "270 mm",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        949,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu bìa",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1051,
+        279,
+        1128,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh phải",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        683,
+        314,
+        771,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "270 mm",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        319,
+        949,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối bìa",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        317,
+        1132,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chồng",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        355,
+        746,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        866,
+        355,
+        947,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đếm một lần",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1051,
+        355,
+        1178,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính bề rộng sau nối. Ghi phần ảnh nào đóng",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        44,
+        236,
+        626,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "góp cho cả hai đầu vùng chồng.",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        271,
+        456,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        47,
+        350,
+        215,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bề rộng chồng mép là ",
+      "x": 45,
+      "baseline_y": 409,
+      "bbox": [
+        47,
+        389,
+        319,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mm.",
+      "x": 398,
+      "baseline_y": 409,
+      "bbox": [
+        408,
+        395,
+        460,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

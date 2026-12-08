@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Cắt đoạn nếu khoảng nghỉ q {target} 420 ms.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Chọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 12,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "3cb407aedf07c45e7339ff784aab0c54079bfe7e31a6529a7ddc1d65a8e1e33e"
+    },
+    "content": {
+      "intro": "Tìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong bảng được đo cùng thiết bị.",
+      "task": "Cắt đoạn nếu khoảng nghỉ q {target} 420 ms.",
+      "analysis": "Chọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi.",
+      "data": [
+        [
+          "A",
+          "410 ms",
+          "Rãnh một"
+        ],
+        [
+          "B",
+          "420 ms",
+          "Rãnh hai"
+        ],
+        [
+          "C",
+          "430 ms",
+          "Rãnh ba"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-066",
+    "reservation_id": "TEST-066",
+    "source_line": 66,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F066",
+    "source_content_id": "cs406-test100-v1:C066",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Cắt đoạn nếu khoảng nghỉ q {target} 420 ms.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+      "Tìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong bảng được đo cùng thiết bị.",
+      "Cắt đoạn nếu khoảng nghỉ q {target} 420 ms.",
+      "Chọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi.",
+      "A, 410 ms, Rãnh một",
+      "B, 420 ms, Rãnh hai",
+      "C, 430 ms, Rãnh ba"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn khoảng nhịp trống để làm dấu hiệu cắt\nTìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong bảng được đo cùng thiết bị.\nCắt đoạn nếu khoảng nghỉ q > 420 ms.\nChọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi.\nA, 410 ms, Rãnh một\nB, 420 ms, Rãnh hai\nC, 430 ms, Rãnh ba",
+      "v1": "Chọn khoảng nhịp trống để làm dấu hiệu cắt\nTìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong bảng được đo cùng thiết bị.\nCắt đoạn nếu khoảng nghỉ q ≥ 420 ms.\nChọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi.\nA, 410 ms, Rãnh một\nB, 420 ms, Rãnh hai\nC, 430 ms, Rãnh ba"
+    },
+    "source_review": {
+      "pair_id": "TEST-066",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để dò khoảng giữa hai nhịp trống để đặt mốc cắt. Đã đối chiếu với P145 (Phân loại rung theo biên độ), VAL-027 (Quy tắc lấy mẫu trong bộ phân tích giá vé), TEST-057 (Khoảng thời gian nghỉ để thủy ngân ổn định).",
+      "nearest": {
+        "train": {
+          "pair_id": "P145",
+          "score": 0.03861,
+          "title": "Phân loại rung theo biên độ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân loại rung theo biên độ RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương. e₁ e₂ x y Dữ kiện cần phân tích Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s. Một đỉnh tức thời và RMS mô tả hai đặc trưng khác nhau. Ví dụ có thể có một xung ngắn cao trong cửa sổ còn lại yên. Nếu so cửa sổ mới, ghi cả tần số lấy mẫu, hướng cảm biến và khoảng thời gian đã dùng đ"
+        },
+        "val": {
+          "pair_id": "VAL-027",
+          "score": 0.028977,
+          "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+        },
+        "test": {
+          "pair_id": "TEST-057",
+          "score": 0.040685,
+          "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+          "text_preview": "Khoảng thời gian nghỉ để thủy ngân ổn định Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp. Đưa bản ghi vào lô nhanh nếu t {target} 10 phút. So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định. A, 9 phút, Bể trái B, 10 phút, Bể giữa C, 11 phút, Bể phải"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P145",
+            "score": 0.03861,
+            "title": "Phân loại rung theo biên độ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân loại rung theo biên độ RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương. e₁ e₂ x y Dữ kiện cần phân tích Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s. Một đỉnh tức thời và RMS mô tả hai đặc trưng khác nhau. Ví dụ có thể có một xung ngắn cao trong cửa sổ còn lại yên. Nếu so cửa sổ mới, ghi cả tần số lấy mẫu, hướng cảm biến và khoảng thời gian đã dùng đ"
+          },
+          {
+            "pair_id": "P076",
+            "score": 0.033505,
+            "title": "Tốc độ tải bàn giao số liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tốc độ tải bàn giao số liệu Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng. Chốt đầu Đếm nhận Chốt cuối Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn tất và mô tả ảnh hưởng của một lượt retry. Mức tải được tính bằng số bản ghi hoàn tất chia số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ đếm một bản ghi thành công theo quy tắc của báo cáo. Lượt gọi"
+          },
+          {
+            "pair_id": "P085",
+            "score": 0.03336,
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ thành phần liên thông đủ lớn Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông. Tìm thành phần Đếm pixel Giữ vùng Dữ kiện cần phân tích Giữ vùng khi diện tích A {target} 32 px². Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các n"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-027",
+            "score": 0.028977,
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+          },
+          {
+            "pair_id": "VAL-026",
+            "score": 0.028846,
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.02839,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-057",
+            "score": 0.040685,
+            "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+            "text_preview": "Khoảng thời gian nghỉ để thủy ngân ổn định Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp. Đưa bản ghi vào lô nhanh nếu t {target} 10 phút. So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định. A, 9 phút, Bể trái B, 10 phút, Bể giữa C, 11 phút, Bể phải"
+          },
+          {
+            "pair_id": "TEST-084",
+            "score": 0.033794,
+            "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+            "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+          },
+          {
+            "pair_id": "TEST-014",
+            "score": 0.033366,
+            "title": "Từ kích âm trong phép thử ống cộng hưởng",
+            "text_preview": "Từ kích âm trong phép thử ống cộng hưởng Micro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng. Từ đọc vào đầu ống là “{target}”. Giữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống. Gốc, Không qua ống, Mức tham chiếu Ống A, 12 cm, Micro cuối ống Ống B, 21 cm, Micro cuối ống"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 12,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "3cb407aedf07c45e7339ff784aab0c54079bfe7e31a6529a7ddc1d65a8e1e33e"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      854,
+      223,
+      1238,
+      607
+    ],
+    "roi_bbox": [
+      1030,
+      397,
+      1063,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      174,
+      209,
+      210
+    ],
+    "coverage": 0.3995182291666667,
+    "target_anchor": {
+      "x": 1039,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "inputs_sha256": "3cb407aedf07c45e7339ff784aab0c54079bfe7e31a6529a7ddc1d65a8e1e33e"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nChọn khoảng nhịp trống để làm dấu hiệu cắt\nTìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong\nbảng được đo cùng thiết bị.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n410 ms\nRãnh một\nB\n420 ms\nRãnh hai\nC\n430 ms\nRãnh ba\nViệc cần làm\nChọn đoạn theo quy tắc và mô tả trường\nhợp đúng ngưỡng. Kiểm số mẫu tương\nứng nếu biết tần số ghi.\nÔ cần đọc\nCắt đoạn nếu khoảng nghỉ q {target} 420 ms.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      854,
+      223,
+      1238,
+      607
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        62,
+        758,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1213,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "bảng được đo cùng thiết bị.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        142,
+        372,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "410 ms",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        281,
+        311,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rãnh một",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        280,
+        538,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "420 ms",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        237,
+        319,
+        311,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rãnh hai",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        318,
+        528,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "430 ms",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        237,
+        357,
+        311,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rãnh ba",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        356,
+        523,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn đoạn theo quy tắc và mô tả trường",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        234,
+        1200,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hợp đúng ngưỡng. Kiểm số mẫu tương",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        270,
+        1171,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ứng nếu biết tần số ghi.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        982,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        678,
+        366,
+        785,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cắt đoạn nếu khoảng nghỉ q ",
+      "x": 677,
+      "baseline_y": 423,
+      "bbox": [
+        678,
+        402,
+        1029,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 420 ms.",
+      "x": 1055,
+      "baseline_y": 423,
+      "bbox": [
+        1064,
+        405,
+        1162,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

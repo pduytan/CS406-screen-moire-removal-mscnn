@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Độ dài còn lại hai dòng OCR
+Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự.
+Chuẩn hóa dòng
+Ghép ký tự
+Đếm còn lại
+Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép
+của mỗi dòng trên một phép căn đã cố định. Đếm
+theo ký tự Unicode ở đây. Dùng biểu thức được
+giao để xét ba ca rồi ghi riêng kết luận cho ca B.
+Ghi rõ cách xử lý khoảng trắng và dấu câu trước
+khi so sánh các bản nhập. Hai đoạn chưa ghép
+cùng độ dài vẫn có thể mang văn bản khác nhau.
+Nếu cần ôn lỗi cụ thể, lưu chuỗi còn lại và chỉ số
+trong mỗi dòng.
+Ca
+Dòng A
+Dòng B
+A
+2 ký tự
+2 ký tự
+B
+0 ký tự
+0 ký tự
+C
+2 ký tự
+0 ký tự
+Thử (2,2), (0,0), (2,0) rồi giải thích giữa
+cùng số lỗi và cả hai dòng ghép hết.
+Dữ kiện cần phân tích
+Xét số ký tự chưa ghép a = b = 0.
+Trình bày thứ tự kiểm: Chuẩn hóa dòng →
+Ghép ký tự → Đếm còn lại.

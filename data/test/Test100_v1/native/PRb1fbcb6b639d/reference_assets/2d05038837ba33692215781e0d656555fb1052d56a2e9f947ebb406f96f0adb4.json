@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Chọn mức nếu chiều sâu d {target} 17 cm.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 7,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "1278f165d7c7e9ba83d167e9673961de741594b2893e245e2bec4a96a8596016"
+    },
+    "content": {
+      "intro": "Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp.",
+      "task": "Chọn mức nếu chiều sâu d {target} 17 cm.",
+      "analysis": "Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá.",
+      "data": [
+        [
+          "A",
+          "16 cm",
+          "Mốc trái"
+        ],
+        [
+          "B",
+          "17 cm",
+          "Mốc giữa"
+        ],
+        [
+          "C",
+          "18 cm",
+          "Mốc phải"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-071",
+    "reservation_id": "TEST-071",
+    "source_line": 71,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F071",
+    "source_content_id": "cs406-test100-v1:C071",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Chọn mức nếu chiều sâu d {target} 17 cm.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Giới hạn độ sâu cảm biến đo bước cánh",
+      "Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp.",
+      "Chọn mức nếu chiều sâu d {target} 17 cm.",
+      "Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá.",
+      "A, 16 cm, Mốc trái",
+      "B, 17 cm, Mốc giữa",
+      "C, 18 cm, Mốc phải"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Giới hạn độ sâu cảm biến đo bước cánh\nThanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp.\nChọn mức nếu chiều sâu d > 17 cm.\nKiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá.\nA, 16 cm, Mốc trái\nB, 17 cm, Mốc giữa\nC, 18 cm, Mốc phải",
+      "v1": "Giới hạn độ sâu cảm biến đo bước cánh\nThanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp.\nChọn mức nếu chiều sâu d ≥ 17 cm.\nKiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá.\nA, 16 cm, Mốc trái\nB, 17 cm, Mốc giữa\nC, 18 cm, Mốc phải"
+    },
+    "source_review": {
+      "pair_id": "TEST-071",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để kiểm giới hạn độ sâu khi đặt cảm biến đo bước cánh. Đã đối chiếu với P100 (Đối chiếu độ sâu hai nhánh cây), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-055 (Giới hạn điện lượng khi nạp bộ tụ mô hình).",
+      "nearest": {
+        "train": {
+          "pair_id": "P100",
+          "score": 0.034687,
+          "title": "Đối chiếu độ sâu hai nhánh cây",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu độ sâu hai nhánh cây Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác. Chọn gốc Đếm cạnh So độ sâu Dùng hai nhánh độ sâu 2 và hai nhánh độ sâu 0 để tách các điều kiện. Trình bày thứ tự kiểm: Chọn gốc → Đếm cạnh → So độ sâu. Đối chiếu độ sâu của hai nhánh theo biểu thức và lưu cả cặp số trong kết quả. Thử thêm nút lá vào một nhá"
+        },
+        "val": {
+          "pair_id": "VAL-028",
+          "score": 0.03545,
+          "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-055",
+          "score": 0.044113,
+          "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+          "text_preview": "Giới hạn điện lượng khi nạp bộ tụ mô hình Một bộ đo ghi tổng điện lượng đi qua từng lần nạp. Mọi phép đo đều dùng cùng chiều quy ước. Dùng chế độ này nếu điện lượng Q {target} 40 µC. Kiểm ba bản ghi rồi ghi nghĩa của mức đúng 40 µC. Đổi đơn vị nếu so với một bảng dùng coulomb. A, 35 µC, Lần một B, 40 µC, Lần hai C, 45 µC, Lần ba"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P100",
+            "score": 0.034687,
+            "title": "Đối chiếu độ sâu hai nhánh cây",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu độ sâu hai nhánh cây Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác. Chọn gốc Đếm cạnh So độ sâu Dùng hai nhánh độ sâu 2 và hai nhánh độ sâu 0 để tách các điều kiện. Trình bày thứ tự kiểm: Chọn gốc → Đếm cạnh → So độ sâu. Đối chiếu độ sâu của hai nhánh theo biểu thức và lưu cả cặp số trong kết quả. Thử thêm nút lá vào một nhá"
+          },
+          {
+            "pair_id": "P144",
+            "score": 0.034558,
+            "title": "Dung sai sai số đồng hồ áp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+          },
+          {
+            "pair_id": "P106",
+            "score": 0.034149,
+            "title": "So dịch chuyển hai đầu đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So dịch chuyển hai đầu đo Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí ngoài gốc. Chọn mốc Đọc hai đầu So chuyển vị Cả hai đầu đo dùng cùng gốc và chiều dương. Độ dịch chung có thể khác không trong khi hiệu bằng không. Ghi các số đọc trước rồi mới đánh giá biểu thức để thấy mỗi đầu đã di chuyển bao nhiêu. Vẽ một cơ cấu trong đó "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "score": 0.03545,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.033534,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-029",
+            "score": 0.032401,
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-055",
+            "score": 0.044113,
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "text_preview": "Giới hạn điện lượng khi nạp bộ tụ mô hình Một bộ đo ghi tổng điện lượng đi qua từng lần nạp. Mọi phép đo đều dùng cùng chiều quy ước. Dùng chế độ này nếu điện lượng Q {target} 40 µC. Kiểm ba bản ghi rồi ghi nghĩa của mức đúng 40 µC. Đổi đơn vị nếu so với một bảng dùng coulomb. A, 35 µC, Lần một B, 40 µC, Lần hai C, 45 µC, Lần ba"
+          },
+          {
+            "pair_id": "TEST-060",
+            "score": 0.038199,
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "text_preview": "Rà góc đường nối khi ghép hai ảnh băng Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm. Duyệt đường nối nếu góc g {target} 6°. So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo. A, 4°, Băng đầu B, 6°, Băng giữa C, 8°, Băng cuối"
+          },
+          {
+            "pair_id": "TEST-061",
+            "score": 0.035434,
+            "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+            "text_preview": "Điều kiện chèn lại khung tiêu bản rung sáng Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung. Giữ khung nếu tỷ số lóa L {target} 0,18. Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước. A, 0,14, Khung 17 B, 0,18, Khung 21 C, 0,21, Khung 25"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 7,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "1278f165d7c7e9ba83d167e9673961de741594b2893e245e2bec4a96a8596016"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      200,
+      224,
+      584,
+      608
+    ],
+    "roi_bbox": [
+      377,
+      399,
+      407,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      175,
+      207,
+      209
+    ],
+    "coverage": 0.47483832465277775,
+    "target_anchor": {
+      "x": 386,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "1278f165d7c7e9ba83d167e9673961de741594b2893e245e2bec4a96a8596016"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nGiới hạn độ sâu cảm biến đo bước cánh\nThanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử\nlặp.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n16 cm\nMốc trái\nB\n17 cm\nMốc giữa\nC\n18 cm\nMốc phải\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nKiểm cả ba mốc và giải thích chọn hay loại tại\n17 cm. So lại quy ước mặt gốc khi đổi chiều\ngá.\nĐiều kiện hoặc biểu thức\nChọn mức nếu chiều sâu d {target} 17 cm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      200,
+      224,
+      584,
+      608
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giới hạn độ sâu cảm biến đo bước cánh",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        675,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1188,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "lặp.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        86,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16 cm",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        869,
+        281,
+        928,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc trái",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1129,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "17 cm",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        869,
+        319,
+        928,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc giữa",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        317,
+        1140,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 cm",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        869,
+        357,
+        928,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc phải",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        355,
+        1139,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 709,
+      "baseline_y": 465,
+      "bbox": [
+        709,
+        451,
+        722,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 926,
+      "baseline_y": 531,
+      "bbox": [
+        927,
+        517,
+        938,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1156,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm cả ba mốc và giải thích chọn hay loại tại",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        47,
+        235,
+        635,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "17 cm. So lại quy ước mặt gốc khi đổi chiều",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        270,
+        607,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "gá.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        306,
+        84,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        319,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn mức nếu chiều sâu d ",
+      "x": 45,
+      "baseline_y": 422,
+      "bbox": [
+        46,
+        402,
+        376,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 17 cm.",
+      "x": 398,
+      "baseline_y": 422,
+      "bbox": [
+        408,
+        404,
+        490,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

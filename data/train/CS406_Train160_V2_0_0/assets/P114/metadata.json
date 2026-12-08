@@ -1,0 +1,648 @@
+{
+  "pair_id": "P114",
+  "target_values": [
+    "nghỉ",
+    "nghĩ"
+  ],
+  "target_anchor": {
+    "x": 400,
+    "baseline_y": 365,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      401,
+      349,
+      444,
+      369
+    ],
+    [
+      401,
+      349,
+      445,
+      369
+    ]
+  ],
+  "allowed_target_bbox": [
+    401,
+    349,
+    445,
+    369
+  ],
+  "roi_bbox": [
+    391,
+    339,
+    455,
+    379
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNhãn chú giải bảng ghi hoạt động\nNhãn dùng để mở chi tiết. Bộ đếm hoạt động dựa trên sự kiện và không nên suy theo cách đọc nhãn.\nGom sự kiện\nGhi nhãn\nĐối chiếu\nLập hai hàng có lượng sự kiện khác nhau và kiểm\ncột số lượng không đổi khi đổi cách hiển thị nhãn.\nDữ kiện cần phân tích\nNhãn hàng trong báo cáo là “{target}”.\nID ổn định trỏ về tập sự kiện. Nhãn dùng để người\nđọc nhận diện nhanh dòng hiển thị. Khi đổi tên,\nsố đếm phải lấy từ bộ sự kiện đã gom theo cùng\nID và cùng cửa sổ thời gian.\nID hàng\nMốc\nSố sự kiện\nH01\nCa đầu\n6\nH02\nCa cuối\n9\nTổng\nCả hai\n15\nTrình bày thứ tự kiểm: Gom sự kiện → Ghi\nnhãn → Đối chiếu.\nĐổi nhãn trong bảng hiển thị mà giữ ID để\nkiểm tổng và chi tiết. Thử tìm theo tên\ntrước, tên sau và ID để thấy tác động khác\nnhau lên truy vấn. Ghi thời điểm chốt để\nđối chiếu khi số đếm thực sự thay đổi.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1144,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        233,
+        653,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        311,
+        464,
+        370
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        391,
+        655,
+        507
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1213,
+        347
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        373,
+        1228,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Nhãn chú giải bảng ghi hoạt động",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        612,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Nhãn dùng để mở chi tiết. Bộ đếm hoạt động dựa trên sự kiện và không nên suy theo cách đọc nhãn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1144,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gom sự kiện",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        180,
+        151,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi nhãn",
+      "x": 308,
+      "baseline_y": 194,
+      "bbox": [
+        309,
+        180,
+        387,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 572,
+      "baseline_y": 194,
+      "bbox": [
+        572,
+        179,
+        655,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lập hai hàng có lượng sự kiện khác nhau và kiểm",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        233,
+        648,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cột số lượng không đổi khi đổi cách hiển thị nhãn.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        263,
+        653,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        33,
+        311,
+        271,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn hàng trong báo cáo là “",
+      "x": 31,
+      "baseline_y": 365,
+      "bbox": [
+        33,
+        345,
+        398,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 445,
+      "baseline_y": 365,
+      "bbox": [
+        447,
+        347,
+        464,
+        365
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ID ổn định trỏ về tập sự kiện. Nhãn dùng để người",
+      "x": 31,
+      "baseline_y": 412,
+      "bbox": [
+        33,
+        391,
+        655,
+        417
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đọc nhận diện nhanh dòng hiển thị. Khi đổi tên,",
+      "x": 31,
+      "baseline_y": 442,
+      "bbox": [
+        32,
+        421,
+        626,
+        447
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số đếm phải lấy từ bộ sự kiện đã gom theo cùng",
+      "x": 31,
+      "baseline_y": 472,
+      "bbox": [
+        32,
+        452,
+        633,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ID và cùng cửa sổ thời gian.",
+      "x": 31,
+      "baseline_y": 502,
+      "bbox": [
+        33,
+        481,
+        378,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ID hàng",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        777,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        926,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Số sự kiện",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1174,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H01",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        740,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca đầu",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        171,
+        955,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1085,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H02",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        740,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca cuối",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        209,
+        959,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tổng",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        700,
+        247,
+        749,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cả hai",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        248,
+        948,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1075,
+        249,
+        1097,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Gom sự kiện → Ghi",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1213,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhãn → Đối chiếu.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        327,
+        918,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đổi nhãn trong bảng hiển thị mà giữ ID để",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        695,
+        373,
+        1224,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm tổng và chi tiết. Thử tìm theo tên",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        697,
+        403,
+        1176,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước, tên sau và ID để thấy tác động khác",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        695,
+        433,
+        1228,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhau lên truy vấn. Ghi thời điểm chốt để",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        697,
+        463,
+        1204,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đối chiếu khi số đếm thực sự thay đổi.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        696,
+        493,
+        1170,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4936176215277778,
+    "coverage_70_80": false,
+    "M_pixels": 21,
+    "R_pixels": 2560,
+    "visible_word_count": 200,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      390,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Gom sự kiện",
+      "Ghi nhãn",
+      "Đối chiếu"
+    ],
+    "table": {
+      "headers": [
+        "ID hàng",
+        "Mốc",
+        "Số sự kiện"
+      ],
+      "rows": [
+        [
+          "H01",
+          "Ca đầu",
+          "6"
+        ],
+        [
+          "H02",
+          "Ca cuối",
+          "9"
+        ],
+        [
+          "Tổng",
+          "Cả hai",
+          "15"
+        ]
+      ]
+    },
+    "analysis": "ID ổn định trỏ về tập sự kiện. Nhãn dùng để người đọc nhận diện nhanh dòng hiển thị. Khi đổi tên, số đếm phải lấy từ bộ sự kiện đã gom theo cùng ID và cùng cửa sổ thời gian.",
+    "detail": "Đổi nhãn trong bảng hiển thị mà giữ ID để kiểm tổng và chi tiết. Thử tìm theo tên trước, tên sau và ID để thấy tác động khác nhau lên truy vấn. Ghi thời điểm chốt để đối chiếu khi số đếm thực sự thay đổi.",
+    "intro": "Nhãn dùng để mở chi tiết. Bộ đếm hoạt động dựa trên sự kiện và không nên suy theo cách đọc nhãn.",
+    "figure": "sequence",
+    "concept": "Lập hai hàng có lượng sự kiện khác nhau và kiểm cột số lượng không đổi khi đổi cách hiển thị nhãn.",
+    "task": "Nhãn hàng trong báo cáo là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Gom sự kiện → Ghi nhãn → Đối chiếu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "b54634ed41d4189363b02cd6758eaf4f2f930ab63c9ba7ddfc86abba357014a9",
+    "v1.png": "4612d37e756f67744114f9d0f2358b4bc3be77b952dae4b7a50c95b2247b99fd",
+    "R.png": "5e26f5779ef4d9d80260d5016fd59584fcec0351bc69e3eea5a08d1a76eb2c55",
+    "M.png": "7ac1c69f6e5dd63156218b0a264de91352aa7efe25f314fdca3f425ca7ce0666",
+    "common_canvas.png": "124c1eb8fe87dad75cb49069ae347b63e5990a0e0b49eb1518eedc5d7f2683bb",
+    "target_alpha_v0.png": "be468a49bbd18281479ea53ee6152ed4d346a3a878e2728a012f545f83a61e19",
+    "target_alpha_v1.png": "1c314875d9b6433850afe67c7aef3e562071662c38754e6e46b8acb9ecda0caa",
+    "transcript_v0.txt": "a3ae58784b0c4fa88b3ac53dfa1889c93fb01df4da4e0e52866b55f3a2c5abfb",
+    "transcript_v1.txt": "2c3d3106a091b44ed829a6686a34f4aad33dc03a3c9c0628b898ee99559e200a"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F114",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    231,
+    167,
+    615,
+    551
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,491 @@
+{
+  "design": {
+    "title": "Mức bù nền đọc cột của cảm biến tuyến tính",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Mức bù nền là {target} ADU.",
+    "target_values": [
+      "5.21",
+      "521"
+    ],
+    "learning_goal": "Trừ mức bù theo từng mẫu và kiểm ca nào xuống dưới 0. Giữ số lẻ đến bước cuối, chỉ chặn giá trị âm lúc xuất bảng đọc.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 18,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2"
+    },
+    "content": {
+      "intro": "Tấm che kín cảm biến giúp đo giá trị nền trong bóng tối. Dùng một mức bù trung bình cho ba mẫu 12 bit trước khi ước lượng cường độ.",
+      "task": "Mức bù nền là {target} ADU.",
+      "analysis": "Trừ mức bù theo từng mẫu và kiểm ca nào xuống dưới 0. Giữ số lẻ đến bước cuối, chỉ chặn giá trị âm lúc xuất bảng đọc. Mức bù có thể lẻ do lấy trung bình nhiều lượt đọc tối.",
+      "data": [
+        [
+          "Cột 11",
+          "490 ADU",
+          "Vùng mép"
+        ],
+        [
+          "Cột 12",
+          "521 ADU",
+          "Vùng giữa"
+        ],
+        [
+          "Cột 13",
+          "865 ADU",
+          "Vùng giữa"
+        ]
+      ],
+      "detail": "Giữ giá trị âm trong bảng trung gian để truy sai lệch ở mép."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-029",
+    "reservation_id": "TEST-029",
+    "source_line": 29,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F029",
+    "source_content_id": "cs406-test100-v1:C029",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Mức bù nền là {target} ADU.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Mức bù nền đọc cột của cảm biến tuyến tính",
+      "Tấm che kín cảm biến giúp đo giá trị nền trong bóng tối. Dùng một mức bù trung bình cho ba mẫu 12 bit trước khi ước lượng cường độ.",
+      "Mức bù nền là {target} ADU.",
+      "Trừ mức bù theo từng mẫu và kiểm ca nào xuống dưới 0. Giữ số lẻ đến bước cuối, chỉ chặn giá trị âm lúc xuất bảng đọc. Mức bù có thể lẻ do lấy trung bình nhiều lượt đọc tối.",
+      "Giữ giá trị âm trong bảng trung gian để truy sai lệch ở mép.",
+      "Cột 11, 490 ADU, Vùng mép",
+      "Cột 12, 521 ADU, Vùng giữa",
+      "Cột 13, 865 ADU, Vùng giữa"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      60,
+      64,
+      444,
+      448
+    ],
+    "roi_bbox": [
+      221,
+      239,
+      283,
+      274
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      175,
+      223,
+      210
+    ],
+    "coverage": 0.471123046875,
+    "target_anchor": {
+      "x": 230,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nMức bù nền đọc cột của cảm biến tuyến tính\nTấm che kín cảm biến giúp đo giá trị nền trong bóng tối. Dùng một mức bù trung bình cho ba mẫu\n12 bit trước khi ước lượng cường độ.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCột 11\n490 ADU\nVùng mép\nCột 12\n521 ADU\nVùng giữa\nCột 13\n865 ADU\nVùng giữa\nÔ cần đọc\nMức bù nền là {target} ADU.\nViệc cần làm\nTrừ mức bù theo từng mẫu và kiểm ca\nnào xuống dưới 0. Giữ số lẻ đến bước\ncuối, chỉ chặn giá trị âm lúc xuất bảng\nđọc. Mức bù có thể lẻ do lấy trung bình\nnhiều lượt đọc tối.\nĐối chiếu phép đo hoặc bản ghi\nGiữ giá trị âm trong bảng trung gian để truy sai lệch ở mép.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      60,
+      64,
+      444,
+      448
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mức bù nền đọc cột của cảm biến tuyến tính",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        756,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tấm che kín cảm biến giúp đo giá trị nền trong bóng tối. Dùng một mức bù trung bình cho ba mẫu",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1231,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "12 bit trước khi ước lượng cường độ.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        477,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột 11",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        280,
+        701,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "490 ADU",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        823,
+        281,
+        910,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vùng mép",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        280,
+        1129,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột 12",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        318,
+        701,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "521 ADU",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        319,
+        910,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vùng giữa",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1027,
+        318,
+        1129,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cột 13",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        356,
+        702,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "865 ADU",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        910,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vùng giữa",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1027,
+        356,
+        1129,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        46,
+        208,
+        153,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mức bù nền là ",
+      "x": 45,
+      "baseline_y": 264,
+      "bbox": [
+        47,
+        244,
+        221,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " ADU.",
+      "x": 275,
+      "baseline_y": 264,
+      "bbox": [
+        283,
+        246,
+        343,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Trừ mức bù theo từng mẫu và kiểm ca",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        340,
+        536,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nào xuống dưới 0. Giữ số lẻ đến bước",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        47,
+        376,
+        525,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cuối, chỉ chặn giá trị âm lúc xuất bảng",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        411,
+        536,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đọc. Mức bù có thể lẻ do lấy trung bình",
+      "x": 45,
+      "baseline_y": 467,
+      "bbox": [
+        46,
+        445,
+        548,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhiều lượt đọc tối.",
+      "x": 45,
+      "baseline_y": 502,
+      "bbox": [
+        47,
+        481,
+        275,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 554,
+      "bbox": [
+        45,
+        535,
+        392,
+        559
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ giá trị âm trong bảng trung gian để truy sai lệch ở mép.",
+      "x": 45,
+      "baseline_y": 589,
+      "bbox": [
+        46,
+        568,
+        792,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

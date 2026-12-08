@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đo chênh lệch hai nền tối
+Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại.
+Chọn vùng
+Tính trung vị
+Đối chiếu
+Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi
+thử trường hợp hai trung vị bằng không.
+Dữ kiện cần phân tích
+Xét trung vị m₁ - m₂ = 0 cho hai vùng tối.
+Dùng A và B làm ví dụ đầu, rồi lập một vùng khác
+có trung vị bằng vùng C. Giữ ROI và độ sâu bit cố
+định giữa các vùng. Nếu có vài điểm bão hòa, so
+với trung bình để minh họa mức ảnh hưởng của
+điểm ngoại lệ.
+Vùng
+Dãy mức xám
+Ghi chú
+A
+1, 4, 9
+Ba mẫu
+B
+2, 4, 8
+Ba mẫu
+C
+0, 0, 7
+Có điểm sáng
+Sắp mẫu theo giá trị trước khi lấy phần tử ở
+giữa. Hai vùng có thể khác dải sáng nhưng
+có cùng trung vị. Với dãy có số phần tử
+chẵn, cần ghi rõ quy ước lấy trung bình hai
+phần tử giữa.
+Trình bày thứ tự kiểm: Chọn vùng → Tính
+trung vị → Đối chiếu.

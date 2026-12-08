@@ -1,0 +1,730 @@
+{
+  "pair_id": "P036",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F036",
+  "source_content_id": "cs406-pilot40-contextual:C036",
+  "title": "Biến cố rời nhau và xác suất không",
+  "topic": "Dùng p = P(A), q = P(B), phân tích hệ điều kiện cùng các tiên đề xác suất.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "dark_plum",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 869,
+    "baseline_y": 365,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nBiến cố rời nhau và xác suất không\nHai biến cố rời nhau không cùng xảy ra, nhưng tính rời nhau chưa xác định riêng xác suất từng biến cố. Hình\nchỉ mô tả quan hệ tập hợp. Kích thước các ô không mã hóa một giá trị xác suất và không dùng làm đáp án số.\nA\nB\nCho A và B rời nhau trong một không gian xác suất, đặt p\n= P(A), q = P(B). Khi đó xác suất của hợp bằng tổng hai\nxác suất và tổng này không vượt một. p và q đều không\nâm. Rời nhau khác với độc lập; không thể đổi hai thuật\nngữ chỉ vì một hình có hai vùng tách biệt. Mô hình còn cần\nphép gán xác suất cho các biến cố.\nBài tập: tự xây một không gian mẫu hữu hạn với các trọng\nsố không âm có tổng một, rồi chọn hai biến cố rời nhau.\nKiểm dòng điều kiện của bài tập trên mô hình ấy. Thảo\nluận riêng trường hợp một biến cố rỗng và trường hợp có\nkết quả mang trọng số không. Lưu các trọng số thay vì chỉ\nbáo số phần tử vì công thức đếm cần giả thiết đồng khả\nnăng.\nKý hiệu\nĐịnh nghĩa\nGiả thiết chung\np\nP(A)\nKhông âm\nq\nP(B)\nKhông âm\nP(A ∪ B)\np + q\nA, B rời nhau\nDữ kiện cần phân tích\nĐiều kiện bổ sung: p {target} q = 0. Hãy phân tích các quan hệ\ngiữa hai xác suất cùng với các tiên đề đã nêu. Chưa gán\nxác suất cụ thể cho A hoặc B. Trong mô hình tổng quát,\ncác biến cố có xác suất không vẫn cần được xét theo định\nnghĩa, không suy chỉ từ cách chúng được vẽ.\nĐiều kiện bổ sung và giả thiết rời nhau giữ các vai trò\nkhác nhau: một phần nói về tập kết quả, một phần ràng\nbuộc các số p và q. Khi kiểm một mô hình ví dụ, phải thỏa\ncả hai loại điều kiện. Một biến cố không thể được kết luận\ncó xác suất dương chỉ vì có nhãn trên hình; sơ đồ định tính\nkhông phải thước đo xác suất.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P036/v0.png",
+      "transcript_path": "pairs/P036/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        872,
+        358,
+        878,
+        361
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P036/v1.png",
+      "transcript_path": "pairs/P036/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        870,
+        354,
+        880,
+        361
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    870,
+    354,
+    880,
+    361
+  ],
+  "roi_bbox": [
+    860,
+    344,
+    890,
+    371
+  ],
+  "roi_path": "pairs/P036/R.png",
+  "delta_mask_path": "pairs/P036/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Biến cố rời nhau và xác suất không",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        633,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Hai biến cố rời nhau không cùng xảy ra, nhưng tính rời nhau chưa xác định riêng xác suất từng biến cố. Hình",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1225,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chỉ mô tả quan hệ tập hợp. Kích thước các ô không mã hóa một giá trị xác suất và không dùng làm đáp án số.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1233,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 170,
+      "baseline_y": 234,
+      "bbox": [
+        170,
+        216,
+        187,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "B",
+      "x": 470,
+      "baseline_y": 234,
+      "bbox": [
+        472,
+        216,
+        485,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Cho A và B rời nhau trong một không gian xác suất, đặt p",
+      "x": 31,
+      "baseline_y": 326,
+      "bbox": [
+        32,
+        309,
+        606,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "= P(A), q = P(B). Khi đó xác suất của hợp bằng tổng hai",
+      "x": 31,
+      "baseline_y": 351,
+      "bbox": [
+        33,
+        333,
+        587,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xác suất và tổng này không vượt một. p và q đều không",
+      "x": 31,
+      "baseline_y": 376,
+      "bbox": [
+        31,
+        359,
+        590,
+        380
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "âm. Rời nhau khác với độc lập; không thể đổi hai thuật",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        32,
+        384,
+        581,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ngữ chỉ vì một hình có hai vùng tách biệt. Mô hình còn cần",
+      "x": 31,
+      "baseline_y": 426,
+      "bbox": [
+        32,
+        409,
+        618,
+        430
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phép gán xác suất cho các biến cố.",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        32,
+        434,
+        382,
+        455
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: tự xây một không gian mẫu hữu hạn với các trọng",
+      "x": 31,
+      "baseline_y": 485,
+      "bbox": [
+        32,
+        469,
+        615,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "số không âm có tổng một, rồi chọn hai biến cố rời nhau.",
+      "x": 31,
+      "baseline_y": 510,
+      "bbox": [
+        32,
+        493,
+        588,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm dòng điều kiện của bài tập trên mô hình ấy. Thảo",
+      "x": 31,
+      "baseline_y": 535,
+      "bbox": [
+        32,
+        518,
+        581,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "luận riêng trường hợp một biến cố rỗng và trường hợp có",
+      "x": 31,
+      "baseline_y": 560,
+      "bbox": [
+        32,
+        543,
+        602,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kết quả mang trọng số không. Lưu các trọng số thay vì chỉ",
+      "x": 31,
+      "baseline_y": 585,
+      "bbox": [
+        32,
+        568,
+        614,
+        589
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "báo số phần tử vì công thức đếm cần giả thiết đồng khả",
+      "x": 31,
+      "baseline_y": 610,
+      "bbox": [
+        32,
+        593,
+        591,
+        614
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "năng.",
+      "x": 31,
+      "baseline_y": 635,
+      "bbox": [
+        32,
+        619,
+        87,
+        639
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 661,
+      "baseline_y": 177,
+      "bbox": [
+        662,
+        161,
+        734,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Định nghĩa",
+      "x": 847,
+      "baseline_y": 177,
+      "bbox": [
+        847,
+        161,
+        957,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giả thiết chung",
+      "x": 1051,
+      "baseline_y": 177,
+      "bbox": [
+        1052,
+        160,
+        1205,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "p",
+      "x": 661,
+      "baseline_y": 215,
+      "bbox": [
+        662,
+        204,
+        673,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P(A)",
+      "x": 847,
+      "baseline_y": 215,
+      "bbox": [
+        848,
+        200,
+        888,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không âm",
+      "x": 1051,
+      "baseline_y": 215,
+      "bbox": [
+        1052,
+        199,
+        1151,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "q",
+      "x": 661,
+      "baseline_y": 253,
+      "bbox": [
+        662,
+        242,
+        672,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P(B)",
+      "x": 847,
+      "baseline_y": 253,
+      "bbox": [
+        848,
+        238,
+        888,
+        256
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không âm",
+      "x": 1051,
+      "baseline_y": 253,
+      "bbox": [
+        1052,
+        237,
+        1151,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P(A ∪ B)",
+      "x": 661,
+      "baseline_y": 291,
+      "bbox": [
+        662,
+        276,
+        743,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "p + q",
+      "x": 847,
+      "baseline_y": 291,
+      "bbox": [
+        848,
+        279,
+        900,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A, B rời nhau",
+      "x": 1051,
+      "baseline_y": 291,
+      "bbox": [
+        1051,
+        275,
+        1178,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 335,
+      "bbox": [
+        657,
+        316,
+        895,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giữa hai xác suất cùng với các tiên đề đã nêu. Chưa gán",
+      "x": 655,
+      "baseline_y": 390,
+      "bbox": [
+        656,
+        373,
+        1215,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xác suất cụ thể cho A hoặc B. Trong mô hình tổng quát,",
+      "x": 655,
+      "baseline_y": 415,
+      "bbox": [
+        655,
+        398,
+        1211,
+        419
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các biến cố có xác suất không vẫn cần được xét theo định",
+      "x": 655,
+      "baseline_y": 440,
+      "bbox": [
+        656,
+        423,
+        1234,
+        444
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nghĩa, không suy chỉ từ cách chúng được vẽ.",
+      "x": 655,
+      "baseline_y": 465,
+      "bbox": [
+        656,
+        449,
+        1103,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điều kiện bổ sung và giả thiết rời nhau giữ các vai trò",
+      "x": 655,
+      "baseline_y": 499,
+      "bbox": [
+        655,
+        482,
+        1194,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khác nhau: một phần nói về tập kết quả, một phần ràng",
+      "x": 655,
+      "baseline_y": 524,
+      "bbox": [
+        656,
+        507,
+        1215,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "buộc các số p và q. Khi kiểm một mô hình ví dụ, phải thỏa",
+      "x": 655,
+      "baseline_y": 549,
+      "bbox": [
+        656,
+        532,
+        1234,
+        553
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cả hai loại điều kiện. Một biến cố không thể được kết luận",
+      "x": 655,
+      "baseline_y": 574,
+      "bbox": [
+        656,
+        557,
+        1233,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "có xác suất dương chỉ vì có nhãn trên hình; sơ đồ định tính",
+      "x": 655,
+      "baseline_y": 599,
+      "bbox": [
+        656,
+        582,
+        1243,
+        603
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không phải thước đo xác suất.",
+      "x": 655,
+      "baseline_y": 624,
+      "bbox": [
+        656,
+        607,
+        957,
+        628
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1233,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        38,
+        161,
+        618,
+        282
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        309,
+        618,
+        455
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        469,
+        615,
+        639
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        316,
+        1234,
+        469
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        482,
+        1243,
+        628
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P036/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P036/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P036/target_alpha_v0.png",
+        "sources/P036/target_alpha_v1.png"
+      ],
+      "target_color": "#f5f1fa"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7265093315972222,
+        "coverage_70_80": true,
+        "M_pixels": 42,
+        "R_pixels": 810,
+        "visible_word_count": 387,
+        "drawn_text_runs": 44,
+        "table_cells": 12,
+        "column_heights": [
+          496,
+          485
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Biến cố rời nhau và xác suất không",
+      "actual_layout_template": "formula_diagram"
+    }
+  }
+}

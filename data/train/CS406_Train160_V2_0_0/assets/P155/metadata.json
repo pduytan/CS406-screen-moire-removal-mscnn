@@ -1,0 +1,661 @@
+{
+  "pair_id": "P155",
+  "target_values": [
+    "vỏ",
+    "võ"
+  ],
+  "target_anchor": {
+    "x": 966,
+    "baseline_y": 352,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      966,
+      331,
+      996,
+      352
+    ],
+    [
+      966,
+      332,
+      996,
+      352
+    ]
+  ],
+  "allowed_target_bbox": [
+    966,
+    331,
+    996,
+    352
+  ],
+  "roi_bbox": [
+    956,
+    321,
+    1006,
+    362
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nDanh mục nhãn cho bảng khảo sát\nTên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã.\nĐọc danh mục\nKiểm mã\nGắn ID\nTạo hai mã gần giống, gộp theo khóa trước và sau\nmột ánh xạ tường minh rồi đối chiếu số dòng.\nTrình bày thứ tự kiểm: Đọc danh mục → Kiểm mã\n→ Gắn ID.\nNếu một phiếu dùng ký hiệu chưa có trong danh\nmục, ghi nó vào hàng chờ rà để tìm mã trước khi\ntính bảng tổng hợp. Một bảng ánh xạ có thể ghi\nngày hiệu lực và lý do đổi. Kiểm khả năng tra\nngược từ dữ liệu đã nhập về phiếu gốc.\nTrường\nVí dụ\nCách lưu\nMã gốc\nTheo phiếu\nGiữ dấu\nPhiên bản\nV2\nGhi cùng bảng\nID danh mục\nCố định\nNối dữ liệu\nDữ kiện cần phân tích\nMã danh mục thử là “{target}”.\nMỗi phiếu chọn một mã đã định nghĩa trong\nđúng phiên bản danh mục. Rà chính tả và\ndấu trong mã cùng với mô tả danh mục, rồi\nlưu ID ổn định đi kèm. Ví dụ thay tên hiển\nthị theo yêu cầu mới vẫn nối được về ID cũ.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1000,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        157,
+        645,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        234,
+        658,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        310,
+        643,
+        361
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        388,
+        640,
+        533
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        297,
+        1016,
+        357
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        376,
+        1243,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Danh mục nhãn cho bảng khảo sát",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        634,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1000,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc danh mục",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        40,
+        180,
+        169,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm mã",
+      "x": 308,
+      "baseline_y": 194,
+      "bbox": [
+        309,
+        179,
+        388,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gắn ID",
+      "x": 585,
+      "baseline_y": 194,
+      "bbox": [
+        586,
+        179,
+        645,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo hai mã gần giống, gộp theo khóa trước và sau",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        30,
+        234,
+        658,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một ánh xạ tường minh rồi đối chiếu số dòng.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        264,
+        600,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        310,
+        643,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Gắn ID.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        32,
+        340,
+        150,
+        361
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu một phiếu dùng ký hiệu chưa có trong danh",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        33,
+        388,
+        637,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mục, ghi nó vào hàng chờ rà để tìm mã trước khi",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        33,
+        417,
+        640,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tính bảng tổng hợp. Một bảng ánh xạ có thể ghi",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        31,
+        447,
+        629,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngày hiệu lực và lý do đổi. Kiểm khả năng tra",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        33,
+        477,
+        597,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngược từ dữ liệu đã nhập về phiếu gốc.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        33,
+        508,
+        520,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        700,
+        134,
+        770,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ví dụ",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        887,
+        134,
+        937,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cách lưu",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1159,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã gốc",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        171,
+        771,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo phiếu",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        886,
+        171,
+        997,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ dấu",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        171,
+        1150,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phiên bản",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        210,
+        799,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "V2",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        887,
+        211,
+        912,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi cùng bảng",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1219,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ID danh mục",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        827,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cố định",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        247,
+        962,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nối dữ liệu",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        247,
+        1179,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã danh mục thử là “",
+      "x": 695,
+      "baseline_y": 352,
+      "bbox": [
+        697,
+        332,
+        964,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 997,
+      "baseline_y": 352,
+      "bbox": [
+        999,
+        334,
+        1016,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mỗi phiếu chọn một mã đã định nghĩa trong",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        697,
+        376,
+        1243,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng phiên bản danh mục. Rà chính tả và",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        696,
+        408,
+        1220,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu trong mã cùng với mô tả danh mục, rồi",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        696,
+        438,
+        1238,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lưu ID ổn định đi kèm. Ví dụ thay tên hiển",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        697,
+        467,
+        1215,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thị theo yêu cầu mới vẫn nối được về ID cũ.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        695,
+        496,
+        1238,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.49676540798611113,
+    "coverage_70_80": false,
+    "M_pixels": 41,
+    "R_pixels": 2050,
+    "visible_word_count": 217,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc danh mục",
+      "Kiểm mã",
+      "Gắn ID"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Ví dụ",
+        "Cách lưu"
+      ],
+      "rows": [
+        [
+          "Mã gốc",
+          "Theo phiếu",
+          "Giữ dấu"
+        ],
+        [
+          "Phiên bản",
+          "V2",
+          "Ghi cùng bảng"
+        ],
+        [
+          "ID danh mục",
+          "Cố định",
+          "Nối dữ liệu"
+        ]
+      ]
+    },
+    "analysis": "Mỗi phiếu chọn một mã đã định nghĩa trong đúng phiên bản danh mục. Rà chính tả và dấu trong mã cùng với mô tả danh mục, rồi lưu ID ổn định đi kèm. Ví dụ thay tên hiển thị theo yêu cầu mới vẫn nối được về ID cũ.",
+    "detail": "Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi tính bảng tổng hợp. Một bảng ánh xạ có thể ghi ngày hiệu lực và lý do đổi. Kiểm khả năng tra ngược từ dữ liệu đã nhập về phiếu gốc.",
+    "intro": "Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã.",
+    "figure": "sequence",
+    "concept": "Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng.",
+    "task": "Mã danh mục thử là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "56bc4a76c70dbda704c6e4a9f8a38e33c9e5d6b7b6c99f9d1e8f7231d093b9ed",
+    "v1.png": "49050a8fa5bf0788be8a1bbef0766e5af40b5f74333aa6697e67f01fe18ec295",
+    "R.png": "8a552ab2cdc9c75ed73716da8d856a4d21ff2e78fb59280b54cfc1d433167dca",
+    "M.png": "b59142abdf525a25b0eabedda877a765645df58662c50c004b62bcf974683af5",
+    "common_canvas.png": "293f4af131fc6146b0cae8f33c9629ed9d8ae549909964190dc30d6b6fc1c408",
+    "target_alpha_v0.png": "cf72221851b6f0240b9e29676f8861a830fbdbf182040ba02038c6a32f7b4842",
+    "target_alpha_v1.png": "f02104a8fd44669a343e5f9e52b5258d5473675720eb887b0b915071f4c96797",
+    "transcript_v0.txt": "4fb6c4b5a14d6230f50f44b464c017d543fae23a74056158434137247a6a39bd",
+    "transcript_v1.txt": "99c36098b28355dbca2e51d4c6e3a49731790776a031a0c98395790fd5ae71e2"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F155",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    789,
+    149,
+    1173,
+    533
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

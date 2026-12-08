@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Duyệt cửa sổ khi độ dài W {target} 96 mẫu.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Áp điều kiện cho 95, 96, 97. Với cửa được chọn, xác định còn đệm ở hai mép nếu nhịp nằm giữa.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 10,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "899e28f03649dd5d28ea37e81d74f851399b6102de3bd11cbd30cbb2cdd18e88"
+    },
+    "content": {
+      "intro": "Bộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài theo mẫu.",
+      "task": "Duyệt cửa sổ khi độ dài W {target} 96 mẫu.",
+      "analysis": "Áp điều kiện cho 95, 96, 97. Với cửa được chọn, xác định còn đệm ở hai mép nếu nhịp nằm giữa.",
+      "data": [
+        [
+          "A",
+          "95 mẫu",
+          "Mốc 12"
+        ],
+        [
+          "B",
+          "96 mẫu",
+          "Mốc 18"
+        ],
+        [
+          "C",
+          "97 mẫu",
+          "Mốc 24"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-059",
+    "reservation_id": "TEST-059",
+    "source_line": 59,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F059",
+    "source_content_id": "cs406-test100-v1:C059",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Duyệt cửa sổ khi độ dài W {target} 96 mẫu.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn bề rộng cửa sổ tìm nhịp theo mẫu",
+      "Bộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài theo mẫu.",
+      "Duyệt cửa sổ khi độ dài W {target} 96 mẫu.",
+      "Áp điều kiện cho 95, 96, 97. Với cửa được chọn, xác định còn đệm ở hai mép nếu nhịp nằm giữa.",
+      "A, 95 mẫu, Mốc 12",
+      "B, 96 mẫu, Mốc 18",
+      "C, 97 mẫu, Mốc 24"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu\nBộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài theo mẫu.\nDuyệt cửa sổ khi độ dài W < 96 mẫu.\nÁp điều kiện cho 95, 96, 97. Với cửa được chọn, xác định còn đệm ở hai mép nếu nhịp nằm giữa.\nA, 95 mẫu, Mốc 12\nB, 96 mẫu, Mốc 18\nC, 97 mẫu, Mốc 24",
+      "v1": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu\nBộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài theo mẫu.\nDuyệt cửa sổ khi độ dài W ≤ 96 mẫu.\nÁp điều kiện cho 95, 96, 97. Với cửa được chọn, xác định còn đệm ở hai mép nếu nhịp nằm giữa.\nA, 95 mẫu, Mốc 12\nB, 96 mẫu, Mốc 18\nC, 97 mẫu, Mốc 24"
+    },
+    "source_review": {
+      "pair_id": "TEST-059",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn bề rộng cửa sổ theo nhịp mẫu trong tín hiệu. Đã đối chiếu với P124 (Chọn ô phổ có tín hiệu nổi), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-084 (Dòng so dấu thời gian của hai cạnh tín hiệu ngắt).",
+      "nearest": {
+        "train": {
+          "pair_id": "P124",
+          "score": 0.033523,
+          "title": "Chọn ô phổ có tín hiệu nổi",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+        },
+        "val": {
+          "pair_id": "VAL-028",
+          "score": 0.032629,
+          "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-084",
+          "score": 0.037626,
+          "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+          "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P124",
+            "score": 0.033523,
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+          },
+          {
+            "pair_id": "P118",
+            "score": 0.031142,
+            "title": "Lọc số phiếu chờ xử lý",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và ho"
+          },
+          {
+            "pair_id": "P060",
+            "score": 0.030354,
+            "title": "Đối chiếu số byte còn thừa",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số byte còn thừa Số byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn. Chia khối Lấy phần dư Đối chiếu Dùng phần dư (7,7), (0,0), (7,0). Xác định sự khác nhau giữa chia hết và cùng phần dư. Mỗi phần dư là số byte còn lại sau khi chia kích thước một tệp cho độ dài khối. Dùng cùng độ dài khối lớn hơn 7 byte. So sánh hai phần dư và kiểm từng tệp có chia "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "score": 0.032629,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.025862,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          },
+          {
+            "pair_id": "VAL-025",
+            "score": 0.025406,
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-084",
+            "score": 0.037626,
+            "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+            "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+          },
+          {
+            "pair_id": "TEST-070",
+            "score": 0.034976,
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+          },
+          {
+            "pair_id": "TEST-012",
+            "score": 0.02796,
+            "title": "Nhãn đọc trên biển một làn ảnh pano",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Nhãn đọc trên biển một làn ảnh pano Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B I21 Lệch 18 px Ảnh trái I24 Lệch 43 px Ảnh giữa I28 Lệch 59 px Ảnh phải Dữ kiện của bài Nhãn trên vạch pano là “{target}”. Việc cần làm Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 10,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "899e28f03649dd5d28ea37e81d74f851399b6102de3bd11cbd30cbb2cdd18e88"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      196,
+      224,
+      580,
+      608
+    ],
+    "roi_bbox": [
+      372,
+      400,
+      405,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      176,
+      209,
+      208
+    ],
+    "coverage": 0.38494466145833334,
+    "target_anchor": {
+      "x": 380,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "899e28f03649dd5d28ea37e81d74f851399b6102de3bd11cbd30cbb2cdd18e88"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nChọn bề rộng cửa sổ tìm nhịp theo mẫu\nBộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài\ntheo mẫu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n95 mẫu\nMốc 12\nB\n96 mẫu\nMốc 18\nC\n97 mẫu\nMốc 24\nViệc cần làm\nÁp điều kiện cho 95, 96, 97. Với cửa được\nchọn, xác định còn đệm ở hai mép nếu nhịp\nnằm giữa.\nDữ kiện của bài\nDuyệt cửa sổ khi độ dài W {target} 96 mẫu.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      196,
+      224,
+      580,
+      608
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn bề rộng cửa sổ tìm nhịp theo mẫu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        677,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ đánh dấu trung tâm cần cửa sổ gọn để tách hai lần xuất hiện nhịp gần nhau. Bảng ghi độ dài",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1206,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "theo mẫu.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        142,
+        164,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "95 mẫu",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        280,
+        941,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc 12",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1121,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "96 mẫu",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        318,
+        941,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc 18",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        317,
+        1122,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "97 mẫu",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        356,
+        941,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc 24",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        355,
+        1122,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Áp điều kiện cho 95, 96, 97. Với cửa được",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        45,
+        233,
+        583,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chọn, xác định còn đệm ở hai mép nếu nhịp",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        271,
+        608,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nằm giữa.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        47,
+        304,
+        172,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        47,
+        369,
+        215,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Duyệt cửa sổ khi độ dài W ",
+      "x": 45,
+      "baseline_y": 422,
+      "bbox": [
+        47,
+        401,
+        371,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 96 mẫu.",
+      "x": 397,
+      "baseline_y": 422,
+      "bbox": [
+        406,
+        400,
+        506,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

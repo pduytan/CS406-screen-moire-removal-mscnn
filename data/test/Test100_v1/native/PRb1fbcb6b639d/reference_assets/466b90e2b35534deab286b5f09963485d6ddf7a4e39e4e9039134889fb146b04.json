@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Chép dòng địa danh trên bản khắc gỗ",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ trên nhãn bản khắc là “{target}”.",
+    "target_values": [
+      "mô",
+      "mộ"
+    ],
+    "learning_goal": "Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 1,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "70b3bd44f83894409b5de7d75c6ba0f96b9495c4e051dc55ca8ec42485a8ffa9"
+    },
+    "content": {
+      "intro": "Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc.",
+      "task": "Từ trên nhãn bản khắc là “{target}”.",
+      "analysis": "Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ.",
+      "data": [
+        [
+          "G18",
+          "Cạnh dài",
+          "Bản dập 2"
+        ],
+        [
+          "G22",
+          "Mặt sau",
+          "Bản dập 1"
+        ],
+        [
+          "G29",
+          "Đầu gỗ",
+          "Bản dập 3"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-006",
+    "reservation_id": "TEST-006",
+    "source_line": 6,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F006",
+    "source_content_id": "cs406-test100-v1:C006",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Từ trên nhãn bản khắc là “{target}”.",
+    "background": "dark",
+    "palette": "dark_plum",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chép dòng địa danh trên bản khắc gỗ",
+      "Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc.",
+      "Từ trên nhãn bản khắc là “{target}”.",
+      "Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ.",
+      "G18, Cạnh dài, Bản dập 2",
+      "G22, Mặt sau, Bản dập 1",
+      "G29, Đầu gỗ, Bản dập 3"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chép dòng địa danh trên bản khắc gỗ\nBản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc.\nTừ trên nhãn bản khắc là “mô”.\nChép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ.\nG18, Cạnh dài, Bản dập 2\nG22, Mặt sau, Bản dập 1\nG29, Đầu gỗ, Bản dập 3",
+      "v1": "Chép dòng địa danh trên bản khắc gỗ\nBản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc.\nTừ trên nhãn bản khắc là “mộ”.\nChép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ.\nG18, Cạnh dài, Bản dập 2\nG22, Mặt sau, Bản dập 1\nG29, Đầu gỗ, Bản dập 3"
+    },
+    "source_review": {
+      "pair_id": "TEST-006",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chép địa danh từ vân và nét còn lại của bản khắc gỗ. Đã đối chiếu với P155 (Danh mục nhãn cho bảng khảo sát), VAL-014 (Căn lề cho thẻ mục lục cỡ lớn), TEST-001 (Nhãn mốc trong bản phiên âm đồng dao).",
+      "nearest": {
+        "train": {
+          "pair_id": "P155",
+          "score": 0.032091,
+          "title": "Danh mục nhãn cho bảng khảo sát",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+        },
+        "val": {
+          "pair_id": "VAL-014",
+          "score": 0.027411,
+          "title": "Căn lề cho thẻ mục lục cỡ lớn",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+        },
+        "test": {
+          "pair_id": "TEST-001",
+          "score": 0.040622,
+          "title": "Nhãn mốc trong bản phiên âm đồng dao",
+          "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P155",
+            "score": 0.032091,
+            "title": "Danh mục nhãn cho bảng khảo sát",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi t"
+          },
+          {
+            "pair_id": "P149",
+            "score": 0.030677,
+            "title": "Mã phát âm trong bảng chú thích",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã phát âm trong bảng chú thích Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính. from unicodedata import normalize def source_key(entry): return normalize('NFC', entry['term']) Chép mục Ghi cách đọc Lưu khóa Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập. Khi chưa ghi được cách đọc, để trường chú "
+          },
+          {
+            "pair_id": "P099",
+            "score": 0.026858,
+            "title": "So hai mức khóa đệ quy",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-014",
+            "score": 0.027411,
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.027394,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-013",
+            "score": 0.026534,
+            "title": "Lượng vật liệu phủ mái mô hình",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng vật liệu phủ mái mô hình Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B M1 0,5 m² Một tấm M2 1 m² Hai tấm M3 1,5 m² Ba tấm Ô cần đọc {target} g/m² Việc cần làm Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân. Đối chiếu phép đo ho"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-001",
+            "score": 0.040622,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          },
+          {
+            "pair_id": "TEST-011",
+            "score": 0.036897,
+            "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+            "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+          },
+          {
+            "pair_id": "TEST-012",
+            "score": 0.035674,
+            "title": "Nhãn đọc trên biển một làn ảnh pano",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Nhãn đọc trên biển một làn ảnh pano Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B I21 Lệch 18 px Ảnh trái I24 Lệch 43 px Ảnh giữa I28 Lệch 59 px Ảnh phải Dữ kiện của bài Nhãn trên vạch pano là “{target}”. Việc cần làm Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 1,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "70b3bd44f83894409b5de7d75c6ba0f96b9495c4e051dc55ca8ec42485a8ffa9"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      838,
+      206,
+      1222,
+      590
+    ],
+    "roi_bbox": [
+      1002,
+      373,
+      1058,
+      424
+    ],
+    "roi_xyxy_in_crop": [
+      164,
+      167,
+      220,
+      218
+    ],
+    "coverage": 0.4468988715277778,
+    "target_anchor": {
+      "x": 1011,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "inputs_sha256": "70b3bd44f83894409b5de7d75c6ba0f96b9495c4e051dc55ca8ec42485a8ffa9"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nChép dòng địa danh trên bản khắc gỗ\nBản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nG18\nCạnh dài\nBản dập 2\nG22\nMặt sau\nBản dập 1\nG29\nĐầu gỗ\nBản dập 3\nĐọc các mốc trong bảng\nG18\nG22\nG29\nViệc cần làm\nChép nhãn rồi ghi cạnh nào có dấu khắc.\nDùng mã hiện vật và cạnh gỗ để tra phiếu\ntrước khi hiệu đính từ.\nĐiều kiện hoặc biểu thức\nTừ trên nhãn bản khắc là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      838,
+      206,
+      1222,
+      590
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chép dòng địa danh trên bản khắc gỗ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        62,
+        645,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1190,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G18",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        92,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cạnh dài",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        248,
+        324,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản dập 2",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        248,
+        541,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G22",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        91,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt sau",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        286,
+        313,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản dập 1",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        286,
+        541,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G29",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        92,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu gỗ",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        323,
+        309,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản dập 3",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        324,
+        542,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "G18",
+      "x": 77,
+      "baseline_y": 433,
+      "bbox": [
+        78,
+        419,
+        115,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "G22",
+      "x": 317,
+      "baseline_y": 499,
+      "bbox": [
+        318,
+        485,
+        355,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "G29",
+      "x": 557,
+      "baseline_y": 522,
+      "bbox": [
+        558,
+        508,
+        595,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép nhãn rồi ghi cạnh nào có dấu khắc.",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        678,
+        202,
+        1202,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dùng mã hiện vật và cạnh gỗ để tra phiếu",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        679,
+        238,
+        1222,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trước khi hiệu đính từ.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        677,
+        274,
+        957,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        951,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ trên nhãn bản khắc là “",
+      "x": 677,
+      "baseline_y": 409,
+      "bbox": [
+        676,
+        388,
+        1009,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1049,
+      "baseline_y": 409,
+      "bbox": [
+        1051,
+        391,
+        1068,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

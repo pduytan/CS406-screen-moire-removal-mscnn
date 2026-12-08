@@ -1,0 +1,1516 @@
+{
+  "train_source_files_checked": 1123,
+  "train_families": 160,
+  "val_families": 40,
+  "test_families_registered": 0,
+  "exact_collisions": [],
+  "train_comparisons": 6400,
+  "within_val_comparisons": 780,
+  "near_method": "Weighted Jaccard word 1/2/3-grams on NFC transcript with exact slot masked",
+  "nearest_val": [
+    [
+      0.167136,
+      "VAL-033",
+      "VAL-039"
+    ],
+    [
+      0.166995,
+      "VAL-032",
+      "VAL-038"
+    ],
+    [
+      0.165923,
+      "VAL-004",
+      "VAL-023"
+    ],
+    [
+      0.161796,
+      "VAL-028",
+      "VAL-038"
+    ],
+    [
+      0.161521,
+      "VAL-018",
+      "VAL-026"
+    ],
+    [
+      0.157405,
+      "VAL-031",
+      "VAL-037"
+    ],
+    [
+      0.153899,
+      "VAL-008",
+      "VAL-018"
+    ],
+    [
+      0.152144,
+      "VAL-014",
+      "VAL-026"
+    ],
+    [
+      0.150858,
+      "VAL-003",
+      "VAL-032"
+    ],
+    [
+      0.150575,
+      "VAL-002",
+      "VAL-031"
+    ],
+    [
+      0.150416,
+      "VAL-012",
+      "VAL-032"
+    ],
+    [
+      0.150075,
+      "VAL-019",
+      "VAL-029"
+    ],
+    [
+      0.149789,
+      "VAL-029",
+      "VAL-039"
+    ],
+    [
+      0.149557,
+      "VAL-018",
+      "VAL-028"
+    ],
+    [
+      0.147906,
+      "VAL-022",
+      "VAL-038"
+    ],
+    [
+      0.147876,
+      "VAL-004",
+      "VAL-019"
+    ],
+    [
+      0.147802,
+      "VAL-028",
+      "VAL-032"
+    ],
+    [
+      0.147591,
+      "VAL-004",
+      "VAL-033"
+    ],
+    [
+      0.147158,
+      "VAL-002",
+      "VAL-025"
+    ],
+    [
+      0.146743,
+      "VAL-017",
+      "VAL-025"
+    ]
+  ],
+  "train_split_sha256": "7ee6c293d4f221eca866477947918ddd05e8318723d82e3543f66906e6ff9cc1",
+  "clean_bundle_sha256": "aad741964030c1f7bc3249197efceec928cee250bccd9b50efde95c19dbb8998",
+  "pairs": [
+    {
+      "pair_id": "VAL-001",
+      "title": "Mục từ trong sổ tay sân khấu",
+      "val_task": "Từ đã đánh dấu là “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P004",
+          "score": 0.049558,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        },
+        {
+          "pair": "P155",
+          "score": 0.047586,
+          "title": "Danh mục nhãn cho bảng khảo sát",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi tính bảng tổng hợp. Một bảng ánh xạ có thể ghi ngày hiệu lực và lý do đổi. Kiểm khả năng tra ngược từ dữ liệu đã nhập về phiếu gốc. Trường Ví dụ Cách lưu Mã gốc Theo phiếu Giữ dấu Phiên bản V2 Ghi cùng bảng ID danh mục Cố",
+          "full": "assets/P155/clean_v0.png"
+        },
+        {
+          "pair": "P150",
+          "score": 0.045624,
+          "title": "Nhập nhãn mô tả hình vẽ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhập nhãn mô tả hình vẽ Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ. Xem từ gốc Chọn mục Lưu liên kết Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ. Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. Lưu mã minh họa độc lập để việc thay hình có thể truy vết được. Khi hiển thị danh sách, giữ dấu trong cả khóa lẫn cụm ví dụ để người đọc đối chiếu ngay trên cùng một hàng. Trường Ví dụ lưu Dùng để Từ gốc Chuỗi có dấu Tra ",
+          "full": "assets/P150/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tra mục từ theo màn và trang kịch bản",
+        "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-002",
+      "title": "Nhãn mẫu ống mao dẫn",
+      "val_task": "Tem hiện tại ghi “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P107",
+          "score": 0.045617,
+          "title": "So hai số đọc ẩm kế",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau cho thấy hai thiết bị đồng thuận trong sai lệch. Trình bày thứ tự kiểm: Đọc chuẩn → Tính lệch → So cảm biến. Ca a b A 2 2 B 0 0 C 2 0 Dữ kiện cần phân tích Xét độ lệch chuẩn hóa a {target} b = 0. Ghi kết quả từng hàng kè",
+          "full": "assets/P107/clean_v0.png"
+        },
+        {
+          "pair": "P074",
+          "score": 0.045338,
+          "title": "Mã kệ mẫu trong dashboard",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã kệ mẫu trong dashboard Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng. Ghi ID Lập bảng Về bản gốc A và C tình cờ có cùng số ô. Cần lưu mã định danh ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi. Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn về bản ghi lưu trữ. Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện thứ hai theo ID. Khi bấm vào hàng, đối chiếu nhãn, vị trí và ngày cập nhật trong bản ghi gốc. Nêu cách phát hiện hai kệ bị nhập cùng nhãn hiển thị. Hàng ID kệ Số ô A K17 5 B K03 8 C K22 5 Lập số đếm theo mã và kiểm truy vết đến bản ghi gốc sau khi sắp xếp",
+          "full": "assets/P074/clean_v0.png"
+        },
+        {
+          "pair": "P091",
+          "score": 0.044437,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Gắn tem vào phép đo mao dẫn",
+        "nearest_train_task": "So hai số đọc ẩm kế",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-003",
+      "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+      "val_task": "Từ khóa trong phiếu là “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P004",
+          "score": 0.05126,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        },
+        {
+          "pair": "P073",
+          "score": 0.049746,
+          "title": "So độ lệch hai mốc baseline",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của trục ảnh và sự khác biệt giữa tọa độ tuyệt đối và khoảng lệch có dấu. Bảng chỉ có hai dòng chữ cần so, ngay cả khi trang có nhiều baseline. Bản ghi y₁ (px) y₂ (px) A 2 2 B 0 0 C −1 0 Trình bày thứ tự kiểm: Chọn baseline → ",
+          "full": "assets/P073/clean_v0.png"
+        },
+        {
+          "pair": "P155",
+          "score": 0.048224,
+          "title": "Danh mục nhãn cho bảng khảo sát",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi tính bảng tổng hợp. Một bảng ánh xạ có thể ghi ngày hiệu lực và lý do đổi. Kiểm khả năng tra ngược từ dữ liệu đã nhập về phiếu gốc. Trường Ví dụ Cách lưu Mã gốc Theo phiếu Giữ dấu Phiên bản V2 Ghi cùng bảng ID danh mục Cố",
+          "full": "assets/P155/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Mã hóa lời kể theo thẻ chuyến đi và đoạn trích",
+        "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-004",
+      "title": "Sơ đồ cọc mốc đường ven đầm",
+      "val_task": "Tên trên cọc giữa là “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P100",
+          "score": 0.049629,
+          "title": "Đối chiếu độ sâu hai nhánh cây",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu độ sâu hai nhánh cây Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác. Chọn gốc Đếm cạnh So độ sâu Dùng hai nhánh độ sâu 2 và hai nhánh độ sâu 0 để tách các điều kiện. Trình bày thứ tự kiểm: Chọn gốc → Đếm cạnh → So độ sâu. Đối chiếu độ sâu của hai nhánh theo biểu thức và lưu cả cặp số trong kết quả. Thử thêm nút lá vào một nhánh ở độ sâu nhỏ hơn cực đại hiện có. Giải thích khi nào dữ liệu cây thay đổi nhưng cặp độ sâu vẫn như cũ. Ca dL dR A 2 2 B 0 0 C 2 1 Dữ kiện cần phân tích Xét dL {target} dR = 0 với hai độ sâu nguyên không âm. Dùng số cạ",
+          "full": "assets/P100/clean_v0.png"
+        },
+        {
+          "pair": "P073",
+          "score": 0.046789,
+          "title": "So độ lệch hai mốc baseline",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của trục ảnh và sự khác biệt giữa tọa độ tuyệt đối và khoảng lệch có dấu. Bảng chỉ có hai dòng chữ cần so, ngay cả khi trang có nhiều baseline. Bản ghi y₁ (px) y₂ (px) A 2 2 B 0 0 C −1 0 Trình bày thứ tự kiểm: Chọn baseline → ",
+          "full": "assets/P073/clean_v0.png"
+        },
+        {
+          "pair": "P065",
+          "score": 0.04405,
+          "title": "Đối chiếu hai mô men xoắn",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai mô men xoắn Hai mô men lấy cùng chiều dương. Mô men bằng nhau có thể cùng khác không. Chọn trục Ghi dấu So mô men Tạo hai ví dụ mô men bằng nhau, một khác không và một bằng không, rồi giải thích trạng thái khác nhau. Mỗi mô men được tính theo cùng trục và quy ước chiều. Phép trừ hai số có dấu khác với việc tổng hợp mô men tác dụng đồng thời. Dùng đúng biểu thức đã nêu để kiểm cặp số đang xét. Trình bày thứ tự kiểm: Chọn trục → Ghi dấu → So mô men. Kịch bản τ₁ (N·m) τ₂ (N·m) A 3 3 B 0 0 C −2 −2 Dữ kiện cần phân tích Dùng điều kiện τ₁ {target} τ₂ = 0. Vẽ chiều dương cạnh sơ đồ so sánh và gh",
+          "full": "assets/P065/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tra vị trí cọc địa chính và hướng dọc tuyến",
+        "nearest_train_task": "Đối chiếu độ sâu hai nhánh cây",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-005",
+      "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+      "val_task": "label = \"{target}\"",
+      "neighbors_train": [
+        {
+          "pair": "P135",
+          "score": 0.049504,
+          "title": "Sắp xếp khóa hiển thị tiếng Việt",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa. Mục Trường lưu Trường xếp Nhãn gốc Chuỗi đã nhập Chưa tính Nhãn NFC Chuỗi chuẩn hóa Dữ liệu cho bộ so Khóa hiển thị Không ghi đè Quy tắc ngôn ngữ Đưa ba nhãn đối ch",
+          "full": "assets/P135/clean_v0.png"
+        },
+        {
+          "pair": "P121",
+          "score": 0.047141,
+          "title": "Chú giải lớp phủ ảnh",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chú giải lớp phủ ảnh Lớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc. Ảnh gốc Vùng chú giải Bản hiển thị Dữ kiện cần phân tích Đặt nhãn lớp phủ là “{target}”. Khi kiểm, tách hai lần thao tác. Trước hết bật lớp phủ để tìm vùng chú giải. Tiếp theo tắt lớp và kiểm ảnh gốc vẫn cùng kích thước, kênh màu và dữ liệu. Tên lớp chỉ xuất hiện trong bảng quản lý lớp, kể cả khi vùng chú giải đang bị ẩn. Trình bày thứ tự kiểm: Ảnh gốc → Vùng chú giải → Bản hiển thị. Trạng thái Raster gốc Lớp phủ Tắt Giữ nguyên Ẩn Bật Giữ nguyên Hiện Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu",
+          "full": "assets/P121/clean_v0.png"
+        },
+        {
+          "pair": "P153",
+          "score": 0.045205,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Khi tổng hợp, báo riêng số vị trí sai chung và số lỗi chỉ xuất hiện trong một lượt để biết cần rà đoạn nào. Mẫu Lần 1 Lần 2 A 2 lỗi 2 lỗi B 0 lỗi 0 lỗi C 0 lỗi 1 lỗi Dữ kiện cần phân tích Điều kiện là e₁ {target} e₂ = 0. C",
+          "full": "assets/P153/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu nhãn chuỗi với bản in thẻ và mã hộp",
+        "nearest_train_task": "Sắp xếp khóa hiển thị tiếng Việt",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-006",
+      "title": "Lời chú thích dưới bản đồ truyện dân gian",
+      "val_task": "Từ cần tìm là “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P004",
+          "score": 0.054223,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        },
+        {
+          "pair": "P041",
+          "score": 0.049967,
+          "title": "Bản ghi chú âm thanh phổ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bản ghi chú âm thanh phổ Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ. Nghe Đặt mốc Lưu nhãn Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên. Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đoạn, lưu hai đầu thay vì dùng một mốc duy nhất. Trình bày thứ tự kiểm: Nghe → Đặt mốc → Lưu nhãn. Bản ghi Mốc (s) Ghi chú T01 0.80 Tiếng cửa T02 1.25 Đoạn ngắt T03 2.10 Tiếng nền Dữ kiện cần phân tích Mục đánh dấu có nhãn",
+          "full": "assets/P041/clean_v0.png"
+        },
+        {
+          "pair": "P150",
+          "score": 0.049856,
+          "title": "Nhập nhãn mô tả hình vẽ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhập nhãn mô tả hình vẽ Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ. Xem từ gốc Chọn mục Lưu liên kết Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ. Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. Lưu mã minh họa độc lập để việc thay hình có thể truy vết được. Khi hiển thị danh sách, giữ dấu trong cả khóa lẫn cụm ví dụ để người đọc đối chiếu ngay trên cùng một hàng. Trường Ví dụ lưu Dùng để Từ gốc Chuỗi có dấu Tra ",
+          "full": "assets/P150/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tra từ trong ba bản truyện theo bản chép và trang",
+        "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-007",
+      "title": "Tem đựng linh kiện thử truyền nhiệt",
+      "val_task": "Nhãn của hộp thứ hai là “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P153",
+          "score": 0.047485,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Khi tổng hợp, báo riêng số vị trí sai chung và số lỗi chỉ xuất hiện trong một lượt để biết cần rà đoạn nào. Mẫu Lần 1 Lần 2 A 2 lỗi 2 lỗi B 0 lỗi 0 lỗi C 0 lỗi 1 lỗi Dữ kiện cần phân tích Điều kiện là e₁ {target} e₂ = 0. C",
+          "full": "assets/P153/clean_v0.png"
+        },
+        {
+          "pair": "P075",
+          "score": 0.044527,
+          "title": "Đồng bộ nhãn hai bảng theo dõi",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đồng bộ nhãn hai bảng theo dõi Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join. Đọc hai bảng Nối khóa Đếm hàng Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột. Dữ kiện cần phân tích Khóa đối chiếu là “{target}”. Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng phép nối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao dòng được nối. Bổ sung một dòng B khác khóa để kiểm trường hợp thiếu. Nguồn Khóa minh họa Dữ liệu A vẻ Có hàng A vẽ Có hàng B vẽ Có hàng Trong ví dụ, hai bảng có kh",
+          "full": "assets/P075/clean_v0.png"
+        },
+        {
+          "pair": "P074",
+          "score": 0.044352,
+          "title": "Mã kệ mẫu trong dashboard",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã kệ mẫu trong dashboard Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng. Ghi ID Lập bảng Về bản gốc A và C tình cờ có cùng số ô. Cần lưu mã định danh ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi. Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn về bản ghi lưu trữ. Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện thứ hai theo ID. Khi bấm vào hàng, đối chiếu nhãn, vị trí và ngày cập nhật trong bản ghi gốc. Nêu cách phát hiện hai kệ bị nhập cùng nhãn hiển thị. Hàng ID kệ Số ô A K17 5 B K03 8 C K22 5 Lập số đếm theo mã và kiểm truy vết đến bản ghi gốc sau khi sắp xếp",
+          "full": "assets/P074/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Gắn tên hộp với mẫu nhôm, gốm và gỗ",
+        "nearest_train_task": "Đối chiếu hai số lỗi dấu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-008",
+      "title": "Mã trích lục in trên thẻ xe buýt",
+      "val_task": "Ký hiệu thẻ đọc được là “{target}”.",
+      "neighbors_train": [
+        {
+          "pair": "P139",
+          "score": 0.046467,
+          "title": "Đối chiếu số lần thử mạng",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số lần thử mạng Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian. Gom báo lỗi Tách worker Kiểm quan hệ Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc. Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ. Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa hai worker có thể do các yêu cầu khác nhau. Để tìm nhóm lỗi chung, so theo mã yêu cầu gốc và loại lỗi trong bảng gốc. Ca Worker A Worker B Đợt 1 2 lượt 2 lượt Đợt 2 0 lượt 0 lượt Đợt 3 1 lượt 3 lượt Dữ kiện cần phân tích",
+          "full": "assets/P139/clean_v0.png"
+        },
+        {
+          "pair": "P003",
+          "score": 0.044399,
+          "title": "Ghi nhận một điều kiện đầu vào",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ghi nhận một điều kiện đầu vào Một bài toán có thể bắt đầu từ điều kiện được cung cấp. Trang này chỉ ghi nhận đầu vào; chưa đưa ra nghiệm, đáp án hoặc kết luận về biên. Dòng điều kiện cần lưu Điều kiện đầu vào: x {target}8 Biến x biểu diễn đại lượng đang xét. Hãy giữ nguyên quan hệ xuất hiện trong dòng điều kiện trước khi chuyển sang bước xử lý tiếp theo. Dòng này là dữ kiện, không phải một kết luận đã được chứng minh. Tách ghi nhận và suy luận Ghi nhận cho biết dữ kiện đang có. Suy luận cần thêm yêu cầu của bài toán. Không tự bổ sung một nét vào ký hiệu chỉ vì quen với cách viết khác. Trình tự đọc dữ ",
+          "full": "assets/P003/clean_v0.png"
+        },
+        {
+          "pair": "P097",
+          "score": 0.044278,
+          "title": "Ngưỡng dùng tìm kiếm chỉ mục",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng dùng tìm kiếm chỉ mục Ước lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn. Ước lượng Chọn nhánh Đo thời gian Lập bảng lựa chọn với n bằng 499, 500, 501 và gợi ý cách đo chi phí hai nhánh. Trình bày thứ tự kiểm: Ước lượng → Chọn nhánh → Đo thời gian. Thử lặp lại phép đo trên cùng dữ liệu và tách trường hợp cache nóng, cache lạnh. Với đúng 500 hàng ước lượng, đọc ký hiệu đề trước khi chọn nhánh. Đổi ngưỡng và xem ảnh hưởng lên thời gian trung vị thay vì rút kết luận từ một truy vấn. Truy vấn n ước lượng Kết quả Q1 499 Tự chọn Q2 500 Đúng mốc Q3 501 Tự ",
+          "full": "assets/P097/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tra nhãn chuyến xe và trung vị hành trình",
+        "nearest_train_task": "Đối chiếu số lần thử mạng",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-009",
+      "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+      "val_task": "tag = \"{target}\"",
+      "neighbors_train": [
+        {
+          "pair": "P153",
+          "score": 0.047802,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Khi tổng hợp, báo riêng số vị trí sai chung và số lỗi chỉ xuất hiện trong một lượt để biết cần rà đoạn nào. Mẫu Lần 1 Lần 2 A 2 lỗi 2 lỗi B 0 lỗi 0 lỗi C 0 lỗi 1 lỗi Dữ kiện cần phân tích Điều kiện là e₁ {target} e₂ = 0. C",
+          "full": "assets/P153/clean_v0.png"
+        },
+        {
+          "pair": "P140",
+          "score": 0.043658,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng bộ đếm phần tử hoặc cờ trạng thái để phân biệt. Ghi rõ độ dài bộ đệm trước khi tính một khoảng theo vòng. Ca Vị trí i Vị trí j A 4 4 B 0 0 C 2 5 Dữ kiện cần phân tích Xét vị trí i {target} j = 0 trong bộ đệm. Chỉ số bắt ",
+          "full": "assets/P140/clean_v0.png"
+        },
+        {
+          "pair": "P135",
+          "score": 0.042789,
+          "title": "Sắp xếp khóa hiển thị tiếng Việt",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa. Mục Trường lưu Trường xếp Nhãn gốc Chuỗi đã nhập Chưa tính Nhãn NFC Chuỗi chuẩn hóa Dữ liệu cho bộ so Khóa hiển thị Không ghi đè Quy tắc ngôn ngữ Đưa ba nhãn đối ch",
+          "full": "assets/P135/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Giữ tên điểm gieo cùng mã luống và khay",
+        "nearest_train_task": "Đối chiếu hai số lỗi dấu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-010",
+      "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+      "val_task": "node_label = \"{target}\"",
+      "neighbors_train": [
+        {
+          "pair": "P081",
+          "score": 0.047381,
+          "title": "Tên phiên chỉnh cân bằng trắng",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tên phiên chỉnh cân bằng trắng Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế. Ghi mã Hiệu chỉnh RGB Lưu phiên Lập bảng liên kết mã phiên với ba hệ số kênh và kiểm mã không bị đổi dấu khi lưu. Dữ kiện cần phân tích Mã phiên chỉnh là “{target}”. Hệ số là dữ liệu riêng của từng kênh và lấy từ cùng một lần hiệu chỉnh. Mã phiên chỉ dùng để truy lại bảng. Khi xuất phiếu, cột mã lưu nguyên ký tự đã nhập, còn cột hệ số giữ kiểu số. Phiên Kênh Hệ số ví dụ A R 1.12 A G 1.00 A B 0.94 Trình bày thứ tự kiểm: Ghi mã → Hiệu chỉnh RGB → Lưu phiên. Dựng một phiên B có hệ số xanh l",
+          "full": "assets/P081/clean_v0.png"
+        },
+        {
+          "pair": "P148",
+          "score": 0.046896,
+          "title": "Gõ nhãn có dấu sau khi quét",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Gõ nhãn có dấu sau khi quét Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ. Đọc bản quét Gõ nhãn Kiểm Unicode Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật. Dữ kiện cần phân tích Chuỗi kiểm là “{target}”. Phóng vùng chữ để định vị phần dấu trên và dấu dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồi chuẩn hóa NFC trước khi lưu khóa so sánh. Hãy giữ liên kết với ảnh quét để có căn cứ xem lại trường hợp khó đọc. Trường Dữ liệu Kiểm gì Ảnh gốc Vùng nhãn Vị trí dấu Raw Chuỗi nhận dạng So hình chữ NFC Chuỗi chuẩn hóa S",
+          "full": "assets/P148/clean_v0.png"
+        },
+        {
+          "pair": "P075",
+          "score": 0.04444,
+          "title": "Đồng bộ nhãn hai bảng theo dõi",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đồng bộ nhãn hai bảng theo dõi Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join. Đọc hai bảng Nối khóa Đếm hàng Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột. Dữ kiện cần phân tích Khóa đối chiếu là “{target}”. Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng phép nối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao dòng được nối. Bổ sung một dòng B khác khóa để kiểm trường hợp thiếu. Nguồn Khóa minh họa Dữ liệu A vẻ Có hàng A vẽ Có hàng B vẽ Có hàng Trong ví dụ, hai bảng có kh",
+          "full": "assets/P075/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tra nhãn nút và cạnh của sơ đồ hội thoại",
+        "nearest_train_task": "Tên phiên chỉnh cân bằng trắng",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-011",
+      "title": "Hiệu chỉnh tốc độ tua phim thí nghiệm",
+      "val_task": "Tốc độ tua thử là {target} khung/s.",
+      "neighbors_train": [
+        {
+          "pair": "P041",
+          "score": 0.045781,
+          "title": "Bản ghi chú âm thanh phổ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bản ghi chú âm thanh phổ Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ. Nghe Đặt mốc Lưu nhãn Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên. Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đoạn, lưu hai đầu thay vì dùng một mốc duy nhất. Trình bày thứ tự kiểm: Nghe → Đặt mốc → Lưu nhãn. Bản ghi Mốc (s) Ghi chú T01 0.80 Tiếng cửa T02 1.25 Đoạn ngắt T03 2.10 Tiếng nền Dữ kiện cần phân tích Mục đánh dấu có nhãn",
+          "full": "assets/P041/clean_v0.png"
+        },
+        {
+          "pair": "P055",
+          "score": 0.045216,
+          "title": "Ngân sách thời gian một tác vụ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ đơn điệu. Thử phương án đo từ khi vào hàng để thấy số đo tổng thay đổi và giải thích ảnh hưởng lên quyết định. Tác vụ Mốc (ms) Giá trị A Vào hàng 4 A Bắt đầu 15 A Kết thúc 33 Ngân sách cho mỗi tác vụ là {target} ms. Thời",
+          "full": "assets/P055/clean_v0.png"
+        },
+        {
+          "pair": "P097",
+          "score": 0.043509,
+          "title": "Ngưỡng dùng tìm kiếm chỉ mục",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng dùng tìm kiếm chỉ mục Ước lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn. Ước lượng Chọn nhánh Đo thời gian Lập bảng lựa chọn với n bằng 499, 500, 501 và gợi ý cách đo chi phí hai nhánh. Trình bày thứ tự kiểm: Ước lượng → Chọn nhánh → Đo thời gian. Thử lặp lại phép đo trên cùng dữ liệu và tách trường hợp cache nóng, cache lạnh. Với đúng 500 hàng ước lượng, đọc ký hiệu đề trước khi chọn nhánh. Đổi ngưỡng và xem ảnh hưởng lên thời gian trung vị thay vì rút kết luận từ một truy vấn. Truy vấn n ước lượng Kết quả Q1 499 Tự chọn Q2 500 Đúng mốc Q3 501 Tự ",
+          "full": "assets/P097/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đổi số khung phim sang thời lượng khi tua",
+        "nearest_train_task": "Bản ghi chú âm thanh phổ",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-012",
+      "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+      "val_task": "{target} nghìn đồng/tuần",
+      "neighbors_train": [
+        {
+          "pair": "P157",
+          "score": 0.051714,
+          "title": "Chi phí theo phút vận hành",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chi phí theo phút vận hành Chi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng. Đọc đơn giá Tính số phút Nhân chi phí Tính chi phí vận hành thiết bị trong 45 phút, rồi dựng hai hàng cùng tổng với thời lượng khác để đối chiếu chi phí mỗi phút. Nhân mức chi phí trong đề với thời lượng 45 phút. Báo kết quả theo nghìn đồng và đổi sang đồng khi điền bảng hóa đơn. Ghi rõ bài toán giả định đơn giá cố định cho toàn bộ khoảng vận hành. Trình bày thứ tự kiểm: Đọc đơn giá → Tính số phút → Nhân chi phí. Mục Giá trị Đơn vị Thời lượng 45 phút Đơn giá Theo đề nghìn đồng/phút Chi phí",
+          "full": "assets/P157/clean_v0.png"
+        },
+        {
+          "pair": "P091",
+          "score": 0.04134,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        },
+        {
+          "pair": "P065",
+          "score": 0.041329,
+          "title": "Đối chiếu hai mô men xoắn",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai mô men xoắn Hai mô men lấy cùng chiều dương. Mô men bằng nhau có thể cùng khác không. Chọn trục Ghi dấu So mô men Tạo hai ví dụ mô men bằng nhau, một khác không và một bằng không, rồi giải thích trạng thái khác nhau. Mỗi mô men được tính theo cùng trục và quy ước chiều. Phép trừ hai số có dấu khác với việc tổng hợp mô men tác dụng đồng thời. Dùng đúng biểu thức đã nêu để kiểm cặp số đang xét. Trình bày thứ tự kiểm: Chọn trục → Ghi dấu → So mô men. Kịch bản τ₁ (N·m) τ₂ (N·m) A 3 3 B 0 0 C −2 −2 Dữ kiện cần phân tích Dùng điều kiện τ₁ {target} τ₂ = 0. Vẽ chiều dương cạnh sơ đồ so sánh và gh",
+          "full": "assets/P065/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tính phí mượn nhạc cụ theo số tuần",
+        "nearest_train_task": "Chi phí theo phút vận hành",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-013",
+      "title": "Lượng vật liệu phủ mái mô hình",
+      "val_task": "{target} g/m²",
+      "neighbors_train": [
+        {
+          "pair": "P091",
+          "score": 0.043901,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        },
+        {
+          "pair": "P002",
+          "score": 0.043431,
+          "title": "Đọc số liệu trong bảng đo minh họa",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đọc số liệu trong bảng đo minh họa Bảng ghi lại các giá trị đầu vào để luyện cách đọc số. Các dòng là dữ liệu minh họa, không đại diện một phép đo thực hoặc giới hạn của thiết bị. Mẫu Điện áp (V) Ghi chú đầu vào A 1.8 Bản ghi mở đầu B {target} Giá trị đang đọc C 9.2 Bản ghi tiếp theo Chu trình ghi nhận Nguồn số được ghi vào bảng, sau đó người đọc kiểm tra token đang có trước khi sử dụng. Nguồn số Lưu bảng Đọc token Cách sử dụng bảng Giữ nguyên chuỗi số đã ghi. Dấu thập phân thuộc nội dung của token; không thêm hoặc bỏ dấu theo suy đoán khi chép lại. Đọc cả tên cột và đơn vị trước khi lưu. Chỉ diễn giải",
+          "full": "assets/P002/clean_v0.png"
+        },
+        {
+          "pair": "P158",
+          "score": 0.04259,
+          "title": "Chỉ số sử dụng tài nguyên",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chỉ số sử dụng tài nguyên Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do. Đọc tỷ lệ Nhân thời lượng Tính mức chung Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số. Trình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời lượng → Tính mức chung. Hai phiên có thời lượng khác nhau nên phiên dài hơn có trọng số lớn hơn. Khi so giữa ngày có ít phiên và ngày có nhiều phiên, ghi rõ thời gian tài nguyên sẵn sàng để biết mẫu số. Với tài nguyên dùng song song, thống nhất cách đo công suất trước khi tổng hợp. Phiên Thời lượng Tỷ lệ A 1 ",
+          "full": "assets/P158/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tính khối lượng hạt phủ theo diện tích mái",
+        "nearest_train_task": "Đếm điểm phía trên phân vị mẫu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-014",
+      "title": "Căn lề cho thẻ mục lục cỡ lớn",
+      "val_task": "x = 22 mm + {target} mm",
+      "neighbors_train": [
+        {
+          "pair": "P052",
+          "score": 0.047177,
+          "title": "Kiểm cặp nghiệm trên hệ tọa độ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm cặp nghiệm trên hệ tọa độ Một điều kiện có thể chọn đường chéo hoặc chỉ chọn gốc tùy cách đọc dấu. Đặt u,v Xét điểm Ghi tập Vẽ vị trí (0,0), (1,1), (1,0), (−1,−1) và lập bảng tập điểm thỏa dòng điều kiện. Dữ kiện cần phân tích Điều kiện là u {target} v = 0 cho hai tọa độ đã đổi biến. Tên u và v mô tả hệ tọa độ sau khi đổi biến. Hãy dựng hai trục vuông góc, đặt từng điểm theo tọa độ rồi ghi trạng thái đúng hoặc sai của biểu thức. Các điểm trên đường chéo có hai tọa độ bằng nhau. Điểm u v A 0 0 B 1 1 C 1 0 D −1 −1 Trình bày thứ tự kiểm: Đặt u,v → Xét điểm → Ghi tập. Dùng gốc tọa độ làm trường hợp ki",
+          "full": "assets/P052/clean_v0.png"
+        },
+        {
+          "pair": "P073",
+          "score": 0.0451,
+          "title": "So độ lệch hai mốc baseline",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của trục ảnh và sự khác biệt giữa tọa độ tuyệt đối và khoảng lệch có dấu. Bảng chỉ có hai dòng chữ cần so, ngay cả khi trang có nhiều baseline. Bản ghi y₁ (px) y₂ (px) A 2 2 B 0 0 C −1 0 Trình bày thứ tự kiểm: Chọn baseline → ",
+          "full": "assets/P073/clean_v0.png"
+        },
+        {
+          "pair": "P134",
+          "score": 0.044186,
+          "title": "Đối chiếu phần dư của hai phép đo",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu phần dư của hai phép đo Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán. e₁ e₂ x y Dữ kiện cần phân tích Xét phần dư r₁ {target} r₂ = 0. Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm thay vì diễn giải chung từ một cặp số. Lần Phần dư r₁ Phần dư r₂ A +1 mm +1 mm B 0 mm 0 mm C +1 mm −1 mm Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp. Phần dư có dấu bằng giá trị đo trừ giá trị tham c",
+          "full": "assets/P134/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Định vị độ thụt dòng giấy A4 từ cạnh gáy",
+        "nearest_train_task": "Kiểm cặp nghiệm trên hệ tọa độ",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-015",
+      "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+      "val_task": "rate_kb = {target}",
+      "neighbors_train": [
+        {
+          "pair": "P137",
+          "score": 0.049462,
+          "title": "Đánh giá tuổi bản chụp dữ liệu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đánh giá tuổi bản chụp dữ liệu Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh. Đọc mốc lưu Tính tuổi Rà hạn Dữ kiện cần phân tích Cho dùng snapshot khi tuổi a {target} 30 phút. Tuổi được tính từ lúc ghi xong snapshot đến lúc cần đọc. Chuyển cả hai thời điểm sang cùng thang và dùng số phút chưa làm tròn khi so với biên. Nếu tuổi âm, làm rõ mốc thời gian trước khi đưa bản đó vào bảng. Trình bày thứ tự kiểm: Đọc mốc lưu → Tính tuổi → Rà hạn. Bản chụp Tuổi Mốc cần xét A 29 phút Trước biên B 30 phút Tại biên C 31 phút Sau biên Dùng a bằng 29, 30, 31 phút, ghi quyết định b",
+          "full": "assets/P137/clean_v0.png"
+        },
+        {
+          "pair": "P147",
+          "score": 0.043874,
+          "title": "Đối chiếu hai dòng điện nhánh",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai dòng điện nhánh Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước. e₁ e₂ x y Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng. Quy ước mũi tên trước khi đọc dòng. Số âm biểu diễn chiều ngược mũi tên. Hai dòng của mỗi ca đo tại cùng thời điểm. Thay giá trị vào biểu thức được giao rồi ghi kết luận của từng ca. Trình bày thứ tự kiểm: Quy ước chiều → Đọc hai dòng → Đối chiếu. Ca Dòng I₁ Dòng I₂ A −2 mA −2 mA B 0 mA 0 mA C +2 mA 0 mA Dữ kiện cần phân tích Xét I₁ {target} I₂ = 0 với chiều dòng đã quy ước. Nế",
+          "full": "assets/P147/clean_v0.png"
+        },
+        {
+          "pair": "P018",
+          "score": 0.043552,
+          "title": "Độ trễ và thông lượng mạng",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ trễ và thông lượng mạng Độ trễ và thông lượng mô tả hai khía cạnh khác nhau của một hệ truyền dữ liệu. Bảng là dữ liệu bài tập minh họa, không phải đo một mạng thật. Cần ghi rõ mốc bắt đầu, mốc kết thúc và đơn vị của mỗi phép tính. Gửi gói Liên kết Nhận gói Đối chiếu mốc Sơ đồ gửi, truyền và nhận chỉ biểu diễn thứ tự công việc, không có chiều dài tỉ lệ với số mili giây. Khi so thông lượng ứng dụng với tốc độ liên kết, cần phân biệt dữ liệu hữu ích với các byte tiêu đề và cơ chế truyền lại. Một giá trị trung bình cần đi kèm số mẫu và điều kiện lấy mẫu; một lần ghi không đủ mô tả biến thiên của hệ thố",
+          "full": "assets/P018/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tính thời gian đọc tệp theo số kilobyte",
+        "nearest_train_task": "Đánh giá tuổi bản chụp dữ liệu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-016",
+      "title": "Chiều cao minh họa chữ nổi đánh vần",
+      "val_task": "Độ nổi được ghi là {target} mm.",
+      "neighbors_train": [
+        {
+          "pair": "P002",
+          "score": 0.051861,
+          "title": "Đọc số liệu trong bảng đo minh họa",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đọc số liệu trong bảng đo minh họa Bảng ghi lại các giá trị đầu vào để luyện cách đọc số. Các dòng là dữ liệu minh họa, không đại diện một phép đo thực hoặc giới hạn của thiết bị. Mẫu Điện áp (V) Ghi chú đầu vào A 1.8 Bản ghi mở đầu B {target} Giá trị đang đọc C 9.2 Bản ghi tiếp theo Chu trình ghi nhận Nguồn số được ghi vào bảng, sau đó người đọc kiểm tra token đang có trước khi sử dụng. Nguồn số Lưu bảng Đọc token Cách sử dụng bảng Giữ nguyên chuỗi số đã ghi. Dấu thập phân thuộc nội dung của token; không thêm hoặc bỏ dấu theo suy đoán khi chép lại. Đọc cả tên cột và đơn vị trước khi lưu. Chỉ diễn giải",
+          "full": "assets/P002/clean_v0.png"
+        },
+        {
+          "pair": "P144",
+          "score": 0.049299,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P004",
+          "score": 0.048871,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đọc độ nổi trên bìa, nhựa và gỗ",
+        "nearest_train_task": "Đọc số liệu trong bảng đo minh họa",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-017",
+      "title": "Chu kỳ bánh quay chụp stroboscope",
+      "val_task": "{target} s/vòng",
+      "neighbors_train": [
+        {
+          "pair": "P140",
+          "score": 0.045529,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng bộ đếm phần tử hoặc cờ trạng thái để phân biệt. Ghi rõ độ dài bộ đệm trước khi tính một khoảng theo vòng. Ca Vị trí i Vị trí j A 4 4 B 0 0 C 2 5 Dữ kiện cần phân tích Xét vị trí i {target} j = 0 trong bộ đệm. Chỉ số bắt ",
+          "full": "assets/P140/clean_v0.png"
+        },
+        {
+          "pair": "P144",
+          "score": 0.044051,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P062",
+          "score": 0.043634,
+          "title": "Công suất trên tải điện trở",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Công suất trên tải điện trở Công suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian. Đo công suất Ghi thời lượng Tính năng lượng Tính năng lượng sau 60 s và đổi sang Wh. Nêu giả định công suất không đổi. Dữ kiện cần phân tích Công suất tải là {target} W. Với tải được cấp ổn định, công suất trung bình nhân thời gian cho năng lượng. Nhân W với giây thu được joule. Muốn đổi sang Wh, dùng thời gian theo giờ hoặc chia số joule cho 3600. Đại lượng Dữ kiện Đơn vị Tải Điện trở — Thời gian 60 s Đầu ra E J và Wh Trình bày thứ tự kiểm: Đo công suất → Ghi thời lượng → T",
+          "full": "assets/P062/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đếm vòng từ chu kỳ ghi ở cửa stroboscope",
+        "nearest_train_task": "Đối chiếu vị trí hai con trỏ",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-018",
+      "title": "Số điểm tích lũy trong khảo sát lối đi",
+      "val_task": "S_A = 25 × {target} điểm",
+      "neighbors_train": [
+        {
+          "pair": "P091",
+          "score": 0.052526,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        },
+        {
+          "pair": "P046",
+          "score": 0.05146,
+          "title": "Khớp hai hệ số phổ thực",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùng hệ số tại chỉ số đang xét, nhưng khác ở một chỉ số khác. So sánh từng hệ số và giải thích phạm vi kết luận có thể rút ra từ điều kiện tại một ô. Thử Hệ số a Hệ số b A −3 −3 B 0 0 C −3 2 Đưa ví dụ hai hệ số âm bằng nhau",
+          "full": "assets/P046/clean_v0.png"
+        },
+        {
+          "pair": "P134",
+          "score": 0.049167,
+          "title": "Đối chiếu phần dư của hai phép đo",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu phần dư của hai phép đo Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán. e₁ e₂ x y Dữ kiện cần phân tích Xét phần dư r₁ {target} r₂ = 0. Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm thay vì diễn giải chung từ một cặp số. Lần Phần dư r₁ Phần dư r₂ A +1 mm +1 mm B 0 mm 0 mm C +1 mm −1 mm Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp. Phần dư có dấu bằng giá trị đo trừ giá trị tham c",
+          "full": "assets/P134/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tổng có trọng số theo số phiếu chọn tuyến",
+        "nearest_train_task": "Đếm điểm phía trên phân vị mẫu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-019",
+      "title": "Lượng nước mẫu trong bể thu sương",
+      "val_task": "V = {target} mL/h × 6 h",
+      "neighbors_train": [
+        {
+          "pair": "P080",
+          "score": 0.051787,
+          "title": "Đối chiếu số phiếu treo hai ca",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển ca được nhận diện bằng ID và trạng thái tại hai thời điểm chốt. Cùng số đếm có thể đến từ các tập ID khác nhau. Do đó sau khi xét biểu thức số học, đối chiếu tiếp hai danh sách để biết phiếu nào mới thêm, phiếu nào đã đó",
+          "full": "assets/P080/clean_v0.png"
+        },
+        {
+          "pair": "P026",
+          "score": 0.043284,
+          "title": "Nồng độ khối lượng trong dung dịch",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nồng độ khối lượng trong dung dịch Nồng độ khối lượng cho biết lượng chất tan theo khối lượng trong một thể tích dung dịch. Bảng là bài tập lý thuyết, không phải hướng dẫn pha hóa chất hoặc kết quả thí nghiệm. Các biến được giữ ký hiệu để không in đáp số phụ thuộc dữ kiện. V Dùng C = m/V với m là khối lượng chất tan và V là thể tích dung dịch cuối. Nếu m tính bằng gram và V bằng lít thì đơn vị C là g/L. Thể tích dung dịch không mặc nhiên bằng thể tích dung môi trước khi hòa tan. Khi đổi đơn vị, cần đổi cả giá trị số theo cùng quy tắc, không chỉ thay nhãn đơn vị trong bảng. Dữ kiện cần phân tích Nồng độ",
+          "full": "assets/P026/clean_v0.png"
+        },
+        {
+          "pair": "P074",
+          "score": 0.042917,
+          "title": "Mã kệ mẫu trong dashboard",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã kệ mẫu trong dashboard Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng. Ghi ID Lập bảng Về bản gốc A và C tình cờ có cùng số ô. Cần lưu mã định danh ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi. Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn về bản ghi lưu trữ. Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện thứ hai theo ID. Khi bấm vào hàng, đối chiếu nhãn, vị trí và ngày cập nhật trong bản ghi gốc. Nêu cách phát hiện hai kệ bị nhập cùng nhãn hiển thị. Hàng ID kệ Số ô A K17 5 B K03 8 C K22 5 Lập số đếm theo mã và kiểm truy vết đến bản ghi gốc sau khi sắp xếp",
+          "full": "assets/P074/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tính thể tích thu sương rồi chọn dụng cụ đong",
+        "nearest_train_task": "Đối chiếu số phiếu treo hai ca",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-020",
+      "title": "Cấu hình phí dung lượng lưu nhật ký",
+      "val_task": "unit_cost = {target}",
+      "neighbors_train": [
+        {
+          "pair": "P079",
+          "score": 0.053184,
+          "title": "Cờ tỷ lệ giao đúng hẹn",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Cờ tỷ lệ giao đúng hẹn Tỷ lệ được tính trên các đơn đã giao. Đơn chưa có ngày giao không tự động thuộc mẫu số. Chọn đơn Tính phần trăm Gắn cờ Xét ba nhóm tỷ lệ 89%, 90%, 91%. Kiểm quy tắc tại 90% và nêu cách tránh trộn đơn đang chờ. Trình bày thứ tự kiểm: Chọn đơn → Tính phần trăm → Gắn cờ. Áp dụng điều kiện cho ba hàng và ghi riêng trường hợp 90%. Thêm một ví dụ các nhóm có mẫu số khác nhau, rồi tính tỷ lệ chung từ số đếm gốc. Khi hiển thị tỷ lệ làm tròn, lưu thêm giá trị trước làm tròn để kiểm quyết định ở ngưỡng. Nhóm R (%) Ghi chú A 89 Tự xét B 90 Đúng mốc C 91 Tự xét Dữ kiện cần phân tích Gắn cờ đ",
+          "full": "assets/P079/clean_v0.png"
+        },
+        {
+          "pair": "P154",
+          "score": 0.052822,
+          "title": "Độ dài còn lại hai dòng OCR",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài còn lại hai dòng OCR Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự. Chuẩn hóa dòng Ghép ký tự Đếm còn lại Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B. Ghi rõ cách xử lý khoảng trắng và dấu câu trước khi so sánh các bản nhập. Hai đoạn chưa ghép cùng độ dài vẫn có thể mang văn bản khác nhau. Nếu cần ôn lỗi cụ thể, lưu chuỗi còn lại và chỉ số trong mỗi dòng. Ca Dòng A Dòng B A 2 ký tự 2 ký tự B 0 ký tự 0 ký tự C 2 ký",
+          "full": "assets/P154/clean_v0.png"
+        },
+        {
+          "pair": "P157",
+          "score": 0.05124,
+          "title": "Chi phí theo phút vận hành",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chi phí theo phút vận hành Chi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng. Đọc đơn giá Tính số phút Nhân chi phí Tính chi phí vận hành thiết bị trong 45 phút, rồi dựng hai hàng cùng tổng với thời lượng khác để đối chiếu chi phí mỗi phút. Nhân mức chi phí trong đề với thời lượng 45 phút. Báo kết quả theo nghìn đồng và đổi sang đồng khi điền bảng hóa đơn. Ghi rõ bài toán giả định đơn giá cố định cho toàn bộ khoảng vận hành. Trình bày thứ tự kiểm: Đọc đơn giá → Tính số phút → Nhân chi phí. Mục Giá trị Đơn vị Thời lượng 45 phút Đơn giá Theo đề nghìn đồng/phút Chi phí",
+          "full": "assets/P157/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Tính chi phí bộ nhớ nhật ký theo gigabyte",
+        "nearest_train_task": "Cờ tỷ lệ giao đúng hẹn",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-021",
+      "title": "Chọn vệt mực khi đo rung con lắc",
+      "val_task": "Giữ dấu nếu độ lệch d {target} 18 mm.",
+      "neighbors_train": [
+        {
+          "pair": "P073",
+          "score": 0.043251,
+          "title": "So độ lệch hai mốc baseline",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của trục ảnh và sự khác biệt giữa tọa độ tuyệt đối và khoảng lệch có dấu. Bảng chỉ có hai dòng chữ cần so, ngay cả khi trang có nhiều baseline. Bản ghi y₁ (px) y₂ (px) A 2 2 B 0 0 C −1 0 Trình bày thứ tự kiểm: Chọn baseline → ",
+          "full": "assets/P073/clean_v0.png"
+        },
+        {
+          "pair": "P144",
+          "score": 0.042476,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P047",
+          "score": 0.040717,
+          "title": "Đo chênh lệch hai nền tối",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đo chênh lệch hai nền tối Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại. Chọn vùng Tính trung vị Đối chiếu Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không. Dữ kiện cần phân tích Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối. Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ sâu bit cố định giữa các vùng. Nếu có vài điểm bão hòa, so với trung bình để minh họa mức ảnh hưởng của điểm ngoại lệ. Vùng Dãy mức xám Ghi chú A 1, 4, 9 Ba mẫu B 2, 4, 8 Ba mẫu C 0, 0, 7 Có điểm sáng Sắp mẫu theo giá t",
+          "full": "assets/P047/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Lọc dấu lệch tâm trên giấy ghi con lắc",
+        "nearest_train_task": "So độ lệch hai mốc baseline",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-022",
+      "title": "Bảng tuổi của các thư được xử lý trong ngày",
+      "val_task": "Tuổi thư a {target} 8 giờ",
+      "neighbors_train": [
+        {
+          "pair": "P091",
+          "score": 0.05574,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        },
+        {
+          "pair": "P080",
+          "score": 0.050942,
+          "title": "Đối chiếu số phiếu treo hai ca",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển ca được nhận diện bằng ID và trạng thái tại hai thời điểm chốt. Cùng số đếm có thể đến từ các tập ID khác nhau. Do đó sau khi xét biểu thức số học, đối chiếu tiếp hai danh sách để biết phiếu nào mới thêm, phiếu nào đã đó",
+          "full": "assets/P080/clean_v0.png"
+        },
+        {
+          "pair": "P096",
+          "score": 0.050457,
+          "title": "Truy cập phần tử vòng theo chỉ số",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Truy cập phần tử vòng theo chỉ số Miền chỉ số bắt đầu từ 0. Vòng modulo và bộ lọc cận trên là các bước độc lập. Kiểm cận Tính modulo Truy cập Thử 7, 8, 9 và giải thích trường hợp i=8 trước khi quyết định có áp dụng phép modulo. Dữ kiện cần phân tích Chấp nhận chỉ số i nếu i {target} 8 ở bước lọc trên cận trên. Lập một cột kết quả lọc và một cột ô vật lý cho những giá trị được giữ. Kiểm riêng trường hợp đúng 8. Khi triển khai, kiểm cận dưới theo điều kiện đã thống nhất và ghi quy tắc modulo cho số âm nếu hệ thống cho phép. Ứng viên i Rà A 7 Dưới mốc B 8 Đúng mốc C 9 Trên mốc Mảng vòng có tám ô đánh số t",
+          "full": "assets/P096/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Chọn thư theo tuổi tính từ dấu tiếp nhận",
+        "nearest_train_task": "Đếm điểm phía trên phân vị mẫu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-023",
+      "title": "Mực nước an toàn cho khay giâm cành",
+      "val_task": "Chuyển khay khi h {target} 14 mm.",
+      "neighbors_train": [
+        {
+          "pair": "P118",
+          "score": 0.046977,
+          "title": "Lọc số phiếu chờ xử lý",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và hoãn phân loại thay vì nhập số 0. Ghi thời điểm lấy danh sách để người khác đối chiếu số đếm. Nhóm n chờ Trạng thái dữ liệu A 11 Đủ B 12 Đủ C 13 Đủ Dữ kiện cần phân tích Chọn nhóm khi số phiếu chờ n {target} 12. Đếm các ph",
+          "full": "assets/P118/clean_v0.png"
+        },
+        {
+          "pair": "P100",
+          "score": 0.043719,
+          "title": "Đối chiếu độ sâu hai nhánh cây",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu độ sâu hai nhánh cây Độ sâu dưới gốc cục bộ và số nút không đồng nhất. Hai cây con có thể cùng độ sâu nhưng số nút khác. Chọn gốc Đếm cạnh So độ sâu Dùng hai nhánh độ sâu 2 và hai nhánh độ sâu 0 để tách các điều kiện. Trình bày thứ tự kiểm: Chọn gốc → Đếm cạnh → So độ sâu. Đối chiếu độ sâu của hai nhánh theo biểu thức và lưu cả cặp số trong kết quả. Thử thêm nút lá vào một nhánh ở độ sâu nhỏ hơn cực đại hiện có. Giải thích khi nào dữ liệu cây thay đổi nhưng cặp độ sâu vẫn như cũ. Ca dL dR A 2 2 B 0 0 C 2 1 Dữ kiện cần phân tích Xét dL {target} dR = 0 với hai độ sâu nguyên không âm. Dùng số cạ",
+          "full": "assets/P100/clean_v0.png"
+        },
+        {
+          "pair": "P134",
+          "score": 0.042392,
+          "title": "Đối chiếu phần dư của hai phép đo",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu phần dư của hai phép đo Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán. e₁ e₂ x y Dữ kiện cần phân tích Xét phần dư r₁ {target} r₂ = 0. Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm thay vì diễn giải chung từ một cặp số. Lần Phần dư r₁ Phần dư r₂ A +1 mm +1 mm B 0 mm 0 mm C +1 mm −1 mm Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp. Phần dư có dấu bằng giá trị đo trừ giá trị tham c",
+          "full": "assets/P134/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Chọn chuyển khay theo mực mặt thoáng",
+        "nearest_train_task": "Lọc số phiếu chờ xử lý",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-024",
+      "title": "Giới hạn số dòng cho nhãn kệ sách",
+      "val_task": "In nhãn nếu số dòng n {target} 4.",
+      "neighbors_train": [
+        {
+          "pair": "P144",
+          "score": 0.05043,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P155",
+          "score": 0.047625,
+          "title": "Danh mục nhãn cho bảng khảo sát",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Danh mục nhãn cho bảng khảo sát Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã. Đọc danh mục Kiểm mã Gắn ID Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng. Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID. Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi tính bảng tổng hợp. Một bảng ánh xạ có thể ghi ngày hiệu lực và lý do đổi. Kiểm khả năng tra ngược từ dữ liệu đã nhập về phiếu gốc. Trường Ví dụ Cách lưu Mã gốc Theo phiếu Giữ dấu Phiên bản V2 Ghi cùng bảng ID danh mục Cố",
+          "full": "assets/P155/clean_v0.png"
+        },
+        {
+          "pair": "P119",
+          "score": 0.047217,
+          "title": "Phân ngưỡng số lỗi sau nhập",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân ngưỡng số lỗi sau nhập Số lỗi được đếm theo hàng thất bại, không cộng nhiều lỗi trên cùng một hàng vào hai nhóm. Ghép lỗi theo hàng Đếm Gắn cờ Thử 2, 3, 4 hàng lỗi, tính cờ và vẽ bảng lô theo mã. Dữ kiện cần phân tích Gắn cờ lô nếu số lỗi nhập L {target} 3. Lập kết quả cờ theo điều kiện rồi liệt kê ID hàng lỗi của một lô. Thử thêm một lỗi khác vào hàng đã nằm trong danh sách và kiểm số hàng lỗi có đổi hay không. Đối chiếu đúng lô có 3 hàng. Lô Hàng lỗi L Kiểm A 2 Tự xét B 3 Đúng mốc C 4 Tự xét Mỗi hàng lỗi được tính một lần kể cả khi có nhiều trường sai. Dùng cặp mã lô và số thứ tự hàng làm khóa đ",
+          "full": "assets/P119/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Chọn nhãn kệ theo số dòng sau khi dàn trang",
+        "nearest_train_task": "Dung sai sai số đồng hồ áp",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-025",
+      "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+      "val_task": "Mức sáng b {target} 164",
+      "neighbors_train": [
+        {
+          "pair": "P124",
+          "score": 0.058248,
+          "title": "Chọn ô phổ có tín hiệu nổi",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơi giữa hai ô có thể phân tán công suất ra lân cận, nên đánh dấu trên bảng ô gốc trước khi vẽ lại. Nếu hệ đo lưu mức làm tròn, hãy ghi độ chính xác của mức dB để diễn giải phép thử tại biên. Ô Mức công suất Tần số A 11 dB",
+          "full": "assets/P124/clean_v0.png"
+        },
+        {
+          "pair": "P107",
+          "score": 0.055276,
+          "title": "So hai số đọc ẩm kế",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau cho thấy hai thiết bị đồng thuận trong sai lệch. Trình bày thứ tự kiểm: Đọc chuẩn → Tính lệch → So cảm biến. Ca a b A 2 2 B 0 0 C 2 0 Dữ kiện cần phân tích Xét độ lệch chuẩn hóa a {target} b = 0. Ghi kết quả từng hàng kè",
+          "full": "assets/P107/clean_v0.png"
+        },
+        {
+          "pair": "P091",
+          "score": 0.05164,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Chọn các ô hình theo mức sáng và chỉ số hàng",
+        "nearest_train_task": "Chọn ô phổ có tín hiệu nổi",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-026",
+      "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+      "val_task": "Khoảng trống đạt khi g {target} 26 px.",
+      "neighbors_train": [
+        {
+          "pair": "P004",
+          "score": 0.052632,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        },
+        {
+          "pair": "P144",
+          "score": 0.05012,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P046",
+          "score": 0.049689,
+          "title": "Khớp hai hệ số phổ thực",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùng hệ số tại chỉ số đang xét, nhưng khác ở một chỉ số khác. So sánh từng hệ số và giải thích phạm vi kết luận có thể rút ra từ điều kiện tại một ô. Thử Hệ số a Hệ số b A −3 −3 B 0 0 C −3 2 Đưa ví dụ hai hệ số âm bằng nhau",
+          "full": "assets/P046/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đo khoảng hộp tiêu đề đến hộp chú thích",
+        "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-027",
+      "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+      "val_task": "rule = \"tickets {target} 12\"",
+      "neighbors_train": [
+        {
+          "pair": "P135",
+          "score": 0.05576,
+          "title": "Sắp xếp khóa hiển thị tiếng Việt",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa. Mục Trường lưu Trường xếp Nhãn gốc Chuỗi đã nhập Chưa tính Nhãn NFC Chuỗi chuẩn hóa Dữ liệu cho bộ so Khóa hiển thị Không ghi đè Quy tắc ngôn ngữ Đưa ba nhãn đối ch",
+          "full": "assets/P135/clean_v0.png"
+        },
+        {
+          "pair": "P075",
+          "score": 0.054177,
+          "title": "Đồng bộ nhãn hai bảng theo dõi",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đồng bộ nhãn hai bảng theo dõi Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join. Đọc hai bảng Nối khóa Đếm hàng Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột. Dữ kiện cần phân tích Khóa đối chiếu là “{target}”. Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng phép nối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao dòng được nối. Bổ sung một dòng B khác khóa để kiểm trường hợp thiếu. Nguồn Khóa minh họa Dữ liệu A vẻ Có hàng A vẽ Có hàng B vẽ Có hàng Trong ví dụ, hai bảng có kh",
+          "full": "assets/P075/clean_v0.png"
+        },
+        {
+          "pair": "P140",
+          "score": 0.052213,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng bộ đếm phần tử hoặc cờ trạng thái để phân biệt. Ghi rõ độ dài bộ đệm trước khi tính một khoảng theo vòng. Ca Vị trí i Vị trí j A 4 4 B 0 0 C 2 5 Dữ kiện cần phân tích Xét vị trí i {target} j = 0 trong bộ đệm. Chỉ số bắt ",
+          "full": "assets/P140/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Lọc bản ghi giá vé theo số vé mỗi mã chuyến",
+        "nearest_train_task": "Sắp xếp khóa hiển thị tiếng Việt",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-028",
+      "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+      "val_task": "Số phiếu n {target} 16",
+      "neighbors_train": [
+        {
+          "pair": "P118",
+          "score": 0.058047,
+          "title": "Lọc số phiếu chờ xử lý",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lọc số phiếu chờ xử lý Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ. Chốt danh sách Đếm chờ Lọc nhóm Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu. Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm. Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và hoãn phân loại thay vì nhập số 0. Ghi thời điểm lấy danh sách để người khác đối chiếu số đếm. Nhóm n chờ Trạng thái dữ liệu A 11 Đủ B 12 Đủ C 13 Đủ Dữ kiện cần phân tích Chọn nhóm khi số phiếu chờ n {target} 12. Đếm các ph",
+          "full": "assets/P118/clean_v0.png"
+        },
+        {
+          "pair": "P054",
+          "score": 0.053234,
+          "title": "Mã hàng đợi công việc thủ công",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã hàng đợi công việc thủ công Hàng đợi công việc giữ mã tuyến ở metadata và xử lý theo thứ tự nạp khi cùng độ ưu tiên. Nhập mã Lọc đúng Lấy đầu Dữ kiện cần phân tích Mã tuyến công việc là “{target}”. Trình bày thứ tự kiểm: Nhập mã → Lọc đúng → Lấy đầu. Nếu có nhiều việc trùng tuyến và ưu tiên, dùng thời điểm nhận và ID để sắp thứ tự ổn định. Ghi số việc còn lại sau lọc rồi ghi phần tử được chọn. Thử làm lại với bộ lọc đã bỏ dấu để quan sát trường hợp ghép nhầm. Việc Tuyến Ưu tiên T11 sữa 2 T12 sửa 2 T13 sửa 4 Thử hai mã tương tự với cùng mức ưu tiên, đối chiếu bộ lọc chính xác trước khi lấy phần tử đầ",
+          "full": "assets/P054/clean_v0.png"
+        },
+        {
+          "pair": "P087",
+          "score": 0.051512,
+          "title": "Ký hiệu hạng mục của mẫu phân tầng",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ký hiệu hạng mục của mẫu phân tầng Tên tầng không mang ý nghĩa số học nếu người thiết kế đặt nó như một nhãn danh nghĩa. Tạo tầng Lấy mẫu Tổng hợp Tên tầng là mã phân loại. Kích thước tầng và cỡ lấy mẫu là dữ kiện số dùng để tính tỷ lệ lấy. Bảng mã giúp tách hai nhóm ngay cả khi một tên nhóm được đổi cách trình bày. Tính tỷ lệ lấy của A và B theo quy mô từng tầng. Nếu cần gộp một đại lượng đo, ghi trọng số theo quy mô thiết kế và điều kiện sử dụng. Thử thay mã nhóm bằng nhãn tiếng Việt khác dấu rồi kiểm số đếm và nhóm gốc vẫn truy lại được. Tầng Quy mô Cỡ lấy Nhóm A 120 12 Nhóm B 80 16 Toàn bộ 200 28 T",
+          "full": "assets/P087/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Lọc nhóm khảo sát theo cỡ mẫu hợp lệ",
+        "nearest_train_task": "Lọc số phiếu chờ xử lý",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-029",
+      "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+      "val_task": "Bật hỗ trợ nếu nhiệt T {target} 38 °C.",
+      "neighbors_train": [
+        {
+          "pair": "P107",
+          "score": 0.04725,
+          "title": "So hai số đọc ẩm kế",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau cho thấy hai thiết bị đồng thuận trong sai lệch. Trình bày thứ tự kiểm: Đọc chuẩn → Tính lệch → So cảm biến. Ca a b A 2 2 B 0 0 C 2 0 Dữ kiện cần phân tích Xét độ lệch chuẩn hóa a {target} b = 0. Ghi kết quả từng hàng kè",
+          "full": "assets/P107/clean_v0.png"
+        },
+        {
+          "pair": "P144",
+          "score": 0.044394,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P137",
+          "score": 0.043042,
+          "title": "Đánh giá tuổi bản chụp dữ liệu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đánh giá tuổi bản chụp dữ liệu Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh. Đọc mốc lưu Tính tuổi Rà hạn Dữ kiện cần phân tích Cho dùng snapshot khi tuổi a {target} 30 phút. Tuổi được tính từ lúc ghi xong snapshot đến lúc cần đọc. Chuyển cả hai thời điểm sang cùng thang và dùng số phút chưa làm tròn khi so với biên. Nếu tuổi âm, làm rõ mốc thời gian trước khi đưa bản đó vào bảng. Trình bày thứ tự kiểm: Đọc mốc lưu → Tính tuổi → Rà hạn. Bản chụp Tuổi Mốc cần xét A 29 phút Trước biên B 30 phút Tại biên C 31 phút Sau biên Dùng a bằng 29, 30, 31 phút, ghi quyết định b",
+          "full": "assets/P137/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Điều khiển quạt phụ theo nhiệt cuối buồng sấy",
+        "nearest_train_task": "So hai số đọc ẩm kế",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-030",
+      "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+      "val_task": "rule = \"duration_ms {target} 250\"",
+      "neighbors_train": [
+        {
+          "pair": "P055",
+          "score": 0.047274,
+          "title": "Ngân sách thời gian một tác vụ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ đơn điệu. Thử phương án đo từ khi vào hàng để thấy số đo tổng thay đổi và giải thích ảnh hưởng lên quyết định. Tác vụ Mốc (ms) Giá trị A Vào hàng 4 A Bắt đầu 15 A Kết thúc 33 Ngân sách cho mỗi tác vụ là {target} ms. Thời",
+          "full": "assets/P055/clean_v0.png"
+        },
+        {
+          "pair": "P027",
+          "score": 0.046823,
+          "title": "Hết hạn dữ liệu trong bộ nhớ đệm",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hết hạn dữ liệu trong bộ nhớ đệm Một bộ nhớ đệm cần quy tắc quyết định khi nào dữ liệu còn được dùng. Tuổi bản ghi được tính từ mốc lưu đến thời điểm xét. Hình trục thời gian và bảng chưa gán hit hoặc miss cho các thời điểm; quyết định phải theo đúng điều kiện. Thời gian tăng t_saved t_now Đặt t_saved là thời điểm lưu và t_now là thời điểm đang xét trên cùng một hệ đồng hồ. Trong mô hình này age = t_now - t_saved, thời hạn T dương và tuổi không âm. Khi triển khai, cần nêu cách xử lý đồng hồ quay lui hoặc thay đổi. Đồng hồ đơn điệu thường phù hợp đo khoảng thời gian hơn một đồng hồ lịch có thể được hiệu",
+          "full": "assets/P027/clean_v0.png"
+        },
+        {
+          "pair": "P018",
+          "score": 0.046237,
+          "title": "Độ trễ và thông lượng mạng",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ trễ và thông lượng mạng Độ trễ và thông lượng mô tả hai khía cạnh khác nhau của một hệ truyền dữ liệu. Bảng là dữ liệu bài tập minh họa, không phải đo một mạng thật. Cần ghi rõ mốc bắt đầu, mốc kết thúc và đơn vị của mỗi phép tính. Gửi gói Liên kết Nhận gói Đối chiếu mốc Sơ đồ gửi, truyền và nhận chỉ biểu diễn thứ tự công việc, không có chiều dài tỉ lệ với số mili giây. Khi so thông lượng ứng dụng với tốc độ liên kết, cần phân biệt dữ liệu hữu ích với các byte tiêu đề và cơ chế truyền lại. Một giá trị trung bình cần đi kèm số mẫu và điều kiện lấy mẫu; một lần ghi không đủ mô tả biến thiên của hệ thố",
+          "full": "assets/P018/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Định tuyến log chi tiết theo thời lượng tác vụ",
+        "nearest_train_task": "Ngân sách thời gian một tác vụ",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-031",
+      "title": "Đối chiếu cao độ hai phao trong ống nước",
+      "val_task": "Xét dòng h_A {target} h_B.",
+      "neighbors_train": [
+        {
+          "pair": "P144",
+          "score": 0.055604,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P107",
+          "score": 0.05199,
+          "title": "So hai số đọc ẩm kế",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số đọc ẩm kế Độ lệch dùng cùng chuẩn tại cùng điều kiện thử. Hai cảm biến có thể có cùng lệch dương. Đọc chuẩn Tính lệch So cảm biến So sánh cặp (2,2), (0,0), (2,0); phân biệt đồng thuận hai cảm biến và đồng thuận với chuẩn. Hai giá trị là độ lệch chuẩn hóa theo cùng cảm biến tham chiếu và cùng thang quy đổi. Số 0 nghĩa là trùng giá trị chuẩn theo mô hình. Hai số dương bằng nhau cho thấy hai thiết bị đồng thuận trong sai lệch. Trình bày thứ tự kiểm: Đọc chuẩn → Tính lệch → So cảm biến. Ca a b A 2 2 B 0 0 C 2 0 Dữ kiện cần phân tích Xét độ lệch chuẩn hóa a {target} b = 0. Ghi kết quả từng hàng kè",
+          "full": "assets/P107/clean_v0.png"
+        },
+        {
+          "pair": "P046",
+          "score": 0.050772,
+          "title": "Khớp hai hệ số phổ thực",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùng hệ số tại chỉ số đang xét, nhưng khác ở một chỉ số khác. So sánh từng hệ số và giải thích phạm vi kết luận có thể rút ra từ điều kiện tại một ô. Thử Hệ số a Hệ số b A −3 −3 B 0 0 C −3 2 Đưa ví dụ hai hệ số âm bằng nhau",
+          "full": "assets/P046/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu hai phao theo mốc bình chung",
+        "nearest_train_task": "Dung sai sai số đồng hồ áp",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-032",
+      "title": "Ô đối chiếu hai tổng số vé vào cửa",
+      "val_task": "n_A {target} n_B",
+      "neighbors_train": [
+        {
+          "pair": "P153",
+          "score": 0.054796,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Khi tổng hợp, báo riêng số vị trí sai chung và số lỗi chỉ xuất hiện trong một lượt để biết cần rà đoạn nào. Mẫu Lần 1 Lần 2 A 2 lỗi 2 lỗi B 0 lỗi 0 lỗi C 0 lỗi 1 lỗi Dữ kiện cần phân tích Điều kiện là e₁ {target} e₂ = 0. C",
+          "full": "assets/P153/clean_v0.png"
+        },
+        {
+          "pair": "P113",
+          "score": 0.052301,
+          "title": "Đối chiếu số dấu mất và dấu thêm",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số dấu mất và dấu thêm Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn. Căn văn bản Đếm dấu So loại lỗi Tạo ví dụ một dấu bị mất và một dấu bị thêm. Lập bảng cho cùng số lỗi và không có lỗi. Trình bày thứ tự kiểm: Căn văn bản → Đếm dấu → So loại lỗi. Với mỗi hàng, lưu cả hai đếm và kết quả biểu thức. Thử một ví dụ xóa dấu sắc ở một từ rồi thêm vào từ khác. Hai số đếm bằng nhau vẫn có thể gặp lỗi ở nhiều vị trí và cần xem được bản ghi gốc. Ca Dấu mất m Dấu thêm a A 1 1 B 0 0 C 1 0 Dữ kiện cần phân tích Xét số dấu mất m {target} số dấu thêm a = 0. Đếm mất dấu và thê",
+          "full": "assets/P113/clean_v0.png"
+        },
+        {
+          "pair": "P065",
+          "score": 0.051991,
+          "title": "Đối chiếu hai mô men xoắn",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai mô men xoắn Hai mô men lấy cùng chiều dương. Mô men bằng nhau có thể cùng khác không. Chọn trục Ghi dấu So mô men Tạo hai ví dụ mô men bằng nhau, một khác không và một bằng không, rồi giải thích trạng thái khác nhau. Mỗi mô men được tính theo cùng trục và quy ước chiều. Phép trừ hai số có dấu khác với việc tổng hợp mô men tác dụng đồng thời. Dùng đúng biểu thức đã nêu để kiểm cặp số đang xét. Trình bày thứ tự kiểm: Chọn trục → Ghi dấu → So mô men. Kịch bản τ₁ (N·m) τ₂ (N·m) A 3 3 B 0 0 C −2 −2 Dữ kiện cần phân tích Dùng điều kiện τ₁ {target} τ₂ = 0. Vẽ chiều dương cạnh sơ đồ so sánh và gh",
+          "full": "assets/P065/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu hai tổng vé từ người đếm độc lập",
+        "nearest_train_task": "Đối chiếu hai số lỗi dấu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-033",
+      "title": "Cân đối hai tải đặt trên cầu cân",
+      "val_task": "Đọc dòng W_L {target} W_R.",
+      "neighbors_train": [
+        {
+          "pair": "P140",
+          "score": 0.056399,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng bộ đếm phần tử hoặc cờ trạng thái để phân biệt. Ghi rõ độ dài bộ đệm trước khi tính một khoảng theo vòng. Ca Vị trí i Vị trí j A 4 4 B 0 0 C 2 5 Dữ kiện cần phân tích Xét vị trí i {target} j = 0 trong bộ đệm. Chỉ số bắt ",
+          "full": "assets/P140/clean_v0.png"
+        },
+        {
+          "pair": "P006",
+          "score": 0.052943,
+          "title": "Định luật Ôm và bảng khảo sát",
+          "summary": "VẬT LÝ · MẠCH ĐIỆN MỘT CHIỀU Định luật Ôm và bảng khảo sát Với phần tử tuân theo định luật Ôm trong điều kiện xét, điện áp U, dòng điện I và điện trở R liên hệ bởi U = IR. Bảng dưới là dữ liệu bài tập minh họa, không phải kết quả đo thiết bị. 1. Chọn mô hình và đơn vị Trước khi thay số, xác định hai đầu phần tử và chiều quy ước của dòng điện. Dùng cùng hệ đơn vị: U theo volt, I theo ampere và R theo ohm. Nếu R được ghi theo kiloohm thì cần đổi về ohm hoặc tính dòng theo milliampere một cách nhất quán. Mô hình điện trở không mô tả mọi linh kiện ở mọi điều kiện. Ví dụ, 1 kΩ bằng 1.000 Ω; dùng I theo mA giúp kiểm tra phép đổi đơn vị. 2. Mạch khả",
+          "full": "assets/P006/clean_v0.png"
+        },
+        {
+          "pair": "P004",
+          "score": 0.051444,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu hai tải và mômen trên cầu cân",
+        "nearest_train_task": "Đối chiếu vị trí hai con trỏ",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-034",
+      "title": "Mẫu xuất dòng so hai độ dài bản in",
+      "val_task": "display = \"left {target} right\"",
+      "neighbors_train": [
+        {
+          "pair": "P073",
+          "score": 0.055837,
+          "title": "So độ lệch hai mốc baseline",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của trục ảnh và sự khác biệt giữa tọa độ tuyệt đối và khoảng lệch có dấu. Bảng chỉ có hai dòng chữ cần so, ngay cả khi trang có nhiều baseline. Bản ghi y₁ (px) y₂ (px) A 2 2 B 0 0 C −1 0 Trình bày thứ tự kiểm: Chọn baseline → ",
+          "full": "assets/P073/clean_v0.png"
+        },
+        {
+          "pair": "P120",
+          "score": 0.053339,
+          "title": "So hai số dư trước khóa sổ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số dư trước khóa sổ Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng. Chốt số dư So hai ngăn Ghi quyết định Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số dư từng ngăn. Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn → Ghi quyết định. Ghi kết quả biểu thức theo từng hàng và giữ nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai số dư bằng nhau ở mức khác 0, rồi giải thích vì sao so sánh chênh lệch và kiểm hết số dư phục vụ hai công việc khác nhau. Ca Số dư A Số dư B A 10 10 B 0 0 C 10 0 Dữ kiện cần phân tích Xét số dư A {target} B = 0 ở cùng đơn vị. Hai số dư được",
+          "full": "assets/P120/clean_v0.png"
+        },
+        {
+          "pair": "P092",
+          "score": 0.04737,
+          "title": "So hai độ lệch chuẩn mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai độ lệch chuẩn mẫu Hai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng. Tính σ₁ Tính σ₂ Rà điều kiện Tạo ví dụ hai mẫu có độ lệch chuẩn dương bằng nhau và hai mẫu có độ lệch chuẩn bằng không. Dữ kiện cần phân tích Xét σ₁ {target} σ₂ = 0. Có thể lập hai mẫu bằng cách cộng hằng số vào toàn bộ phần tử của mẫu thứ nhất. Khi đó vị trí trung tâm đổi nhưng mức phân tán có thể giữ nguyên. Giữ cùng định nghĩa mẫu hoặc tổng thể khi đưa hai độ lệch chuẩn vào cùng phép kiểm. Ca σ₁ σ₂ A 3 3 B 0 0 C 3 1 Trình bày thứ tự kiểm: Tính σ₁ → Tính σ₂ → Rà điều kiện. Độ lệch chu",
+          "full": "assets/P092/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu hai bề ngang bản in trong chuỗi xuất",
+        "nearest_train_task": "So độ lệch hai mốc baseline",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-035",
+      "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+      "val_task": "message = \"written {target} sent\"",
+      "neighbors_train": [
+        {
+          "pair": "P144",
+          "score": 0.050434,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P135",
+          "score": 0.048978,
+          "title": "Sắp xếp khóa hiển thị tiếng Việt",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa. Mục Trường lưu Trường xếp Nhãn gốc Chuỗi đã nhập Chưa tính Nhãn NFC Chuỗi chuẩn hóa Dữ liệu cho bộ so Khóa hiển thị Không ghi đè Quy tắc ngôn ngữ Đưa ba nhãn đối ch",
+          "full": "assets/P135/clean_v0.png"
+        },
+        {
+          "pair": "P058",
+          "score": 0.048253,
+          "title": "Hạn mức kích hoạt flush",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hạn mức kích hoạt flush Flush đưa dữ liệu đã đệm xuống tầng lưu trữ, còn kích thước gói ghi phải xét riêng. Đếm byte Kiểm mốc Xả đệm Xét trạng thái 4095, 4096, 4097 byte và vẽ vết hàng đợi khi một gói vượt mốc. Dữ kiện cần phân tích Kích hoạt flush nếu số byte chờ b {target} 4096. Mã giả dùng số byte đang chờ ngay sau khi đã ghi một gói. Thao tác đánh giá điều kiện diễn ra trước khi xả. Nếu điều kiện thỏa, ghi sự kiện flush rồi áp dụng chính sách sao lưu bộ đệm của hệ thống đang mô phỏng. Trạng thái Byte chờ Ghi chú A 4095 Trước mốc B 4096 Đúng mốc C 4097 Sau mốc Trình bày thứ tự kiểm: Đếm byte → Kiểm ",
+          "full": "assets/P058/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu số tác vụ đã ghi và đã gửi",
+        "nearest_train_task": "Dung sai sai số đồng hồ áp",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-036",
+      "title": "So số trang của hai bản tài liệu sau ghép",
+      "val_task": "Hãy diễn giải N_A {target} N_B.",
+      "neighbors_train": [
+        {
+          "pair": "P004",
+          "score": 0.053092,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        },
+        {
+          "pair": "P091",
+          "score": 0.048687,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        },
+        {
+          "pair": "P135",
+          "score": 0.04814,
+          "title": "Sắp xếp khóa hiển thị tiếng Việt",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa. Mục Trường lưu Trường xếp Nhãn gốc Chuỗi đã nhập Chưa tính Nhãn NFC Chuỗi chuẩn hóa Dữ liệu cho bộ so Khóa hiển thị Không ghi đè Quy tắc ngôn ngữ Đưa ba nhãn đối ch",
+          "full": "assets/P135/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu số trang sau ghép phụ lục",
+        "nearest_train_task": "Sổ tay đọc một dòng ký hiệu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-037",
+      "title": "So lần đọc khe siết của dụng cụ kẹp",
+      "val_task": "Xét số đọc k_1 {target} k_2.",
+      "neighbors_train": [
+        {
+          "pair": "P144",
+          "score": 0.062787,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        },
+        {
+          "pair": "P143",
+          "score": 0.062482,
+          "title": "Độ dày theo thước quang",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho hệ số. Kiểm vị trí hai cạnh trong trường nhìn trước khi đo. Trình bày thứ tự kiểm: Đọc kích thước → Đổi sang µm → Tính số pixel. Mục Giá trị Đơn vị Hệ số chuẩn 5 µm/px Trường nhìn 15 mm Mẫu Theo đề mm Dữ kiện cần phân tíc",
+          "full": "assets/P143/clean_v0.png"
+        },
+        {
+          "pair": "P097",
+          "score": 0.055291,
+          "title": "Ngưỡng dùng tìm kiếm chỉ mục",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngưỡng dùng tìm kiếm chỉ mục Ước lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn. Ước lượng Chọn nhánh Đo thời gian Lập bảng lựa chọn với n bằng 499, 500, 501 và gợi ý cách đo chi phí hai nhánh. Trình bày thứ tự kiểm: Ước lượng → Chọn nhánh → Đo thời gian. Thử lặp lại phép đo trên cùng dữ liệu và tách trường hợp cache nóng, cache lạnh. Với đúng 500 hàng ước lượng, đọc ký hiệu đề trước khi chọn nhánh. Đổi ngưỡng và xem ảnh hưởng lên thời gian trung vị thay vì rút kết luận từ một truy vấn. Truy vấn n ước lượng Kết quả Q1 499 Tự chọn Q2 500 Đúng mốc Q3 501 Tự ",
+          "full": "assets/P097/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu trị số khe kẹp của hai người đo",
+        "nearest_train_task": "Dung sai sai số đồng hồ áp",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-038",
+      "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+      "val_task": "total_A {target} total_B",
+      "neighbors_train": [
+        {
+          "pair": "P124",
+          "score": 0.055477,
+          "title": "Chọn ô phổ có tín hiệu nổi",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơi giữa hai ô có thể phân tán công suất ra lân cận, nên đánh dấu trên bảng ô gốc trước khi vẽ lại. Nếu hệ đo lưu mức làm tròn, hãy ghi độ chính xác của mức dB để diễn giải phép thử tại biên. Ô Mức công suất Tần số A 11 dB",
+          "full": "assets/P124/clean_v0.png"
+        },
+        {
+          "pair": "P091",
+          "score": 0.051832,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ năm quan sát làm mẫu số. Nếu một phần mềm tính phân vị theo nội suy, ghi thuật toán đó ở bước xác định mốc trước khi tái chạy bộ lọc. Vị trí Số đo Rà 1 5 Tự xét 2, 3 7 Hai lần bằng mốc 4, 5 8 và 9 Tự xét Với dãy 5, 7, 7, 8",
+          "full": "assets/P091/clean_v0.png"
+        },
+        {
+          "pair": "P004",
+          "score": 0.049528,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu tổng điểm của hai phiếu chấm",
+        "nearest_train_task": "Chọn ô phổ có tín hiệu nổi",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-039",
+      "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+      "val_task": "Kiểm dòng m_đông {target} m_tây.",
+      "neighbors_train": [
+        {
+          "pair": "P134",
+          "score": 0.051915,
+          "title": "Đối chiếu phần dư của hai phép đo",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu phần dư của hai phép đo Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán. e₁ e₂ x y Dữ kiện cần phân tích Xét phần dư r₁ {target} r₂ = 0. Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm thay vì diễn giải chung từ một cặp số. Lần Phần dư r₁ Phần dư r₂ A +1 mm +1 mm B 0 mm 0 mm C +1 mm −1 mm Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp. Phần dư có dấu bằng giá trị đo trừ giá trị tham c",
+          "full": "assets/P134/clean_v0.png"
+        },
+        {
+          "pair": "P004",
+          "score": 0.049075,
+          "title": "Sổ tay đọc một dòng ký hiệu",
+          "summary": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sổ tay đọc một dòng ký hiệu Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa gán giá trị số và chưa thực hiện phép tính. 01 · Ghi chép nguyên dòng Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được chép lại đúng như xuất hiện trên tài liệu nguồn. Dòng được chép: a {target}b 02 · Đọc theo ngữ cảnh Cùng một trang ghi chép có thể chứa biểu thức hoặc quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục đích của người viết. Ba câu hỏi khi chép lại Ký hiệu nào đang có? Đọc cả nét ngắn và giữ đúng bản ghi. Thông tin nào còn thiếu? Tìm định nghĩa trước khi diễn giả",
+          "full": "assets/P004/clean_v0.png"
+        },
+        {
+          "pair": "P120",
+          "score": 0.047985,
+          "title": "So hai số dư trước khóa sổ",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số dư trước khóa sổ Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng. Chốt số dư So hai ngăn Ghi quyết định Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số dư từng ngăn. Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn → Ghi quyết định. Ghi kết quả biểu thức theo từng hàng và giữ nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai số dư bằng nhau ở mức khác 0, rồi giải thích vì sao so sánh chênh lệch và kiểm hết số dư phục vụ hai công việc khác nhau. Ca Số dư A Số dư B A 10 10 B 0 0 C 10 0 Dữ kiện cần phân tích Xét số dư A {target} B = 0 ở cùng đơn vị. Hai số dư được",
+          "full": "assets/P120/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu hai bình hứng mưa theo ngày",
+        "nearest_train_task": "Đối chiếu phần dư của hai phép đo",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    },
+    {
+      "pair_id": "VAL-040",
+      "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+      "val_task": "label = \"after {target} before\"",
+      "neighbors_train": [
+        {
+          "pair": "P092",
+          "score": 0.056133,
+          "title": "So hai độ lệch chuẩn mẫu",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai độ lệch chuẩn mẫu Hai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng. Tính σ₁ Tính σ₂ Rà điều kiện Tạo ví dụ hai mẫu có độ lệch chuẩn dương bằng nhau và hai mẫu có độ lệch chuẩn bằng không. Dữ kiện cần phân tích Xét σ₁ {target} σ₂ = 0. Có thể lập hai mẫu bằng cách cộng hằng số vào toàn bộ phần tử của mẫu thứ nhất. Khi đó vị trí trung tâm đổi nhưng mức phân tán có thể giữ nguyên. Giữ cùng định nghĩa mẫu hoặc tổng thể khi đưa hai độ lệch chuẩn vào cùng phép kiểm. Ca σ₁ σ₂ A 3 3 B 0 0 C 3 1 Trình bày thứ tự kiểm: Tính σ₁ → Tính σ₂ → Rà điều kiện. Độ lệch chu",
+          "full": "assets/P092/clean_v0.png"
+        },
+        {
+          "pair": "P146",
+          "score": 0.053796,
+          "title": "Hai gia tốc trên bệ đo",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai gia tốc trên bệ đo Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị. t s(t) Dữ kiện cần phân tích Điều kiện là a₁ {target} a₂ = 0. Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tránh hiểu nhầm dấu. Mốc Cảm biến 1 Cảm biến 2 A +1 m/s² +1 m/s² B 0 m/s² 0 m/s² C −1 m/s² +1 m/s² Phân tích cặp (1,1), (0,0), (−1,1), giải thích vì sao cùng gia tốc chưa có nghĩa bệ đứng yên. Hai cảm biến đọc theo cùng ch",
+          "full": "assets/P146/clean_v0.png"
+        },
+        {
+          "pair": "P144",
+          "score": 0.052606,
+          "title": "Dung sai sai số đồng hồ áp",
+          "summary": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn. Mốc Độ lệch e Ghi chú A 2 kPa Dưới biên B 3 kPa Tại biên C 4 kPa Trên biên Dữ kiện cần phâ",
+          "full": "assets/P144/clean_v0.png"
+        }
+      ],
+      "editorial_review": {
+        "revision": 1,
+        "decision": "retain_new_family",
+        "actual_val_task": "Đối chiếu bộ nhớ trước và sau khi tải một tệp",
+        "nearest_train_task": "So hai độ lệch chuẩn mẫu",
+        "basis": "Compared the published clean source, masked shared transcript, data and assignment."
+      }
+    }
+  ]
+}

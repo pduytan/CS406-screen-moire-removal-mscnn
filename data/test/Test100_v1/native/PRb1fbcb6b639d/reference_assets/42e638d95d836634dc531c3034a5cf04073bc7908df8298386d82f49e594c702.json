@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Xét chu kỳ T_A {target} T_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 8,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "74a1a7413366cca6d1f5f8c724616cff289f59b85e114aabca75ad6a42594500"
+    },
+    "content": {
+      "intro": "Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ.",
+      "task": "Xét chu kỳ T_A {target} T_B.",
+      "analysis": "Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây.",
+      "data": [
+        [
+          "Ca 3",
+          "1,4 s",
+          "1,2 s"
+        ],
+        [
+          "Ca 6",
+          "1,6 s",
+          "1,6 s"
+        ],
+        [
+          "Ca 8",
+          "1,2 s",
+          "1,5 s"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-087",
+    "reservation_id": "TEST-087",
+    "source_line": 87,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F087",
+    "source_content_id": "cs406-test100-v1:C087",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Xét chu kỳ T_A {target} T_B.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đối chiếu chu kỳ con lắc ở các đầu treo",
+      "Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ.",
+      "Xét chu kỳ T_A {target} T_B.",
+      "Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây.",
+      "Ca 3, 1,4 s, 1,2 s",
+      "Ca 6, 1,6 s, 1,6 s",
+      "Ca 8, 1,2 s, 1,5 s"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đối chiếu chu kỳ con lắc ở các đầu treo\nHai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ.\nXét chu kỳ T_A - T_B.\nTính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây.\nCa 3, 1,4 s, 1,2 s\nCa 6, 1,6 s, 1,6 s\nCa 8, 1,2 s, 1,5 s",
+      "v1": "Đối chiếu chu kỳ con lắc ở các đầu treo\nHai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ.\nXét chu kỳ T_A = T_B.\nTính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây.\nCa 3, 1,4 s, 1,2 s\nCa 6, 1,6 s, 1,6 s\nCa 8, 1,2 s, 1,5 s"
+    },
+    "source_review": {
+      "pair_id": "TEST-087",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so hai chu kỳ con lắc theo đầu treo và góc nhỏ. Đã đối chiếu với P146 (Hai gia tốc trên bệ đo), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-078 (Kiểm hệ số bệt màu của hai miếng thử in).  VAL-017 lấy số vòng trọn trong một khoảng đo. Bài này đo chu kỳ của cùng con lắc theo hai đầu treo.",
+      "nearest": {
+        "train": {
+          "pair_id": "P146",
+          "score": 0.048166,
+          "title": "Hai gia tốc trên bệ đo",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai gia tốc trên bệ đo Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị. t s(t) Dữ kiện cần phân tích Điều kiện là a₁ {target} a₂ = 0. Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tr"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.033207,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-078",
+          "score": 0.061018,
+          "title": "Kiểm hệ số bệt màu của hai miếng thử in",
+          "text_preview": "Kiểm hệ số bệt màu của hai miếng thử in Máy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy tắc. Kiểm hai chỉ số B_mờ {target} B_bóng. Tính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy. Lô 1, 84, 81 Lô 2, 90, 90 Lô 3, 92, 96"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P146",
+            "score": 0.048166,
+            "title": "Hai gia tốc trên bệ đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai gia tốc trên bệ đo Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị. t s(t) Dữ kiện cần phân tích Điều kiện là a₁ {target} a₂ = 0. Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tr"
+          },
+          {
+            "pair_id": "P126",
+            "score": 0.047999,
+            "title": "Hai mẫu của tín hiệu DC",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai mẫu của tín hiệu DC Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng. t s(t) Dữ kiện cần phân tích Điều kiện đối chiếu là s[0] {target} s[1] = 0. Hai mẫu liên tiếp giúp kiểm một điều kiện cục bộ. Để đánh giá thành phần một chiều của toàn cửa sổ, cần nhiều mẫu hơn và một phép tổng hợp phù hợp. Ghi đơn vị, chỉ số mẫu và cách chọn gốc"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.044483,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.033207,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.031812,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-040",
+            "score": 0.031336,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-078",
+            "score": 0.061018,
+            "title": "Kiểm hệ số bệt màu của hai miếng thử in",
+            "text_preview": "Kiểm hệ số bệt màu của hai miếng thử in Máy in thử hai loại giấy trên lưới ô. Chỉ số bệt là số ô có vùng mực liền được chọn theo cùng quy tắc. Kiểm hai chỉ số B_mờ {target} B_bóng. Tính hiệu có dấu hoặc kiểm bằng nhau. Lưu mật độ chuẩn in cạnh kết quả để giải thích chênh lệch giấy. Lô 1, 84, 81 Lô 2, 90, 90 Lô 3, 92, 96"
+          },
+          {
+            "pair_id": "TEST-079",
+            "score": 0.046261,
+            "title": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+            "text_preview": "Hai quãng đường trên mặt phẳng nghiêng có phanh Xe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng. Xét s_trước {target} s_sau. Thay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau. Lượt 1, 38 cm, 36 cm Lượt 2, 29 cm, 29 cm Lượt 3, 31 cm, 33 cm"
+          },
+          {
+            "pair_id": "TEST-084",
+            "score": 0.043698,
+            "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+            "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 8,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "74a1a7413366cca6d1f5f8c724616cff289f59b85e114aabca75ad6a42594500"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      59,
+      226,
+      443,
+      610
+    ],
+    "roi_bbox": [
+      230,
+      403,
+      273,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.46331380208333334,
+    "target_anchor": {
+      "x": 239,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "inputs_sha256": "74a1a7413366cca6d1f5f8c724616cff289f59b85e114aabca75ad6a42594500"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nĐối chiếu chu kỳ con lắc ở các đầu treo\nHai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động\nkhi đã giảm nhiễu bấm giờ.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCa 3\n1,4 s\n1,2 s\nCa 6\n1,6 s\n1,6 s\nCa 8\n1,2 s\n1,5 s\nĐọc các mốc trong bảng\nCa 3\nCa 6\nCa 8\nViệc cần làm\nTính hiệu có dấu hoặc kiểm bằng nhau. Đọc\ncột mô tả ca để tách số đo lặp và ca đổi\nchiều dây.\nĐiều kiện hoặc biểu thức\nXét chu kỳ T_A {target} T_B.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      59,
+      226,
+      443,
+      610
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        62,
+        675,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1191,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "khi đã giảm nhiễu bấm giờ.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        142,
+        372,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 3",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        727,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,4 s",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        869,
+        281,
+        915,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,2 s",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1053,
+        281,
+        1099,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 6",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        727,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,6 s",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        869,
+        319,
+        915,
+        337
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,6 s",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1053,
+        319,
+        1099,
+        337
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 8",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        727,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,2 s",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        869,
+        357,
+        915,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,5 s",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1053,
+        357,
+        1099,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ca 3",
+      "x": 926,
+      "baseline_y": 465,
+      "bbox": [
+        927,
+        451,
+        968,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca 6",
+      "x": 1143,
+      "baseline_y": 531,
+      "bbox": [
+        1144,
+        517,
+        1185,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca 8",
+      "x": 709,
+      "baseline_y": 554,
+      "bbox": [
+        710,
+        540,
+        751,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        44,
+        234,
+        610,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cột mô tả ca để tách số đo lặp và ca đổi",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        270,
+        561,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chiều dây.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        306,
+        176,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        319,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét chu kỳ T_A ",
+      "x": 45,
+      "baseline_y": 428,
+      "bbox": [
+        45,
+        408,
+        231,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " T_B.",
+      "x": 266,
+      "baseline_y": 428,
+      "bbox": [
+        273,
+        410,
+        325,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

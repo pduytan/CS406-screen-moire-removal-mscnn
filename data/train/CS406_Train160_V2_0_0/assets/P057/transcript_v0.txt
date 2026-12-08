@@ -1,0 +1,40 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Báo hàng đợi vượt ngưỡng
+Độ dài hàng đợi được đếm tại thời điểm quan sát, không cộng tác vụ đã chuyển sang trạng thái đang chạy.
+def so_tac_vu_cho(hang_doi):
+    return len(hang_doi)
+Lấy mẫu q
+Áp dụng quy tắc
+Ghi cờ
+Với 63, 64, 65 tác vụ, điền trạng thái cờ và ghi
+hàng đợi thay đổi thế nào nếu worker nhận
+một tác vụ.
+Một bản ghi gồm giờ lấy mẫu, độ dài hàng đợi
+và cờ theo quy tắc đã cấu hình. Khi nhiều
+worker lấy tác vụ, đo độ dài tại cùng một bước
+để tránh trộn trước và sau sự kiện. Tách trường
+hợp đúng 64 thành một ca kiểm riêng. So kết
+luận với tình huống ngay trước và ngay sau
+mốc.
+Mốc quan sát
+q
+Trạng thái cờ
+t0
+63
+Tự xét
+t1
+64
+Tự xét
+t2
+65
+Tự xét
+Mã giả cho cờ cảnh báo: nếu q > 64 thì bật cờ.
+q là số tác vụ chờ.
+Chọn quy tắc từ đề bài rồi áp dụng tại mỗi
+mốc. Hàm Python trả về độ dài hàng đợi để
+dùng khi lập bản ghi. Hãy hiện thực điều kiện
+trong một hàm riêng sau khi xác định cách xử
+lý q bằng 64. Kiểm thêm trường hợp một
+worker nhận việc đúng thời điểm quan sát.
+Trình bày thứ tự kiểm: Lấy mẫu q → Áp dụng
+quy tắc → Ghi cờ.

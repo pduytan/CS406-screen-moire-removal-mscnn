@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Dò ứng viên ký tự bằng khoảng cách
+Khoảng cách thao tác giữa hai chuỗi là số nguyên. Bước lọc chỉ giữ ứng viên để chấm sau.
+def keep_candidate(distance, rule):
+    return rule(distance)
+D(0,0)
+D(0,1)
+D(0,2)
+D(0,3)
+D(1,0)
+D(1,1)
+D(1,2)
+D(1,3)
+D(2,0)
+D(2,1)
+D(2,2)
+D(2,3)
+Khoảng cách ở đây là số phép chèn, xóa và
+thay ký tự nhỏ nhất. Sơ đồ ô D(i,j) biểu diễn
+chi phí so hai tiền tố. Cần xác định ký tự được
+đếm sau chuẩn hóa Unicode theo chính sách
+bài.
+Trình bày thứ tự kiểm: Căn chuỗi → Đếm phép
+→ Lọc.
+Ứng viên
+d
+Trạng thái
+A
+1
+Tự xét
+B
+2
+Đúng mốc
+C
+3
+Tự xét
+Thử d bằng 1, 2, 3, tách chọn ứng viên khỏi
+quyết định nhãn cuối và nêu trường hợp đúng
+biên.
+Giữ ứng viên nếu khoảng cách d < 2 phép sửa.
+Với ba khoảng cách trên, lọc theo dòng đề rồi
+ghi các ứng viên đi sang bước chấm. Quyết
+định giữ lại ở bộ lọc và dự đoán nhãn cuối là
+hai kết quả riêng. Thử một ví dụ chỉ phải thay
+dấu để rà cách đếm đơn vị.

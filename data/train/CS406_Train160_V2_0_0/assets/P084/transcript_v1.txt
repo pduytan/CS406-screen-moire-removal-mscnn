@@ -1,0 +1,37 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Phơi sáng cảm biến ảnh
+Thời gian tích lũy ảnh hưởng cả mức sáng và độ nhòe đối với vật chuyển động.
+Thời gian tăng
+Mốc mở
+Tích lũy
+Giữ ISO và khẩu cố định, tính độ dịch của vật
+đi 100 px/s trong khoảng phơi đã cho.
+Khi giữ nguyên tốc độ dịch trên ảnh, kéo dài
+khoảng tích lũy làm tăng quãng đường. Chỉ so
+độ nhòe giữa các ảnh có cùng kích thước hiển
+thị. Dùng tốc độ trên ảnh chứ không đưa trực
+tiếp vận tốc vật theo mét mỗi giây vào phép
+tính.
+Trình bày thứ tự kiểm: Mốc mở → Tích lũy →
+Mốc đóng.
+Đại lượng
+Ký hiệu
+Đơn vị
+Thời gian phơi
+T
+ms
+Vận tốc trên ảnh
+v
+px/s
+Độ dịch
+d
+px
+Dữ kiện cần phân tích
+Thời gian phơi sáng là 105 ms.
+Giả sử một cạnh thẳng chuyển động ngang
+đều với tốc độ 100 px trong một giây. Để ước
+lượng độ dài vệt nhòe, đổi thời gian từ mili
+giây sang giây và nhân với vận tốc trên ảnh.
+Vệt nhòe quan sát có thể còn chịu ảnh hưởng
+từ lấy nét và rung máy. Ghi riêng các yếu tố
+giữ cố định khi so sánh hai lần đo.

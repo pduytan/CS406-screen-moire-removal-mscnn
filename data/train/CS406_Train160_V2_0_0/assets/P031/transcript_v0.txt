@@ -1,0 +1,46 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Lặp số và kiểm tra hội tụ
+Một thuật toán lặp tạo dãy x_k từ một giá trị khởi đầu. Tiêu chuẩn dựa trên chênh lệch hai bước liên tiếp kiểm
+sự thay đổi của dãy, không trực tiếp cho sai số tới nghiệm. Bảng là log ký hiệu để thiết kế kiểm thử, không
+chứa dãy đáp án.
+Giá trị cũ
+Tính g
+Kiểm điều kiện
+Lưu trạng thái
+Có thể mô tả phép lặp bằng x_k = g(x_(k-1)). Tính chất hội tụ
+phụ thuộc hàm g, miền xét và giá trị khởi đầu. Một bước thay
+đổi nhỏ có thể xuất hiện dù chưa có bảo đảm gần nghiệm của
+bài toán gốc. Khi cần một kết luận sai số, phải dùng giả thiết
+hoặc ước lượng phù hợp thay vì xem một số nhỏ trong log là
+chứng minh chung.
+Một triển khai còn cần giới hạn số vòng lặp và cách báo không
+hội tụ hoặc giá trị không hữu hạn. Hãy lưu nguyên nhân dừng
+thay vì chỉ lưu x cuối. Nếu thêm tiêu chuẩn phần dư, phải ghi
+công thức và cách kết hợp hai điều kiện. Khác biệt giữa dừng
+do bước nhỏ và dừng do hết giới hạn có ý nghĩa khi phân tích
+độ tin cậy của kết quả.
+Trường log
+Ký hiệu
+Mục đích
+Chỉ số lặp
+k
+Theo thứ tự
+Hai giá trị
+x_(k-1), x_k
+Kiểm thay đổi
+Lý do dừng
+Mã trạng thái
+Tách các nguyên
+nhân
+Dữ kiện cần phân tích
+Dừng khi |x_k - x_(k-1)| < ε. Cho ε dương và kiểm
+riêng lần lặp có chênh lệch đúng bằng ε. Dòng này là
+điều kiện toán học, không được chép trực tiếp ký hiệu
+Unicode vào một toán tử Python rồi gọi đó là mã chạy
+được.
+Bài tập: chọn một hàm lặp có thể kiểm bằng tay vài
+bước đầu. Ghi x cũ, x mới, độ thay đổi và lý do tiếp tục
+hoặc kết thúc. Thử dữ liệu tạo ra một bước đúng
+ngưỡng và dữ liệu tạo ra số không hữu hạn. Đối chiếu
+các quyết định mà không đổi ε sau khi đã nhìn thấy
+kết quả để làm cho phép thử có vẻ đạt.

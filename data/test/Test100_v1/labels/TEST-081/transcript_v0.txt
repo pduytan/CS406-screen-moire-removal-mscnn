@@ -1,0 +1,24 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+So hai giá trị kết thúc của số bộ hẹn giờ
+Panel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không
+gồm cửa trước đó.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+Run 2
+24
+22
+Run 4
+33
+33
+Run 6
+37
+40
+Đoạn cấu hình
+label = "armed - expired"
+Việc cần làm
+Áp dụng quan hệ hiển thị. Khi tổng bằng
+nhau, kiểm danh sách timer qua cùng
+khóa trước khi kết luận mọi bộ đã hết
+hạn.

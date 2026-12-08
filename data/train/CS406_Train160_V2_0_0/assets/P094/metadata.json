@@ -1,0 +1,749 @@
+{
+  "pair_id": "P094",
+  "target_values": [
+    "đâu",
+    "đậu"
+  ],
+  "target_anchor": {
+    "x": 886,
+    "baseline_y": 317,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      887,
+      302,
+      921,
+      317
+    ],
+    [
+      887,
+      302,
+      921,
+      320
+    ]
+  ],
+  "allowed_target_bbox": [
+    887,
+    302,
+    921,
+    320
+  ],
+  "roi_bbox": [
+    877,
+    292,
+    931,
+    330
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nThử phân biệt khóa từ điển\nBảng băm dùng bằng khóa để truy giá trị. Chuẩn hóa Unicode NFC vẫn bảo toàn dấu ngôn ngữ.\ndef tra_nhan(bang, nhan):\n    return bang.get(nhan)\nTạo khóa\nLưu\nTruy vấn\nTạo từ điển chứa cả hai khóa với hai giá trị\nriêng, kiểm tra giá trị được lấy và khả năng ghi\nđè.\nChọn hai khóa nhìn gần giống nhau và gán hai\ngiá trị khác nhau để phát hiện truy vấn nhầm.\nMột phép tra cứu chính xác sẽ dùng cùng quy\ntắc biểu diễn cho khóa lưu và khóa truy vấn.\nVới ca C, ghi riêng chuỗi đầu vào và giá trị trả\nvề cho từng khóa. Ở ca B, dùng danh sách mã\nUnicode để kiểm dạng biểu diễn trước khi\nchuẩn hóa.\nCa kiểm\nDạng khóa\nKỳ vọng\nA\nChuỗi NFC\nTra đúng khóa\nB\nDạng tổ hợp\nChuẩn hóa trước\nC\nDấu khác\nGiữ biệt lập\nKhóa kiểm thử là “{target}”.\nDùng một giá trị số để biết khóa nào đã được\ntruy cập. Chuẩn hóa đầu vào và khóa trong\ncùng một bước, trước khi thử truy vấn lại. Ghi\nrõ NFC xử lý các dạng tương đương theo\nUnicode, còn việc xóa dấu làm thay đổi chính\nsách so sánh.\nTrình bày thứ tự kiểm: Tạo khóa → Lưu → Truy\nvấn.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1077,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        303,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        191,
+        626,
+        228
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        259,
+        616,
+        340
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        367,
+        613,
+        597
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        657,
+        296,
+        941,
+        320
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        343,
+        1225,
+        514
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        540,
+        1229,
+        591
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Thử phân biệt khóa từ điển",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        39,
+        493,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bảng băm dùng bằng khóa để truy giá trị. Chuẩn hóa Unicode NFC vẫn bảo toàn dấu ngôn ngữ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1077,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def tra_nhan(bang, nhan):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        302,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return bang.get(nhan)",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        303,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo khóa",
+      "x": 35,
+      "baseline_y": 216,
+      "bbox": [
+        34,
+        202,
+        116,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu",
+      "x": 245,
+      "baseline_y": 216,
+      "bbox": [
+        246,
+        203,
+        276,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Truy vấn",
+      "x": 455,
+      "baseline_y": 216,
+      "bbox": [
+        454,
+        201,
+        533,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo từ điển chứa cả hai khóa với hai giá trị",
+      "x": 31,
+      "baseline_y": 280,
+      "bbox": [
+        30,
+        259,
+        562,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "riêng, kiểm tra giá trị được lấy và khả năng ghi",
+      "x": 31,
+      "baseline_y": 310,
+      "bbox": [
+        33,
+        289,
+        616,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đè.",
+      "x": 31,
+      "baseline_y": 340,
+      "bbox": [
+        32,
+        320,
+        68,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chọn hai khóa nhìn gần giống nhau và gán hai",
+      "x": 31,
+      "baseline_y": 387,
+      "bbox": [
+        32,
+        367,
+        613,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giá trị khác nhau để phát hiện truy vấn nhầm.",
+      "x": 31,
+      "baseline_y": 417,
+      "bbox": [
+        32,
+        396,
+        606,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một phép tra cứu chính xác sẽ dùng cùng quy",
+      "x": 31,
+      "baseline_y": 447,
+      "bbox": [
+        33,
+        427,
+        607,
+        452
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tắc biểu diễn cho khóa lưu và khóa truy vấn.",
+      "x": 31,
+      "baseline_y": 477,
+      "bbox": [
+        31,
+        455,
+        587,
+        482
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với ca C, ghi riêng chuỗi đầu vào và giá trị trả",
+      "x": 31,
+      "baseline_y": 507,
+      "bbox": [
+        31,
+        485,
+        604,
+        512
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "về cho từng khóa. Ở ca B, dùng danh sách mã",
+      "x": 31,
+      "baseline_y": 537,
+      "bbox": [
+        31,
+        512,
+        612,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Unicode để kiểm dạng biểu diễn trước khi",
+      "x": 31,
+      "baseline_y": 567,
+      "bbox": [
+        33,
+        545,
+        550,
+        572
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuẩn hóa.",
+      "x": 31,
+      "baseline_y": 597,
+      "bbox": [
+        32,
+        576,
+        168,
+        597
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca kiểm",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        133,
+        741,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dạng khóa",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        954,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kỳ vọng",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1130,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi NFC",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        172,
+        951,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tra đúng khóa",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        172,
+        1195,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dạng tổ hợp",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        209,
+        969,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuẩn hóa trước",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        209,
+        1216,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dấu khác",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        247,
+        940,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ biệt lập",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1167,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khóa kiểm thử là “",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        296,
+        884,
+        317
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 922,
+      "baseline_y": 317,
+      "bbox": [
+        924,
+        299,
+        941,
+        317
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng một giá trị số để biết khóa nào đã được",
+      "x": 655,
+      "baseline_y": 364,
+      "bbox": [
+        657,
+        343,
+        1220,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "truy cập. Chuẩn hóa đầu vào và khóa trong",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        655,
+        373,
+        1196,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng một bước, trước khi thử truy vấn lại. Ghi",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        656,
+        404,
+        1225,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rõ NFC xử lý các dạng tương đương theo",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        657,
+        434,
+        1160,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Unicode, còn việc xóa dấu làm thay đổi chính",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        657,
+        463,
+        1223,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sách so sánh.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        656,
+        494,
+        823,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tạo khóa → Lưu → Truy",
+      "x": 655,
+      "baseline_y": 561,
+      "bbox": [
+        654,
+        540,
+        1229,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vấn.",
+      "x": 655,
+      "baseline_y": 591,
+      "bbox": [
+        655,
+        571,
+        707,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5875379774305556,
+    "coverage_70_80": false,
+    "M_pixels": 12,
+    "R_pixels": 2052,
+    "visible_word_count": 234,
+    "drawn_text_runs": 41,
+    "table_cells": 12,
+    "column_heights": [
+      485,
+      479
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tạo khóa",
+      "Lưu",
+      "Truy vấn"
+    ],
+    "table": {
+      "headers": [
+        "Ca kiểm",
+        "Dạng khóa",
+        "Kỳ vọng"
+      ],
+      "rows": [
+        [
+          "A",
+          "Chuỗi NFC",
+          "Tra đúng khóa"
+        ],
+        [
+          "B",
+          "Dạng tổ hợp",
+          "Chuẩn hóa trước"
+        ],
+        [
+          "C",
+          "Dấu khác",
+          "Giữ biệt lập"
+        ]
+      ]
+    },
+    "analysis": "Dùng một giá trị số để biết khóa nào đã được truy cập. Chuẩn hóa đầu vào và khóa trong cùng một bước, trước khi thử truy vấn lại. Ghi rõ NFC xử lý các dạng tương đương theo Unicode, còn việc xóa dấu làm thay đổi chính sách so sánh.",
+    "detail": "Chọn hai khóa nhìn gần giống nhau và gán hai giá trị khác nhau để phát hiện truy vấn nhầm. Một phép tra cứu chính xác sẽ dùng cùng quy tắc biểu diễn cho khóa lưu và khóa truy vấn. Với ca C, ghi riêng chuỗi đầu vào và giá trị trả về cho từng khóa. Ở ca B, dùng danh sách mã Unicode để kiểm dạng biểu diễn trước khi chuẩn hóa.",
+    "intro": "Bảng băm dùng bằng khóa để truy giá trị. Chuẩn hóa Unicode NFC vẫn bảo toàn dấu ngôn ngữ.",
+    "figure": "mapping",
+    "concept": "Tạo từ điển chứa cả hai khóa với hai giá trị riêng, kiểm tra giá trị được lấy và khả năng ghi đè.",
+    "task": "Khóa kiểm thử là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Tạo khóa → Lưu → Truy vấn.",
+    "code": "def tra_nhan(bang, nhan):\n    return bang.get(nhan)\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "0865adf3f1519609abfc3b5cfaae6f49c75e47758cd027373775fce073685bb3",
+    "v1.png": "746a7f95c5a1c04f0e160f5134aecf2364bd5d896ebb8be091816f2002557df1",
+    "R.png": "f7f62082affe38bad70a297012b4c42e080d959fee4bdba6a6e3bd2925290bdb",
+    "M.png": "6197b77bdd079cda6cb78221965d6e11c70d1608b01487e6035fbdeb6f37ace2",
+    "common_canvas.png": "4155215394c0952aeba3ea462edc9de99da90e11bd6ec38d563bb93457419abe",
+    "target_alpha_v0.png": "bc421884e0d8628db6eac1aeabb864e8e89fa69f72534d7dcef11640b304ca3a",
+    "target_alpha_v1.png": "46fb408cfeca164558a32ec9ab623eed750b94d103fda0f53a0eba0932715d83",
+    "transcript_v0.txt": "b9d931079916cd0e924a1a929b0056090073b488b7a32e25777b51e638998845",
+    "transcript_v1.txt": "9f684795ea60f93299555928ec41e591474139c1c5fbc34b2ff3600d2136fe59"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F094",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    712,
+    119,
+    1096,
+    503
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

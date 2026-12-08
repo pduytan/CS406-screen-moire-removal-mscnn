@@ -1,0 +1,31 @@
+TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT
+Giới hạn đường gấp đoạn đi qua ô vuông
+Lưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi
+hướng.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A
+Đông Bắc Tây
+Nam
+3 lần rẽ
+B
+Đông Bắc Tây
+Nam Đông
+4 lần rẽ
+C
+Đông Bắc Tây
+Nam Đông Bắc
+5 lần rẽ
+Đọc các mốc trong bảng
+A
+B
+C
+Điều kiện hoặc biểu thức
+Chấp nhận đường nếu số lần đổi hướng k ≤
+4.
+Việc cần làm
+Đếm trên ba dãy hướng rồi kết luận cho
+đường có đúng bốn lần đổi hướng. Giữ số
+đoạn riêng với số lượt rẽ.

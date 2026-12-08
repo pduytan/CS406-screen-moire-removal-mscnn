@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Kích hoạt kiểm kê tồn kho
+Số đếm đã bỏ các đơn bị giữ cho lượt khác. Bảng so theo quy tắc này luôn dùng tồn khả dụng.
+Lấy số đếm
+So ngưỡng
+Lập danh sách
+Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo
+biểu thức và nêu cách xử lý bản ghi trùng.
+Dữ kiện cần phân tích
+Đưa vật tư vào danh sách rà nếu số đếm tồn T >
+50 đơn vị.
+Số đếm T lấy từ một bản chụp tồn kho tại cùng
+thời điểm. Áp dụng quy tắc để chọn vật tư cần rà,
+rồi kiểm riêng mã B. Nếu trong bảng có nhiều vị
+trí cho một mã, thống nhất cách gộp trước khi áp
+dụng ngưỡng.
+Mã vật tư
+Số đếm
+Ghi chú
+A
+49
+Dưới biên
+B
+50
+Đúng biên
+C
+51
+Trên biên
+Trình bày thứ tự kiểm: Lấy số đếm → So
+ngưỡng → Lập danh sách.
+Ghi mã vật tư và mốc thời gian vào danh
+sách để có thể xác minh lại. Khi một bản
+ghi xuất hiện hai lần, rà ID của bản ghi
+cùng vị trí trước khi cộng. Tách bảng tồn
+kho dùng cho quyết định này khỏi các giao
+dịch mới phát sinh sau mốc.

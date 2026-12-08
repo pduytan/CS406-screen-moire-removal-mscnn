@@ -1,0 +1,741 @@
+{
+  "pair_id": "P019",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F019",
+  "source_content_id": "cs406-pilot40-contextual:C019",
+  "title": "Ràng buộc trong quy hoạch tuyến tính",
+  "topic": "Mô tả miền khả thi và ý nghĩa dấu biên trước khi tối ưu hàm mục tiêu.",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "soft_blue",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 847,
+    "baseline_y": 416,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nRàng buộc trong quy hoạch tuyến tính\nMột bài toán quy hoạch tuyến tính được mô tả bằng biến quyết định, miền giá trị, các ràng buộc và hàm mục\ntiêu. Đồ thị ở đây là hệ trục để thảo luận cách dựng miền; chưa tô miền khả thi hoặc đánh dấu phương án tối\nưu.\nx\ny\nGiả sử x và y là các biến thực không âm. Mỗi ràng buộc\ntuyến tính giới hạn những cặp số được phép xét. Giao của\ntất cả các điều kiện tạo miền khả thi. Chỉ khi miền và hàm\nmục tiêu đã được xác định mới có thể hỏi về giá trị tối ưu.\nMột điểm nằm trên một đường biên chưa chắc thỏa mọi\nràng buộc của toàn bài toán.\nCó thể kiểm một điểm bằng phép thế thay vì suy từ hình\nvẽ có độ phân giải hữu hạn. Khi mô hình dùng bất đẳng\nthức nghiêm ngặt, một cực trị có thể không đạt được dù\ntồn tại cận trên hoặc cận dưới. Các bộ giải thông dụng\nthường làm việc với ràng buộc không nghiêm ngặt và\ndung sai số; không âm thầm thay mô hình toán bằng một\nquy tắc trên máy khác.\nThành phần\nKý hiệu\nCần khai báo\nBiến\nx, y\nMiền giá trị\nRàng buộc\nĐiều kiện tuyến\ntính\nQuy tắc tại biên\nMục tiêu\nc₁x + c₂y\nMin hoặc max\nDữ kiện cần phân tích\nRàng buộc: 2x + y {target} 8. Hãy biểu diễn đúng điều kiện này\ncùng với giả thiết không âm. Xét riêng các điểm nằm đúng\ntrên đường biên trước khi nói chúng có thuộc miền hay\nkhông. Đồ thị chưa chỉ định cách nhận đường biên để\ntránh cung cấp đáp án chỉ đúng một biến thể.\nBài tập: tự đặt một hàm mục tiêu và thêm một ràng buộc\nđộc lập. Liệt kê vài điểm trong, ngoài và trên biên rồi kiểm\ntừng điều kiện. Giải thích vì sao một hình có miền bị chặn\nchưa đủ kết luận về nghiệm tối ưu của mọi cách viết. Khi\ndùng phần mềm, lưu cả mô hình và dung sai thay vì chỉ\ngiữ một cặp số trả về.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P019/v0.png",
+      "transcript_path": "pairs/P019/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        848,
+        403,
+        858,
+        414
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P019/v1.png",
+      "transcript_path": "pairs/P019/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        848,
+        404,
+        858,
+        417
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    848,
+    403,
+    858,
+    417
+  ],
+  "roi_bbox": [
+    838,
+    393,
+    868,
+    427
+  ],
+  "roi_path": "pairs/P019/R.png",
+  "delta_mask_path": "pairs/P019/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Ràng buộc trong quy hoạch tuyến tính",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        692,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một bài toán quy hoạch tuyến tính được mô tả bằng biến quyết định, miền giá trị, các ràng buộc và hàm mục",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1232,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tiêu. Đồ thị ở đây là hệ trục để thảo luận cách dựng miền; chưa tô miền khả thi hoặc đánh dấu phương án tối",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        31,
+        111,
+        1229,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ưu.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        144,
+        64,
+        157
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "x",
+      "x": 593,
+      "baseline_y": 335,
+      "bbox": [
+        593,
+        325,
+        603,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 31,
+      "baseline_y": 206,
+      "bbox": [
+        31,
+        196,
+        42,
+        210
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giả sử x và y là các biến thực không âm. Mỗi ràng buộc",
+      "x": 31,
+      "baseline_y": 373,
+      "bbox": [
+        32,
+        356,
+        584,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tuyến tính giới hạn những cặp số được phép xét. Giao của",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        31,
+        381,
+        612,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tất cả các điều kiện tạo miền khả thi. Chỉ khi miền và hàm",
+      "x": 31,
+      "baseline_y": 423,
+      "bbox": [
+        31,
+        406,
+        614,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mục tiêu đã được xác định mới có thể hỏi về giá trị tối ưu.",
+      "x": 31,
+      "baseline_y": 448,
+      "bbox": [
+        32,
+        431,
+        609,
+        452
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một điểm nằm trên một đường biên chưa chắc thỏa mọi",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        32,
+        455,
+        586,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ràng buộc của toàn bài toán.",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        32,
+        482,
+        318,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có thể kiểm một điểm bằng phép thế thay vì suy từ hình",
+      "x": 31,
+      "baseline_y": 532,
+      "bbox": [
+        32,
+        514,
+        597,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vẽ có độ phân giải hữu hạn. Khi mô hình dùng bất đẳng",
+      "x": 31,
+      "baseline_y": 557,
+      "bbox": [
+        31,
+        539,
+        588,
+        561
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thức nghiêm ngặt, một cực trị có thể không đạt được dù",
+      "x": 31,
+      "baseline_y": 582,
+      "bbox": [
+        31,
+        565,
+        591,
+        586
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tồn tại cận trên hoặc cận dưới. Các bộ giải thông dụng",
+      "x": 31,
+      "baseline_y": 607,
+      "bbox": [
+        31,
+        590,
+        575,
+        611
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thường làm việc với ràng buộc không nghiêm ngặt và",
+      "x": 31,
+      "baseline_y": 632,
+      "bbox": [
+        31,
+        616,
+        568,
+        636
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dung sai số; không âm thầm thay mô hình toán bằng một",
+      "x": 31,
+      "baseline_y": 657,
+      "bbox": [
+        32,
+        639,
+        608,
+        661
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quy tắc trên máy khác.",
+      "x": 31,
+      "baseline_y": 682,
+      "bbox": [
+        32,
+        664,
+        261,
+        686
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thành phần",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        660,
+        187,
+        779,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        188,
+        920,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần khai báo",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        187,
+        1182,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Biến",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        662,
+        225,
+        704,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x, y",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        847,
+        231,
+        883,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Miền giá trị",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1052,
+        225,
+        1162,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ràng buộc",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        264,
+        767,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điều kiện tuyến",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        847,
+        263,
+        1005,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tính",
+      "x": 847,
+      "baseline_y": 305,
+      "bbox": [
+        847,
+        289,
+        885,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy tắc tại biên",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        262,
+        1209,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục tiêu",
+      "x": 661,
+      "baseline_y": 342,
+      "bbox": [
+        662,
+        326,
+        745,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "c₁x + c₂y",
+      "x": 847,
+      "baseline_y": 342,
+      "bbox": [
+        848,
+        330,
+        938,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Min hoặc max",
+      "x": 1051,
+      "baseline_y": 342,
+      "bbox": [
+        1052,
+        326,
+        1190,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 386,
+      "bbox": [
+        657,
+        367,
+        895,
+        391
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trên đường biên trước khi nói chúng có thuộc miền hay",
+      "x": 655,
+      "baseline_y": 466,
+      "bbox": [
+        655,
+        449,
+        1208,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không. Đồ thị chưa chỉ định cách nhận đường biên để",
+      "x": 655,
+      "baseline_y": 491,
+      "bbox": [
+        656,
+        474,
+        1195,
+        495
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tránh cung cấp đáp án chỉ đúng một biến thể.",
+      "x": 655,
+      "baseline_y": 516,
+      "bbox": [
+        655,
+        499,
+        1115,
+        520
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: tự đặt một hàm mục tiêu và thêm một ràng buộc",
+      "x": 655,
+      "baseline_y": 550,
+      "bbox": [
+        656,
+        534,
+        1227,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "độc lập. Liệt kê vài điểm trong, ngoài và trên biên rồi kiểm",
+      "x": 655,
+      "baseline_y": 575,
+      "bbox": [
+        656,
+        558,
+        1240,
+        579
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "từng điều kiện. Giải thích vì sao một hình có miền bị chặn",
+      "x": 655,
+      "baseline_y": 600,
+      "bbox": [
+        655,
+        583,
+        1233,
+        604
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chưa đủ kết luận về nghiệm tối ưu của mọi cách viết. Khi",
+      "x": 655,
+      "baseline_y": 625,
+      "bbox": [
+        656,
+        608,
+        1224,
+        629
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dùng phần mềm, lưu cả mô hình và dung sai thay vì chỉ",
+      "x": 655,
+      "baseline_y": 650,
+      "bbox": [
+        656,
+        633,
+        1213,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giữ một cặp số trả về.",
+      "x": 655,
+      "baseline_y": 675,
+      "bbox": [
+        656,
+        658,
+        871,
+        679
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1232,
+        157
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        187,
+        605,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        356,
+        614,
+        502
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        514,
+        608,
+        686
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        367,
+        1243,
+        520
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        534,
+        1240,
+        679
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P019/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P019/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P019/target_alpha_v0.png",
+        "sources/P019/target_alpha_v1.png"
+      ],
+      "target_color": "#263d58"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.786728515625,
+        "coverage_70_80": true,
+        "M_pixels": 81,
+        "R_pixels": 1020,
+        "visible_word_count": 382,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          516,
+          509
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Ràng buộc trong quy hoạch tuyến tính",
+      "actual_layout_template": "graph_table"
+    }
+  }
+}

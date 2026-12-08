@@ -1,0 +1,661 @@
+{
+  "pair_id": "P093",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 282,
+    "baseline_y": 324,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      282,
+      317,
+      289,
+      319
+    ],
+    [
+      284,
+      315,
+      297,
+      321
+    ]
+  ],
+  "allowed_target_bbox": [
+    282,
+    315,
+    297,
+    321
+  ],
+  "roi_bbox": [
+    272,
+    305,
+    307,
+    331
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu tổng hai cấp số\nTổng có thể triệt tiêu do hạng tử trái dấu. Đây là điều kiện trên tổng, không áp dụng cho từng hạng tử.\nGhi dãy\nTính tổng\nSo hai số\nTạo hai dãy khác nhau có cùng tổng 3, rồi hai dãy\nkhác nhau có tổng 0. Đánh giá từng trường hợp.\nDữ kiện cần phân tích\nXét tổng hữu hạn A {target} B = 0.\nHãy dùng số hạng thực của từng dãy để kiểm\ntổng. Hai dãy có cùng tổng vẫn có thể khác số\nhạng ở mỗi vị trí. Nếu biết dãy là cấp số cộng,\ncông thức theo số đầu và cuối cho thêm một cách\nkiểm.\nDãy\nBa số hạng\nTổng cần tính\nA₁\n1, 1, 1\nTheo đề\nB₁\n0, 1, 2\nTheo đề\nA₂\n−1, 0, 1\nTheo đề\nTrình bày thứ tự kiểm: Ghi dãy → Tính tổng\n→ So hai số.\nTạo dãy B₂ khác A₂ và có tổng 0. Xét cặp\nA₁, B₁ rồi đến A₂, B₂ theo biểu thức. Ghi cả\nhai tổng và kết quả của điều kiện để thấy\nthông tin về từng dãy có thể mất nếu chỉ\ngiữ một giá trị đúng sai.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1165,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        192,
+        657,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        270,
+        383,
+        329
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        350,
+        657,
+        491
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1231,
+        347
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        373,
+        1222,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu tổng hai cấp số",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        39,
+        466,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tổng có thể triệt tiêu do hạng tử trái dấu. Đây là điều kiện trên tổng, không áp dụng cho từng hạng tử.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1165,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi dãy",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        104,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính tổng",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        258,
+        134,
+        342,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So hai số",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        134,
+        564,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo hai dãy khác nhau có cùng tổng 3, rồi hai dãy",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        192,
+        657,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác nhau có tổng 0. Đánh giá từng trường hợp.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        222,
+        633,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét tổng hữu hạn A ",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        31,
+        303,
+        274,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " B = 0.",
+      "x": 299,
+      "baseline_y": 324,
+      "bbox": [
+        309,
+        306,
+        383,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hãy dùng số hạng thực của từng dãy để kiểm",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        350,
+        602,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tổng. Hai dãy có cùng tổng vẫn có thể khác số",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        31,
+        379,
+        614,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hạng ở mỗi vị trí. Nếu biết dãy là cấp số cộng,",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        33,
+        409,
+        606,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "công thức theo số đầu và cuối cho thêm một cách",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        32,
+        441,
+        657,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        33,
+        470,
+        97,
+        491
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dãy",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        740,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ba số hạng",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        996,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tổng cần tính",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1072,
+        133,
+        1209,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A₁",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        722,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1, 1, 1",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        948,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        171,
+        1153,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B₁",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        722,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0, 1, 2",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        948,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1072,
+        209,
+        1153,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A₂",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        701,
+        249,
+        722,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "−1, 0, 1",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        965,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1072,
+        247,
+        1153,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ghi dãy → Tính tổng",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1231,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ So hai số.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        327,
+        843,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tạo dãy B₂ khác A₂ và có tổng 0. Xét cặp",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        694,
+        373,
+        1205,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "A₁, B₁ rồi đến A₂, B₂ theo biểu thức. Ghi cả",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        695,
+        403,
+        1222,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai tổng và kết quả của điều kiện để thấy",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        697,
+        433,
+        1215,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thông tin về từng dãy có thể mất nếu chỉ",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        695,
+        463,
+        1210,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữ một giá trị đúng sai.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        696,
+        494,
+        993,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5072873263888888,
+    "coverage_70_80": false,
+    "M_pixels": 66,
+    "R_pixels": 910,
+    "visible_word_count": 214,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ghi dãy",
+      "Tính tổng",
+      "So hai số"
+    ],
+    "table": {
+      "headers": [
+        "Dãy",
+        "Ba số hạng",
+        "Tổng cần tính"
+      ],
+      "rows": [
+        [
+          "A₁",
+          "1, 1, 1",
+          "Theo đề"
+        ],
+        [
+          "B₁",
+          "0, 1, 2",
+          "Theo đề"
+        ],
+        [
+          "A₂",
+          "−1, 0, 1",
+          "Theo đề"
+        ]
+      ]
+    },
+    "analysis": "Hãy dùng số hạng thực của từng dãy để kiểm tổng. Hai dãy có cùng tổng vẫn có thể khác số hạng ở mỗi vị trí. Nếu biết dãy là cấp số cộng, công thức theo số đầu và cuối cho thêm một cách kiểm.",
+    "detail": "Tạo dãy B₂ khác A₂ và có tổng 0. Xét cặp A₁, B₁ rồi đến A₂, B₂ theo biểu thức. Ghi cả hai tổng và kết quả của điều kiện để thấy thông tin về từng dãy có thể mất nếu chỉ giữ một giá trị đúng sai.",
+    "intro": "Tổng có thể triệt tiêu do hạng tử trái dấu. Đây là điều kiện trên tổng, không áp dụng cho từng hạng tử.",
+    "figure": "mapping",
+    "concept": "Tạo hai dãy khác nhau có cùng tổng 3, rồi hai dãy khác nhau có tổng 0. Đánh giá từng trường hợp.",
+    "task": "Xét tổng hữu hạn A {target} B = 0.",
+    "practice": "Trình bày thứ tự kiểm: Ghi dãy → Tính tổng → So hai số."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "1c4bbef5bc7d4c4f5521ee6e22013589ea0898cbc290ef677294f511f5f92f00",
+    "v1.png": "eb84be1bc11e48a01e882fda41f4de9c9e2333f077ba6d9aeca9c483bb27ce22",
+    "R.png": "c16cf0f3c63e03f260a83fdaca0c0cad8b769be3e02fda7e4c32a5cc9be84df3",
+    "M.png": "11785836f76535f0b2865c249495934aa0f8a6496bd302af704eac92f58789fb",
+    "common_canvas.png": "60f082b35d0f20f82663bf8057328d5e4ea9b6baec12774b189450cef288bb87",
+    "target_alpha_v0.png": "47f82d20bf5429dff2acd65b78858ebf98d7fb9ffe3081f421238f4f0fb2cba7",
+    "target_alpha_v1.png": "93ec5ed17fb86416c6eb28601ff966754910a792faff176cb4e34c074a4aa007",
+    "transcript_v0.txt": "59c240b70f56205e5949342f4ae6a4547c5934b404accba080cbcfdc216c53cc",
+    "transcript_v1.txt": "f198569c58c41120822373329de7a455e0230ebad1cbd370ff3038ae75148f77"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F093",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    97,
+    126,
+    481,
+    510
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

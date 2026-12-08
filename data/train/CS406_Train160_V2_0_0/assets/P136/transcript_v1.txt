@@ -1,0 +1,39 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Thời gian thử lại dịch vụ
+Giãn cách thử lại theo hệ số hai giảm lần gọi dồn dập nhưng có thể tăng thời gian phục hồi.
+def wait_seconds(initial, attempt):
+    return initial * (2 ** (attempt - 1))
+Ghi lỗi
+Tính thời gian đợi
+Thử lần sau
+Tính ba khoảng chờ của tác vụ nền khi không
+áp dụng jitter hay mức trần. Ghi riêng thời
+gian thực hiện mỗi lần gọi.
+Trong ví dụ mỗi lần đợi gấp đôi trước lần thử
+lại kế tiếp. Lượt thử lại đánh số từ 1. Tính ba
+thời gian chờ từ dữ kiện, rồi tính tổng thời gian
+đợi nếu hai lần đầu đều thất bại.
+Trình bày thứ tự kiểm: Ghi lỗi → Tính thời gian
+đợi → Thử lần sau.
+Lượt thử lại
+Hệ số
+Hành động
+Một
+1
+Đợi từ khi phát
+hiện lỗi
+Hai
+2
+Ghi lại thời điểm
+bắt đầu
+Ba
+4
+Dừng nếu đã
+thành công
+Lần thử lại đầu tiên đợi 65 s.
+Thời gian thực thi của yêu cầu được ghi riêng
+với thời gian chờ. Tổng độ trễ đến lần thử sau
+gồm cả hai thành phần. Đoạn mã minh họa
+tính khoảng đợi tính theo giây. Bài tập thêm
+một giới hạn tổng thời gian và xác định khi nào
+giao thức nên dừng thử lại.

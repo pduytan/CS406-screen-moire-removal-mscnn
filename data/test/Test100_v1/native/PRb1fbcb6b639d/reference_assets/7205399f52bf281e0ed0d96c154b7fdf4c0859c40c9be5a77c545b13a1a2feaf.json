@@ -1,0 +1,518 @@
+{
+  "design": {
+    "title": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Thiết bị tích lũy trong {target} s.",
+    "target_values": [
+      "9.15",
+      "915"
+    ],
+    "learning_goal": "Tính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 20,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "fe2c1973a68b5fb4de111cbaa4c702d11fade3aad6bd3caa30d65e00400f9a6b"
+    },
+    "content": {
+      "intro": "Tấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W.",
+      "task": "Thiết bị tích lũy trong {target} s.",
+      "analysis": "Tính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định.",
+      "data": [
+        [
+          "Mức A",
+          "1 W",
+          "Đối chứng"
+        ],
+        [
+          "Mức B",
+          "2 W",
+          "Tính chính"
+        ],
+        [
+          "Mức C",
+          "3 W",
+          "Thử nhạy"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-035",
+    "reservation_id": "TEST-035",
+    "source_line": 35,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F035",
+    "source_content_id": "cs406-test100-v1:C035",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Thiết bị tích lũy trong {target} s.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+      "Tấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W.",
+      "Thiết bị tích lũy trong {target} s.",
+      "Tính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định.",
+      "Mức A, 1 W, Đối chứng",
+      "Mức B, 2 W, Tính chính",
+      "Mức C, 3 W, Thử nhạy"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Thời gian tích lũy phiếu nhận nhiệt tự ghi\nTấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W.\nThiết bị tích lũy trong 9.15 s.\nTính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định.\nMức A, 1 W, Đối chứng\nMức B, 2 W, Tính chính\nMức C, 3 W, Thử nhạy",
+      "v1": "Thời gian tích lũy phiếu nhận nhiệt tự ghi\nTấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W.\nThiết bị tích lũy trong 915 s.\nTính năng lượng được ghi theo joule. Khi thời gian dài, kiểm lại giả định công suất ổn định.\nMức A, 1 W, Đối chứng\nMức B, 2 W, Tính chính\nMức C, 3 W, Thử nhạy"
+    },
+    "source_review": {
+      "pair_id": "TEST-035",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính khoảng tích lũy trên phiếu nhận nhiệt tự ghi. Đã đối chiếu với P062 (Công suất trên tải điện trở), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-046 (Năng lượng cung cấp cho ca thử chống ẩm).",
+      "nearest": {
+        "train": {
+          "pair_id": "P062",
+          "score": 0.056829,
+          "title": "Công suất trên tải điện trở",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Công suất trên tải điện trở Công suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian. Đo công suất Ghi thời lượng Tính năng lượng Tính năng lượng sau 60 s và đổi sang Wh. Nêu giả định công suất không đổi. Dữ kiện cần phân tích Công suất tải là {target} W. Với tải được cấp ổn định, công suất trung bình nhân thời gian cho năng lượng. Nhân W với "
+        },
+        "val": {
+          "pair_id": "VAL-017",
+          "score": 0.032911,
+          "title": "Chu kỳ bánh quay chụp stroboscope",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+        },
+        "test": {
+          "pair_id": "TEST-046",
+          "score": 0.042165,
+          "title": "Năng lượng cung cấp cho ca thử chống ẩm",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Năng lượng cung cấp cho ca thử chống ẩm Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công suất trung bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca chính 8 h Theo đề Ca ngắn 2 h So quy đổi Ca nghỉ 0 h Đo nền Đọc các mốc trong bảng Ca chính Ca ngắn Ca nghỉ Việc cần làm Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P062",
+            "score": 0.056829,
+            "title": "Công suất trên tải điện trở",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Công suất trên tải điện trở Công suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian. Đo công suất Ghi thời lượng Tính năng lượng Tính năng lượng sau 60 s và đổi sang Wh. Nêu giả định công suất không đổi. Dữ kiện cần phân tích Công suất tải là {target} W. Với tải được cấp ổn định, công suất trung bình nhân thời gian cho năng lượng. Nhân W với "
+          },
+          {
+            "pair_id": "P102",
+            "score": 0.039653,
+            "title": "Chênh nhiệt trên bề mặt tản",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chênh nhiệt trên bề mặt tản Chênh nhiệt thu được từ hai cảm biến đã đo đồng thời. Giá trị hiệu dùng đơn vị Kelvin hoặc bậc Celsius theo chênh lệch. Đọc hai cảm biến Tính ΔT Suy công suất Mô hình ổn định dùng công suất truyền bằng chênh nhiệt chia cho trở nhiệt. Đặt hai cảm biến ở hai đầu của cùng đường truyền nhiệt. Trở nhiệt giả thiết không đổi trong bài tính. Ghi mức chênh mà thiết bị"
+          },
+          {
+            "pair_id": "P158",
+            "score": 0.035932,
+            "title": "Chỉ số sử dụng tài nguyên",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chỉ số sử dụng tài nguyên Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do. Đọc tỷ lệ Nhân thời lượng Tính mức chung Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số. Trình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời lượng → Tính mức chung. Hai phiên có thời lượng khác nhau nên phiên dài hơn có trọng số lớ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "score": 0.032911,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-019",
+            "score": 0.032783,
+            "title": "Lượng nước mẫu trong bể thu sương",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng nước mẫu trong bể thu sương Bể nhỏ thu sương từ hai bề mặt cùng kích thước. Nhật ký tính lượng thu trung bình theo giờ trong một ca ổn định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca 1 6 giờ Lưới A Ca 2 6 giờ Lưới B Đối chứng 6 giờ Khay kín Đọc các mốc trong bảng Ca 1 Ca 2 Đối chứng Việc cần làm Tìm tổng thể tích của ca rồi chọn cốc đong 100 mL hoặc 1 L. Xử lý từng ca riêng nếu thay bộ gom. "
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.028718,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-046",
+            "score": 0.042165,
+            "title": "Năng lượng cung cấp cho ca thử chống ẩm",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Năng lượng cung cấp cho ca thử chống ẩm Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công suất trung bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca chính 8 h Theo đề Ca ngắn 2 h So quy đổi Ca nghỉ 0 h Đo nền Đọc các mốc trong bảng Ca chính Ca ngắn Ca nghỉ Việc cần làm Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai"
+          },
+          {
+            "pair_id": "TEST-084",
+            "score": 0.032823,
+            "title": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt",
+            "text_preview": "Dòng so dấu thời gian của hai cạnh tín hiệu ngắt Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên cùng bộ đếm và chưa qua điểm tràn. label = \"fall_tick {target} rise_tick\" Đọc biểu thức để tính độ dài theo tick hoặc kiểm hai cạnh cùng mốc. Khi độ dài bằng 0, xem log thô để xác định cả hai cạnh có ghi được. Xung A, 34 tick, 32 tick Xung B, 49 tick, 49 tick Xung C, 61 tick, 58 tic"
+          },
+          {
+            "pair_id": "TEST-073",
+            "score": 0.02972,
+            "title": "Mức truyền công suất để thử tầng khuếch đại",
+            "text_preview": "Mức truyền công suất để thử tầng khuếch đại Thiết bị thử đo công suất tới đầu tải qua nhiều dây nối, tất cả dùng cùng điện trở tải. note = \"Nhận mẫu nếu công suất P {target} 18 mW.\" Xác định bản đo nằm ở ngưỡng. Giải thích cách xử lý khi đồng hồ làm tròn đến mW trước khi chọn. Mẫu 1, 17 mW, Dây ngắn Mẫu 2, 18 mW, Dây vừa Mẫu 3, 19 mW, Dây dài"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 20,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "fe2c1973a68b5fb4de111cbaa4c702d11fade3aad6bd3caa30d65e00400f9a6b"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      166,
+      205,
+      550,
+      589
+    ],
+    "roi_bbox": [
+      315,
+      376,
+      401,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      149,
+      171,
+      235,
+      214
+    ],
+    "coverage": 0.3124924045138889,
+    "target_anchor": {
+      "x": 323,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "inputs_sha256": "fe2c1973a68b5fb4de111cbaa4c702d11fade3aad6bd3caa30d65e00400f9a6b"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nThời gian tích lũy phiếu nhận nhiệt tự ghi\nTấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nMức A\n1 W\nĐối chứng\nMức B\n2 W\nTính chính\nMức C\n3 W\nThử nhạy\nViệc cần làm\nTính năng lượng được ghi theo joule. Khi thời\ngian dài, kiểm lại giả định công suất ổn định.\nDữ kiện của bài\nThiết bị tích lũy trong {target} s.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      166,
+      205,
+      550,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thời gian tích lũy phiếu nhận nhiệt tự ghi",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        699,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tấm đo tích lũy năng lượng tới trong một cửa thời gian. Mức trung bình giả định 2 W.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1067,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức A",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        248,
+        744,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 W",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        869,
+        249,
+        906,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chứng",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1051,
+        247,
+        1152,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức B",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        286,
+        743,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 W",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        287,
+        906,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tính chính",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1050,
+        286,
+        1155,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức C",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        324,
+        743,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 W",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        906,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thử nhạy",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1050,
+        324,
+        1145,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính năng lượng được ghi theo joule. Khi thời",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        44,
+        204,
+        619,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "gian dài, kiểm lại giả định công suất ổn định.",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        46,
+        238,
+        623,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        47,
+        350,
+        215,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thiết bị tích lũy trong ",
+      "x": 45,
+      "baseline_y": 409,
+      "bbox": [
+        44,
+        389,
+        313,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " s.",
+      "x": 393,
+      "baseline_y": 409,
+      "bbox": [
+        402,
+        395,
+        420,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

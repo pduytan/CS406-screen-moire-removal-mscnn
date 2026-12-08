@@ -1,0 +1,648 @@
+{
+  "pair_id": "P105",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 1120,
+    "baseline_y": 429,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1122,
+      414,
+      1140,
+      428
+    ],
+    [
+      1122,
+      414,
+      1140,
+      429
+    ]
+  ],
+  "allowed_target_bbox": [
+    1122,
+    414,
+    1140,
+    429
+  ],
+  "roi_bbox": [
+    1112,
+    404,
+    1150,
+    439
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSo điện áp pin với mốc tải\nĐiện áp hở mạch và điện áp trên tải có thể khác nhau. Ở bước này các số đều đo trên cùng tải.\nGắn cùng tải\nĐọc U\nChọn ca\nBa số đọc được ghi với cùng tải và cùng quy\nước cực tính. Dòng đề chỉ quyết định ca nào đi\ntiếp trong phép thử tải. Nếu đổi tải giữa các\nlần đo, ghi dòng điện và điều kiện kèm theo.\nXét riêng số đọc bằng 9 V trước khi lập danh\nsách. Khi chuyển bảng cho nhóm khác, giữ ID\npin và cột tải để biết hai phép đo có so được\nhay không. Dùng một ví dụ điện áp hở mạch\nkhác với điện áp có tải để kiểm trường dữ liệu.\nLần\nU (V)\nTrạng thái\nT1\n8\nTự xét\nT2\n9\nĐúng mốc\nT3\n10\nTự xét\nĐánh giá 8, 9, 10 V. Lập thêm trường ghi tải để\ntránh trộn số liệu không điều kiện.\nDữ kiện cần phân tích\nChọn trạng thái thử tải khi điện áp U {target} 9 V.\nTrình bày thứ tự kiểm: Gắn cùng tải → Đọc U →\nChọn ca.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1077,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        611,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        234,
+        614,
+        349
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        370,
+        610,
+        516
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        296,
+        1248,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        374,
+        1197,
+        434
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        454,
+        1240,
+        510
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "So điện áp pin với mốc tải",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        40,
+        474,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Điện áp hở mạch và điện áp trên tải có thể khác nhau. Ở bước này các số đều đo trên cùng tải.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        81,
+        1077,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gắn cùng tải",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        179,
+        153,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc U",
+      "x": 301,
+      "baseline_y": 194,
+      "bbox": [
+        301,
+        181,
+        354,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn ca",
+      "x": 539,
+      "baseline_y": 194,
+      "bbox": [
+        540,
+        180,
+        611,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ba số đọc được ghi với cùng tải và cùng quy",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        234,
+        585,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ước cực tính. Dòng đề chỉ quyết định ca nào đi",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        264,
+        614,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tiếp trong phép thử tải. Nếu đổi tải giữa các",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        31,
+        293,
+        579,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lần đo, ghi dòng điện và điều kiện kèm theo.",
+      "x": 31,
+      "baseline_y": 344,
+      "bbox": [
+        33,
+        324,
+        587,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Xét riêng số đọc bằng 9 V trước khi lập danh",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        31,
+        370,
+        587,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sách. Khi chuyển bảng cho nhóm khác, giữ ID",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        32,
+        400,
+        602,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "pin và cột tải để biết hai phép đo có so được",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        430,
+        587,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hay không. Dùng một ví dụ điện áp hở mạch",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        33,
+        461,
+        587,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác với điện áp có tải để kiểm trường dữ liệu.",
+      "x": 31,
+      "baseline_y": 511,
+      "bbox": [
+        33,
+        490,
+        610,
+        516
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lần",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        133,
+        695,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "U (V)",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        135,
+        897,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trạng thái",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1050,
+        134,
+        1152,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        660,
+        173,
+        684,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        859,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        172,
+        1114,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        660,
+        211,
+        684,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        209,
+        1153,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T3",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        660,
+        249,
+        685,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        849,
+        249,
+        872,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        248,
+        1114,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đánh giá 8, 9, 10 V. Lập thêm trường ghi tải để",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        655,
+        296,
+        1248,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tránh trộn số liệu không điều kiện.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        655,
+        327,
+        1083,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 393,
+      "bbox": [
+        657,
+        374,
+        895,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn trạng thái thử tải khi điện áp U ",
+      "x": 655,
+      "baseline_y": 429,
+      "bbox": [
+        656,
+        409,
+        1111,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 9 V.",
+      "x": 1142,
+      "baseline_y": 429,
+      "bbox": [
+        1151,
+        411,
+        1197,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Gắn cùng tải → Đọc U →",
+      "x": 655,
+      "baseline_y": 475,
+      "bbox": [
+        654,
+        454,
+        1240,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chọn ca.",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        656,
+        486,
+        762,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5057454427083333,
+    "coverage_70_80": false,
+    "M_pixels": 175,
+    "R_pixels": 1330,
+    "visible_word_count": 209,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      399,
+      393
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Gắn cùng tải",
+      "Đọc U",
+      "Chọn ca"
+    ],
+    "table": {
+      "headers": [
+        "Lần",
+        "U (V)",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "T1",
+          "8",
+          "Tự xét"
+        ],
+        [
+          "T2",
+          "9",
+          "Đúng mốc"
+        ],
+        [
+          "T3",
+          "10",
+          "Tự xét"
+        ]
+      ]
+    },
+    "analysis": "Ba số đọc được ghi với cùng tải và cùng quy ước cực tính. Dòng đề chỉ quyết định ca nào đi tiếp trong phép thử tải. Nếu đổi tải giữa các lần đo, ghi dòng điện và điều kiện kèm theo.",
+    "detail": "Xét riêng số đọc bằng 9 V trước khi lập danh sách. Khi chuyển bảng cho nhóm khác, giữ ID pin và cột tải để biết hai phép đo có so được hay không. Dùng một ví dụ điện áp hở mạch khác với điện áp có tải để kiểm trường dữ liệu.",
+    "intro": "Điện áp hở mạch và điện áp trên tải có thể khác nhau. Ở bước này các số đều đo trên cùng tải.",
+    "figure": "sequence",
+    "concept": "Đánh giá 8, 9, 10 V. Lập thêm trường ghi tải để tránh trộn số liệu không điều kiện.",
+    "task": "Chọn trạng thái thử tải khi điện áp U {target} 9 V.",
+    "practice": "Trình bày thứ tự kiểm: Gắn cùng tải → Đọc U → Chọn ca."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "f99caadef86e5acea24e6d45d5a513337d29468443ce3989324be27c941f8a23",
+    "v1.png": "3287c80ec83bdc7d3737d4fdb0a1546e8c340dbf0461a9ee78fe7609c0d060e0",
+    "R.png": "e4b66feee6f2b76c13e9f6706c7e249a9fc1453df331448257a3e9b550e1f164",
+    "M.png": "91515ff6dc7f5ce7d65da7fd0ffeff68d000930aec61d56e27f85702d2a6ac33",
+    "common_canvas.png": "8b0d0ed82f03344acb65b5d495cbdb274218bb3f02aba621b0c033cce7c3a4ad",
+    "target_alpha_v0.png": "a8351b40fe9f071528066b68e67913de83b31709e848fa5315d37af1fd1a6783",
+    "target_alpha_v1.png": "268a54c2610029961becf86505d24052cfdc59e788e378975558caa1e4b1f867",
+    "transcript_v0.txt": "100dd77981498774a3c9cb339708b48e88ec9db1a3163921e4b982e5769b2d43",
+    "transcript_v1.txt": "3b1d626ce429d094ac68035490a6bec2991a318be55a29a87c19edd2ced54690"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F105",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    896,
+    229,
+    1280,
+    613
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

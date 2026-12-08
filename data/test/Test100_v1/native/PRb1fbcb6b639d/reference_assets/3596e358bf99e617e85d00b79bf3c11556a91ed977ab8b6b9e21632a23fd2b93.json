@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Điều kiện chọn lát cắt trong không gian bậc thang",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Giữ lát nếu cao độ h {target} 13 đơn vị.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Dùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 4,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "65a3d7e844ad8bc6ec5a6569486c5ca314d3ed23533ee9b668fccb45499de40c"
+    },
+    "content": {
+      "intro": "Ba khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô.",
+      "task": "Giữ lát nếu cao độ h {target} 13 đơn vị.",
+      "analysis": "Dùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên.",
+      "data": [
+        [
+          "Lát A",
+          "11",
+          "8 ô"
+        ],
+        [
+          "Lát B",
+          "13",
+          "10 ô"
+        ],
+        [
+          "Lát C",
+          "15",
+          "14 ô"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-074",
+    "reservation_id": "TEST-074",
+    "source_line": 74,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F074",
+    "source_content_id": "cs406-test100-v1:C074",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Giữ lát nếu cao độ h {target} 13 đơn vị.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Điều kiện chọn lát cắt trong không gian bậc thang",
+      "Ba khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô.",
+      "Giữ lát nếu cao độ h {target} 13 đơn vị.",
+      "Dùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên.",
+      "Lát A, 11, 8 ô",
+      "Lát B, 13, 10 ô",
+      "Lát C, 15, 14 ô"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Điều kiện chọn lát cắt trong không gian bậc thang\nBa khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô.\nGiữ lát nếu cao độ h > 13 đơn vị.\nDùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên.\nLát A, 11, 8 ô\nLát B, 13, 10 ô\nLát C, 15, 14 ô",
+      "v1": "Điều kiện chọn lát cắt trong không gian bậc thang\nBa khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô.\nGiữ lát nếu cao độ h ≥ 13 đơn vị.\nDùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên.\nLát A, 11, 8 ô\nLát B, 13, 10 ô\nLát C, 15, 14 ô"
+    },
+    "source_review": {
+      "pair_id": "TEST-074",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn lát cắt từ các bậc trong không gian mô phỏng. Đã đối chiếu với P144 (Dung sai sai số đồng hồ áp), VAL-025 (Bảng giữ ô nhiễu ngoài vùng chói), TEST-061 (Điều kiện chèn lại khung tiêu bản rung sáng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P144",
+          "score": 0.040334,
+          "title": "Dung sai sai số đồng hồ áp",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+        },
+        "val": {
+          "pair_id": "VAL-025",
+          "score": 0.046741,
+          "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+        },
+        "test": {
+          "pair_id": "TEST-061",
+          "score": 0.039773,
+          "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+          "text_preview": "Điều kiện chèn lại khung tiêu bản rung sáng Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung. Giữ khung nếu tỷ số lóa L {target} 0,18. Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước. A, 0,14, Khung 17 B, 0,18, Khung 21 C, 0,21, Khung 25"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P144",
+            "score": 0.040334,
+            "title": "Dung sai sai số đồng hồ áp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dung sai sai số đồng hồ áp Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp. Đọc chuẩn Tính độ lệch So dung sai Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số. Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai. Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải v"
+          },
+          {
+            "pair_id": "P105",
+            "score": 0.039811,
+            "title": "So điện áp pin với mốc tải",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So điện áp pin với mốc tải Điện áp hở mạch và điện áp trên tải có thể khác nhau. Ở bước này các số đều đo trên cùng tải. Gắn cùng tải Đọc U Chọn ca Ba số đọc được ghi với cùng tải và cùng quy ước cực tính. Dòng đề chỉ quyết định ca nào đi tiếp trong phép thử tải. Nếu đổi tải giữa các lần đo, ghi dòng điện và điều kiện kèm theo. Xét riêng số đọc bằng 9 V trước khi lập danh sách. Khi chuy"
+          },
+          {
+            "pair_id": "P138",
+            "score": 0.036212,
+            "title": "Quy tắc dọn bộ nhớ trang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Quy tắc dọn bộ nhớ trang Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt. def elapsed_seconds(page, now): return now - page['last_seen'] Tính tuổi truy cập So ngưỡng Kiểm cờ khóa Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc tại biên. Ghi điều kiện riêng nếu trang đang được khóa. Đoạn mã lấy số giây đã trôi qua từ mốc truy cập gần nhấ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-025",
+            "score": 0.046741,
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+          },
+          {
+            "pair_id": "VAL-029",
+            "score": 0.03857,
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+          },
+          {
+            "pair_id": "VAL-016",
+            "score": 0.038046,
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Chiều cao minh họa chữ nổi đánh vần Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Bìa Mặt phẳng B Nhựa Mặt nhám C Gỗ Mặt nhẵn Dữ kiện của bài Độ nổi được ghi là {target} mm. Việc cần làm Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước. Đối chiếu phép đo hoặ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-061",
+            "score": 0.039773,
+            "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+            "text_preview": "Điều kiện chèn lại khung tiêu bản rung sáng Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung. Giữ khung nếu tỷ số lóa L {target} 0,18. Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước. A, 0,14, Khung 17 B, 0,18, Khung 21 C, 0,21, Khung 25"
+          },
+          {
+            "pair_id": "TEST-062",
+            "score": 0.037822,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          },
+          {
+            "pair_id": "TEST-079",
+            "score": 0.035219,
+            "title": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+            "text_preview": "Hai quãng đường trên mặt phẳng nghiêng có phanh Xe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng. Xét s_trước {target} s_sau. Thay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau. Lượt 1, 38 cm, 36 cm Lượt 2, 29 cm, 29 cm Lượt 3, 31 cm, 33 cm"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 4,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "65a3d7e844ad8bc6ec5a6569486c5ca314d3ed23533ee9b668fccb45499de40c"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      758,
+      207,
+      1142,
+      591
+    ],
+    "roi_bbox": [
+      930,
+      380,
+      971,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.3463411458333333,
+    "target_anchor": {
+      "x": 937,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "inputs_sha256": "65a3d7e844ad8bc6ec5a6569486c5ca314d3ed23533ee9b668fccb45499de40c"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nĐiều kiện chọn lát cắt trong không gian bậc thang\nBa khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nLát A\n11\n8 ô\nLát B\n13\n10 ô\nLát C\n15\n14 ô\nViệc cần làm\nDùng bảng quyết định tập lát nào được\ngiữ. Lần lượt tính số ô của các lát đã chọn\nvà ghi ca tại biên.\nÔ cần đọc\nGiữ lát nếu cao độ h {target} 13 đơn vị.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      758,
+      207,
+      1142,
+      591
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Điều kiện chọn lát cắt trong không gian bậc thang",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        62,
+        849,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ba khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1099,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lát A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        248,
+        102,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        239,
+        249,
+        261,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 ô",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        248,
+        472,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lát B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        286,
+        101,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        239,
+        287,
+        262,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 ô",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        443,
+        286,
+        485,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lát C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        324,
+        101,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        239,
+        325,
+        261,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "14 ô",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        443,
+        324,
+        485,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng bảng quyết định tập lát nào được",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        679,
+        204,
+        1184,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giữ. Lần lượt tính số ô của các lát đã chọn",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        678,
+        239,
+        1212,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "và ghi ca tại biên.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        677,
+        274,
+        905,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        678,
+        347,
+        785,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ lát nếu cao độ h ",
+      "x": 677,
+      "baseline_y": 409,
+      "bbox": [
+        678,
+        389,
+        927,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 13 đơn vị.",
+      "x": 964,
+      "baseline_y": 409,
+      "bbox": [
+        974,
+        390,
+        1095,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

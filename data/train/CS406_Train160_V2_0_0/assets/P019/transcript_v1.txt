@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Ràng buộc trong quy hoạch tuyến tính
+Một bài toán quy hoạch tuyến tính được mô tả bằng biến quyết định, miền giá trị, các ràng buộc và hàm mục
+tiêu. Đồ thị ở đây là hệ trục để thảo luận cách dựng miền; chưa tô miền khả thi hoặc đánh dấu phương án tối
+ưu.
+x
+y
+Giả sử x và y là các biến thực không âm. Mỗi ràng buộc
+tuyến tính giới hạn những cặp số được phép xét. Giao của
+tất cả các điều kiện tạo miền khả thi. Chỉ khi miền và hàm
+mục tiêu đã được xác định mới có thể hỏi về giá trị tối ưu.
+Một điểm nằm trên một đường biên chưa chắc thỏa mọi
+ràng buộc của toàn bài toán.
+Có thể kiểm một điểm bằng phép thế thay vì suy từ hình
+vẽ có độ phân giải hữu hạn. Khi mô hình dùng bất đẳng
+thức nghiêm ngặt, một cực trị có thể không đạt được dù
+tồn tại cận trên hoặc cận dưới. Các bộ giải thông dụng
+thường làm việc với ràng buộc không nghiêm ngặt và
+dung sai số; không âm thầm thay mô hình toán bằng một
+quy tắc trên máy khác.
+Thành phần
+Ký hiệu
+Cần khai báo
+Biến
+x, y
+Miền giá trị
+Ràng buộc
+Điều kiện tuyến
+tính
+Quy tắc tại biên
+Mục tiêu
+c₁x + c₂y
+Min hoặc max
+Dữ kiện cần phân tích
+Ràng buộc: 2x + y ≤ 8. Hãy biểu diễn đúng điều kiện này
+cùng với giả thiết không âm. Xét riêng các điểm nằm đúng
+trên đường biên trước khi nói chúng có thuộc miền hay
+không. Đồ thị chưa chỉ định cách nhận đường biên để
+tránh cung cấp đáp án chỉ đúng một biến thể.
+Bài tập: tự đặt một hàm mục tiêu và thêm một ràng buộc
+độc lập. Liệt kê vài điểm trong, ngoài và trên biên rồi kiểm
+từng điều kiện. Giải thích vì sao một hình có miền bị chặn
+chưa đủ kết luận về nghiệm tối ưu của mọi cách viết. Khi
+dùng phần mềm, lưu cả mô hình và dung sai thay vì chỉ
+giữ một cặp số trả về.

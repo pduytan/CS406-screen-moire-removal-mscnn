@@ -1,0 +1,37 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Chép tên mục trong bảng từ nguyên
+Tên mục được ghi nguyên theo tài liệu. Các phần giải thích từ nguyên nằm ở trường riêng.
+from unicodedata import normalize
+def make_key(word):
+    return normalize('NFC', word)
+Chép mục từ
+Ghi nguồn
+Tra cứu
+Tên mục được chép là “bỏ”.
+Tên mục được chép theo ảnh và chuẩn hóa
+NFC để lưu. Ghi tên bộ từ điển và vị trí trang
+trong trường dành riêng cho nguồn. Tựa phiếu
+có thể mang tên nhóm bài và đứng ngoài thao
+tác so khớp mục từ.
+Trình bày thứ tự kiểm: Chép mục từ → Ghi
+nguồn → Tra cứu.
+Trường
+Dữ liệu
+Mục đích
+Mục từ
+Theo đề
+Khóa chính xác
+Nguồn
+Trang 12
+Truy ảnh
+Giải nghĩa
+Theo từ điển
+Mô tả
+Lập phiếu có từ, nguồn và giải nghĩa. Chỉ ra
+thay dấu ảnh hưởng khóa tra dù tiêu đề phiếu
+không đổi.
+Lập hai bản ghi khác dấu có cùng tiêu đề
+phiếu để thử truy vấn. Kiểm cả tên hiển thị và
+khóa tìm. Nếu cần đối chiếu hai nguồn định
+nghĩa, thêm hàng nguồn thứ hai trong cùng
+phiếu và giữ nguyên chữ đã chép.

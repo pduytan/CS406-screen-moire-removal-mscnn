@@ -1,0 +1,656 @@
+{
+  "count": 25,
+  "all_final_transcripts": true,
+  "rows": [
+    {
+      "pair_id": "TEST-051",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "8",
+        "9",
+        "10"
+      ],
+      "boundary_case": "C2",
+      "scope": "final_render_and_source",
+      "review": "Cụm “miền đã ghi” dẫn về quy tắc. Danh sách chỉ loại cửa sổ đã đóng khỏi phép đếm.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "7b098951efef2a46e85ac553219193a74363996cd94b52213cc948aea383e5b8"
+    },
+    {
+      "pair_id": "TEST-052",
+      "revision": 2,
+      "status": "neutral_after_review",
+      "range_values": [
+        "1190",
+        "1200",
+        "1210"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Tiêu đề nói về tỷ lệ. Đề yêu cầu phân loại và quy đổi đoạn trên bản đồ.",
+      "edit": "Đổi tiêu đề “có đủ mức thu nhỏ” thành câu về tỷ lệ. Làm rõ dãy dưới, đúng và trên mốc.",
+      "render_revision": 2,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "27786e4bd5d955373c6a1e406114734559dcf5f6bf522d9a4230509d3547a01b"
+    },
+    {
+      "pair_id": "TEST-053",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "3",
+        "4",
+        "5"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Dãy hướng và số lần rẽ chỉ cho biết số đo.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "823ebe52521bfe9f7d18e4246880804adc05a7dff2f5b92131f8a57ba23544f9"
+    },
+    {
+      "pair_id": "TEST-054",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "5",
+        "7",
+        "9"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Số vé ở mỗi mức chỉ dùng làm trọng số. Vé 7 điểm được yêu cầu xét riêng.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "76574ed29be53aa3cc0b457da0e7940c329b9c155493a14c9393dc365794c9ab"
+    },
+    {
+      "pair_id": "TEST-055",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "35",
+        "40",
+        "45"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Thiết bị và chiều đo thống nhất. Câu hỏi tại 40 µC để người đọc áp dấu.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "71d7b52c1fd11bcd2ddd2aae65af4349c263cc41b8475697215f4f78716bc3ab"
+    },
+    {
+      "pair_id": "TEST-056",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "2",
+        "3",
+        "4"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Số vai và số lượt nói được ghi riêng. Quy tắc đếm vai xác định đầu vào.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "b489538e00bd34653ce2c7e1e20bac9cb0e4a3eb117615e60d5f5613a839245c"
+    },
+    {
+      "pair_id": "TEST-057",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "9",
+        "10",
+        "11"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Hai số đọc ổn định xác định lúc đo t. Bảng chưa phân các bản ghi vào lô.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "eac7bfe431fc984500dab253f40b2efb4e6f1777975a1313d7a2409bf8e863d4"
+    },
+    {
+      "pair_id": "TEST-058",
+      "revision": 2,
+      "status": "neutral_after_review",
+      "range_values": [
+        "4",
+        "5",
+        "6"
+      ],
+      "boundary_case": "C2",
+      "scope": "final_render_and_source",
+      "review": "C2 có đúng 5 cột hiện. Widget có tổng 6 cột, trong đó 1 cột ẩn.",
+      "edit": "Ghi C2 có 5 cột hiện, 1 cột ẩn trong 6 cột đã cấu hình.",
+      "render_revision": 2,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "10b8b5825ad0e33ec54eefae14142263dd4d2f2d3c152a9fe919e0a77f63ee61"
+    },
+    {
+      "pair_id": "TEST-059",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "95",
+        "96",
+        "97"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Độ dài và mốc chỉ là dữ kiện. Yêu cầu tìm phần đệm áp cho cửa đã chọn theo dấu.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "f40ce37a8e43c47cc0903193ec521f98d4efb990b843b6fd4910205e46de93ee"
+    },
+    {
+      "pair_id": "TEST-060",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "4",
+        "6",
+        "8"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Chiều quy ước để tính góc. Kết luận tại 6° được đặt thành câu hỏi.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "71cfe69163fd16a3240a1a72e2e796fca5769572efa7d10dd89ada360ea3d1b3"
+    },
+    {
+      "pair_id": "TEST-061",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "0.14",
+        "0.18",
+        "0.21"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Tỷ số và cửa đo là dữ kiện. Không gắn nhãn giữ hoặc loại cho khung 21.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "24e3d2b5b1a9689dc2e2cbcaf8e9a0ca969bf2925f3ed30f6dcd96c9c4da2149"
+    },
+    {
+      "pair_id": "TEST-062",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "10",
+        "11",
+        "12"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Nền giấy và nguồn chiếu định nghĩa phép đo. Dải giữa là vị trí.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        true,
+        false,
+        false
+      ],
+      "inclusive_v1": [
+        true,
+        true,
+        false
+      ],
+      "transcript_sha256": "12add49b392ad7b788f618c53cf7cc773c1fa12218d9fdf372ee5e1162f17ea3"
+    },
+    {
+      "pair_id": "TEST-063",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "2.8",
+        "3.0",
+        "3.2"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "“Vừa bằng vạch chuẩn” chỉ xác định ca bằng mốc. Kết quả giữ hay loại phụ thuộc dòng điều kiện.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "9f0514f3733df245659b855b12ae735932a2bc6393366495a283e84012b8487f"
+    },
+    {
+      "pair_id": "TEST-064",
+      "revision": 2,
+      "status": "neutral_after_review",
+      "range_values": [
+        "29",
+        "30",
+        "31"
+      ],
+      "boundary_case": "Ca B",
+      "scope": "final_render_and_source",
+      "review": "Câu dẫn nói lấy ảnh theo cấu hình. Số cạnh ở 30 được trình bày như dữ kiện.",
+      "edit": "Bỏ cụm “đã quan sát đủ cạnh” để quy tắc lấy ảnh nằm ở cấu hình. Tiêu đề nói số cạnh thay cho số chu kỳ.",
+      "render_revision": 2,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "6cbd3639f7d21aebc480ab8993e980be131a49d586be60574a3a26ecc0e58eff"
+    },
+    {
+      "pair_id": "TEST-065",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "6",
+        "7",
+        "8"
+      ],
+      "boundary_case": "Cột B",
+      "scope": "final_render_and_source",
+      "review": "Câu “đúng 7 phải ghi rõ” yêu cầu ghi kết quả, không định trước việc xuất cột.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "91d1db25f44f5a7f7868937e0d0ef0f2a4b340abf9fa2598b877ad7b9a3837a2"
+    },
+    {
+      "pair_id": "TEST-066",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "410",
+        "420",
+        "430"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "“Dưới mức âm tham chiếu” định nghĩa cách đo khoảng lặng, tách với quyết định tại 420 ms.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "abbe706f80d6d60608cd4f8116273a479cad8931dc91451d5ad996efa7631e16"
+    },
+    {
+      "pair_id": "TEST-067",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "23",
+        "24",
+        "26"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Các mức là tổng gốc trừ điểm bỏ. Ca 24 là kết quả phép trừ, không phải nhãn nhóm.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "afe91cfa454f43cd621f039b331dd1388d21a637970a86c8380b840456f3faf6"
+    },
+    {
+      "pair_id": "TEST-068",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "50",
+        "52",
+        "54"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Hai đầu dải dùng tính trung điểm. Đề nhắc so theo ký hiệu để quyết định.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "1054400a2c797627920727537abec1b848c9e48562544db7c6721468b186a9e1"
+    },
+    {
+      "pair_id": "TEST-069",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "19",
+        "21",
+        "22"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Mức xám hai vùng dùng tính hiệu. Đề hỏi riêng hiệu 21.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "896d1566889ba8ff2cd03c3f6791baeae25eb0922a70250638d0d8667f676d63"
+    },
+    {
+      "pair_id": "TEST-070",
+      "revision": 2,
+      "status": "neutral_after_review",
+      "range_values": [
+        "7",
+        "8",
+        "9"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Mô tả nói kiểu hiển thị theo biểu thức. Câu hỏi ở 8 dòng nêu cả hai kết quả có thể.",
+      "edit": "Bỏ lời mô tả “vượt hoặc đạt ngưỡng”. Giữ số dòng sau ngắt và hỏi rõ trường hợp 8 ở cả hai khả năng.",
+      "render_revision": 3,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "1a4f6abf3bf6e57d5bc291830ecb0cdd76ade0b7d5dd4ed45f4b96807f85855d"
+    },
+    {
+      "pair_id": "TEST-071",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "16",
+        "17",
+        "18"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Trái, giữa và phải là vị trí gá. Câu hỏi tại 17 cm nêu cả chọn và loại.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "f18f0c5f6264d94988aa1718eebe2ea114cda65307ed0ef5b8f11348beff6601"
+    },
+    {
+      "pair_id": "TEST-072",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "15",
+        "16",
+        "19"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "“Đã dừng” mô tả ca thử, không chỉ quyết định nâng bảo hành.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "7a722fb300bfac25274a0bc4760eba575f31b6e5b3b8b8febe0320502993dc8d"
+    },
+    {
+      "pair_id": "TEST-073",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "17",
+        "18",
+        "19"
+      ],
+      "boundary_case": "Mẫu 2",
+      "scope": "final_render_and_source",
+      "review": "Độ dài dây để phân biệt ca. Yêu cầu xét làm tròn không quyết định ca ở đúng 18 mW.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "342d05cff47b2366aef293ee920f45cfd8646798a2e29169a8bc0c86c4caf4a1"
+    },
+    {
+      "pair_id": "TEST-074",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "11",
+        "13",
+        "15"
+      ],
+      "boundary_case": "Lát B",
+      "scope": "final_render_and_source",
+      "review": "Số ô chỉ phục vụ phép tính sau khi chọn. Bảng chưa gắn nhãn giữ.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "e39a16a63c83052418246c5c680d336eca66c59304dd2148152f32d0b473671e"
+    },
+    {
+      "pair_id": "TEST-075",
+      "revision": 1,
+      "status": "neutral_after_review",
+      "range_values": [
+        "3",
+        "4",
+        "5"
+      ],
+      "boundary_case": "B",
+      "scope": "final_render_and_source",
+      "review": "Trường văn bản và số dạng là dữ kiện. Yêu cầu truy nguyên chỉ áp cho việc rà.",
+      "edit": null,
+      "render_revision": 1,
+      "strict_v0": [
+        false,
+        false,
+        true
+      ],
+      "inclusive_v1": [
+        false,
+        true,
+        true
+      ],
+      "transcript_sha256": "49755d3717cdc86ba5755fd2a93e148d55408c999e96347491471efcf6498585"
+    }
+  ]
+}

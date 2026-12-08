@@ -1,0 +1,661 @@
+{
+  "pair_id": "P076",
+  "target_values": [
+    "5.25",
+    "525"
+  ],
+  "target_anchor": {
+    "x": 942,
+    "baseline_y": 357,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      944,
+      334,
+      1010,
+      357
+    ],
+    [
+      944,
+      334,
+      1000,
+      357
+    ]
+  ],
+  "allowed_target_bbox": [
+    944,
+    334,
+    1010,
+    357
+  ],
+  "roi_bbox": [
+    934,
+    324,
+    1020,
+    367
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTốc độ tải bàn giao số liệu\nTốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng.\nChốt đầu\nĐếm nhận\nChốt cuối\nTừ bảng đếm theo 20 giây, suy ra số bản ghi hoàn\ntất và mô tả ảnh hưởng của một lượt retry.\nMức tải được tính bằng số bản ghi hoàn tất chia\nsố giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ\nđếm một bản ghi thành công theo quy tắc của\nbáo cáo. Lượt gọi và số bản ghi là hai bộ đếm\nriêng.\nTrình bày thứ tự kiểm: Chốt đầu → Đếm nhận →\nChốt cuối.\nTrường\nDữ kiện\nĐơn vị\nCửa sổ\n20\ns\nHoàn tất\nCần tính\nbản ghi\nRetry\n1\nlượt thử lại\nDữ kiện cần phân tích\nMức tải quan sát là {target} bản ghi/s.\nGhi quy ước tại hai đầu cửa sổ để bản ghi\nđúng mốc được tính một lần. Sau khi suy ra\nsố hoàn tất, thêm kịch bản một retry dời\nbản ghi qua mốc chốt. Kiểm tải quan sát\ncùng số lỗi và tỷ lệ hoàn tất.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        908,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        42,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        234,
+        660,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        310,
+        659,
+        456
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        477,
+        624,
+        528
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        297,
+        1141,
+        362
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        383,
+        1241,
+        529
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tốc độ tải bàn giao số liệu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        479,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        908,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chốt đầu",
+      "x": 41,
+      "baseline_y": 194,
+      "bbox": [
+        42,
+        179,
+        121,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm nhận",
+      "x": 302,
+      "baseline_y": 194,
+      "bbox": [
+        302,
+        179,
+        394,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chốt cuối",
+      "x": 571,
+      "baseline_y": 194,
+      "bbox": [
+        572,
+        179,
+        655,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        30,
+        234,
+        660,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tất và mô tả ảnh hưởng của một lượt retry.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        31,
+        264,
+        566,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mức tải được tính bằng số bản ghi hoàn tất chia",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        310,
+        630,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        32,
+        341,
+        659,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đếm một bản ghi thành công theo quy tắc của",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        32,
+        370,
+        613,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "báo cáo. Lượt gọi và số bản ghi là hai bộ đếm",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        33,
+        401,
+        599,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "riêng.",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        431,
+        101,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chốt đầu → Đếm nhận →",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        30,
+        477,
+        624,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chốt cuối.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        32,
+        508,
+        155,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        700,
+        134,
+        770,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        962,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        135,
+        1136,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cửa sổ",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        171,
+        768,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        912,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "s",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        177,
+        1083,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hoàn tất",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        209,
+        787,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        209,
+        970,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bản ghi",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Retry",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        755,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        898,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lượt thử lại",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        248,
+        1180,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mức tải quan sát là ",
+      "x": 695,
+      "baseline_y": 357,
+      "bbox": [
+        697,
+        337,
+        933,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " bản ghi/s.",
+      "x": 1012,
+      "baseline_y": 357,
+      "bbox": [
+        1022,
+        337,
+        1141,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi quy ước tại hai đầu cửa sổ để bản ghi",
+      "x": 695,
+      "baseline_y": 404,
+      "bbox": [
+        696,
+        383,
+        1214,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng mốc được tính một lần. Sau khi suy ra",
+      "x": 695,
+      "baseline_y": 434,
+      "bbox": [
+        696,
+        414,
+        1241,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số hoàn tất, thêm kịch bản một retry dời",
+      "x": 695,
+      "baseline_y": 464,
+      "bbox": [
+        696,
+        444,
+        1200,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bản ghi qua mốc chốt. Kiểm tải quan sát",
+      "x": 695,
+      "baseline_y": 494,
+      "bbox": [
+        697,
+        473,
+        1203,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng số lỗi và tỷ lệ hoàn tất.",
+      "x": 695,
+      "baseline_y": 524,
+      "bbox": [
+        696,
+        502,
+        1050,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.49949544270833335,
+    "coverage_70_80": false,
+    "M_pixels": 600,
+    "R_pixels": 3698,
+    "visible_word_count": 202,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      412
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chốt đầu",
+      "Đếm nhận",
+      "Chốt cuối"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Dữ kiện",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Cửa sổ",
+          "20",
+          "s"
+        ],
+        [
+          "Hoàn tất",
+          "Cần tính",
+          "bản ghi"
+        ],
+        [
+          "Retry",
+          "1",
+          "lượt thử lại"
+        ]
+      ]
+    },
+    "analysis": "Mức tải được tính bằng số bản ghi hoàn tất chia số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ đếm một bản ghi thành công theo quy tắc của báo cáo. Lượt gọi và số bản ghi là hai bộ đếm riêng.",
+    "detail": "Ghi quy ước tại hai đầu cửa sổ để bản ghi đúng mốc được tính một lần. Sau khi suy ra số hoàn tất, thêm kịch bản một retry dời bản ghi qua mốc chốt. Kiểm tải quan sát cùng số lỗi và tỷ lệ hoàn tất.",
+    "intro": "Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng.",
+    "figure": "sequence",
+    "concept": "Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn tất và mô tả ảnh hưởng của một lượt retry.",
+    "task": "Mức tải quan sát là {target} bản ghi/s.",
+    "practice": "Trình bày thứ tự kiểm: Chốt đầu → Đếm nhận → Chốt cuối."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "b950e33a4459c62ca964e3bc317c83843672006ab9b547555a825c2b6dcb0d36",
+    "v1.png": "dec86c185b1e03accef9642a65232319400f38e70ad544e55054d7c81adfdaa4",
+    "R.png": "622272a366e6093aeaeaf3393ba9fa7e03e08a7359a5bcfe665e913382132a2b",
+    "M.png": "2b6a6465a3d9616adceaccc9ec018e1912e551f57cefc2b7efba484409da8cb1",
+    "common_canvas.png": "b6d6ac10b41403581440df9c155d63ca798f00b621a3b9586dcbf8a738e5b019",
+    "target_alpha_v0.png": "a2248701b46de7da1db8cbaa0572c969b907bf90da6bf23c7bd4818e624aa6ea",
+    "target_alpha_v1.png": "73352a946cfc2610fcccc12d59b854df01f2493db622874630b2a18b0df4a1d7",
+    "transcript_v0.txt": "0bd32d95583c3e281ac9aed0b45c3e2988e266f911753fa0ebf182473d58bf69",
+    "transcript_v1.txt": "cecfe27312a023295a45344676a8946a1458b695fd61c96ec5aec3714a9ec51f"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F076",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    785,
+    153,
+    1169,
+    537
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

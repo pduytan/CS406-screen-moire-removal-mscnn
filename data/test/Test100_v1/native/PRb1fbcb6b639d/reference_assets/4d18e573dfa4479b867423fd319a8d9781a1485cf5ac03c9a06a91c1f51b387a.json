@@ -1,0 +1,517 @@
+{
+  "design": {
+    "title": "Nhãn đọc trên biển một làn ảnh pano",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Nhãn trên vạch pano là “{target}”.",
+    "target_values": [
+      "soi",
+      "sỏi"
+    ],
+    "learning_goal": "Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ hai ảnh khi kiểm đường nối.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 18,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672"
+    },
+    "content": {
+      "intro": "Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau.",
+      "task": "Nhãn trên vạch pano là “{target}”.",
+      "analysis": "Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ hai ảnh khi kiểm đường nối. Tấm pano dài gồm ba nguồn. Ở mép chồng, một biển có thể xuất hiện hai lần do góc máy thay đổi. Dùng số lệch và mã ảnh để truy vị trí.",
+      "data": [
+        [
+          "I21",
+          "Lệch 18 px",
+          "Ảnh trái"
+        ],
+        [
+          "I24",
+          "Lệch 43 px",
+          "Ảnh giữa"
+        ],
+        [
+          "I28",
+          "Lệch 59 px",
+          "Ảnh phải"
+        ]
+      ],
+      "detail": "Kiểm lại đường nối bằng các nét đứng cạnh biển trước khi đọc chữ. Ưu tiên bản ảnh còn đủ hai cạnh làm mốc."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-012",
+    "reservation_id": "TEST-012",
+    "source_line": 12,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F012",
+    "source_content_id": "cs406-test100-v1:C012",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Nhãn trên vạch pano là “{target}”.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Nhãn đọc trên biển một làn ảnh pano",
+      "Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao nhau.",
+      "Nhãn trên vạch pano là “{target}”.",
+      "Chép nhãn rồi tìm vị trí biển theo độ lệch ngang. Ghi vùng nào ghép từ hai ảnh khi kiểm đường nối. Tấm pano dài gồm ba nguồn. Ở mép chồng, một biển có thể xuất hiện hai lần do góc máy thay đổi. Dùng số lệch và mã ảnh để truy vị trí.",
+      "Kiểm lại đường nối bằng các nét đứng cạnh biển trước khi đọc chữ. Ưu tiên bản ảnh còn đủ hai cạnh làm mốc.",
+      "I21, Lệch 18 px, Ảnh trái",
+      "I24, Lệch 43 px, Ảnh giữa",
+      "I28, Lệch 59 px, Ảnh phải"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      771,
+      62,
+      1155,
+      446
+    ],
+    "roi_bbox": [
+      936,
+      234,
+      990,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      165,
+      172,
+      219,
+      213
+    ],
+    "coverage": 0.5603678385416667,
+    "target_anchor": {
+      "x": 945,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nNhãn đọc trên biển một làn ảnh pano\nBa ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao\nnhau.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nI21\nLệch 18 px\nẢnh trái\nI24\nLệch 43 px\nẢnh giữa\nI28\nLệch 59 px\nẢnh phải\nDữ kiện của bài\nNhãn trên vạch pano là “{target}”.\nViệc cần làm\nChép nhãn rồi tìm vị trí biển theo độ lệch\nngang. Ghi vùng nào ghép từ hai ảnh khi\nkiểm đường nối. Tấm pano dài gồm ba\nnguồn. Ở mép chồng, một biển có thể xuất\nhiện hai lần do góc máy thay đổi. Dùng số\nlệch và mã ảnh để truy vị trí.\nĐối chiếu phép đo hoặc bản ghi\nKiểm lại đường nối bằng các nét đứng cạnh biển trước khi đọc chữ. Ưu tiên bản ảnh còn đủ\nhai cạnh làm mốc.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      771,
+      62,
+      1155,
+      446
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn đọc trên biển một làn ảnh pano",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        641,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ba ảnh pano ghép từ những lượt lia khác nhau. Biển ở vệt chồng được dùng để nhận lại đoạn giao",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1225,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "nhau.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        145,
+        109,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "I21",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        81,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lệch 18 px",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        280,
+        345,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh trái",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        419,
+        276,
+        497,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "I24",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        82,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lệch 43 px",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        318,
+        345,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh giữa",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        419,
+        314,
+        508,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "I28",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        82,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lệch 59 px",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        356,
+        345,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh phải",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        419,
+        352,
+        507,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        633,
+        211,
+        801,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn trên vạch pano là “",
+      "x": 631,
+      "baseline_y": 265,
+      "bbox": [
+        633,
+        245,
+        943,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 982,
+      "baseline_y": 265,
+      "bbox": [
+        984,
+        247,
+        1001,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép nhãn rồi tìm vị trí biển theo độ lệch",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        632,
+        340,
+        1159,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ngang. Ghi vùng nào ghép từ hai ảnh khi",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        633,
+        376,
+        1155,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "kiểm đường nối. Tấm pano dài gồm ba",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        410,
+        1130,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nguồn. Ở mép chồng, một biển có thể xuất",
+      "x": 631,
+      "baseline_y": 467,
+      "bbox": [
+        633,
+        441,
+        1189,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiện hai lần do góc máy thay đổi. Dùng số",
+      "x": 631,
+      "baseline_y": 502,
+      "bbox": [
+        633,
+        480,
+        1176,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lệch và mã ảnh để truy vị trí.",
+      "x": 631,
+      "baseline_y": 537,
+      "bbox": [
+        633,
+        515,
+        1001,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 589,
+      "bbox": [
+        45,
+        570,
+        392,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm lại đường nối bằng các nét đứng cạnh biển trước khi đọc chữ. Ưu tiên bản ảnh còn đủ",
+      "x": 45,
+      "baseline_y": 624,
+      "bbox": [
+        47,
+        603,
+        1186,
+        629
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai cạnh làm mốc.",
+      "x": 45,
+      "baseline_y": 658,
+      "bbox": [
+        47,
+        638,
+        273,
+        663
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

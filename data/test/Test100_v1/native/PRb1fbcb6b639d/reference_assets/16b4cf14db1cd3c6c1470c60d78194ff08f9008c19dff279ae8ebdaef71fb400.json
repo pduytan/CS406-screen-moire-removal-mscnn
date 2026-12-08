@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Xét tổng nghịch thế I_1 {target} I_2.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 4,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "62279742d314dc58ba82de00b36ef4832204263d5fe58d693e998a310a5d1f94"
+    },
+    "content": {
+      "intro": "Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau.",
+      "task": "Xét tổng nghịch thế I_1 {target} I_2.",
+      "analysis": "Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu.",
+      "data": [
+        [
+          "A",
+          "5",
+          "3"
+        ],
+        [
+          "B",
+          "4",
+          "4"
+        ],
+        [
+          "C",
+          "2",
+          "6"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-091",
+    "reservation_id": "TEST-091",
+    "source_line": 91,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F091",
+    "source_content_id": "cs406-test100-v1:C091",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Xét tổng nghịch thế I_1 {target} I_2.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+      "Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau.",
+      "Xét tổng nghịch thế I_1 {target} I_2.",
+      "Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu.",
+      "A, 5, 3",
+      "B, 4, 4",
+      "C, 2, 6"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đối chiếu hai số nghịch thế trong trò xếp thẻ\nMột nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau.\nXét tổng nghịch thế I_1 - I_2.\nTính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu.\nA, 5, 3\nB, 4, 4\nC, 2, 6",
+      "v1": "Đối chiếu hai số nghịch thế trong trò xếp thẻ\nMột nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau.\nXét tổng nghịch thế I_1 = I_2.\nTính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu.\nA, 5, 3\nB, 4, 4\nC, 2, 6"
+    },
+    "source_review": {
+      "pair_id": "TEST-091",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính và so số nghịch thế trong hoán vị thẻ. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-077 (Kiểm hai số người đổi chỗ trong bàn tròn).",
+      "nearest": {
+        "train": {
+          "pair_id": "P153",
+          "score": 0.054728,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+        },
+        "val": {
+          "pair_id": "VAL-036",
+          "score": 0.051257,
+          "title": "So số trang của hai bản tài liệu sau ghép",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+        },
+        "test": {
+          "pair_id": "TEST-077",
+          "score": 0.070772,
+          "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+          "text_preview": "Kiểm hai số người đổi chỗ trong bàn tròn Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên. Dòng kiểm là m_A {target} m_B. Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau. A, 9, 8 B, 6, 6 C, 4, 7"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "score": 0.054728,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P053",
+            "score": 0.050723,
+            "title": "Đối chiếu hai tổng xác suất ô",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai tổng xác suất ô Giá trị xác suất bằng nhau không buộc hai biến cố có cùng phần tử. A B Dữ kiện cần phân tích Xét P(A) {target} P(B) = 0. Không gian mẫu có bốn kết cục đồng khả năng. Xác suất của một biến cố bằng số kết cục của nó chia 4. Sơ đồ chỉ biểu diễn tên hai biến cố. Hãy xét riêng trường hợp hai tập khác nhau nhưng có cùng số phần tử. Trình bày thứ tự kiểm: Chọn tập"
+          },
+          {
+            "pair_id": "P139",
+            "score": 0.047669,
+            "title": "Đối chiếu số lần thử mạng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số lần thử mạng Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian. Gom báo lỗi Tách worker Kiểm quan hệ Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc. Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ. Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-036",
+            "score": 0.051257,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.047777,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.041909,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-077",
+            "score": 0.070772,
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "text_preview": "Kiểm hai số người đổi chỗ trong bàn tròn Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên. Dòng kiểm là m_A {target} m_B. Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau. A, 9, 8 B, 6, 6 C, 4, 7"
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.056759,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          },
+          {
+            "pair_id": "TEST-083",
+            "score": 0.05631,
+            "title": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa",
+            "text_preview": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa Công cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng. title = \"local {target} remote\" Tính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung. Thư mục 7, 32, 35 Thư mục 8, 84, 84 Thư mục 9, 62, 50"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 4,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "62279742d314dc58ba82de00b36ef4832204263d5fe58d693e998a310a5d1f94"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      161,
+      202,
+      545,
+      586
+    ],
+    "roi_bbox": [
+      337,
+      381,
+      370,
+      408
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      179,
+      209,
+      206
+    ],
+    "coverage": 0.43310438368055554,
+    "target_anchor": {
+      "x": 346,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "inputs_sha256": "62279742d314dc58ba82de00b36ef4832204263d5fe58d693e998a310a5d1f94"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nĐối chiếu hai số nghịch thế trong trò xếp thẻ\nMột nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n5\n3\nB\n4\n4\nC\n2\n6\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nTính hoặc kiểm quan hệ theo ký hiệu. Thử tìm\nhai thứ tự có cùng số nghịch thế nhưng khác\nthẻ đứng đầu.\nĐiều kiện hoặc biểu thức\nXét tổng nghịch thế I_1 {target} I_2.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      161,
+      202,
+      545,
+      586
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        762,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1186,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        683,
+        249,
+        697,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        868,
+        249,
+        878,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1063,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        696,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        867,
+        287,
+        879,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1051,
+        287,
+        1063,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        696,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        878,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        325,
+        1063,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 395,
+      "bbox": [
+        677,
+        376,
+        942,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 1143,
+      "baseline_y": 433,
+      "bbox": [
+        1143,
+        419,
+        1156,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 998,
+      "baseline_y": 499,
+      "bbox": [
+        999,
+        485,
+        1010,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 709,
+      "baseline_y": 522,
+      "bbox": [
+        710,
+        508,
+        722,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        44,
+        203,
+        634,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hai thứ tự có cùng số nghịch thế nhưng khác",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        47,
+        239,
+        616,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thẻ đứng đầu.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        45,
+        274,
+        224,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        319,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét tổng nghịch thế I_1 ",
+      "x": 45,
+      "baseline_y": 404,
+      "bbox": [
+        45,
+        383,
+        336,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " I_2.",
+      "x": 362,
+      "baseline_y": 404,
+      "bbox": [
+        372,
+        386,
+        412,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

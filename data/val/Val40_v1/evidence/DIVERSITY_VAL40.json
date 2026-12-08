@@ -1,0 +1,323 @@
+{
+  "batch_group": [
+    [
+      "B01",
+      "compare",
+      "gt_ge",
+      2
+    ],
+    [
+      "B01",
+      "compare",
+      "lt_le",
+      3
+    ],
+    [
+      "B01",
+      "decimal",
+      "None",
+      5
+    ],
+    [
+      "B01",
+      "operator",
+      "None",
+      5
+    ],
+    [
+      "B01",
+      "vi_tone",
+      "None",
+      5
+    ],
+    [
+      "B02",
+      "compare",
+      "gt_ge",
+      3
+    ],
+    [
+      "B02",
+      "compare",
+      "lt_le",
+      2
+    ],
+    [
+      "B02",
+      "decimal",
+      "None",
+      5
+    ],
+    [
+      "B02",
+      "operator",
+      "None",
+      5
+    ],
+    [
+      "B02",
+      "vi_tone",
+      "None",
+      5
+    ]
+  ],
+  "batch_presentation": [
+    [
+      "B01",
+      "code",
+      5
+    ],
+    [
+      "B01",
+      "math",
+      5
+    ],
+    [
+      "B01",
+      "prose_slide",
+      5
+    ],
+    [
+      "B01",
+      "table",
+      5
+    ],
+    [
+      "B02",
+      "code",
+      5
+    ],
+    [
+      "B02",
+      "math",
+      5
+    ],
+    [
+      "B02",
+      "prose_slide",
+      5
+    ],
+    [
+      "B02",
+      "table",
+      5
+    ]
+  ],
+  "group_background": [
+    [
+      "compare",
+      "Màu nhạt",
+      3
+    ],
+    [
+      "compare",
+      "Sáng trung tính",
+      4
+    ],
+    [
+      "compare",
+      "Tối",
+      3
+    ],
+    [
+      "decimal",
+      "Màu nhạt",
+      3
+    ],
+    [
+      "decimal",
+      "Sáng trung tính",
+      4
+    ],
+    [
+      "decimal",
+      "Tối",
+      3
+    ],
+    [
+      "operator",
+      "Màu nhạt",
+      3
+    ],
+    [
+      "operator",
+      "Sáng trung tính",
+      4
+    ],
+    [
+      "operator",
+      "Tối",
+      3
+    ],
+    [
+      "vi_tone",
+      "Màu nhạt",
+      3
+    ],
+    [
+      "vi_tone",
+      "Sáng trung tính",
+      4
+    ],
+    [
+      "vi_tone",
+      "Tối",
+      3
+    ]
+  ],
+  "group_font_px": [
+    [
+      "compare",
+      "20",
+      3
+    ],
+    [
+      "compare",
+      "26",
+      3
+    ],
+    [
+      "compare",
+      "32",
+      4
+    ],
+    [
+      "decimal",
+      "20",
+      3
+    ],
+    [
+      "decimal",
+      "26",
+      4
+    ],
+    [
+      "decimal",
+      "32",
+      3
+    ],
+    [
+      "operator",
+      "20",
+      4
+    ],
+    [
+      "operator",
+      "26",
+      3
+    ],
+    [
+      "operator",
+      "32",
+      3
+    ],
+    [
+      "vi_tone",
+      "20",
+      4
+    ],
+    [
+      "vi_tone",
+      "26",
+      3
+    ],
+    [
+      "vi_tone",
+      "32",
+      3
+    ]
+  ],
+  "batch_topic": [
+    [
+      "B01",
+      "Kỹ thuật và môi trường",
+      4
+    ],
+    [
+      "B01",
+      "Lập trình và hệ thống",
+      4
+    ],
+    [
+      "B01",
+      "Tiếng Việt và tài liệu số",
+      4
+    ],
+    [
+      "B01",
+      "Toán, thống kê và dữ liệu quan sát",
+      4
+    ],
+    [
+      "B01",
+      "Vật lý thực nghiệm và đo lường",
+      4
+    ],
+    [
+      "B02",
+      "Kỹ thuật và môi trường",
+      4
+    ],
+    [
+      "B02",
+      "Lập trình và hệ thống",
+      4
+    ],
+    [
+      "B02",
+      "Tiếng Việt và tài liệu số",
+      4
+    ],
+    [
+      "B02",
+      "Toán, thống kê và dữ liệu quan sát",
+      4
+    ],
+    [
+      "B02",
+      "Vật lý thực nghiệm và đo lường",
+      4
+    ]
+  ],
+  "font": [
+    [
+      "mono",
+      15
+    ],
+    [
+      "sans",
+      25
+    ]
+  ],
+  "target_position": [
+    [
+      "phải dưới",
+      10
+    ],
+    [
+      "phải trên",
+      9
+    ],
+    [
+      "trái dưới",
+      10
+    ],
+    [
+      "trái trên",
+      11
+    ]
+  ],
+  "coverage": {
+    "minimum": 0.3935047743055556,
+    "maximum": 0.5971267361111111,
+    "mean": 0.4755018174913194,
+    "median": 0.45767144097222223,
+    "target_70_80": 0
+  },
+  "unique_targets": {
+    "vi_tone": 10,
+    "decimal": 10,
+    "compare": 2,
+    "operator": 1
+  }
+}

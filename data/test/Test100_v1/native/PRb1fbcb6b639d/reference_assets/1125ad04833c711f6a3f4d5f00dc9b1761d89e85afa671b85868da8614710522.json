@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Tên động tác trong sổ từ điệu múa",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Mục động tác trên phiếu là “{target}”.",
+    "target_values": [
+      "nang",
+      "nàng"
+    ],
+    "learning_goal": "Chép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 10,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "b4f3373c722ae721124bd2ea6c61c00527cec58da18a49e9b70dff292fdd8e1b"
+    },
+    "content": {
+      "intro": "Sổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn.",
+      "task": "Mục động tác trên phiếu là “{target}”.",
+      "analysis": "Chép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay.",
+      "data": [
+        [
+          "D3",
+          "Khung 18",
+          "Bắt đầu"
+        ],
+        [
+          "D8",
+          "Khung 30",
+          "Giữ"
+        ],
+        [
+          "D9",
+          "Khung 45",
+          "Kết"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-021",
+    "reservation_id": "TEST-021",
+    "source_line": 21,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F021",
+    "source_content_id": "cs406-test100-v1:C021",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Mục động tác trên phiếu là “{target}”.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "prose_slide_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tên động tác trong sổ từ điệu múa",
+      "Sổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn.",
+      "Mục động tác trên phiếu là “{target}”.",
+      "Chép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay.",
+      "D3, Khung 18, Bắt đầu",
+      "D8, Khung 30, Giữ",
+      "D9, Khung 45, Kết"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tên động tác trong sổ từ điệu múa\nSổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn.\nMục động tác trên phiếu là “nang”.\nChép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay.\nD3, Khung 18, Bắt đầu\nD8, Khung 30, Giữ\nD9, Khung 45, Kết",
+      "v1": "Tên động tác trong sổ từ điệu múa\nSổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có định danh ngắn.\nMục động tác trên phiếu là “nàng”.\nChép đúng từ trên phiếu rồi tìm tư thế kết theo mã ảnh. Nhãn đọc từ ảnh được giữ song song với mục lục sửa bằng tay.\nD3, Khung 18, Bắt đầu\nD8, Khung 30, Giữ\nD9, Khung 45, Kết"
+    },
+    "source_review": {
+      "pair_id": "TEST-021",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc tên động tác bằng sổ chú giải điệu múa. Đã đối chiếu với P150 (Nhập nhãn mô tả hình vẽ), VAL-010 (Gắn nhãn nhánh hội thoại trợ giúp), TEST-005 (Nhãn trang trong sổ danh mục món bánh).",
+      "nearest": {
+        "train": {
+          "pair_id": "P150",
+          "score": 0.030019,
+          "title": "Nhập nhãn mô tả hình vẽ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhập nhãn mô tả hình vẽ Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ. Xem từ gốc Chọn mục Lưu liên kết Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ. Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. L"
+        },
+        "val": {
+          "pair_id": "VAL-010",
+          "score": 0.029125,
+          "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Gắn nhãn nhánh hội thoại trợ giúp Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B N1 Yêu cầu N2 N2 Trình bày N3 N3 Xác nhận N4 Việc cần làm Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết. Đoạn cấu hình node_label = \"{target}\" Đối chiếu phép đo hoặc bả"
+        },
+        "test": {
+          "pair_id": "TEST-005",
+          "score": 0.053781,
+          "title": "Nhãn trang trong sổ danh mục món bánh",
+          "text_preview": "Nhãn trang trong sổ danh mục món bánh Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh. Nhãn trong sổ là “{target}”. Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số. T02, Bột nếp, Ảnh 4 T06, Bột mì, Ảnh 7 T15, Bột gạo, Ảnh 9"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P150",
+            "score": 0.030019,
+            "title": "Nhập nhãn mô tả hình vẽ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhập nhãn mô tả hình vẽ Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ. Xem từ gốc Chọn mục Lưu liên kết Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ. Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. L"
+          },
+          {
+            "pair_id": "P042",
+            "score": 0.02853,
+            "title": "Từ khóa ảnh siêu dữ liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Từ khóa ảnh siêu dữ liệu Từ khóa được lưu độc lập với tên file và có thể dùng để lọc ảnh trước khi mở ảnh. Đọc EXIF Lập chỉ mục Tra từ Bảng minh họa danh mục ảnh có từ khóa do người dùng gán. Tìm kiếm chính xác giữ từng dấu. Phép tìm bỏ dấu tạo khóa phụ, nên cần dùng khóa gốc khi hiện kết quả và ghi thao tác tra cứu. Thêm một ảnh có từ khóa được nhập bằng ký tự kết hợp. Chuẩn hóa về NFC"
+          },
+          {
+            "pair_id": "P055",
+            "score": 0.026444,
+            "title": "Ngân sách thời gian một tác vụ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-010",
+            "score": 0.029125,
+            "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Gắn nhãn nhánh hội thoại trợ giúp Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B N1 Yêu cầu N2 N2 Trình bày N3 N3 Xác nhận N4 Việc cần làm Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết. Đoạn cấu hình node_label = \"{target}\" Đối chiếu phép đo hoặc bả"
+          },
+          {
+            "pair_id": "VAL-014",
+            "score": 0.027476,
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+          },
+          {
+            "pair_id": "VAL-006",
+            "score": 0.025696,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-005",
+            "score": 0.053781,
+            "title": "Nhãn trang trong sổ danh mục món bánh",
+            "text_preview": "Nhãn trang trong sổ danh mục món bánh Danh mục ghi nhóm nguyên liệu, ngày ghi và số ảnh chụp cho mỗi trang. Từ khóa viết tay được lưu cạnh mã ảnh. Nhãn trong sổ là “{target}”. Chép từ từ chính trang rồi tìm nhóm theo mã. Nếu ảnh cùng trang được chụp lại, ghi lần chụp cùng bản số. T02, Bột nếp, Ảnh 4 T06, Bột mì, Ảnh 7 T15, Bột gạo, Ảnh 9"
+          },
+          {
+            "pair_id": "TEST-017",
+            "score": 0.034667,
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+          },
+          {
+            "pair_id": "TEST-006",
+            "score": 0.033309,
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 10,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "b4f3373c722ae721124bd2ea6c61c00527cec58da18a49e9b70dff292fdd8e1b"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      251,
+      68,
+      635,
+      452
+    ],
+    "roi_bbox": [
+      395,
+      234,
+      491,
+      287
+    ],
+    "roi_xyxy_in_crop": [
+      144,
+      166,
+      240,
+      219
+    ],
+    "coverage": 0.3992795138888889,
+    "target_anchor": {
+      "x": 403,
+      "baseline_y": 270,
+      "align": "left"
+    },
+    "inputs_sha256": "b4f3373c722ae721124bd2ea6c61c00527cec58da18a49e9b70dff292fdd8e1b"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nTên động tác trong sổ từ điệu múa\nSổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có\nđịnh danh ngắn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nD3\nKhung 18\nBắt đầu\nD8\nKhung 30\nGiữ\nD9\nKhung 45\nKết\nDữ kiện của bài\nMục động tác trên phiếu là “{target}”.\nViệc cần làm\nChép đúng từ trên phiếu rồi tìm tư thế kết\ntheo mã ảnh. Nhãn đọc từ ảnh được giữ\nsong song với mục lục sửa bằng tay.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      251,
+      68,
+      635,
+      452
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên động tác trong sổ từ điệu múa",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        63,
+        597,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Sổ động tác lưu mỗi động tác bằng một mã tư thế, ảnh minh họa đầu và ảnh kết. Mỗi nhóm có",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        109,
+        1186,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "định danh ngắn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        237,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D3",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        664,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 18",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        281,
+        919,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bắt đầu",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        278,
+        1103,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D8",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        664,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 30",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        319,
+        919,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1063,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D9",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        664,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 45",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        918,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kết",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        355,
+        1060,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        47,
+        211,
+        215,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mục động tác trên phiếu là “",
+      "x": 45,
+      "baseline_y": 270,
+      "bbox": [
+        47,
+        250,
+        401,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 483,
+      "baseline_y": 270,
+      "bbox": [
+        485,
+        252,
+        502,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép đúng từ trên phiếu rồi tìm tư thế kết",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        46,
+        341,
+        586,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "theo mã ảnh. Nhãn đọc từ ảnh được giữ",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        45,
+        376,
+        557,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "song song với mục lục sửa bằng tay.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        409,
+        516,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

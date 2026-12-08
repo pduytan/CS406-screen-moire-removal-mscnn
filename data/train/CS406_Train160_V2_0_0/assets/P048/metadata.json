@@ -1,0 +1,661 @@
+{
+  "pair_id": "P048",
+  "target_values": [
+    "1.75",
+    "175"
+  ],
+  "target_anchor": {
+    "x": 909,
+    "baseline_y": 429,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      911,
+      410,
+      966,
+      429
+    ],
+    [
+      911,
+      410,
+      958,
+      429
+    ]
+  ],
+  "allowed_target_bbox": [
+    911,
+    410,
+    966,
+    429
+  ],
+  "roi_bbox": [
+    901,
+    400,
+    976,
+    439
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChuyển điểm thành điểm chuẩn\nĐiểm chuẩn đo khoảng cách đến trung bình theo đơn vị độ lệch chuẩn.\nĐọc x\nTrừ tâm\nChia độ lệch\nGiá trị x trong bài là số điểm tích lũy trên\nthang mở. Nhóm tham chiếu dùng cùng cách\ntích điểm. Chuẩn hóa bằng z = (x − μ)/σ với σ\ndương. Kết quả là số độ lệch chuẩn tính từ\ntâm.\nKiểm dấu của z bằng cách đặt x bên trái hay\nbên phải μ. Nếu đổi điểm sang một đơn vị khác\nbằng hệ số dương, đổi cả x, μ và σ trước khi\ntính lại. So z giữa hai nhóm chỉ khi thống nhất\ncách lấy trung bình và độ lệch chuẩn.\nKý hiệu\nGiá trị\nÝ nghĩa\nμ\n40 điểm\nTâm nhóm\nσ\n20 điểm\nĐộ phân tán\nz\nTự tính\nĐiểm chuẩn\nDùng trung bình 40 điểm và độ lệch chuẩn 20\nđiểm, tính điểm chuẩn và giải thích dấu.\nDữ kiện cần phân tích\nGiá trị quan sát x là {target} điểm.\nTrình bày thứ tự kiểm: Đọc x → Trừ tâm → Chia\nđộ lệch.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        811,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        192,
+        608,
+        333
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        359,
+        622,
+        505
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        296,
+        1232,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        374,
+        1044,
+        434
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        454,
+        1238,
+        510
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chuyển điểm thành điểm chuẩn",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        39,
+        579,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Điểm chuẩn đo khoảng cách đến trung bình theo đơn vị độ lệch chuẩn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        811,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc x",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        136,
+        86,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Trừ tâm",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        244,
+        135,
+        314,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chia độ lệch",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        135,
+        565,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giá trị x trong bài là số điểm tích lũy trên",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        32,
+        192,
+        545,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thang mở. Nhóm tham chiếu dùng cùng cách",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        31,
+        223,
+        597,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tích điểm. Chuẩn hóa bằng z = (x − μ)/σ với σ",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        31,
+        252,
+        608,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dương. Kết quả là số độ lệch chuẩn tính từ",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        32,
+        282,
+        564,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tâm.",
+      "x": 31,
+      "baseline_y": 333,
+      "bbox": [
+        31,
+        313,
+        86,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kiểm dấu của z bằng cách đặt x bên trái hay",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        359,
+        590,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bên phải μ. Nếu đổi điểm sang một đơn vị khác",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        33,
+        389,
+        622,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bằng hệ số dương, đổi cả x, μ và σ trước khi",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        33,
+        419,
+        580,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tính lại. So z giữa hai nhóm chỉ khi thống nhất",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        31,
+        450,
+        608,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cách lấy trung bình và độ lệch chuẩn.",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        32,
+        479,
+        502,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        134,
+        734,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        907,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ý nghĩa",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        131,
+        1125,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "μ",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        177,
+        674,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40 điểm",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        847,
+        171,
+        928,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tâm nhóm",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        172,
+        1156,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "σ",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        215,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 điểm",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        209,
+        928,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ phân tán",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        210,
+        1173,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "z",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        253,
+        671,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự tính",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        846,
+        248,
+        916,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm chuẩn",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1051,
+        247,
+        1170,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng trung bình 40 điểm và độ lệch chuẩn 20",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        657,
+        296,
+        1232,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm, tính điểm chuẩn và giải thích dấu.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        326,
+        1160,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 393,
+      "bbox": [
+        657,
+        374,
+        895,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giá trị quan sát x là ",
+      "x": 655,
+      "baseline_y": 429,
+      "bbox": [
+        656,
+        409,
+        900,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " điểm.",
+      "x": 968,
+      "baseline_y": 429,
+      "bbox": [
+        977,
+        408,
+        1044,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc x → Trừ tâm → Chia",
+      "x": 655,
+      "baseline_y": 475,
+      "bbox": [
+        654,
+        454,
+        1238,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "độ lệch.",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        656,
+        485,
+        752,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.48271375868055555,
+    "coverage_70_80": false,
+    "M_pixels": 387,
+    "R_pixels": 2925,
+    "visible_word_count": 198,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      388,
+      393
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc x",
+      "Trừ tâm",
+      "Chia độ lệch"
+    ],
+    "table": {
+      "headers": [
+        "Ký hiệu",
+        "Giá trị",
+        "Ý nghĩa"
+      ],
+      "rows": [
+        [
+          "μ",
+          "40 điểm",
+          "Tâm nhóm"
+        ],
+        [
+          "σ",
+          "20 điểm",
+          "Độ phân tán"
+        ],
+        [
+          "z",
+          "Tự tính",
+          "Điểm chuẩn"
+        ]
+      ]
+    },
+    "analysis": "Giá trị x trong bài là số điểm tích lũy trên thang mở. Nhóm tham chiếu dùng cùng cách tích điểm. Chuẩn hóa bằng z = (x − μ)/σ với σ dương. Kết quả là số độ lệch chuẩn tính từ tâm.",
+    "detail": "Kiểm dấu của z bằng cách đặt x bên trái hay bên phải μ. Nếu đổi điểm sang một đơn vị khác bằng hệ số dương, đổi cả x, μ và σ trước khi tính lại. So z giữa hai nhóm chỉ khi thống nhất cách lấy trung bình và độ lệch chuẩn.",
+    "intro": "Điểm chuẩn đo khoảng cách đến trung bình theo đơn vị độ lệch chuẩn.",
+    "figure": "mapping",
+    "concept": "Dùng trung bình 40 điểm và độ lệch chuẩn 20 điểm, tính điểm chuẩn và giải thích dấu.",
+    "task": "Giá trị quan sát x là {target} điểm.",
+    "practice": "Trình bày thứ tự kiểm: Đọc x → Trừ tâm → Chia độ lệch."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "1f3cfa60436f6f2041ed4ddd8e1d75b0056332b24711abd0def21b4349a083da",
+    "v1.png": "edeb1eee10794c788b0270743f07699d0e070afed25f3dfe4c3499d042e3d463",
+    "R.png": "d35274f43af8af5ade67527908d4306e1555710b86371f5279299299281915e6",
+    "M.png": "b51dfdebb0ff9d20421f6345a82c2c7b4c2ea68acd9013e7b5363897f9c7b889",
+    "common_canvas.png": "4d56eeaf3272f0e2b42fbca36db190382719181c0cc8bd613f5bfa31bde93fbe",
+    "target_alpha_v0.png": "c24c8b1f41f02fccf1ff10e88402ce194c2995ac8681e6956515401dc7debb7d",
+    "target_alpha_v1.png": "113c7ada2e6ae5c0a9876fac36a86605d881d2ab83bb722b484a05c67a2cdb28",
+    "transcript_v0.txt": "26f41895fee0663d696874d917d942a79f94d0187d28949f9c5b1a5fc73d2ee1",
+    "transcript_v1.txt": "357fabce9d21c005a09c433a9ffc2c334e6fe6881e37e4d317881d85af3effa1"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F048",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    746,
+    227,
+    1130,
+    611
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

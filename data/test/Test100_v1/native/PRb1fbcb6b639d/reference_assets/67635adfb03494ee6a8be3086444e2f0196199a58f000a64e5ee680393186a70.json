@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Lấy vệt nếu chênh sáng e {target} 21 mức.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Tính hiệu mức xám trong bảng, rồi đối chiếu ca đúng 21. Giữ cùng gamma khi thu thêm tờ mẫu.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 11,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "010c3dee90f1eb0de6c9c053209ec511d5683421a406ffe22c9b8b56c6ff0bd7"
+    },
+    "content": {
+      "intro": "Hai vùng cạnh gờ được đọc trên thang xám cố định. Chênh lệch dùng để quyết định vệt cần ghi lại.",
+      "task": "Lấy vệt nếu chênh sáng e {target} 21 mức.",
+      "analysis": "Tính hiệu mức xám trong bảng, rồi đối chiếu ca đúng 21. Giữ cùng gamma khi thu thêm tờ mẫu.",
+      "data": [
+        [
+          "A",
+          "120",
+          "101"
+        ],
+        [
+          "B",
+          "123",
+          "102"
+        ],
+        [
+          "C",
+          "128",
+          "106"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-069",
+    "reservation_id": "TEST-069",
+    "source_line": 69,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F069",
+    "source_content_id": "cs406-test100-v1:C069",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Lấy vệt nếu chênh sáng e {target} 21 mức.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "prose_slide_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+      "Hai vùng cạnh gờ được đọc trên thang xám cố định. Chênh lệch dùng để quyết định vệt cần ghi lại.",
+      "Lấy vệt nếu chênh sáng e {target} 21 mức.",
+      "Tính hiệu mức xám trong bảng, rồi đối chiếu ca đúng 21. Giữ cùng gamma khi thu thêm tờ mẫu.",
+      "A, 120, 101",
+      "B, 123, 102",
+      "C, 128, 106"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đếm gờ tương phản khi ép tờ mẫu lên kính\nHai vùng cạnh gờ được đọc trên thang xám cố định. Chênh lệch dùng để quyết định vệt cần ghi lại.\nLấy vệt nếu chênh sáng e > 21 mức.\nTính hiệu mức xám trong bảng, rồi đối chiếu ca đúng 21. Giữ cùng gamma khi thu thêm tờ mẫu.\nA, 120, 101\nB, 123, 102\nC, 128, 106",
+      "v1": "Đếm gờ tương phản khi ép tờ mẫu lên kính\nHai vùng cạnh gờ được đọc trên thang xám cố định. Chênh lệch dùng để quyết định vệt cần ghi lại.\nLấy vệt nếu chênh sáng e ≥ 21 mức.\nTính hiệu mức xám trong bảng, rồi đối chiếu ca đúng 21. Giữ cùng gamma khi thu thêm tờ mẫu.\nA, 120, 101\nB, 123, 102\nC, 128, 106"
+    },
+    "source_review": {
+      "pair_id": "TEST-069",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn mẫu ép kính theo số gờ tương phản đọc được. Đã đối chiếu với P047 (Đo chênh lệch hai nền tối), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-017 (Tên giọng đọc trong kịch bản lồng tiếng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P047",
+          "score": 0.036675,
+          "title": "Đo chênh lệch hai nền tối",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đo chênh lệch hai nền tối Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại. Chọn vùng Tính trung vị Đối chiếu Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không. Dữ kiện cần phân tích Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối. Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.038768,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-017",
+          "score": 0.033224,
+          "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+          "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P047",
+            "score": 0.036675,
+            "title": "Đo chênh lệch hai nền tối",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đo chênh lệch hai nền tối Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại. Chọn vùng Tính trung vị Đối chiếu Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không. Dữ kiện cần phân tích Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối. Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ"
+          },
+          {
+            "pair_id": "P120",
+            "score": 0.030557,
+            "title": "So hai số dư trước khóa sổ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai số dư trước khóa sổ Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng. Chốt số dư So hai ngăn Ghi quyết định Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số dư từng ngăn. Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn → Ghi quyết định. Ghi kết quả biểu thức theo từng hàng và giữ nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai số dư bằng nhau ở mứ"
+          },
+          {
+            "pair_id": "P050",
+            "score": 0.030249,
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lấy mẫu trong khoảng cách rời rạc Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục. Chọn gốc Đếm bước So bán kính Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để phân loại và nêu lý do đối với điểm trên biên. Dữ kiện cần phân tích Chọn điểm có khoảng cách Manhattan d {target} 4. Lập bảng khoảng cách cho ba điểm. Nếu đi theo trục khác trước, quãng đường tối thiểu vẫn bằng cùn"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.038768,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.033475,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.03147,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-017",
+            "score": 0.033224,
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+          },
+          {
+            "pair_id": "TEST-062",
+            "score": 0.032773,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.032574,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 11,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "010c3dee90f1eb0de6c9c053209ec511d5683421a406ffe22c9b8b56c6ff0bd7"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      195,
+      65,
+      579,
+      449
+    ],
+    "roi_bbox": [
+      368,
+      240,
+      406,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.38806857638888886,
+    "target_anchor": {
+      "x": 376,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "010c3dee90f1eb0de6c9c053209ec511d5683421a406ffe22c9b8b56c6ff0bd7"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nĐếm gờ tương phản khi ép tờ mẫu lên kính\nHai vùng cạnh gờ được đọc trên thang xám cố định. Chênh lệch dùng để quyết định vệt cần ghi\nlại.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n120\n101\nB\n123\n102\nC\n128\n106\nDữ kiện của bài\nLấy vệt nếu chênh sáng e {target} 21 mức.\nViệc cần làm\nTính hiệu mức xám trong bảng, rồi đối\nchiếu ca đúng 21. Giữ cùng gamma khi\nthu thêm tờ mẫu.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      195,
+      65,
+      579,
+      449
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm gờ tương phản khi ép tờ mẫu lên kính",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        63,
+        729,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai vùng cạnh gờ được đọc trên thang xám cố định. Chênh lệch dùng để quyết định vệt cần ghi",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1194,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "lại.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        145,
+        78,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        651,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "120",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        825,
+        281,
+        861,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "101",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1029,
+        281,
+        1064,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        650,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "123",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        825,
+        319,
+        861,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "102",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1029,
+        319,
+        1064,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        650,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "128",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        825,
+        357,
+        861,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "106",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1029,
+        357,
+        1065,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        47,
+        211,
+        215,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lấy vệt nếu chênh sáng e ",
+      "x": 45,
+      "baseline_y": 265,
+      "bbox": [
+        47,
+        245,
+        368,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 21 mức.",
+      "x": 398,
+      "baseline_y": 265,
+      "bbox": [
+        407,
+        245,
+        506,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hiệu mức xám trong bảng, rồi đối",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        341,
+        538,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chiếu ca đúng 21. Giữ cùng gamma khi",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        376,
+        549,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thu thêm tờ mẫu.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        45,
+        410,
+        267,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

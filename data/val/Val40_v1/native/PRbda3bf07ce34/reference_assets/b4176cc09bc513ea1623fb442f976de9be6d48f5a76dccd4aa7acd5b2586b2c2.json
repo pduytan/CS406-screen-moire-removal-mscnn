@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-030",
+    "reservation_id": "VAL-030",
+    "source_family_id": "cs406-val40-v1:F030",
+    "source_content_id": "cs406-val40-v1:C030",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "rule = \"duration_ms {target} 250\"",
+    "presentation": "code",
+    "palette": "dark_navy",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 30,
+    "content": {
+      "intro": "Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết.",
+      "task": "rule = \"duration_ms {target} 250\"",
+      "analysis": "Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại.",
+      "detail": "Phần thu log giữ cả mốc đầu và cuối; cần đo cùng đồng hồ trong một tiến trình để tránh sai đơn vị.",
+      "data": [
+        [
+          "L1",
+          "249 ms",
+          "Tác vụ đọc"
+        ],
+        [
+          "L2",
+          "250 ms",
+          "Tác vụ ghi"
+        ],
+        [
+          "L3",
+          "251 ms",
+          "Tác vụ sao"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      711,
+      203,
+      1095,
+      587
+    ],
+    "roi_bbox": [
+      888,
+      378,
+      918,
+      412
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      175,
+      207,
+      209
+    ],
+    "coverage": 0.4411805555555556,
+    "target_anchor": {
+      "x": 897,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nĐưa dòng log đủ thời lượng vào nhật ký kiểm\nMột cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nL1\n249 ms\nTác vụ đọc\nL2\n250 ms\nTác vụ ghi\nL3\n251 ms\nTác vụ sao\nViệc cần làm\nGiải thích tác vụ 249, 250 và 251 ms theo\nđiều kiện. Chuỗi trong mã là giá trị lưu để\nbài tập đọc lại.\nĐoạn cấu hình\nrule = \"duration_ms {target} 250\"\nĐối chiếu phép đo hoặc bản ghi\nPhần thu log giữ cả mốc đầu và cuối; cần đo cùng đồng hồ trong một tiến trình để tránh sai\nđơn vị.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      711,
+      203,
+      1095,
+      587
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        63,
+        765,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1025,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L1",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        73,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "249 ms",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        249,
+        311,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tác vụ đọc",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        440,
+        248,
+        548,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L2",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        73,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "250 ms",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        287,
+        311,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tác vụ ghi",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        440,
+        286,
+        543,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L3",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        74,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "251 ms",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        238,
+        325,
+        311,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tác vụ sao",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        440,
+        324,
+        547,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giải thích tác vụ 249, 250 và 251 ms theo",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        678,
+        204,
+        1221,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "điều kiện. Chuỗi trong mã là giá trị lưu để",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        678,
+        238,
+        1214,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bài tập đọc lại.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        679,
+        274,
+        867,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        834,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rule = \"duration_ms ",
+      "x": 677,
+      "baseline_y": 401,
+      "bbox": [
+        678,
+        387,
+        884,
+        404
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " 250\"",
+      "x": 909,
+      "baseline_y": 401,
+      "bbox": [
+        921,
+        388,
+        961,
+        401
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 446,
+      "bbox": [
+        45,
+        427,
+        392,
+        451
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Phần thu log giữ cả mốc đầu và cuối; cần đo cùng đồng hồ trong một tiến trình để tránh sai",
+      "x": 45,
+      "baseline_y": 481,
+      "bbox": [
+        47,
+        460,
+        1191,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đơn vị.",
+      "x": 45,
+      "baseline_y": 515,
+      "bbox": [
+        46,
+        496,
+        128,
+        520
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

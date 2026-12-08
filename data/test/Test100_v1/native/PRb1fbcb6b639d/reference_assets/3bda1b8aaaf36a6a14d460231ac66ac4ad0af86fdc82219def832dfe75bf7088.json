@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Giá trị in trên tag tài liệu phân trang",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "tag = \"{target}\"",
+    "target_values": [
+      "xi",
+      "xỉ"
+    ],
+    "learning_goal": "Đối chiếu nội dung tag với dòng trang đang xem. Nếu một mục trải hai trang, lưu cả khoảng trang trong chỉ mục.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 17,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "2fa16ef1287ad196aec13308764fda6906c6a13319b3e634e14bd22cfcbf3a9a"
+    },
+    "content": {
+      "intro": "Bộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.",
+      "task": "tag = \"{target}\"",
+      "analysis": "Đối chiếu nội dung tag với dòng trang đang xem. Nếu một mục trải hai trang, lưu cả khoảng trang trong chỉ mục.",
+      "data": [
+        [
+          "T1",
+          "Trang 3",
+          "Mục đầu"
+        ],
+        [
+          "T2",
+          "Trang 5",
+          "Mục giữa"
+        ],
+        [
+          "T3",
+          "Trang 8",
+          "Mục cuối"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-008",
+    "reservation_id": "TEST-008",
+    "source_line": 8,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F008",
+    "source_content_id": "cs406-test100-v1:C008",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "tag = \"{target}\"",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "code_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Giá trị in trên tag tài liệu phân trang",
+      "Bộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.",
+      "tag = \"{target}\"",
+      "Đối chiếu nội dung tag với dòng trang đang xem. Nếu một mục trải hai trang, lưu cả khoảng trang trong chỉ mục.",
+      "T1, Trang 3, Mục đầu",
+      "T2, Trang 5, Mục giữa",
+      "T3, Trang 8, Mục cuối"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Giá trị in trên tag tài liệu phân trang\nBộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.\ntag = \"xi\"\nĐối chiếu nội dung tag với dòng trang đang xem. Nếu một mục trải hai trang, lưu cả khoảng trang trong chỉ mục.\nT1, Trang 3, Mục đầu\nT2, Trang 5, Mục giữa\nT3, Trang 8, Mục cuối",
+      "v1": "Giá trị in trên tag tài liệu phân trang\nBộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.\ntag = \"xỉ\"\nĐối chiếu nội dung tag với dòng trang đang xem. Nếu một mục trải hai trang, lưu cả khoảng trang trong chỉ mục.\nT1, Trang 3, Mục đầu\nT2, Trang 5, Mục giữa\nT3, Trang 8, Mục cuối"
+    },
+    "source_review": {
+      "pair_id": "TEST-008",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc tag phân trang để ghép lại trang đúng. Đã đối chiếu với P091 (Đếm điểm phía trên phân vị mẫu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-094 (Đối chiếu độ cao vệt strobe hai nửa ảnh).",
+      "nearest": {
+        "train": {
+          "pair_id": "P091",
+          "score": 0.033366,
+          "title": "Đếm điểm phía trên phân vị mẫu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ nă"
+        },
+        "val": {
+          "pair_id": "VAL-036",
+          "score": 0.032328,
+          "title": "So số trang của hai bản tài liệu sau ghép",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+        },
+        "test": {
+          "pair_id": "TEST-094",
+          "score": 0.031083,
+          "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+          "text_preview": "Đối chiếu độ cao vệt strobe hai nửa ảnh Các vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối. Đọc h_đầu {target} h_cuối. Tính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên. Khung 1, 53 px, 59 px Khung 2, 64 px, 64 px Khung 3, 72 px, 70 px"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P091",
+            "score": 0.033366,
+            "title": "Đếm điểm phía trên phân vị mẫu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đếm điểm phía trên phân vị mẫu Phân vị là một giá trị tham chiếu và dữ liệu rời rạc có thể lặp đúng ở mốc đó. Đọc dãy So giá trị Đếm Dãy đã được sắp tăng. Quy tắc ở dòng đề dùng mốc 7 trên số đo và áp dụng cho từng bản ghi. Nếu hai quan sát trùng giá trị và đều đạt, vẫn giữ cả hai vị trí trong phép đếm. Lập bảng cờ bằng tay rồi cộng số cờ đúng. Muốn chuyển số đếm thành tỷ lệ, dùng đủ nă"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.031853,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P066",
+            "score": 0.029819,
+            "title": "Đối chiếu hai điện thế nút",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai điện thế nút Điện thế đo theo cùng nút chuẩn, còn hiệu điện thế chỉ phụ thuộc sai khác giữa hai nút. Nút V₁ Mốc chung Nút V₂ Thử (5,5), (0,0), (5,0) V rồi phân biệt hiệu điện thế và điện thế tuyệt đối theo chuẩn. Trình bày thứ tự kiểm: Nút V₁ → Mốc chung → Nút V₂. Đo từng nút so với cùng điểm nối tham chiếu trên mạch giả định. Ghi cực tính và giá trị chỉ báo để có thể kiểm"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-036",
+            "score": 0.032328,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          },
+          {
+            "pair_id": "VAL-005",
+            "score": 0.030409,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-001",
+            "score": 0.027506,
+            "title": "Mục từ trong sổ tay sân khấu",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mục từ trong sổ tay sân khấu Cảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Màn 2 Trang 14 Từ bên lề Màn 3 Trang 21 Tên nhân vật Màn 4 Trang 29 Chỉ dẫn sân khấu Dữ kiện của bài Từ đã đánh dấu là “{target}”. Việc cần làm Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà v"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-094",
+            "score": 0.031083,
+            "title": "Đối chiếu độ cao vệt strobe hai nửa ảnh",
+            "text_preview": "Đối chiếu độ cao vệt strobe hai nửa ảnh Các vệt được đo từ cùng mép dưới một ảnh thử hình học. Ghi giá trị tọa độ theo pixel để so đầu và cuối. Đọc h_đầu {target} h_cuối. Tính hoặc xét quan hệ cho ba cặp. Kiểm sơ đồ chiều y nếu đọc lại trên phần mềm đặt gốc ở trên. Khung 1, 53 px, 59 px Khung 2, 64 px, 64 px Khung 3, 72 px, 70 px"
+          },
+          {
+            "pair_id": "TEST-020",
+            "score": 0.030528,
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "text_preview": "Tên trường tùy chọn xuất phụ đề Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8. option = \"{target}\" Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất. D15, 00:04, 00:06 D21, 00:10, 00:12 D34, 00:21, Thiếu mốc"
+          },
+          {
+            "pair_id": "TEST-043",
+            "score": 0.029525,
+            "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+            "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 17,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "2fa16ef1287ad196aec13308764fda6906c6a13319b3e634e14bd22cfcbf3a9a"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      532,
+      33,
+      916,
+      417
+    ],
+    "roi_bbox": [
+      699,
+      204,
+      749,
+      246
+    ],
+    "roi_xyxy_in_crop": [
+      167,
+      171,
+      217,
+      213
+    ],
+    "coverage": 0.3359906684027778,
+    "target_anchor": {
+      "x": 708,
+      "baseline_y": 236,
+      "align": "left"
+    },
+    "inputs_sha256": "2fa16ef1287ad196aec13308764fda6906c6a13319b3e634e14bd22cfcbf3a9a"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nGiá trị in trên tag tài liệu phân trang\nBộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nT1\nTrang 3\nMục đầu\nT2\nTrang 5\nMục giữa\nT3\nTrang 8\nMục cuối\nĐoạn cấu hình\ntag = \"{target}\"\nViệc cần làm\nĐối chiếu nội dung tag với dòng trang đang\nxem. Nếu một mục trải hai trang, lưu cả\nkhoảng trang trong chỉ mục.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      532,
+      33,
+      916,
+      417
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giá trị in trên tag tài liệu phân trang",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        65,
+        624,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1227,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T1",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        50,
+        249,
+        74,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 3",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        234,
+        249,
+        311,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục đầu",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        247,
+        502,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T2",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        50,
+        287,
+        74,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 5",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        234,
+        287,
+        310,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục giữa",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        509,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T3",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        50,
+        325,
+        75,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 8",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        234,
+        325,
+        311,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục cuối",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        323,
+        506,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        631,
+        178,
+        788,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tag = \"",
+      "x": 631,
+      "baseline_y": 236,
+      "bbox": [
+        632,
+        223,
+        705,
+        240
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 740,
+      "baseline_y": 236,
+      "bbox": [
+        742,
+        223,
+        748,
+        228
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 286,
+      "bbox": [
+        631,
+        267,
+        770,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đối chiếu nội dung tag với dòng trang đang",
+      "x": 631,
+      "baseline_y": 322,
+      "bbox": [
+        631,
+        301,
+        1193,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "xem. Nếu một mục trải hai trang, lưu cả",
+      "x": 631,
+      "baseline_y": 357,
+      "bbox": [
+        631,
+        336,
+        1144,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khoảng trang trong chỉ mục.",
+      "x": 631,
+      "baseline_y": 392,
+      "bbox": [
+        633,
+        371,
+        997,
+        397
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

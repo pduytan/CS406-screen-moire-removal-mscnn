@@ -1,0 +1,756 @@
+{
+  "pair_id": "P009",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F009",
+  "source_content_id": "cs406-pilot40-contextual:C009",
+  "title": "Tách từ và ranh giới token",
+  "topic": "Giải thích vì sao tiếng Việt cần phân biệt âm tiết và từ trong xử lý văn bản.",
+  "context_type": "prose_slide",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_me",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "dark_navy",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 287,
+    "baseline_y": 503,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTách từ và ranh giới token\nTách từ là bước xác định những đơn vị sẽ được đưa vào mô hình xử lý văn bản. Khoảng trắng giúp nhận ra\nranh giới âm tiết, nhưng không luôn trùng ranh giới từ tiếng Việt. Bảng sau minh họa hai mức biểu diễn của\ncùng dữ liệu.\nVăn bản gốc\nVị trí âm tiết\nQuy ước từ\nDãy token\nMột từ có thể gồm một hoặc nhiều âm tiết. Nếu chỉ gọi\nsplit theo khoảng trắng, hệ thống nhận được các mảnh\nchuỗi chứ chưa có một phân tích từ vựng hoàn chỉnh. Khi\nxây bộ tách từ, cần nêu quy ước gán nhãn và cách xử lý\ntên riêng, chữ số, dấu câu. Các quy ước đó phải nhất quán\ngiữa dữ liệu tham chiếu và kết quả cần đánh giá.\nDữ kiện cần phân tích\nMục từ đang khảo sát là “{target}”. Hãy giữ nguyên chữ viết\ncủa mục từ khi đưa vào một câu do bạn tự đặt. Xác định\nranh giới âm tiết trước, sau đó giải thích đơn vị từ trong\ncâu ấy. Không dùng một câu mẫu để tự sửa dấu của dữ\nliệu đầu vào.\nCâu minh họa\nTách khoảng\ntrắng\nMột cách gộp từ\nsinh viên mới\nsinh | viên | mới\nsinh_viên | mới\nhọc sinh đến\nhọc | sinh | đến\nhọc_sinh | đến\nsân trường rộng\nsân | trường | rộng\nsân_trường | rộng\nVới một câu có nhiều cách phân đoạn, cần lưu cả câu gốc\nvà căn cứ chọn cách phân tích. Bảng minh họa không phải\nđáp án của mục từ đang khảo sát. Không bỏ dấu trước khi\nđối chiếu vì phép biến đổi đó có thể làm mất khác biệt\ngiữa các từ. Lỗi chuẩn hóa ký tự và lỗi quyết định ranh giới\ncần được thống kê riêng khi đánh giá.\nBài tập: viết thêm một câu chứa tên người và một câu\nchứa số có đơn vị. Lập hai dãy token theo quy ước đã\nchọn, đánh dấu vị trí còn tranh luận rồi thảo luận. Đừng\nchỉ so số token; hãy chỉ ra đoạn ký tự nào được gán cho\nmỗi token và kiểm tra khả năng khôi phục văn bản gốc từ\ncác khoảng vị trí.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P009/v0.png",
+      "transcript_path": "pairs/P009/transcript_v0.txt",
+      "target_text": "me",
+      "target_ink_bbox": [
+        289,
+        489,
+        327,
+        503
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P009/v1.png",
+      "transcript_path": "pairs/P009/transcript_v1.txt",
+      "target_text": "mẹ",
+      "target_ink_bbox": [
+        289,
+        489,
+        327,
+        508
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    289,
+    489,
+    327,
+    508
+  ],
+  "roi_bbox": [
+    279,
+    479,
+    337,
+    518
+  ],
+  "roi_path": "pairs/P009/R.png",
+  "delta_mask_path": "pairs/P009/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tách từ và ranh giới token",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        42,
+        479,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tách từ là bước xác định những đơn vị sẽ được đưa vào mô hình xử lý văn bản. Khoảng trắng giúp nhận ra",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        83,
+        1194,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ranh giới âm tiết, nhưng không luôn trùng ranh giới từ tiếng Việt. Bảng sau minh họa hai mức biểu diễn của",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1214,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cùng dữ liệu.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        139,
+        172,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Văn bản gốc",
+      "x": 35,
+      "baseline_y": 203,
+      "bbox": [
+        35,
+        188,
+        145,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Vị trí âm tiết",
+      "x": 351,
+      "baseline_y": 203,
+      "bbox": [
+        351,
+        188,
+        464,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Quy ước từ",
+      "x": 35,
+      "baseline_y": 253,
+      "bbox": [
+        36,
+        239,
+        135,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dãy token",
+      "x": 351,
+      "baseline_y": 253,
+      "bbox": [
+        352,
+        239,
+        442,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Một từ có thể gồm một hoặc nhiều âm tiết. Nếu chỉ gọi",
+      "x": 31,
+      "baseline_y": 304,
+      "bbox": [
+        32,
+        287,
+        575,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "split theo khoảng trắng, hệ thống nhận được các mảnh",
+      "x": 31,
+      "baseline_y": 329,
+      "bbox": [
+        32,
+        311,
+        581,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chuỗi chứ chưa có một phân tích từ vựng hoàn chỉnh. Khi",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        32,
+        338,
+        603,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xây bộ tách từ, cần nêu quy ước gán nhãn và cách xử lý",
+      "x": 31,
+      "baseline_y": 379,
+      "bbox": [
+        31,
+        362,
+        592,
+        383
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tên riêng, chữ số, dấu câu. Các quy ước đó phải nhất quán",
+      "x": 31,
+      "baseline_y": 404,
+      "bbox": [
+        31,
+        387,
+        614,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giữa dữ liệu tham chiếu và kết quả cần đánh giá.",
+      "x": 31,
+      "baseline_y": 429,
+      "bbox": [
+        32,
+        412,
+        522,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        33,
+        448,
+        271,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ranh giới âm tiết trước, sau đó giải thích đơn vị từ trong",
+      "x": 31,
+      "baseline_y": 552,
+      "bbox": [
+        32,
+        535,
+        586,
+        556
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "câu ấy. Không dùng một câu mẫu để tự sửa dấu của dữ",
+      "x": 31,
+      "baseline_y": 577,
+      "bbox": [
+        32,
+        560,
+        586,
+        581
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liệu đầu vào.",
+      "x": 31,
+      "baseline_y": 602,
+      "bbox": [
+        32,
+        585,
+        159,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu minh họa",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        662,
+        188,
+        799,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tách khoảng",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        846,
+        188,
+        974,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trắng",
+      "x": 847,
+      "baseline_y": 229,
+      "bbox": [
+        847,
+        211,
+        899,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một cách gộp từ",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        188,
+        1213,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sinh viên mới",
+      "x": 661,
+      "baseline_y": 266,
+      "bbox": [
+        662,
+        250,
+        793,
+        266
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sinh | viên | mới",
+      "x": 847,
+      "baseline_y": 266,
+      "bbox": [
+        848,
+        250,
+        1005,
+        271
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sinh_viên | mới",
+      "x": 1051,
+      "baseline_y": 266,
+      "bbox": [
+        1052,
+        250,
+        1200,
+        271
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "học sinh đến",
+      "x": 661,
+      "baseline_y": 304,
+      "bbox": [
+        662,
+        287,
+        787,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "học | sinh | đến",
+      "x": 847,
+      "baseline_y": 304,
+      "bbox": [
+        848,
+        287,
+        999,
+        309
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "học_sinh | đến",
+      "x": 1051,
+      "baseline_y": 304,
+      "bbox": [
+        1052,
+        287,
+        1194,
+        309
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sân trường rộng",
+      "x": 661,
+      "baseline_y": 342,
+      "bbox": [
+        662,
+        326,
+        819,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sân | trường | rộng",
+      "x": 847,
+      "baseline_y": 342,
+      "bbox": [
+        848,
+        326,
+        1031,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sân_trường | rộng",
+      "x": 1051,
+      "baseline_y": 342,
+      "bbox": [
+        1052,
+        326,
+        1226,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Với một câu có nhiều cách phân đoạn, cần lưu cả câu gốc",
+      "x": 655,
+      "baseline_y": 382,
+      "bbox": [
+        655,
+        365,
+        1230,
+        386
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và căn cứ chọn cách phân tích. Bảng minh họa không phải",
+      "x": 655,
+      "baseline_y": 407,
+      "bbox": [
+        655,
+        391,
+        1241,
+        411
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đáp án của mục từ đang khảo sát. Không bỏ dấu trước khi",
+      "x": 655,
+      "baseline_y": 432,
+      "bbox": [
+        656,
+        415,
+        1234,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đối chiếu vì phép biến đổi đó có thể làm mất khác biệt",
+      "x": 655,
+      "baseline_y": 457,
+      "bbox": [
+        656,
+        440,
+        1201,
+        461
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giữa các từ. Lỗi chuẩn hóa ký tự và lỗi quyết định ranh giới",
+      "x": 655,
+      "baseline_y": 482,
+      "bbox": [
+        656,
+        465,
+        1243,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cần được thống kê riêng khi đánh giá.",
+      "x": 655,
+      "baseline_y": 507,
+      "bbox": [
+        656,
+        490,
+        1035,
+        511
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: viết thêm một câu chứa tên người và một câu",
+      "x": 655,
+      "baseline_y": 541,
+      "bbox": [
+        656,
+        524,
+        1194,
+        545
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chứa số có đơn vị. Lập hai dãy token theo quy ước đã",
+      "x": 655,
+      "baseline_y": 566,
+      "bbox": [
+        656,
+        549,
+        1187,
+        570
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chọn, đánh dấu vị trí còn tranh luận rồi thảo luận. Đừng",
+      "x": 655,
+      "baseline_y": 591,
+      "bbox": [
+        656,
+        574,
+        1213,
+        595
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chỉ so số token; hãy chỉ ra đoạn ký tự nào được gán cho",
+      "x": 655,
+      "baseline_y": 616,
+      "bbox": [
+        656,
+        599,
+        1213,
+        620
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mỗi token và kiểm tra khả năng khôi phục văn bản gốc từ",
+      "x": 655,
+      "baseline_y": 641,
+      "bbox": [
+        656,
+        624,
+        1236,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các khoảng vị trí.",
+      "x": 655,
+      "baseline_y": 666,
+      "bbox": [
+        656,
+        650,
+        827,
+        670
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1214,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        178,
+        628,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        287,
+        614,
+        433
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        448,
+        596,
+        606
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        365,
+        1243,
+        511
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        524,
+        1236,
+        670
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://aclanthology.org/L08-1355/"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P009/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P009/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P009/target_alpha_v0.png",
+        "sources/P009/target_alpha_v1.png"
+      ],
+      "target_color": "#eef3f9"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7393033854166666,
+        "coverage_70_80": true,
+        "M_pixels": 12,
+        "R_pixels": 2262,
+        "visible_word_count": 394,
+        "drawn_text_runs": 47,
+        "table_cells": 12,
+        "column_heights": [
+          436,
+          500
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Tách từ và ranh giới token",
+      "actual_layout_template": "text_table"
+    }
+  }
+}

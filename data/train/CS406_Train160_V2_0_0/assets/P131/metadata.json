@@ -1,0 +1,674 @@
+{
+  "pair_id": "P131",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 386,
+    "baseline_y": 380,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      388,
+      360,
+      403,
+      377
+    ],
+    [
+      388,
+      360,
+      404,
+      380
+    ]
+  ],
+  "allowed_target_bbox": [
+    388,
+    360,
+    404,
+    380
+  ],
+  "roi_bbox": [
+    378,
+    350,
+    414,
+    390
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nXác định biến cố từ tổng hai thẻ\nKhông gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập.\nRút một thẻ mỗi hộp\nCộng điểm\nĐếm kết quả\nDùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7.\nĐếm kết quả thuộc A, xét riêng tổng đúng 10.\nDữ kiện cần phân tích\nBiến cố A xảy ra nếu tổng S {target} 10.\nRút đều một thẻ từ mỗi hộp, với hai lượt rút\nđộc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp\nđể các tổ hợp đều có trọng số bằng nhau.\nGạch dưới các cặp thỏa điều kiện, sau đó chia\nsố cặp được chọn cho sáu.\nHộp A\nHộp B\nTổng S\n3\n5 / 6 / 7\n8 / 9 / 10\n4\n5 / 6 / 7\n9 / 10 / 11\nCả hai\nSáu kết quả\nRà hai tổng bằng\n10\nTrình bày thứ tự kiểm: Rút một thẻ mỗi hộp →\nCộng điểm → Đếm kết quả.\nCùng tổng điểm có thể do nhiều cặp thẻ tạo\nra. Khi lập bảng phân phối theo tổng, cộng tần\nsuất của các cặp có chung số điểm. Kiểm tổng\nxác suất của phân phối và mô tả riêng việc xử\nlý các tổ hợp nằm đúng tại ngưỡng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        715,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        628,
+        211
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        243,
+        607,
+        298
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        320,
+        451,
+        385
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        405,
+        622,
+        552
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        300
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        319,
+        1227,
+        376
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        397,
+        1238,
+        543
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Xác định biến cố từ tổng hai thẻ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        39,
+        580,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        715,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Rút một thẻ mỗi hộp",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        133,
+        222,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cộng điểm",
+      "x": 351,
+      "baseline_y": 149,
+      "bbox": [
+        352,
+        134,
+        446,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm kết quả",
+      "x": 35,
+      "baseline_y": 199,
+      "bbox": [
+        35,
+        184,
+        150,
+        203
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7.",
+      "x": 31,
+      "baseline_y": 263,
+      "bbox": [
+        33,
+        243,
+        607,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đếm kết quả thuộc A, xét riêng tổng đúng 10.",
+      "x": 31,
+      "baseline_y": 293,
+      "bbox": [
+        31,
+        272,
+        606,
+        298
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 339,
+      "bbox": [
+        33,
+        320,
+        271,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Biến cố A xảy ra nếu tổng S ",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        359,
+        377,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 10.",
+      "x": 405,
+      "baseline_y": 380,
+      "bbox": [
+        415,
+        362,
+        451,
+        380
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Rút đều một thẻ từ mỗi hộp, với hai lượt rút",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        33,
+        405,
+        577,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        32,
+        435,
+        622,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "để các tổ hợp đều có trọng số bằng nhau.",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        32,
+        466,
+        552,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Gạch dưới các cặp thỏa điều kiện, sau đó chia",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        32,
+        497,
+        605,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số cặp được chọn cho sáu.",
+      "x": 31,
+      "baseline_y": 547,
+      "bbox": [
+        32,
+        527,
+        361,
+        552
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hộp A",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        134,
+        721,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hộp B",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        906,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tổng S",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1050,
+        133,
+        1119,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        173,
+        673,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 / 6 / 7",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        923,
+        189
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 / 9 / 10",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1140,
+        189
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        661,
+        211,
+        673,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 / 6 / 7",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        923,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 / 10 / 11",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1152,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cả hai",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        722,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sáu kết quả",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        247,
+        966,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Rà hai tổng bằng",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        246,
+        1221,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 1051,
+      "baseline_y": 289,
+      "bbox": [
+        1053,
+        274,
+        1076,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Rút một thẻ mỗi hộp →",
+      "x": 655,
+      "baseline_y": 341,
+      "bbox": [
+        654,
+        319,
+        1227,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Cộng điểm → Đếm kết quả.",
+      "x": 655,
+      "baseline_y": 371,
+      "bbox": [
+        656,
+        350,
+        992,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Cùng tổng điểm có thể do nhiều cặp thẻ tạo",
+      "x": 655,
+      "baseline_y": 418,
+      "bbox": [
+        656,
+        397,
+        1207,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ra. Khi lập bảng phân phối theo tổng, cộng tần",
+      "x": 655,
+      "baseline_y": 448,
+      "bbox": [
+        657,
+        427,
+        1238,
+        453
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "suất của các cặp có chung số điểm. Kiểm tổng",
+      "x": 655,
+      "baseline_y": 478,
+      "bbox": [
+        656,
+        457,
+        1236,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xác suất của phân phối và mô tả riêng việc xử",
+      "x": 655,
+      "baseline_y": 508,
+      "bbox": [
+        655,
+        488,
+        1236,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lý các tổ hợp nằm đúng tại ngưỡng.",
+      "x": 655,
+      "baseline_y": 538,
+      "bbox": [
+        657,
+        517,
+        1100,
+        543
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5288736979166667,
+    "coverage_70_80": false,
+    "M_pixels": 141,
+    "R_pixels": 1440,
+    "visible_word_count": 234,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      435,
+      426
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Rút một thẻ mỗi hộp",
+      "Cộng điểm",
+      "Đếm kết quả"
+    ],
+    "table": {
+      "headers": [
+        "Hộp A",
+        "Hộp B",
+        "Tổng S"
+      ],
+      "rows": [
+        [
+          "3",
+          "5 / 6 / 7",
+          "8 / 9 / 10"
+        ],
+        [
+          "4",
+          "5 / 6 / 7",
+          "9 / 10 / 11"
+        ],
+        [
+          "Cả hai",
+          "Sáu kết quả",
+          "Rà hai tổng bằng 10"
+        ]
+      ]
+    },
+    "analysis": "Rút đều một thẻ từ mỗi hộp, với hai lượt rút độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp để các tổ hợp đều có trọng số bằng nhau. Gạch dưới các cặp thỏa điều kiện, sau đó chia số cặp được chọn cho sáu.",
+    "detail": "Cùng tổng điểm có thể do nhiều cặp thẻ tạo ra. Khi lập bảng phân phối theo tổng, cộng tần suất của các cặp có chung số điểm. Kiểm tổng xác suất của phân phối và mô tả riêng việc xử lý các tổ hợp nằm đúng tại ngưỡng.",
+    "intro": "Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập.",
+    "figure": "mapping",
+    "concept": "Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10.",
+    "task": "Biến cố A xảy ra nếu tổng S {target} 10.",
+    "practice": "Trình bày thứ tự kiểm: Rút một thẻ mỗi hộp → Cộng điểm → Đếm kết quả."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4dc63ffff9de17d93287612705b89847d1389f747c0f7e4fbaf8c2d55ba46f84",
+    "v1.png": "cba5b82349a01fe706c7269c65083dc1ce0c3e4d002f57d0a4d828fd26eef6e3",
+    "R.png": "65e548cd19f65f676ebd91fa33a75af1984a46d085734f334eeee3af84e2b62e",
+    "M.png": "8e91c8f2c21ad1e0393f9ad5e9c6aedbc4010eebbd3452445afdaa97847c05b1",
+    "common_canvas.png": "9fbeea2b7808ad64cbaa0dc59e118dac0c4a3cc1c71780f577a8254c2943fc78",
+    "target_alpha_v0.png": "186b113666719577062bf8ca036653d402c3c51a4b028e88d4d3b2765465f924",
+    "target_alpha_v1.png": "05316cfeaa3498ceedd446687315099b4bc651b1ae378ae4a2cc9d69aacc8521",
+    "transcript_v0.txt": "e1e5f35c145a4baf08f690374486e85a39fe56c15eaad352d38361c067fc5e5b",
+    "transcript_v1.txt": "85b0f31bc755d4c67e78693a45c662b6290f8b58ab6ab755336979f988c586ae"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F131",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    204,
+    178,
+    588,
+    562
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

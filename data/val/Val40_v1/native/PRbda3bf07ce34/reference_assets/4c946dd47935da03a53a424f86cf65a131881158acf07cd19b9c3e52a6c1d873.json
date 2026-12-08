@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-005",
+    "reservation_id": "VAL-005",
+    "source_family_id": "cs406-val40-v1:F005",
+    "source_content_id": "cs406-val40-v1:C005",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc.",
+    "target_values": [
+      "kem",
+      "kèm"
+    ],
+    "target_slot": "label = \"{target}\"",
+    "presentation": "code",
+    "palette": "dark_plum",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 5,
+    "content": {
+      "intro": "Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu.",
+      "task": "label = \"{target}\"",
+      "analysis": "Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc.",
+      "detail": "Khi chuyển font, đối chiếu dấu trên bản xuất ở kích thước in. Tag dạng văn bản có thể giống nhau dù mã thẻ khác.",
+      "data": [
+        [
+          "B04",
+          "Hộp đầu",
+          "Đã in"
+        ],
+        [
+          "B15",
+          "Hộp hai",
+          "Chờ in"
+        ],
+        [
+          "B22",
+          "Hộp ba",
+          "Giữ mẫu"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      34,
+      384,
+      418
+    ],
+    "roi_bbox": [
+      136,
+      206,
+      201,
+      246
+    ],
+    "roi_xyxy_in_crop": [
+      136,
+      172,
+      201,
+      212
+    ],
+    "coverage": 0.40759440104166667,
+    "target_anchor": {
+      "x": 144,
+      "baseline_y": 236,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nChuỗi nhãn trong mẫu in thẻ thư viện\nMẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nB04\nHộp đầu\nĐã in\nB15\nHộp hai\nChờ in\nB22\nHộp ba\nGiữ mẫu\nĐoạn cấu hình\nlabel = \"{target}\"\nViệc cần làm\nĐọc giá trị biến rồi ghi lại nhãn hiển thị và\nmã thẻ tương ứng. Một thẻ in thử cần giữ\nđúng vị trí họa tiết ở góc.\nĐối chiếu phép đo hoặc bản ghi\nKhi chuyển font, đối chiếu dấu trên bản xuất ở kích thước in. Tag dạng văn bản có thể giống\nnhau dù mã thẻ khác.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      34,
+      384,
+      418
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        642,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        849,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B04",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        249,
+        676,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hộp đầu",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        247,
+        905,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã in",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1027,
+        248,
+        1078,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B15",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        675,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hộp hai",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        286,
+        898,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chờ in",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        286,
+        1089,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B22",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        675,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hộp ba",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        324,
+        893,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ mẫu",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        324,
+        1110,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        45,
+        178,
+        202,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"",
+      "x": 45,
+      "baseline_y": 236,
+      "bbox": [
+        46,
+        222,
+        141,
+        236
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 192,
+      "baseline_y": 236,
+      "bbox": [
+        194,
+        223,
+        200,
+        228
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 286,
+      "bbox": [
+        45,
+        267,
+        184,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc giá trị biến rồi ghi lại nhãn hiển thị và",
+      "x": 45,
+      "baseline_y": 322,
+      "bbox": [
+        45,
+        300,
+        584,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mã thẻ tương ứng. Một thẻ in thử cần giữ",
+      "x": 45,
+      "baseline_y": 357,
+      "bbox": [
+        47,
+        336,
+        575,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đúng vị trí họa tiết ở góc.",
+      "x": 45,
+      "baseline_y": 392,
+      "bbox": [
+        46,
+        371,
+        369,
+        397
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 444,
+      "bbox": [
+        45,
+        425,
+        392,
+        449
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khi chuyển font, đối chiếu dấu trên bản xuất ở kích thước in. Tag dạng văn bản có thể giống",
+      "x": 45,
+      "baseline_y": 479,
+      "bbox": [
+        47,
+        458,
+        1201,
+        484
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhau dù mã thẻ khác.",
+      "x": 45,
+      "baseline_y": 513,
+      "bbox": [
+        47,
+        493,
+        317,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

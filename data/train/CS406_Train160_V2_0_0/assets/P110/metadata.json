@@ -1,0 +1,697 @@
+{
+  "pair_id": "P110",
+  "target_values": [
+    "cô",
+    "cố"
+  ],
+  "target_anchor": {
+    "x": 303,
+    "baseline_y": 388,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      305,
+      362,
+      340,
+      388
+    ],
+    [
+      305,
+      355,
+      340,
+      388
+    ]
+  ],
+  "allowed_target_bbox": [
+    305,
+    355,
+    340,
+    388
+  ],
+  "roi_bbox": [
+    295,
+    345,
+    350,
+    398
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nPhân loại danh xưng trong chỉ mục\nMột mã danh xưng có thể dùng với nhiều nghĩa. Bảng đánh giá tách việc đọc mã và suy luận nghĩa.\nfrom unicodedata import normalize\ndef ocr_key(value):\n    return normalize('NFC', value)\nGhi từ\nViết ngữ cảnh\nSo OCR\nViết hai ngữ cảnh minh họa cho từ được giao\nvà chứng minh chuỗi chỉ có một nhãn OCR.\nGiá trị ghi trong ô là “{target}”.\nMột ô OCR lưu một chuỗi chuẩn ở mức từ. Hai\ncâu minh họa có thể khác nhau để giải thích\nnghĩa hoặc cách xưng hô. Dữ liệu huấn luyện ở\nví dụ này gắn với nội dung trong ô và ảnh\nnguồn.\nTrường\nChức năng\nVí dụ\nÔ OCR\nChép nguyên\nTheo đề\nCâu ví dụ\nDiễn giải\nHai câu\nChỉ mục\nTruy xuất\nKhóa NFC\nTrình bày thứ tự kiểm: Ghi từ → Viết ngữ cảnh\n→ So OCR.\nViết hai câu dùng từ được giao. Sau khi nhập,\nkiểm rằng cả hai ghi chú cùng trỏ đến chuỗi\nOCR đã chuẩn hóa. Nếu đổi một dấu trong chỉ\nmục, giữ ví dụ minh họa và ô hiển thị riêng để\nphát hiện sai khác ở đúng trường.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1123,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        402,
+        197
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        216,
+        626,
+        253
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        285,
+        592,
+        340
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        358,
+        360,
+        393
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        413,
+        622,
+        560
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1226,
+        347
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        374,
+        1235,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Phân loại danh xưng trong chỉ mục",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        630,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một mã danh xưng có thể dùng với nhiều nghĩa. Bảng đánh giá tách việc đọc mã và suy luận nghĩa.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1123,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "from unicodedata import normalize",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        393,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "def ocr_key(value):",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        32,
+        155,
+        236,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return normalize('NFC', value)",
+      "x": 31,
+      "baseline_y": 194,
+      "bbox": [
+        76,
+        180,
+        402,
+        197
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi từ",
+      "x": 35,
+      "baseline_y": 241,
+      "bbox": [
+        36,
+        227,
+        91,
+        241
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Viết ngữ cảnh",
+      "x": 245,
+      "baseline_y": 241,
+      "bbox": [
+        245,
+        226,
+        367,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So OCR",
+      "x": 455,
+      "baseline_y": 241,
+      "bbox": [
+        456,
+        228,
+        522,
+        241
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Viết hai ngữ cảnh minh họa cho từ được giao",
+      "x": 31,
+      "baseline_y": 305,
+      "bbox": [
+        31,
+        285,
+        592,
+        310
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và chứng minh chuỗi chỉ có một nhãn OCR.",
+      "x": 31,
+      "baseline_y": 335,
+      "bbox": [
+        31,
+        313,
+        572,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giá trị ghi trong ô là “",
+      "x": 31,
+      "baseline_y": 388,
+      "bbox": [
+        32,
+        368,
+        301,
+        393
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 341,
+      "baseline_y": 388,
+      "bbox": [
+        343,
+        370,
+        360,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một ô OCR lưu một chuỗi chuẩn ở mức từ. Hai",
+      "x": 31,
+      "baseline_y": 435,
+      "bbox": [
+        33,
+        413,
+        602,
+        440
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "câu minh họa có thể khác nhau để giải thích",
+      "x": 31,
+      "baseline_y": 465,
+      "bbox": [
+        32,
+        444,
+        586,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nghĩa hoặc cách xưng hô. Dữ liệu huấn luyện ở",
+      "x": 31,
+      "baseline_y": 495,
+      "bbox": [
+        33,
+        475,
+        622,
+        500
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ví dụ này gắn với nội dung trong ô và ảnh",
+      "x": 31,
+      "baseline_y": 525,
+      "bbox": [
+        31,
+        504,
+        554,
+        530
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nguồn.",
+      "x": 31,
+      "baseline_y": 555,
+      "bbox": [
+        33,
+        535,
+        116,
+        560
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        134,
+        730,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chức năng",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        953,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ví dụ",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        134,
+        1101,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô OCR",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        169,
+        727,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chép nguyên",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        172,
+        979,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        171,
+        1131,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Câu ví dụ",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        210,
+        754,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Diễn giải",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        210,
+        934,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai câu",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1124,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ mục",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        742,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Truy xuất",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        846,
+        247,
+        943,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khóa NFC",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1147,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ghi từ → Viết ngữ cảnh",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1226,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ So OCR.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        329,
+        783,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Viết hai câu dùng từ được giao. Sau khi nhập,",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        655,
+        374,
+        1224,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm rằng cả hai ghi chú cùng trỏ đến chuỗi",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        402,
+        1206,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "OCR đã chuẩn hóa. Nếu đổi một dấu trong chỉ",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        433,
+        1231,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mục, giữ ví dụ minh họa và ô hiển thị riêng để",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        657,
+        463,
+        1235,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phát hiện sai khác ở đúng trường.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        494,
+        1076,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5278070746527778,
+    "coverage_70_80": false,
+    "M_pixels": 26,
+    "R_pixels": 2915,
+    "visible_word_count": 210,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      443,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ghi từ",
+      "Viết ngữ cảnh",
+      "So OCR"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Chức năng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Ô OCR",
+          "Chép nguyên",
+          "Theo đề"
+        ],
+        [
+          "Câu ví dụ",
+          "Diễn giải",
+          "Hai câu"
+        ],
+        [
+          "Chỉ mục",
+          "Truy xuất",
+          "Khóa NFC"
+        ]
+      ]
+    },
+    "analysis": "Một ô OCR lưu một chuỗi chuẩn ở mức từ. Hai câu minh họa có thể khác nhau để giải thích nghĩa hoặc cách xưng hô. Dữ liệu huấn luyện ở ví dụ này gắn với nội dung trong ô và ảnh nguồn.",
+    "detail": "Viết hai câu dùng từ được giao. Sau khi nhập, kiểm rằng cả hai ghi chú cùng trỏ đến chuỗi OCR đã chuẩn hóa. Nếu đổi một dấu trong chỉ mục, giữ ví dụ minh họa và ô hiển thị riêng để phát hiện sai khác ở đúng trường.",
+    "intro": "Một mã danh xưng có thể dùng với nhiều nghĩa. Bảng đánh giá tách việc đọc mã và suy luận nghĩa.",
+    "figure": "mapping",
+    "concept": "Viết hai ngữ cảnh minh họa cho từ được giao và chứng minh chuỗi chỉ có một nhãn OCR.",
+    "task": "Giá trị ghi trong ô là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Ghi từ → Viết ngữ cảnh → So OCR.",
+    "code": "from unicodedata import normalize\ndef ocr_key(value):\n    return normalize('NFC', value)\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "8c2a3ff044a50bd619ae2017320d9bcfdd04d83a41812c53a697a5a7d040219a",
+    "v1.png": "fa1dbeb1634cab42e13c4bdbecf1b73c3d8a9fc449881974088cd043ca82b51e",
+    "R.png": "f6a554b79506ea9bf4cc84b33236b70ca0aa2c41005b59ffc21dac8afeeb10d2",
+    "M.png": "56bb69d87c9dfe2626a845fca9c69a8d954b84c9210552d77fd2283f36e495cd",
+    "common_canvas.png": "633cb8730a65c7c26d20985ac8b0012352ca663c08f38be99313034194e0fc8a",
+    "target_alpha_v0.png": "ba6ffa495b3bb2dce958b916c49cb9715fe8e7e158f4ece9f36de6ea9440fd58",
+    "target_alpha_v1.png": "e1ed51ee3c4bae626199e378a6e4f24d5c847de992b26f6b3efced5d0576cefe",
+    "transcript_v0.txt": "c115c9afaf1b33fe0bd0ee72416a1ef96282a92d894c456abd685e6e1d8ff2f8",
+    "transcript_v1.txt": "5976a4f5429c6359ff0841c1affb93d96c341eae460d6a01f198b9fd3a60dc8f"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F110",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    130,
+    179,
+    514,
+    563
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

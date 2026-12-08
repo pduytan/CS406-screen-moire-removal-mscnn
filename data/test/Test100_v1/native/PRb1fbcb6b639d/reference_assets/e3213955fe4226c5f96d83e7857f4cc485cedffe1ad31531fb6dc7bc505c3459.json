@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Rà góc đường nối khi ghép hai ảnh băng",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Duyệt đường nối nếu góc g {target} 6°.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 8,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "4b2514ed76f172f681578c6a377b724f5ad20f7b42f17bf2e93f889882b9a298"
+    },
+    "content": {
+      "intro": "Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm.",
+      "task": "Duyệt đường nối nếu góc g {target} 6°.",
+      "analysis": "So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo.",
+      "data": [
+        [
+          "A",
+          "4°",
+          "Băng đầu"
+        ],
+        [
+          "B",
+          "6°",
+          "Băng giữa"
+        ],
+        [
+          "C",
+          "8°",
+          "Băng cuối"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-060",
+    "reservation_id": "TEST-060",
+    "source_line": 60,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F060",
+    "source_content_id": "cs406-test100-v1:C060",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Duyệt đường nối nếu góc g {target} 6°.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "math_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Rà góc đường nối khi ghép hai ảnh băng",
+      "Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm.",
+      "Duyệt đường nối nếu góc g {target} 6°.",
+      "So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo.",
+      "A, 4°, Băng đầu",
+      "B, 6°, Băng giữa",
+      "C, 8°, Băng cuối"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Rà góc đường nối khi ghép hai ảnh băng\nHai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm.\nDuyệt đường nối nếu góc g < 6°.\nSo ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo.\nA, 4°, Băng đầu\nB, 6°, Băng giữa\nC, 8°, Băng cuối",
+      "v1": "Rà góc đường nối khi ghép hai ảnh băng\nHai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm.\nDuyệt đường nối nếu góc g ≤ 6°.\nSo ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo.\nA, 4°, Băng đầu\nB, 6°, Băng giữa\nC, 8°, Băng cuối"
+    },
+    "source_review": {
+      "pair_id": "TEST-060",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để xét góc nối khi ghép hai ảnh của băng khảo sát. Đã đối chiếu với P085 (Giữ thành phần liên thông đủ lớn), VAL-026 (Rà khoảng trống giữa tiêu đề và chú thích), TEST-071 (Giới hạn độ sâu cảm biến đo bước cánh).",
+      "nearest": {
+        "train": {
+          "pair_id": "P085",
+          "score": 0.036025,
+          "title": "Giữ thành phần liên thông đủ lớn",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ thành phần liên thông đủ lớn Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông. Tìm thành phần Đếm pixel Giữ vùng Dữ kiện cần phân tích Giữ vùng khi diện tích A {target} 32 px². Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các n"
+        },
+        "val": {
+          "pair_id": "VAL-026",
+          "score": 0.042405,
+          "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+        },
+        "test": {
+          "pair_id": "TEST-071",
+          "score": 0.038199,
+          "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+          "text_preview": "Giới hạn độ sâu cảm biến đo bước cánh Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp. Chọn mức nếu chiều sâu d {target} 17 cm. Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá. A, 16 cm, Mốc trái B, 17 cm, Mốc giữa C, 18 cm, Mốc phải"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P085",
+            "score": 0.036025,
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ thành phần liên thông đủ lớn Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông. Tìm thành phần Đếm pixel Giữ vùng Dữ kiện cần phân tích Giữ vùng khi diện tích A {target} 32 px². Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các n"
+          },
+          {
+            "pair_id": "P047",
+            "score": 0.035201,
+            "title": "Đo chênh lệch hai nền tối",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đo chênh lệch hai nền tối Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại. Chọn vùng Tính trung vị Đối chiếu Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không. Dữ kiện cần phân tích Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối. Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ"
+          },
+          {
+            "pair_id": "P065",
+            "score": 0.035069,
+            "title": "Đối chiếu hai mô men xoắn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai mô men xoắn Hai mô men lấy cùng chiều dương. Mô men bằng nhau có thể cùng khác không. Chọn trục Ghi dấu So mô men Tạo hai ví dụ mô men bằng nhau, một khác không và một bằng không, rồi giải thích trạng thái khác nhau. Mỗi mô men được tính theo cùng trục và quy ước chiều. Phép trừ hai số có dấu khác với việc tổng hợp mô men tác dụng đồng thời. Dùng đúng biểu thức đã nêu để k"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "score": 0.042405,
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.029167,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-002",
+            "score": 0.028946,
+            "title": "Nhãn mẫu ống mao dẫn",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Nhãn mẫu ống mao dẫn Hai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A1 Ống hẹp 18 mm B1 Ống rộng 11 mm R1 Ống rỗng Mốc đáy Việc cần làm Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định. Dữ kiện của bài Tem hiện tại ghi “{target}”. Đối chiếu phép đo hoặc bản ghi Nếu một "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-071",
+            "score": 0.038199,
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "text_preview": "Giới hạn độ sâu cảm biến đo bước cánh Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp. Chọn mức nếu chiều sâu d {target} 17 cm. Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá. A, 16 cm, Mốc trái B, 17 cm, Mốc giữa C, 18 cm, Mốc phải"
+          },
+          {
+            "pair_id": "TEST-055",
+            "score": 0.036543,
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "text_preview": "Giới hạn điện lượng khi nạp bộ tụ mô hình Một bộ đo ghi tổng điện lượng đi qua từng lần nạp. Mọi phép đo đều dùng cùng chiều quy ước. Dùng chế độ này nếu điện lượng Q {target} 40 µC. Kiểm ba bản ghi rồi ghi nghĩa của mức đúng 40 µC. Đổi đơn vị nếu so với một bảng dùng coulomb. A, 35 µC, Lần một B, 40 µC, Lần hai C, 45 µC, Lần ba"
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.036516,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 8,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "4b2514ed76f172f681578c6a377b724f5ad20f7b42f17bf2e93f889882b9a298"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      795,
+      34,
+      1179,
+      418
+    ],
+    "roi_bbox": [
+      971,
+      210,
+      1004,
+      242
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      176,
+      209,
+      208
+    ],
+    "coverage": 0.43267578125,
+    "target_anchor": {
+      "x": 979,
+      "baseline_y": 232,
+      "align": "left"
+    },
+    "inputs_sha256": "4b2514ed76f172f681578c6a377b724f5ad20f7b42f17bf2e93f889882b9a298"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nRà góc đường nối khi ghép hai ảnh băng\nHai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n4°\nBăng đầu\nB\n6°\nBăng giữa\nC\n8°\nBăng cuối\nĐọc các mốc trong bảng\nA\nB\nC\nĐiều kiện hoặc biểu thức\nDuyệt đường nối nếu góc g {target} 6°.\nViệc cần làm\nSo ba góc và ghi quyết định đúng tại 6°. Giữ\nchiều quy ước khi đổi sang số có dấu để phân\ntích méo.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      795,
+      34,
+      1179,
+      418
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Rà góc đường nối khi ghép hai ảnh băng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        687,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1206,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4°",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        235,
+        249,
+        257,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Băng đầu",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        247,
+        513,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6°",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        257,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Băng giữa",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        520,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8°",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        325,
+        257,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Băng cuối",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        323,
+        517,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 77,
+      "baseline_y": 433,
+      "bbox": [
+        77,
+        419,
+        90,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 294,
+      "baseline_y": 499,
+      "bbox": [
+        295,
+        485,
+        306,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 511,
+      "baseline_y": 522,
+      "bbox": [
+        512,
+        508,
+        524,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        631,
+        178,
+        905,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Duyệt đường nối nếu góc g ",
+      "x": 631,
+      "baseline_y": 232,
+      "bbox": [
+        633,
+        212,
+        969,
+        237
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 6°.",
+      "x": 996,
+      "baseline_y": 232,
+      "bbox": [
+        1005,
+        214,
+        1039,
+        232
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So ba góc và ghi quyết định đúng tại 6°. Giữ",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        632,
+        309,
+        1207,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chiều quy ước khi đổi sang số có dấu để phân",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        632,
+        343,
+        1221,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tích méo.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        631,
+        379,
+        749,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Kiểm hai chỉ số trong deque
+Deque vòng cần thêm số phần tử hoặc cờ trạng thái để phân biệt đầy và rỗng.
+def advance(index, capacity):
+    return (index + 1) % capacity
+Đọc head/tail
+Xét biểu thức
+Kiểm trạng thái
+Thử (3,3), (0,0), (3,0), ghi ba kết quả và giải
+thích điều kiện này một mình chưa cho kích
+thước deque.
+Xét head - tail = 0 với hai chỉ số nguyên.
+Hai chỉ số nằm trong bộ đệm vòng. Khi head
+và tail trùng nhau, cần quy ước bổ sung để
+biết số phần tử. Ví dụ có thể giữ một biến size
+và xác nhận trạng thái theo biến đó.
+Ca
+head
+tail
+A
+3
+3
+B
+0
+0
+C
+3
+0
+Trình bày thứ tự kiểm: Đọc head/tail → Xét biểu
+thức → Kiểm trạng thái.
+Ghi kết quả của biểu thức ở từng hàng rồi đặt
+một giá trị size hợp lệ để phân biệt hai trường
+hợp cùng chỉ số. Vẽ chiều tăng chỉ số và mô tả
+lúc đi qua ô cuối. Giữ điều kiện so chỉ số tách
+khỏi phép kiểm đầy hoặc rỗng.

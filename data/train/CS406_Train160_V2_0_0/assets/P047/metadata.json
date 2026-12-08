@@ -1,0 +1,661 @@
+{
+  "pair_id": "P047",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 229,
+    "baseline_y": 325,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      230,
+      317,
+      238,
+      319
+    ],
+    [
+      231,
+      313,
+      249,
+      320
+    ]
+  ],
+  "allowed_target_bbox": [
+    230,
+    313,
+    249,
+    320
+  ],
+  "roi_bbox": [
+    220,
+    303,
+    259,
+    330
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐo chênh lệch hai nền tối\nTrung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại.\nChọn vùng\nTính trung vị\nĐối chiếu\nTạo hai mẫu nhỏ có trung vị bằng nhau dương rồi\nthử trường hợp hai trung vị bằng không.\nDữ kiện cần phân tích\nXét trung vị m₁ {target} m₂ = 0 cho hai vùng tối.\nDùng A và B làm ví dụ đầu, rồi lập một vùng khác\ncó trung vị bằng vùng C. Giữ ROI và độ sâu bit cố\nđịnh giữa các vùng. Nếu có vài điểm bão hòa, so\nvới trung bình để minh họa mức ảnh hưởng của\nđiểm ngoại lệ.\nVùng\nDãy mức xám\nGhi chú\nA\n1, 4, 9\nBa mẫu\nB\n2, 4, 8\nBa mẫu\nC\n0, 0, 7\nCó điểm sáng\nSắp mẫu theo giá trị trước khi lấy phần tử ở\ngiữa. Hai vùng có thể khác dải sáng nhưng\ncó cùng trung vị. Với dãy có số phần tử\nchẵn, cần ghi rõ quy ước lấy trung bình hai\nphần tử giữa.\nTrình bày thứ tự kiểm: Chọn vùng → Tính\ntrung vị → Đối chiếu.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        937,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        191,
+        650,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        270,
+        562,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        351,
+        653,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        295,
+        1242,
+        442
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        463,
+        1205,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đo chênh lệch hai nền tối",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        468,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        937,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn vùng",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        130,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính trung vị",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        258,
+        135,
+        371,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        483,
+        134,
+        566,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        191,
+        650,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thử trường hợp hai trung vị bằng không.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        31,
+        222,
+        533,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét trung vị m₁ ",
+      "x": 31,
+      "baseline_y": 325,
+      "bbox": [
+        31,
+        305,
+        220,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " m₂ = 0 cho hai vùng tối.",
+      "x": 251,
+      "baseline_y": 325,
+      "bbox": [
+        261,
+        305,
+        562,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng A và B làm ví dụ đầu, rồi lập một vùng khác",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        351,
+        653,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có trung vị bằng vùng C. Giữ ROI và độ sâu bit cố",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        32,
+        380,
+        650,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "định giữa các vùng. Nếu có vài điểm bão hòa, so",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        32,
+        410,
+        639,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "với trung bình để minh họa mức ảnh hưởng của",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        31,
+        440,
+        627,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm ngoại lệ.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        32,
+        470,
+        206,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Vùng",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        701,
+        134,
+        752,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dãy mức xám",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        1023,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1149,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1, 4, 9",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        949,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ba mẫu",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1147,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2, 4, 8",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        949,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ba mẫu",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1147,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0, 0, 7",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        949,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có điểm sáng",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        247,
+        1207,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sắp mẫu theo giá trị trước khi lấy phần tử ở",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        696,
+        295,
+        1242,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữa. Hai vùng có thể khác dải sáng nhưng",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        326,
+        1230,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có cùng trung vị. Với dãy có số phần tử",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        696,
+        357,
+        1188,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chẵn, cần ghi rõ quy ước lấy trung bình hai",
+      "x": 695,
+      "baseline_y": 407,
+      "bbox": [
+        696,
+        384,
+        1233,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phần tử giữa.",
+      "x": 695,
+      "baseline_y": 437,
+      "bbox": [
+        697,
+        417,
+        860,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn vùng → Tính",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        694,
+        463,
+        1205,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trung vị → Đối chiếu.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        695,
+        494,
+        953,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5024381510416667,
+    "coverage_70_80": false,
+    "M_pixels": 76,
+    "R_pixels": 1053,
+    "visible_word_count": 210,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn vùng",
+      "Tính trung vị",
+      "Đối chiếu"
+    ],
+    "table": {
+      "headers": [
+        "Vùng",
+        "Dãy mức xám",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "A",
+          "1, 4, 9",
+          "Ba mẫu"
+        ],
+        [
+          "B",
+          "2, 4, 8",
+          "Ba mẫu"
+        ],
+        [
+          "C",
+          "0, 0, 7",
+          "Có điểm sáng"
+        ]
+      ]
+    },
+    "analysis": "Sắp mẫu theo giá trị trước khi lấy phần tử ở giữa. Hai vùng có thể khác dải sáng nhưng có cùng trung vị. Với dãy có số phần tử chẵn, cần ghi rõ quy ước lấy trung bình hai phần tử giữa.",
+    "detail": "Dùng A và B làm ví dụ đầu, rồi lập một vùng khác có trung vị bằng vùng C. Giữ ROI và độ sâu bit cố định giữa các vùng. Nếu có vài điểm bão hòa, so với trung bình để minh họa mức ảnh hưởng của điểm ngoại lệ.",
+    "intro": "Trung vị đại diện cho mức nền theo thứ hạng, độc lập với số điểm bão hòa cực đại.",
+    "figure": "mapping",
+    "concept": "Tạo hai mẫu nhỏ có trung vị bằng nhau dương rồi thử trường hợp hai trung vị bằng không.",
+    "task": "Xét trung vị m₁ {target} m₂ = 0 cho hai vùng tối.",
+    "practice": "Trình bày thứ tự kiểm: Chọn vùng → Tính trung vị → Đối chiếu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4d6247ca1ac7e01ad3715805976e377ca2ea80a3c5eee449ba3b12ed41b9589e",
+    "v1.png": "d49f4db1075f47f2885071485bb64decb924e4933de10cbbe10e43ac38a4a2ab",
+    "R.png": "4a99403dd6f26ca88cead81156cbd6a4650ac001f230c7ad112fd68f21889f0a",
+    "M.png": "144b1339672afe07261e347da3bcc2203ab4b79ab3b6dc11578b58d524e8f318",
+    "common_canvas.png": "83b4f9cf26d09521287ee5f500491bca62a65b7e12518f6900190cd8aef6f8fe",
+    "target_alpha_v0.png": "d6511cd3e814c485c50b1e183b7f1f2bee7b37ee372fa6b1d12cf9a1f1566713",
+    "target_alpha_v1.png": "869dead54a0c9e4ea26145c792ec18fd83de1a378718cc4f17cc09014bf0cff7",
+    "transcript_v0.txt": "6f43de74e1369be10b8b6cf3c6ac963e5f8a80797f64dca4dc34332100d2815c",
+    "transcript_v1.txt": "476e3c599cc9f45a024b6d8bbaf9a4dc6afce427b895d0a6041e1a021ada254a"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F047",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    47,
+    124,
+    431,
+    508
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

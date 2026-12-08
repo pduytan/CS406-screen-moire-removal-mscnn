@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-028",
+    "reservation_id": "VAL-028",
+    "source_family_id": "cs406-val40-v1:F028",
+    "source_content_id": "cs406-val40-v1:C028",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "Số phiếu n {target} 16",
+    "presentation": "table",
+    "palette": "light_warm",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 28,
+    "content": {
+      "intro": "Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ.",
+      "task": "Số phiếu n {target} 16",
+      "analysis": "Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh.",
+      "detail": "Ghi số phiếu ban đầu và số hợp lệ theo nhóm. Cỡ mẫu sau lọc dùng để giải thích độ ổn định khi so tỷ lệ.",
+      "data": [
+        [
+          "A",
+          "15 phiếu",
+          "Điểm gần"
+        ],
+        [
+          "B",
+          "16 phiếu",
+          "Điểm giữa"
+        ],
+        [
+          "C",
+          "17 phiếu",
+          "Điểm xa"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      587,
+      33,
+      971,
+      417
+    ],
+    "roi_bbox": [
+      763,
+      207,
+      796,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      174,
+      209,
+      210
+    ],
+    "coverage": 0.446474609375,
+    "target_anchor": {
+      "x": 772,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nBảng chọn nhóm quan sát có đủ mẫu\nTừng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n15 phiếu\nĐiểm gần\nB\n16 phiếu\nĐiểm giữa\nC\n17 phiếu\nĐiểm xa\nÔ cần đọc\nSố phiếu n {target} 16\nViệc cần làm\nĐếm nhóm được nhận và giải thích tình\nhuống đúng 16. Nếu có phiếu thiếu mã, chỉ\nđếm các phiếu đã xác minh.\nĐối chiếu phép đo hoặc bản ghi\nGhi số phiếu ban đầu và số hợp lệ theo nhóm. Cỡ mẫu sau lọc dùng để giải thích độ ổn định\nkhi so tỷ lệ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      587,
+      33,
+      971,
+      417
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng chọn nhóm quan sát có đủ mẫu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        641,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1162,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15 phiếu",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        237,
+        247,
+        322,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm gần",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        419,
+        247,
+        514,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16 phiếu",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        237,
+        285,
+        322,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm giữa",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        419,
+        285,
+        521,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "17 phiếu",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        323,
+        322,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm xa",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        419,
+        323,
+        501,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        632,
+        176,
+        739,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Số phiếu n ",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        632,
+        213,
+        762,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 16",
+      "x": 788,
+      "baseline_y": 233,
+      "bbox": [
+        798,
+        215,
+        827,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đếm nhóm được nhận và giải thích tình",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        631,
+        309,
+        1137,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "huống đúng 16. Nếu có phiếu thiếu mã, chỉ",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        633,
+        344,
+        1188,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đếm các phiếu đã xác minh.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        379,
+        993,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi số phiếu ban đầu và số hợp lệ theo nhóm. Cỡ mẫu sau lọc dùng để giải thích độ ổn định",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        46,
+        465,
+        1194,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi so tỷ lệ.",
+      "x": 45,
+      "baseline_y": 521,
+      "bbox": [
+        47,
+        501,
+        187,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

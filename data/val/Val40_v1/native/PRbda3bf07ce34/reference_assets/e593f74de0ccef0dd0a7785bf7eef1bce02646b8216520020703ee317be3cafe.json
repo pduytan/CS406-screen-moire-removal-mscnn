@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-006",
+    "reservation_id": "VAL-006",
+    "source_family_id": "cs406-val40-v1:F006",
+    "source_content_id": "cs406-val40-v1:C006",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Lời chú thích dưới bản đồ truyện dân gian",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh.",
+    "target_values": [
+      "dao",
+      "dạo"
+    ],
+    "target_slot": "Từ cần tìm là “{target}”.",
+    "presentation": "prose_slide",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 6,
+    "content": {
+      "intro": "Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép.",
+      "task": "Từ cần tìm là “{target}”.",
+      "analysis": "Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh.",
+      "detail": "Một mục có thể xuất hiện ở nhiều bản chép. Lưu mã bản và số trang cạnh chú thích để kiểm lại nguồn.",
+      "data": [
+        [
+          "B03",
+          "Bản chép xanh",
+          "Trang 9"
+        ],
+        [
+          "B12",
+          "Bản chép đỏ",
+          "Trang 24"
+        ],
+        [
+          "B16",
+          "Bản chép nâu",
+          "Trang 31"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      698,
+      208,
+      1082,
+      592
+    ],
+    "roi_bbox": [
+      852,
+      375,
+      929,
+      425
+    ],
+    "roi_xyxy_in_crop": [
+      154,
+      167,
+      231,
+      217
+    ],
+    "coverage": 0.4429752604166667,
+    "target_anchor": {
+      "x": 861,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nLời chú thích dưới bản đồ truyện dân gian\nKho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nB03\nBản chép xanh\nTrang 9\nB12\nBản chép đỏ\nTrang 24\nB16\nBản chép nâu\nTrang 31\nViệc cần làm\nĐọc từ trong phiếu trước rồi so với danh\nmục theo thứ tự trang. Ghi câu đầy đủ\nvào phần giải nghĩa khi đủ ngữ cảnh.\nDữ kiện của bài\nTừ cần tìm là “{target}”.\nĐối chiếu phép đo hoặc bản ghi\nMột mục có thể xuất hiện ở nhiều bản chép. Lưu mã bản và số trang cạnh chú thích để kiểm\nlại nguồn.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      698,
+      208,
+      1082,
+      592
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lời chú thích dưới bản đồ truyện dân gian",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        709,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1049,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B03",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        90,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản chép xanh",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        248,
+        385,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 9",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        440,
+        249,
+        517,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B12",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        89,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản chép đỏ",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        286,
+        362,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 24",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        440,
+        287,
+        530,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B16",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        90,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản chép nâu",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        238,
+        324,
+        373,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 31",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        440,
+        325,
+        529,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc từ trong phiếu trước rồi so với danh",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        677,
+        204,
+        1192,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mục theo thứ tự trang. Ghi câu đầy đủ",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        679,
+        239,
+        1169,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "vào phần giải nghĩa khi đủ ngữ cảnh.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        677,
+        274,
+        1152,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        679,
+        350,
+        847,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ cần tìm là “",
+      "x": 677,
+      "baseline_y": 409,
+      "bbox": [
+        676,
+        389,
+        859,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 921,
+      "baseline_y": 409,
+      "bbox": [
+        923,
+        391,
+        940,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 459,
+      "bbox": [
+        45,
+        440,
+        392,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Một mục có thể xuất hiện ở nhiều bản chép. Lưu mã bản và số trang cạnh chú thích để kiểm",
+      "x": 45,
+      "baseline_y": 494,
+      "bbox": [
+        47,
+        473,
+        1204,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại nguồn.",
+      "x": 45,
+      "baseline_y": 528,
+      "bbox": [
+        47,
+        508,
+        167,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Giữ khung nếu tỷ số lóa L {target} 0,18.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 9,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "c7655617bb2d1402aed88fa1abbb3e0d550aa93af9f6e49903b9fdb9da624cba"
+    },
+    "content": {
+      "intro": "Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung.",
+      "task": "Giữ khung nếu tỷ số lóa L {target} 0,18.",
+      "analysis": "Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước.",
+      "data": [
+        [
+          "A",
+          "0,14",
+          "Khung 17"
+        ],
+        [
+          "B",
+          "0,18",
+          "Khung 21"
+        ],
+        [
+          "C",
+          "0,21",
+          "Khung 25"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-061",
+    "reservation_id": "TEST-061",
+    "source_line": 61,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F061",
+    "source_content_id": "cs406-test100-v1:C061",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Giữ khung nếu tỷ số lóa L {target} 0,18.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "math_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Điều kiện chèn lại khung tiêu bản rung sáng",
+      "Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung.",
+      "Giữ khung nếu tỷ số lóa L {target} 0,18.",
+      "Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước.",
+      "A, 0,14, Khung 17",
+      "B, 0,18, Khung 21",
+      "C, 0,21, Khung 25"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Điều kiện chèn lại khung tiêu bản rung sáng\nKỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung.\nGiữ khung nếu tỷ số lóa L < 0,18.\nTừ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước.\nA, 0,14, Khung 17\nB, 0,18, Khung 21\nC, 0,21, Khung 25",
+      "v1": "Điều kiện chèn lại khung tiêu bản rung sáng\nKỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung.\nGiữ khung nếu tỷ số lóa L ≤ 0,18.\nTừ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước.\nA, 0,14, Khung 17\nB, 0,18, Khung 21\nC, 0,21, Khung 25"
+    },
+    "source_review": {
+      "pair_id": "TEST-061",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để quyết định có chèn lại khung tiêu bản bị rung sáng. Đã đối chiếu với P085 (Giữ thành phần liên thông đủ lớn), VAL-026 (Rà khoảng trống giữa tiêu đề và chú thích), TEST-062 (Giữ màu mực trong ranh dải hiệu chỉnh).",
+      "nearest": {
+        "train": {
+          "pair_id": "P085",
+          "score": 0.034015,
+          "title": "Giữ thành phần liên thông đủ lớn",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ thành phần liên thông đủ lớn Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông. Tìm thành phần Đếm pixel Giữ vùng Dữ kiện cần phân tích Giữ vùng khi diện tích A {target} 32 px². Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các n"
+        },
+        "val": {
+          "pair_id": "VAL-026",
+          "score": 0.035477,
+          "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+        },
+        "test": {
+          "pair_id": "TEST-062",
+          "score": 0.042828,
+          "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+          "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P085",
+            "score": 0.034015,
+            "title": "Giữ thành phần liên thông đủ lớn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ thành phần liên thông đủ lớn Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông. Tìm thành phần Đếm pixel Giữ vùng Dữ kiện cần phân tích Giữ vùng khi diện tích A {target} 32 px². Mỗi vùng trong bảng đã có một nhãn thành phần. Đếm cả pixel thuộc vùng, giữ quy ước liên thông cố định giữa hai lần. Sau khi đếm, mới áp dụng điều kiện diện tích để chọn các n"
+          },
+          {
+            "pair_id": "P098",
+            "score": 0.032215,
+            "title": "Kiểm hai chỉ số trong deque",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm hai chỉ số trong deque Deque vòng cần thêm số phần tử hoặc cờ trạng thái để phân biệt đầy và rỗng. def advance(index, capacity): return (index + 1) % capacity Đọc head/tail Xét biểu thức Kiểm trạng thái Thử (3,3), (0,0), (3,0), ghi ba kết quả và giải thích điều kiện này một mình chưa cho kích thước deque. Xét head {target} tail = 0 với hai chỉ số nguyên. Hai chỉ số nằm trong bộ đệm"
+          },
+          {
+            "pair_id": "P056",
+            "score": 0.0315,
+            "title": "Thông lượng ghi bộ đệm tuyến tính",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thông lượng ghi bộ đệm tuyến tính Thông lượng trung bình dùng lượng dữ liệu hoàn thành chia thời gian, kể cả khoảng nghỉ giữa các lần ghi. Gửi chunk Ghi đệm Xả Tính thời gian ghi 120 MB và giải thích vì sao kích thước chunk khác có thể thay đổi thời gian đo. Dữ kiện cần phân tích Thông lượng duy trì là {target} MB/s. Nếu có bộ đệm, đo từ lúc ghi yêu cầu đầu đến khi phần cuối thực sự đượ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-026",
+            "score": 0.035477,
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.033611,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-029",
+            "score": 0.031889,
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-062",
+            "score": 0.042828,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          },
+          {
+            "pair_id": "TEST-074",
+            "score": 0.039773,
+            "title": "Điều kiện chọn lát cắt trong không gian bậc thang",
+            "text_preview": "Điều kiện chọn lát cắt trong không gian bậc thang Ba khối bậc có cao độ đo từ cùng mặt phẳng. Thẻ chọn lát theo cao độ của mốc giữa ô. Giữ lát nếu cao độ h {target} 13 đơn vị. Dùng bảng quyết định tập lát nào được giữ. Lần lượt tính số ô của các lát đã chọn và ghi ca tại biên. Lát A, 11, 8 ô Lát B, 13, 10 ô Lát C, 15, 14 ô"
+          },
+          {
+            "pair_id": "TEST-071",
+            "score": 0.035434,
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "text_preview": "Giới hạn độ sâu cảm biến đo bước cánh Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp. Chọn mức nếu chiều sâu d {target} 17 cm. Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá. A, 16 cm, Mốc trái B, 17 cm, Mốc giữa C, 18 cm, Mốc phải"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 9,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "c7655617bb2d1402aed88fa1abbb3e0d550aa93af9f6e49903b9fdb9da624cba"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      186,
+      66,
+      570,
+      450
+    ],
+    "roi_bbox": [
+      363,
+      241,
+      393,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      175,
+      207,
+      209
+    ],
+    "coverage": 0.4879958767361111,
+    "target_anchor": {
+      "x": 372,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "c7655617bb2d1402aed88fa1abbb3e0d550aa93af9f6e49903b9fdb9da624cba"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nĐiều kiện chèn lại khung tiêu bản rung sáng\nKỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số\npixel trong ba khung.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n0,14\nKhung 17\nB\n0,18\nKhung 21\nC\n0,21\nKhung 25\nĐọc các mốc trong bảng\nA\nB\nC\nĐiều kiện hoặc biểu thức\nGiữ khung nếu tỷ số lóa L {target} 0,18.\nViệc cần làm\nTừ bảng tỷ số xác định khung được giữ và\ngiải thích ca biên. Kiểm lại nếu cửa đo\nthay kích thước.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      186,
+      66,
+      570,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Điều kiện chèn lại khung tiêu bản rung sáng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        750,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1223,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "pixel trong ba khung.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        145,
+        299,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        651,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0,14",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        281,
+        867,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 17",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        281,
+        1123,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        650,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0,18",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        319,
+        867,
+        337
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 21",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        319,
+        1122,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        650,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0,21",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        866,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung 25",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        357,
+        1122,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 631,
+      "baseline_y": 427,
+      "bbox": [
+        631,
+        408,
+        896,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 663,
+      "baseline_y": 465,
+      "bbox": [
+        663,
+        451,
+        676,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 937,
+      "baseline_y": 531,
+      "bbox": [
+        938,
+        517,
+        949,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1156,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        319,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ khung nếu tỷ số lóa L ",
+      "x": 45,
+      "baseline_y": 264,
+      "bbox": [
+        46,
+        244,
+        364,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 0,18.",
+      "x": 384,
+      "baseline_y": 264,
+      "bbox": [
+        393,
+        246,
+        454,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ bảng tỷ số xác định khung được giữ và",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        341,
+        583,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giải thích ca biên. Kiểm lại nếu cửa đo",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        375,
+        534,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thay kích thước.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        45,
+        411,
+        248,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

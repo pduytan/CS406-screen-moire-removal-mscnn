@@ -1,0 +1,526 @@
+{
+  "pair_id": "P004",
+  "pair_revision": 1,
+  "source_family_id": "cs406-pilot40-contextual:F004",
+  "source_content_id": "cs406-pilot40-contextual:C004",
+  "title": "Sổ tay đọc một dòng ký hiệu",
+  "topic": "Ghi chép và phân loại ký hiệu đại số",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "mint_algebra_notebook",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 242,
+    "baseline_y": 420,
+    "align": "left"
+  },
+  "transcript_template": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSổ tay đọc một dòng ký hiệu\nTrang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa\ngán giá trị số và chưa thực hiện phép tính.\n01 · Ghi chép nguyên dòng\nQuan sát phần ký hiệu nằm giữa hai chữ. Dòng được\nchép lại đúng như xuất hiện trên tài liệu nguồn.\nDòng được chép: a {target}b\n02 · Đọc theo ngữ cảnh\nCùng một trang ghi chép có thể chứa biểu thức hoặc\nquan hệ. Chỉ xác định vai trò của dòng sau khi biết mục\nđích của người viết.\nBa câu hỏi khi chép lại\nKý hiệu nào đang có?\nĐọc cả nét ngắn và giữ đúng bản ghi.\nThông tin nào còn thiếu?\nTìm định nghĩa trước khi diễn giải.\nCó giữ đúng bản ghi?\nChưa chắc thì đánh dấu cần rà lại.\nGhi chú: trang minh họa không kèm đáp án, phép tính đã giải hoặc kết quả chỉ đúng với một cách đọc ký\nhiệu.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P004/v0.png",
+      "transcript_path": "pairs/P004/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        242,
+        413,
+        249,
+        415
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P004/v1.png",
+      "transcript_path": "pairs/P004/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        244,
+        411,
+        257,
+        417
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    242,
+    411,
+    257,
+    417
+  ],
+  "roi_bbox": [
+    232,
+    401,
+    267,
+    427
+  ],
+  "roi_path": "pairs/P004/R.png",
+  "delta_mask_path": "pairs/P004/M.png",
+  "common_runs": [
+    {
+      "text": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 48,
+      "baseline_y": 36,
+      "bbox": [
+        49,
+        21,
+        424,
+        39
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Sổ tay đọc một dòng ký hiệu",
+      "x": 48,
+      "baseline_y": 87,
+      "bbox": [
+        50,
+        57,
+        538,
+        94
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Trang sổ tay lưu một dòng ký hiệu trước khi phân loại. Các chữ a và b là tên đại lượng; chưa",
+      "x": 48,
+      "baseline_y": 154,
+      "bbox": [
+        47,
+        132,
+        1162,
+        159
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "gán giá trị số và chưa thực hiện phép tính.",
+      "x": 48,
+      "baseline_y": 186,
+      "bbox": [
+        49,
+        165,
+        559,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "01 · Ghi chép nguyên dòng",
+      "x": 48,
+      "baseline_y": 259,
+      "bbox": [
+        49,
+        238,
+        396,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Quan sát phần ký hiệu nằm giữa hai chữ. Dòng được",
+      "x": 48,
+      "baseline_y": 300,
+      "bbox": [
+        49,
+        277,
+        723,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chép lại đúng như xuất hiện trên tài liệu nguồn.",
+      "x": 48,
+      "baseline_y": 335,
+      "bbox": [
+        49,
+        314,
+        658,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "b",
+      "x": 273,
+      "baseline_y": 420,
+      "bbox": [
+        274,
+        405,
+        285,
+        420
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "02 · Đọc theo ngữ cảnh",
+      "x": 48,
+      "baseline_y": 489,
+      "bbox": [
+        49,
+        468,
+        348,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Cùng một trang ghi chép có thể chứa biểu thức hoặc",
+      "x": 48,
+      "baseline_y": 530,
+      "bbox": [
+        49,
+        508,
+        682,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "quan hệ. Chỉ xác định vai trò của dòng sau khi biết mục",
+      "x": 48,
+      "baseline_y": 562,
+      "bbox": [
+        49,
+        541,
+        723,
+        567
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đích của người viết.",
+      "x": 48,
+      "baseline_y": 594,
+      "bbox": [
+        49,
+        573,
+        283,
+        599
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Ba câu hỏi khi chép lại",
+      "x": 795,
+      "baseline_y": 259,
+      "bbox": [
+        797,
+        238,
+        1083,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ký hiệu nào đang có?",
+      "x": 795,
+      "baseline_y": 310,
+      "bbox": [
+        797,
+        291,
+        1054,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Đọc cả nét ngắn và giữ đúng bản ghi.",
+      "x": 795,
+      "baseline_y": 345,
+      "bbox": [
+        795,
+        325,
+        1206,
+        350
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thông tin nào còn thiếu?",
+      "x": 795,
+      "baseline_y": 423,
+      "bbox": [
+        794,
+        402,
+        1094,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Tìm định nghĩa trước khi diễn giải.",
+      "x": 795,
+      "baseline_y": 458,
+      "bbox": [
+        794,
+        439,
+        1168,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Có giữ đúng bản ghi?",
+      "x": 795,
+      "baseline_y": 536,
+      "bbox": [
+        796,
+        516,
+        1050,
+        541
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Chưa chắc thì đánh dấu cần rà lại.",
+      "x": 795,
+      "baseline_y": 571,
+      "bbox": [
+        796,
+        551,
+        1167,
+        576
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi chú: trang minh họa không kèm đáp án, phép tính đã giải hoặc kết quả chỉ đúng với một cách đọc ký",
+      "x": 48,
+      "baseline_y": 664,
+      "bbox": [
+        49,
+        645,
+        1204,
+        669
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hiệu.",
+      "x": 48,
+      "baseline_y": 692,
+      "bbox": [
+        50,
+        674,
+        101,
+        697
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        21,
+        424,
+        39
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        50,
+        57,
+        538,
+        94
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        47,
+        132,
+        1162,
+        191
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        238,
+        396,
+        264
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        277,
+        723,
+        340
+      ]
+    },
+    {
+      "type": "math",
+      "bbox": [
+        49,
+        400,
+        285,
+        424
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        468,
+        348,
+        494
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        508,
+        723,
+        599
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        797,
+        238,
+        1083,
+        264
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        797,
+        291,
+        1054,
+        315
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        795,
+        325,
+        1206,
+        350
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        794,
+        402,
+        1094,
+        428
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        794,
+        439,
+        1168,
+        463
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        796,
+        516,
+        1050,
+        541
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        796,
+        551,
+        1167,
+        576
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        645,
+        1204,
+        697
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": null,
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P004/scene.json",
+    "notes": "Fixed original educational content. Diagrams authored as deterministic Pillow primitives, CC0-1.0. No solved answer, physical bound or solution shading determines the target. Family relationship reviewed against P001 and the other three original scenes; no related family declared."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P004/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P004/target_alpha_v0.png",
+        "sources/P004/target_alpha_v1.png"
+      ],
+      "target_color": "#263747"
+    },
+    "cs406.partC": {
+      "pair_id": "P004",
+      "layout_coverage": 0.3615310329861111,
+      "coverage_method": "union of measured paragraph/table/figure content blocks; excludes background and decorative borders",
+      "word_count": 184,
+      "drawn_text_runs": 22,
+      "table_cells": 0,
+      "target_font_px": 20,
+      "body_font_px": [
+        22,
+        24,
+        26
+      ],
+      "title_font_px": 34,
+      "M_pixels": 66,
+      "R_bbox": [
+        232,
+        401,
+        267,
+        427
+      ]
+    }
+  }
+}

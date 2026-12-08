@@ -1,0 +1,661 @@
+{
+  "pair_id": "P099",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 229,
+    "baseline_y": 330,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      230,
+      320,
+      239,
+      323
+    ],
+    [
+      232,
+      315,
+      253,
+      325
+    ]
+  ],
+  "allowed_target_bbox": [
+    230,
+    315,
+    253,
+    325
+  ],
+  "roi_bbox": [
+    220,
+    305,
+    263,
+    335
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSo hai mức khóa đệ quy\nMức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa.\nĐọc trace\nĐếm mức\nChọn thao tác\nĐiền bảng với (1,1), (0,0), (2,1), rồi ghi riêng\nmutex nào cần thao tác nhả.\nDữ kiện cần phân tích\nXét mức khóa r {target} s = 0 của hai mutex cùng loại.\nTính kết quả biểu thức cho từng hàng rồi ghi mức\nvà luồng sở hữu trước khi đề xuất thao tác nhả.\nHãy thử một trace ngắn có hai lần khóa đệ quy\ntrên cùng mutex, sau đó nhả một lần và kiểm\nmức còn lại.\nCa\nMutex r\nMutex s\nA\n1\n1\nB\n0\n0\nC\n2\n1\nMức giữ được suy ra từ trace của cùng\nluồng sở hữu. Mỗi lần khóa tăng một, mỗi\nlần nhả hợp lệ giảm một. Hai mutex đều ở\nmức 1 vẫn còn được giữ dù hai mức bằng\nnhau.\nTrình bày thứ tự kiểm: Đọc trace → Đếm\nmức → Chọn thao tác.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        998,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        193,
+        589,
+        243
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        270,
+        645,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        356,
+        651,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        297,
+        1224,
+        437
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        463,
+        1195,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "So hai mức khóa đệ quy",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        42,
+        446,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        998,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc trace",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        136,
+        122,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm mức",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        259,
+        134,
+        346,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn thao tác",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        135,
+        608,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        193,
+        589,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mutex nào cần thao tác nhả.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        223,
+        390,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét mức khóa r ",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        31,
+        310,
+        222,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " s = 0 của hai mutex cùng loại.",
+      "x": 256,
+      "baseline_y": 330,
+      "bbox": [
+        265,
+        310,
+        645,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tính kết quả biểu thức cho từng hàng rồi ghi mức",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        30,
+        356,
+        651,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và luồng sở hữu trước khi đề xuất thao tác nhả.",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        31,
+        387,
+        624,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hãy thử một trace ngắn có hai lần khóa đệ quy",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        33,
+        416,
+        620,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trên cùng mutex, sau đó nhả một lần và kiểm",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        31,
+        446,
+        602,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mức còn lại.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        33,
+        477,
+        181,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        726,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mutex r",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        135,
+        964,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mutex s",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        135,
+        1151,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        898,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1075,
+        173,
+        1084,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        898,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1075,
+        249,
+        1084,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức giữ được suy ra từ trace của cùng",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        697,
+        297,
+        1175,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "luồng sở hữu. Mỗi lần khóa tăng một, mỗi",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        325,
+        1213,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lần nhả hợp lệ giảm một. Hai mutex đều ở",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        697,
+        357,
+        1224,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mức 1 vẫn còn được giữ dù hai mức bằng",
+      "x": 695,
+      "baseline_y": 407,
+      "bbox": [
+        697,
+        385,
+        1213,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhau.",
+      "x": 695,
+      "baseline_y": 437,
+      "bbox": [
+        697,
+        418,
+        764,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc trace → Đếm",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        694,
+        463,
+        1195,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mức → Chọn thao tác.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        697,
+        494,
+        967,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5021853298611111,
+    "coverage_70_80": false,
+    "M_pixels": 141,
+    "R_pixels": 1290,
+    "visible_word_count": 187,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      385,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc trace",
+      "Đếm mức",
+      "Chọn thao tác"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "Mutex r",
+        "Mutex s"
+      ],
+      "rows": [
+        [
+          "A",
+          "1",
+          "1"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    "analysis": "Mức giữ được suy ra từ trace của cùng luồng sở hữu. Mỗi lần khóa tăng một, mỗi lần nhả hợp lệ giảm một. Hai mutex đều ở mức 1 vẫn còn được giữ dù hai mức bằng nhau.",
+    "detail": "Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác nhả. Hãy thử một trace ngắn có hai lần khóa đệ quy trên cùng mutex, sau đó nhả một lần và kiểm mức còn lại.",
+    "intro": "Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa.",
+    "figure": "mapping",
+    "concept": "Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả.",
+    "task": "Xét mức khóa r {target} s = 0 của hai mutex cùng loại.",
+    "practice": "Trình bày thứ tự kiểm: Đọc trace → Đếm mức → Chọn thao tác."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "55c0836c96e6e9b0187d6fceca9d4cfa81f453fd89156b33fe760985ec80e8ec",
+    "v1.png": "d503c323d0e6cf4ec718c369b01bff6a91ab9aa1d803abeeafb20b926834585a",
+    "R.png": "e408c10201bde016eecd6451ebbdf9a8249c3ba0fbc924e80a3c277a7cdba264",
+    "M.png": "9bc700185a58d32a65b7f24dc3a1b32350d3348b38dd3eddc276f6933382a978",
+    "common_canvas.png": "8579ee53685f987fd53bd964a72951076325c5c4334d8f61cb0912212e5cab89",
+    "target_alpha_v0.png": "8c5ba675e3328d85f2551dff38812f1e8c9c44695dc0d664fa0496e90358172a",
+    "target_alpha_v1.png": "53ecce1687f71ccca01912d8e0425f22f3888913737024772fae5076e34212ea",
+    "transcript_v0.txt": "ff305b8fdb31ca2f61abebd8b9bcdce3fa1d3d952c29ab5d7321fcf6266783be",
+    "transcript_v1.txt": "2a6874f217a16eade9c7d17b8777b8eb87776989beeb8ccdfdf65ee4a756e3a0"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F099",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    49,
+    128,
+    433,
+    512
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

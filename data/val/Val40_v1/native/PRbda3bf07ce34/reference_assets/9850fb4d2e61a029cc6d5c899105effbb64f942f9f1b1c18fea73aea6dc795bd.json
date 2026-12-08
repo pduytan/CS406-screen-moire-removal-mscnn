@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-002",
+    "reservation_id": "VAL-002",
+    "source_family_id": "cs406-val40-v1:F002",
+    "source_content_id": "cs406-val40-v1:C002",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Nhãn mẫu ống mao dẫn",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định.",
+    "target_values": [
+      "ngon",
+      "ngọn"
+    ],
+    "target_slot": "Tem hiện tại ghi “{target}”.",
+    "presentation": "prose_slide",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 2,
+    "content": {
+      "intro": "Hai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử.",
+      "task": "Tem hiện tại ghi “{target}”.",
+      "analysis": "Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định.",
+      "detail": "Nếu một tem đổi vị trí, giữ mã khay và thời điểm phát hiện để rà lịch sử. Bài tập yêu cầu chép đúng tem nhìn thấy.",
+      "data": [
+        [
+          "A1",
+          "Ống hẹp",
+          "18 mm"
+        ],
+        [
+          "B1",
+          "Ống rộng",
+          "11 mm"
+        ],
+        [
+          "R1",
+          "Ống rỗng",
+          "Mốc đáy"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      742,
+      207,
+      1126,
+      591
+    ],
+    "roi_bbox": [
+      893,
+      380,
+      975,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      151,
+      173,
+      233,
+      212
+    ],
+    "coverage": 0.4398101128472222,
+    "target_anchor": {
+      "x": 901,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nNhãn mẫu ống mao dẫn\nHai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA1\nỐng hẹp\n18 mm\nB1\nỐng rộng\n11 mm\nR1\nỐng rỗng\nMốc đáy\nViệc cần làm\nĐối chiếu nhãn với cột mã ống trước khi\nso độ cao cột nước. Số đo được ghi ngay\nsau khi mực ổn định.\nDữ kiện của bài\nTem hiện tại ghi “{target}”.\nĐối chiếu phép đo hoặc bản ghi\nNếu một tem đổi vị trí, giữ mã khay và thời điểm phát hiện để rà lịch sử. Bài tập yêu cầu chép\nđúng tem nhìn thấy.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      742,
+      207,
+      1126,
+      591
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn mẫu ống mao dẫn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        427,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1005,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A1",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        76,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống hẹp",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        243,
+        322,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 mm",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        443,
+        249,
+        510,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B1",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        76,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống rộng",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        281,
+        329,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11 mm",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        443,
+        287,
+        510,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "R1",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        76,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống rỗng",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        238,
+        319,
+        329,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc đáy",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        323,
+        524,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đối chiếu nhãn với cột mã ống trước khi",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        677,
+        204,
+        1188,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "so độ cao cột nước. Số đo được ghi ngay",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        678,
+        239,
+        1201,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "sau khi mực ổn định.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        678,
+        273,
+        942,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        679,
+        350,
+        847,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tem hiện tại ghi “",
+      "x": 677,
+      "baseline_y": 404,
+      "bbox": [
+        676,
+        384,
+        899,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 966,
+      "baseline_y": 404,
+      "bbox": [
+        968,
+        386,
+        985,
+        404
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 459,
+      "bbox": [
+        45,
+        440,
+        392,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu một tem đổi vị trí, giữ mã khay và thời điểm phát hiện để rà lịch sử. Bài tập yêu cầu chép",
+      "x": 45,
+      "baseline_y": 494,
+      "bbox": [
+        47,
+        473,
+        1221,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng tem nhìn thấy.",
+      "x": 45,
+      "baseline_y": 528,
+      "bbox": [
+        46,
+        508,
+        299,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

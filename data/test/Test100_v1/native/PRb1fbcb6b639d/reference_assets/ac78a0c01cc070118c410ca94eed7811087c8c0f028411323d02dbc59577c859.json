@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Từ kích âm trong phép thử ống cộng hưởng",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ đọc vào đầu ống là “{target}”.",
+    "target_values": [
+      "ham",
+      "hàm"
+    ],
+    "learning_goal": "Giữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 23,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "989074f1b0ce92c97466aa3d022e700cf4e5cd16948287ca19c65c72a52c5a32"
+    },
+    "content": {
+      "intro": "Micro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng.",
+      "task": "Từ đọc vào đầu ống là “{target}”.",
+      "analysis": "Giữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống.",
+      "data": [
+        [
+          "Gốc",
+          "Không qua ống",
+          "Mức tham chiếu"
+        ],
+        [
+          "Ống A",
+          "12 cm",
+          "Micro cuối ống"
+        ],
+        [
+          "Ống B",
+          "21 cm",
+          "Micro cuối ống"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-014",
+    "reservation_id": "TEST-014",
+    "source_line": 14,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F014",
+    "source_content_id": "cs406-test100-v1:C014",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Từ đọc vào đầu ống là “{target}”.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Từ kích âm trong phép thử ống cộng hưởng",
+      "Micro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng.",
+      "Từ đọc vào đầu ống là “{target}”.",
+      "Giữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống.",
+      "Gốc, Không qua ống, Mức tham chiếu",
+      "Ống A, 12 cm, Micro cuối ống",
+      "Ống B, 21 cm, Micro cuối ống"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Từ kích âm trong phép thử ống cộng hưởng\nMicro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng.\nTừ đọc vào đầu ống là “ham”.\nGiữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống.\nGốc, Không qua ống, Mức tham chiếu\nỐng A, 12 cm, Micro cuối ống\nỐng B, 21 cm, Micro cuối ống",
+      "v1": "Từ kích âm trong phép thử ống cộng hưởng\nMicro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng hưởng chứ không do tăng âm lượng.\nTừ đọc vào đầu ống là “hàm”.\nGiữ cùng khoảng cách đến micro khi lặp lại. Ghi tần số đỉnh và tách bản đọc gốc khỏi tín hiệu qua ống.\nGốc, Không qua ống, Mức tham chiếu\nỐng A, 12 cm, Micro cuối ống\nỐng B, 21 cm, Micro cuối ống"
+    },
+    "source_review": {
+      "pair_id": "TEST-014",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc dữ liệu tần số của một từ kích âm qua hai ống cộng hưởng. Đã đối chiếu với P124 (Chọn ô phổ có tín hiệu nổi), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-028 (Hệ số giảm của đèn qua tấm lọc). Đã thay bài tem ống đo cột khí sau khi đọc VAL-002. Bản hiện tại đo cộng hưởng âm theo hai chiều dài, với tín hiệu âm gốc làm đối chứng.",
+      "nearest": {
+        "train": {
+          "pair_id": "P124",
+          "score": 0.037685,
+          "title": "Chọn ô phổ có tín hiệu nổi",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+        },
+        "val": {
+          "pair_id": "VAL-033",
+          "score": 0.032109,
+          "title": "Cân đối hai tải đặt trên cầu cân",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+        },
+        "test": {
+          "pair_id": "TEST-028",
+          "score": 0.039369,
+          "title": "Hệ số giảm của đèn qua tấm lọc",
+          "text_preview": "Hệ số giảm của đèn qua tấm lọc Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản. Hệ số suy giảm là {target}. Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo. Không tấm, 484 lux, Tham chiếu Có tấm, Cần tính, Vị trí cũ Tối, 0 lux, Đối chứng"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P124",
+            "score": 0.037685,
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+          },
+          {
+            "pair_id": "P109",
+            "score": 0.035725,
+            "title": "Dấu trong nhãn văn bản nhỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Dấu trong nhãn văn bản nhỏ Tăng độ phóng đại giúp thấy dấu nhưng có thể làm thay cảm nhận về viền nét nếu dùng nội suy. Mở ảnh Phóng đại Ghi độ chắc So hai cách phóng đại, chép từ rồi đánh dấu mức chắc chắn mà không tham chiếu đáp án. Dữ kiện cần phân tích Nhãn phải chép nguyên là “{target}”. Phải đọc đúng nét chữ của vùng trên ảnh. Một lần phóng to có thể làm lộ dấu thanh rõ hơn nhưng "
+          },
+          {
+            "pair_id": "P070",
+            "score": 0.033709,
+            "title": "Quy tắc nối dòng trong lời thoại",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Quy tắc nối dòng trong lời thoại Xuống dòng trên màn hình có thể do bố cục chứ không biểu diễn hết câu. Dấu tiếng Việt vẫn thuộc về chữ. from unicodedata import normalize def join_line(a, b): return normalize('NFC', a + ' ' + b) Đọc dòng 1 Đọc dòng 2 Nối NFC Viết hai dòng mô phỏng lời thoại, thử nối dòng và kiểm lại từ cuối bằng so chuỗi NFC. Xuống dòng do chiều rộng trang có thể bỏ khi"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "score": 0.032109,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-005",
+            "score": 0.027049,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-012",
+            "score": 0.0264,
+            "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Suất đặt cọc trong sổ mượn nhạc cụ Chi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một loại nhạc cụ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Đàn gỗ 2 tuần B Sáo 3 tuần C Trống 5 tuần Ô cần đọc {target} nghìn đồng/tuần Việc cần làm Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngà"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-028",
+            "score": 0.039369,
+            "title": "Hệ số giảm của đèn qua tấm lọc",
+            "text_preview": "Hệ số giảm của đèn qua tấm lọc Đồng hồ đọc độ rọi trước tấm lọc là 484 lux. Hệ số là tỷ số giữa độ rọi vào và ra trong mô hình đơn giản. Hệ số suy giảm là {target}. Tính độ rọi sau tấm lọc và diễn giải hệ số lớn biểu thị độ suy giảm thế nào. Giữ cùng khoảng cách đo. Không tấm, 484 lux, Tham chiếu Có tấm, Cần tính, Vị trí cũ Tối, 0 lux, Đối chứng"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.034483,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          },
+          {
+            "pair_id": "TEST-062",
+            "score": 0.033591,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 23,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "989074f1b0ce92c97466aa3d022e700cf4e5cd16948287ca19c65c72a52c5a32"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      805,
+      222,
+      1189,
+      606
+    ],
+    "roi_bbox": [
+      966,
+      396,
+      1028,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      174,
+      223,
+      210
+    ],
+    "coverage": 0.4848871527777778,
+    "target_anchor": {
+      "x": 975,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "989074f1b0ce92c97466aa3d022e700cf4e5cd16948287ca19c65c72a52c5a32"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nTừ kích âm trong phép thử ống cộng hưởng\nMicro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng\nhưởng chứ không do tăng âm lượng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nGốc\nKhông qua ống\nMức tham chiếu\nỐng A\n12 cm\nMicro cuối ống\nỐng B\n21 cm\nMicro cuối ống\nĐọc các mốc trong bảng\nGốc\nỐng A\nỐng B\nViệc cần làm\nGiữ cùng khoảng cách đến micro khi lặp\nlại. Ghi tần số đỉnh và tách bản đọc gốc\nkhỏi tín hiệu qua ống.\nĐiều kiện hoặc biểu thức\nTừ đọc vào đầu ống là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      805,
+      222,
+      1189,
+      606
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Từ kích âm trong phép thử ống cộng hưởng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        735,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Micro đặt ở cuối ống thu một từ có âm mũi cuối. So hai chiều dài ống để nhận ra đỉnh do hộp cộng",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1234,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "hưởng chứ không do tăng âm lượng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        143,
+        478,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gốc",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        279,
+        89,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không qua ống",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        279,
+        387,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức tham chiếu",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        279,
+        599,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống A",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        313,
+        113,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12 cm",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        239,
+        319,
+        298,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Micro cuối ống",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        317,
+        585,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ống B",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        351,
+        112,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "21 cm",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        298,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Micro cuối ống",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        355,
+        585,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gốc",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        78,
+        449,
+        114,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ống A",
+      "x": 317,
+      "baseline_y": 531,
+      "bbox": [
+        318,
+        512,
+        375,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ống B",
+      "x": 557,
+      "baseline_y": 554,
+      "bbox": [
+        558,
+        535,
+        614,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ cùng khoảng cách đến micro khi lặp",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        236,
+        1194,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lại. Ghi tần số đỉnh và tách bản đọc gốc",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        271,
+        1187,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khỏi tín hiệu qua ống.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        955,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        677,
+        368,
+        951,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ đọc vào đầu ống là “",
+      "x": 677,
+      "baseline_y": 422,
+      "bbox": [
+        676,
+        402,
+        973,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1019,
+      "baseline_y": 422,
+      "bbox": [
+        1021,
+        404,
+        1038,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

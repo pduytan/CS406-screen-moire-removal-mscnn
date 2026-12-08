@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Lọc số phiếu chờ xử lý
+Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ.
+Chốt danh sách
+Đếm chờ
+Lọc nhóm
+Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu
+diễn hàng chưa có dữ liệu.
+Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ
+→ Lọc nhóm.
+Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm
+đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt
+trạng thái thiếu và hoãn phân loại thay vì nhập số
+0. Ghi thời điểm lấy danh sách để người khác đối
+chiếu số đếm.
+Nhóm
+n chờ
+Trạng thái dữ
+liệu
+A
+11
+Đủ
+B
+12
+Đủ
+C
+13
+Đủ
+Dữ kiện cần phân tích
+Chọn nhóm khi số phiếu chờ n ≤ 12.
+Đếm các phiếu có trạng thái chờ tại thời
+điểm chốt. Mỗi ID phiếu xuất hiện tối đa
+một lần trong phép đếm của nhóm. Giữ cột
+đã xử lý ở danh sách khác khi tính n.

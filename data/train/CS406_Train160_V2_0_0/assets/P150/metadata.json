@@ -1,0 +1,687 @@
+{
+  "pair_id": "P150",
+  "target_values": [
+    "vẻ",
+    "vẽ"
+  ],
+  "target_anchor": {
+    "x": 1087,
+    "baseline_y": 459,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1087,
+      438,
+      1117,
+      459
+    ],
+    [
+      1087,
+      439,
+      1117,
+      459
+    ]
+  ],
+  "allowed_target_bbox": [
+    1087,
+    438,
+    1117,
+    459
+  ],
+  "roi_bbox": [
+    1077,
+    428,
+    1127,
+    469
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNhập nhãn mô tả hình vẽ\nMột hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ.\nXem từ gốc\nChọn mục\nLưu liên kết\nGắn nhãn minh họa với một khóa từ và một\ncụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính\nmục đã chọn rồi giữ nguyên trong khóa. Kiểm\nký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú\nthích có cỡ chữ nhỏ.\nMột khóa có thể liên kết nhiều hình hoặc phiếu\ntheo từng nghĩa. Lưu mã minh họa độc lập để\nviệc thay hình có thể truy vết được. Khi hiển\nthị danh sách, giữ dấu trong cả khóa lẫn cụm\nví dụ để người đọc đối chiếu ngay trên cùng\nmột hàng.\nTrường\nVí dụ lưu\nDùng để\nTừ gốc\nChuỗi có dấu\nTra mục từ\nCụm ví dụ\nChứa từ gốc\nXem nghĩa\nMã minh họa\nHình hoặc phiếu\nĐối chiếu\nGhi mã Unicode của ký tự mang dấu, kiểm một\nphép đối chiếu đúng từ và một phép chỉ so chữ\ncái gốc.\nDữ kiện cần phân tích\nTừ cần gán nhãn trong từ điển là “{target}”.\nTrình bày thứ tự kiểm: Xem từ gốc → Chọn mục\n→ Lưu liên kết.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        850,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        192,
+        617,
+        333
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        359,
+        617,
+        535
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        296,
+        1248,
+        382
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        404,
+        1137,
+        464
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        484,
+        1246,
+        535
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Nhập nhãn mô tả hình vẽ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        466,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        850,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xem từ gốc",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        134,
+        137,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn mục",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        246,
+        135,
+        335,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu liên kết",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        134,
+        559,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gắn nhãn minh họa với một khóa từ và một",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        32,
+        192,
+        576,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        223,
+        617,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mục đã chọn rồi giữ nguyên trong khóa. Kiểm",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        252,
+        602,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        33,
+        282,
+        592,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thích có cỡ chữ nhỏ.",
+      "x": 31,
+      "baseline_y": 333,
+      "bbox": [
+        31,
+        313,
+        283,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một khóa có thể liên kết nhiều hình hoặc phiếu",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        359,
+        617,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "theo từng nghĩa. Lưu mã minh họa độc lập để",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        31,
+        389,
+        604,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "việc thay hình có thể truy vết được. Khi hiển",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        31,
+        419,
+        586,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thị danh sách, giữ dấu trong cả khóa lẫn cụm",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        31,
+        448,
+        598,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ví dụ để người đọc đối chiếu ngay trên cùng",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        31,
+        479,
+        582,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một hàng.",
+      "x": 31,
+      "baseline_y": 530,
+      "bbox": [
+        33,
+        510,
+        157,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        134,
+        730,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ví dụ lưu",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        847,
+        134,
+        935,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng để",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        133,
+        1137,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ gốc",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        660,
+        171,
+        727,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi có dấu",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        171,
+        976,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tra mục từ",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        172,
+        1160,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cụm ví dụ",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        210,
+        761,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chứa từ gốc",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        209,
+        967,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xem nghĩa",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        210,
+        1158,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã minh họa",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        248,
+        789,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hình hoặc phiếu",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        247,
+        1009,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1051,
+        247,
+        1144,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi mã Unicode của ký tự mang dấu, kiểm một",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        656,
+        296,
+        1244,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phép đối chiếu đúng từ và một phép chỉ so chữ",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        657,
+        327,
+        1248,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cái gốc.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        656,
+        357,
+        750,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 423,
+      "bbox": [
+        657,
+        404,
+        895,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ cần gán nhãn trong từ điển là “",
+      "x": 655,
+      "baseline_y": 459,
+      "bbox": [
+        654,
+        438,
+        1085,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1118,
+      "baseline_y": 459,
+      "bbox": [
+        1120,
+        441,
+        1137,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Xem từ gốc → Chọn mục",
+      "x": 655,
+      "baseline_y": 505,
+      "bbox": [
+        654,
+        484,
+        1246,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Lưu liên kết.",
+      "x": 655,
+      "baseline_y": 535,
+      "bbox": [
+        656,
+        515,
+        836,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5300759548611111,
+    "coverage_70_80": false,
+    "M_pixels": 38,
+    "R_pixels": 2050,
+    "visible_word_count": 223,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      418,
+      423
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Xem từ gốc",
+      "Chọn mục",
+      "Lưu liên kết"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Ví dụ lưu",
+        "Dùng để"
+      ],
+      "rows": [
+        [
+          "Từ gốc",
+          "Chuỗi có dấu",
+          "Tra mục từ"
+        ],
+        [
+          "Cụm ví dụ",
+          "Chứa từ gốc",
+          "Xem nghĩa"
+        ],
+        [
+          "Mã minh họa",
+          "Hình hoặc phiếu",
+          "Đối chiếu"
+        ]
+      ]
+    },
+    "analysis": "Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ.",
+    "detail": "Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. Lưu mã minh họa độc lập để việc thay hình có thể truy vết được. Khi hiển thị danh sách, giữ dấu trong cả khóa lẫn cụm ví dụ để người đọc đối chiếu ngay trên cùng một hàng.",
+    "intro": "Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ.",
+    "figure": "mapping",
+    "concept": "Ghi mã Unicode của ký tự mang dấu, kiểm một phép đối chiếu đúng từ và một phép chỉ so chữ cái gốc.",
+    "task": "Từ cần gán nhãn trong từ điển là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Xem từ gốc → Chọn mục → Lưu liên kết."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "f41de61935dd74c77a52aef63cf43f3a34410c4046910c07eec58873c1de1593",
+    "v1.png": "4c3502aa7aa93552be3d1fb24eef69306600e7d7aa15b7da5002cb89fa6908fd",
+    "R.png": "844c1f128d1bb67b4fd79cc0b06c69ab0e624a9bb5896d78a0b2ffbf4e55bd38",
+    "M.png": "4d3eb20ef5af505e16bf3c2188f906f850c56b4008d9e2350f97fe93a080c66c",
+    "common_canvas.png": "dcd6346835d664fccbdf1eb36499c57e3430c1f408c879a85af15c298f8c95f1",
+    "target_alpha_v0.png": "6aff5e9b4fd1e55dff47c915b536e228fe50f4821ed3944d15a85d6dfc671ab6",
+    "target_alpha_v1.png": "3cb90fbe94805309618d0a4a0ae7a419c2e7ba996321a7eaef826b8abb460f3f",
+    "transcript_v0.txt": "7f2c91c72562f57e627db6744535dee59a0c41b55e20b1415044089a2f442af3",
+    "transcript_v1.txt": "ad0704dd463a260928d0d707aea3aad4ddb7e9bb3acfe4fe37c36b63540a7529"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F150",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    896,
+    256,
+    1280,
+    640
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

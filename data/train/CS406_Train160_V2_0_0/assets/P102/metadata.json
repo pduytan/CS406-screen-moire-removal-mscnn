@@ -1,0 +1,661 @@
+{
+  "pair_id": "P102",
+  "target_values": [
+    "1.85",
+    "185"
+  ],
+  "target_anchor": {
+    "x": 984,
+    "baseline_y": 461,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      987,
+      438,
+      1052,
+      461
+    ],
+    [
+      987,
+      438,
+      1042,
+      461
+    ]
+  ],
+  "allowed_target_bbox": [
+    987,
+    438,
+    1052,
+    461
+  ],
+  "roi_bbox": [
+    977,
+    428,
+    1062,
+    471
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChênh nhiệt trên bề mặt tản\nChênh nhiệt thu được từ hai cảm biến đã đo đồng thời. Giá trị hiệu dùng đơn vị Kelvin hoặc bậc Celsius theo\nchênh lệch.\nĐọc hai cảm biến\nTính ΔT\nSuy công suất\nMô hình ổn định dùng công suất truyền bằng\nchênh nhiệt chia cho trở nhiệt. Đặt hai cảm biến ở\nhai đầu của cùng đường truyền nhiệt. Trở nhiệt\ngiả thiết không đổi trong bài tính.\nGhi mức chênh mà thiết bị quan sát được ở cùng\nthời điểm. Nếu nhiệt độ còn thay đổi theo thời\ngian, cần kiểm giả định ổn định trước khi dùng\ncông thức. Dùng đổi đơn vị ngược để xác nhận\nkết quả Watts tương ứng chênh nhiệt Kelvin.\nThông số\nDữ kiện\nĐơn vị\nTrở nhiệt\n2\nK/W\nChênh nhiệt\nTheo đề\nK\nCông suất nhiệt\nCần tính\nW\nVới trở nhiệt 2 K/W, tính nhiệt lượng truyền\nmỗi giây trong mô hình ổn định.\nDữ kiện cần phân tích\nChênh lệch nhiệt độ là {target} K.\nTrình bày thứ tự kiểm: Đọc hai cảm biến →\nTính ΔT → Suy công suất.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1220,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        151,
+        668,
+        188
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        219,
+        661,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        357,
+        641,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        324,
+        1233,
+        379
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        401,
+        1084,
+        466
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        487,
+        1226,
+        543
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chênh nhiệt trên bề mặt tản",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        517,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Chênh nhiệt thu được từ hai cảm biến đã đo đồng thời. Giá trị hiệu dùng đơn vị Kelvin hoặc bậc Celsius theo",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        1220,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chênh lệch.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        112,
+        157,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc hai cảm biến",
+      "x": 35,
+      "baseline_y": 176,
+      "bbox": [
+        35,
+        161,
+        191,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính ΔT",
+      "x": 259,
+      "baseline_y": 176,
+      "bbox": [
+        258,
+        162,
+        327,
+        176
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Suy công suất",
+      "x": 483,
+      "baseline_y": 176,
+      "bbox": [
+        484,
+        161,
+        609,
+        180
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mô hình ổn định dùng công suất truyền bằng",
+      "x": 31,
+      "baseline_y": 240,
+      "bbox": [
+        33,
+        219,
+        595,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chênh nhiệt chia cho trở nhiệt. Đặt hai cảm biến ở",
+      "x": 31,
+      "baseline_y": 270,
+      "bbox": [
+        32,
+        250,
+        661,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai đầu của cùng đường truyền nhiệt. Trở nhiệt",
+      "x": 31,
+      "baseline_y": 300,
+      "bbox": [
+        33,
+        280,
+        624,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giả thiết không đổi trong bài tính.",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        309,
+        450,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi mức chênh mà thiết bị quan sát được ở cùng",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        32,
+        357,
+        641,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thời điểm. Nếu nhiệt độ còn thay đổi theo thời",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        31,
+        386,
+        607,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "gian, cần kiểm giả định ổn định trước khi dùng",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        32,
+        416,
+        613,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "công thức. Dùng đổi đơn vị ngược để xác nhận",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        32,
+        446,
+        615,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết quả Watts tương ứng chênh nhiệt Kelvin.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        33,
+        477,
+        590,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thông số",
+      "x": 701,
+      "baseline_y": 177,
+      "bbox": [
+        700,
+        160,
+        792,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện",
+      "x": 887,
+      "baseline_y": 177,
+      "bbox": [
+        888,
+        161,
+        962,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 177,
+      "bbox": [
+        1073,
+        162,
+        1136,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trở nhiệt",
+      "x": 701,
+      "baseline_y": 215,
+      "bbox": [
+        700,
+        199,
+        791,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 887,
+      "baseline_y": 215,
+      "bbox": [
+        888,
+        200,
+        898,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K/W",
+      "x": 1073,
+      "baseline_y": 215,
+      "bbox": [
+        1074,
+        200,
+        1113,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chênh nhiệt",
+      "x": 701,
+      "baseline_y": 253,
+      "bbox": [
+        702,
+        237,
+        824,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 887,
+      "baseline_y": 253,
+      "bbox": [
+        886,
+        236,
+        967,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K",
+      "x": 1073,
+      "baseline_y": 253,
+      "bbox": [
+        1074,
+        238,
+        1087,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Công suất nhiệt",
+      "x": 701,
+      "baseline_y": 291,
+      "bbox": [
+        702,
+        274,
+        860,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 887,
+      "baseline_y": 291,
+      "bbox": [
+        888,
+        274,
+        970,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "W",
+      "x": 1073,
+      "baseline_y": 291,
+      "bbox": [
+        1073,
+        276,
+        1093,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Với trở nhiệt 2 K/W, tính nhiệt lượng truyền",
+      "x": 695,
+      "baseline_y": 344,
+      "bbox": [
+        695,
+        324,
+        1233,
+        349
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mỗi giây trong mô hình ổn định.",
+      "x": 695,
+      "baseline_y": 374,
+      "bbox": [
+        697,
+        352,
+        1095,
+        379
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 420,
+      "bbox": [
+        697,
+        401,
+        935,
+        425
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chênh lệch nhiệt độ là ",
+      "x": 695,
+      "baseline_y": 461,
+      "bbox": [
+        696,
+        441,
+        975,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " K.",
+      "x": 1054,
+      "baseline_y": 461,
+      "bbox": [
+        1064,
+        443,
+        1084,
+        461
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc hai cảm biến →",
+      "x": 695,
+      "baseline_y": 508,
+      "bbox": [
+        694,
+        487,
+        1226,
+        513
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tính ΔT → Suy công suất.",
+      "x": 695,
+      "baseline_y": 538,
+      "bbox": [
+        694,
+        518,
+        1010,
+        543
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.54484375,
+    "coverage_70_80": false,
+    "M_pixels": 726,
+    "R_pixels": 3655,
+    "visible_word_count": 200,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      358,
+      399
+    ],
+    "body_start": 151
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc hai cảm biến",
+      "Tính ΔT",
+      "Suy công suất"
+    ],
+    "table": {
+      "headers": [
+        "Thông số",
+        "Dữ kiện",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Trở nhiệt",
+          "2",
+          "K/W"
+        ],
+        [
+          "Chênh nhiệt",
+          "Theo đề",
+          "K"
+        ],
+        [
+          "Công suất nhiệt",
+          "Cần tính",
+          "W"
+        ]
+      ]
+    },
+    "analysis": "Mô hình ổn định dùng công suất truyền bằng chênh nhiệt chia cho trở nhiệt. Đặt hai cảm biến ở hai đầu của cùng đường truyền nhiệt. Trở nhiệt giả thiết không đổi trong bài tính.",
+    "detail": "Ghi mức chênh mà thiết bị quan sát được ở cùng thời điểm. Nếu nhiệt độ còn thay đổi theo thời gian, cần kiểm giả định ổn định trước khi dùng công thức. Dùng đổi đơn vị ngược để xác nhận kết quả Watts tương ứng chênh nhiệt Kelvin.",
+    "intro": "Chênh nhiệt thu được từ hai cảm biến đã đo đồng thời. Giá trị hiệu dùng đơn vị Kelvin hoặc bậc Celsius theo chênh lệch.",
+    "figure": "mapping",
+    "concept": "Với trở nhiệt 2 K/W, tính nhiệt lượng truyền mỗi giây trong mô hình ổn định.",
+    "task": "Chênh lệch nhiệt độ là {target} K.",
+    "practice": "Trình bày thứ tự kiểm: Đọc hai cảm biến → Tính ΔT → Suy công suất."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "7ed8e5ee88f377a01db29c8aaba0ccf38232bc6b61fa787ffbbc393163866a77",
+    "v1.png": "923ed16f838f21da0d1f7959bd15dd7d600a1817f4223ad257960bde48c67d35",
+    "R.png": "58b2d189a7e2e3863c10bc2c3879e9af76ef48bd272deaab8fd1014bf32d69c2",
+    "M.png": "5be9e5bd412b27ff222a2da04fd849799985f8815f3eae1297598dfcadf2d589",
+    "common_canvas.png": "e1ba41b65cde7bab981ebbf220c82c2c4c7c7744a7455026597aad3f517326bd",
+    "target_alpha_v0.png": "c01beb8410670a49667fd0230af08440f030a94fb6a5cc58ad6b6cec273c1762",
+    "target_alpha_v1.png": "d2ad3209d8caadae098053299c8f70432028a1a0063aaf3653e5cf7934015301",
+    "transcript_v0.txt": "ade08078989233593c3b0ebf31e90c2ce77b495268bf0da319e6b582b6cefa93",
+    "transcript_v1.txt": "8de226b9af109390f4b8496c23907ba031d3fce3cfcd6630543ce47c5dfd288b"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F102",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    827,
+    257,
+    1211,
+    641
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

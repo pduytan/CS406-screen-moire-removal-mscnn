@@ -1,0 +1,782 @@
+{
+  "pair_id": "P010",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F010",
+  "source_content_id": "cs406-pilot40-contextual:C010",
+  "title": "Trung bình và trung vị của mẫu số",
+  "topic": "So sánh tác động của một giá trị lên trung bình và trung vị; chưa hiển thị kết quả phụ thuộc target.",
+  "context_type": "table",
+  "edit_type": "decimal",
+  "target_ref": "dec_25",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "compact_table",
+  "style_id": "soft_blue",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 205,
+    "baseline_y": 458,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTrung bình và trung vị của mẫu số\nTrung bình và trung vị mô tả vị trí của dữ liệu theo hai cách khác nhau. Một quan sát thay đổi có thể ảnh\nhưởng chúng không giống nhau. Dữ liệu trong bảng là bài tập minh họa; chưa công bố thống kê phụ thuộc giá\ntrị đang khảo sát.\nMẫu đầy đủ\nSắp tăng dần\nLấy vị trí giữa\nVới n quan sát số, trung bình bằng tổng chia cho n. Trung\nvị được xác định sau khi sắp thứ tự: lấy phần tử giữa khi n\nlẻ và trung bình hai phần tử giữa khi n chẵn. Phép sắp xếp\nkhông làm mất dữ liệu nhưng thay thứ tự lưu. Cần phân\nbiệt vị trí một quan sát trong tệp với thứ hạng của nó sau\nkhi sắp.\nDữ kiện cần phân tích\nQuan sát thứ ba: {target}. Ghép giá trị này với bốn quan sát\ncố định trong bảng để lập mẫu hoàn chỉnh. Hãy tính hai\nthống kê theo đúng mẫu của phiên bản đang có. Không\ngiữ một kết quả tính từ một giá trị khác rồi thay riêng dữ\nkiện trên slide.\nThứ tự trong tệp\nGiá trị đầu vào\nGhi nhận\n1\n1\nCố định\n2\n2\nCố định\n4\n7\nCố định\n5\n9\nCố định\nLập bảng chỉ số trước và sau sắp xếp giúp kiểm tra cách\ntìm phần tử giữa. Khi thử thay một quan sát, nên giữ\nnguyên những quan sát còn lại và ghi rõ mẫu đã dùng.\nTrung bình nhạy với độ lớn mọi giá trị; trung vị phụ thuộc\nvị trí trong dãy đã sắp. Điều này không có nghĩa trung vị\nluôn là lựa chọn tốt hơn cho mọi mục đích.\nBài tập: đối chiếu phép tính tay với một hàm thống kê,\nkiểm thêm mẫu có số phần tử chẵn và mẫu có giá trị lặp.\nNếu dữ liệu chứa ô thiếu hoặc giá trị không hữu hạn, nêu\nquy tắc xử lý trước khi tính. Ghi cả đơn vị nếu các quan sát\nlà đại lượng đo; việc bỏ đơn vị có thể làm cách diễn giải\nsai dù phép cộng đúng.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P010/v0.png",
+      "transcript_path": "pairs/P010/transcript_v0.txt",
+      "target_text": "2.5",
+      "target_ink_bbox": [
+        207,
+        435,
+        253,
+        458
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P010/v1.png",
+      "transcript_path": "pairs/P010/transcript_v1.txt",
+      "target_text": "25",
+      "target_ink_bbox": [
+        207,
+        435,
+        243,
+        458
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    207,
+    435,
+    253,
+    458
+  ],
+  "roi_bbox": [
+    197,
+    425,
+    263,
+    468
+  ],
+  "roi_path": "pairs/P010/R.png",
+  "delta_mask_path": "pairs/P010/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Trung bình và trung vị của mẫu số",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        39,
+        624,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Trung bình và trung vị mô tả vị trí của dữ liệu theo hai cách khác nhau. Một quan sát thay đổi có thể ảnh",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1183,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hưởng chúng không giống nhau. Dữ liệu trong bảng là bài tập minh họa; chưa công bố thống kê phụ thuộc giá",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1241,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trị đang khảo sát.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        31,
+        139,
+        222,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mẫu đầy đủ",
+      "x": 35,
+      "baseline_y": 203,
+      "bbox": [
+        36,
+        187,
+        139,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Sắp tăng dần",
+      "x": 245,
+      "baseline_y": 203,
+      "bbox": [
+        246,
+        188,
+        362,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lấy vị trí giữa",
+      "x": 455,
+      "baseline_y": 203,
+      "bbox": [
+        456,
+        188,
+        577,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Với n quan sát số, trung bình bằng tổng chia cho n. Trung",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        31,
+        236,
+        608,
+        258
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vị được xác định sau khi sắp thứ tự: lấy phần tử giữa khi n",
+      "x": 31,
+      "baseline_y": 279,
+      "bbox": [
+        31,
+        261,
+        613,
+        283
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lẻ và trung bình hai phần tử giữa khi n chẵn. Phép sắp xếp",
+      "x": 31,
+      "baseline_y": 304,
+      "bbox": [
+        32,
+        286,
+        618,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không làm mất dữ liệu nhưng thay thứ tự lưu. Cần phân",
+      "x": 31,
+      "baseline_y": 329,
+      "bbox": [
+        32,
+        312,
+        590,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biệt vị trí một quan sát trong tệp với thứ hạng của nó sau",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        32,
+        338,
+        604,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khi sắp.",
+      "x": 31,
+      "baseline_y": 379,
+      "bbox": [
+        32,
+        361,
+        108,
+        383
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 417,
+      "bbox": [
+        33,
+        398,
+        271,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Quan sát thứ ba: ",
+      "x": 31,
+      "baseline_y": 458,
+      "bbox": [
+        32,
+        442,
+        197,
+        461
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thống kê theo đúng mẫu của phiên bản đang có. Không",
+      "x": 31,
+      "baseline_y": 508,
+      "bbox": [
+        31,
+        491,
+        588,
+        512
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giữ một kết quả tính từ một giá trị khác rồi thay riêng dữ",
+      "x": 31,
+      "baseline_y": 533,
+      "bbox": [
+        32,
+        516,
+        601,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kiện trên slide.",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        32,
+        542,
+        179,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thứ tự trong tệp",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        660,
+        188,
+        824,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị đầu vào",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        187,
+        995,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi nhận",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        188,
+        1141,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        663,
+        227,
+        672,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        849,
+        227,
+        858,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cố định",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1052,
+        225,
+        1126,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        265,
+        672,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        848,
+        265,
+        858,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cố định",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        263,
+        1126,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        661,
+        303,
+        673,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        848,
+        303,
+        859,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cố định",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1052,
+        301,
+        1126,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 661,
+      "baseline_y": 356,
+      "bbox": [
+        662,
+        341,
+        672,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9",
+      "x": 847,
+      "baseline_y": 356,
+      "bbox": [
+        848,
+        341,
+        859,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cố định",
+      "x": 1051,
+      "baseline_y": 356,
+      "bbox": [
+        1052,
+        339,
+        1126,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lập bảng chỉ số trước và sau sắp xếp giúp kiểm tra cách",
+      "x": 655,
+      "baseline_y": 396,
+      "bbox": [
+        656,
+        378,
+        1216,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tìm phần tử giữa. Khi thử thay một quan sát, nên giữ",
+      "x": 655,
+      "baseline_y": 421,
+      "bbox": [
+        655,
+        404,
+        1184,
+        425
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nguyên những quan sát còn lại và ghi rõ mẫu đã dùng.",
+      "x": 655,
+      "baseline_y": 446,
+      "bbox": [
+        656,
+        430,
+        1205,
+        450
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trung bình nhạy với độ lớn mọi giá trị; trung vị phụ thuộc",
+      "x": 655,
+      "baseline_y": 471,
+      "bbox": [
+        654,
+        455,
+        1232,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vị trí trong dãy đã sắp. Điều này không có nghĩa trung vị",
+      "x": 655,
+      "baseline_y": 496,
+      "bbox": [
+        655,
+        478,
+        1222,
+        500
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "luôn là lựa chọn tốt hơn cho mọi mục đích.",
+      "x": 655,
+      "baseline_y": 521,
+      "bbox": [
+        656,
+        504,
+        1081,
+        525
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: đối chiếu phép tính tay với một hàm thống kê,",
+      "x": 655,
+      "baseline_y": 555,
+      "bbox": [
+        656,
+        538,
+        1203,
+        559
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kiểm thêm mẫu có số phần tử chẵn và mẫu có giá trị lặp.",
+      "x": 655,
+      "baseline_y": 580,
+      "bbox": [
+        656,
+        563,
+        1224,
+        584
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nếu dữ liệu chứa ô thiếu hoặc giá trị không hữu hạn, nêu",
+      "x": 655,
+      "baseline_y": 605,
+      "bbox": [
+        656,
+        588,
+        1226,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quy tắc xử lý trước khi tính. Ghi cả đơn vị nếu các quan sát",
+      "x": 655,
+      "baseline_y": 630,
+      "bbox": [
+        656,
+        612,
+        1247,
+        634
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "là đại lượng đo; việc bỏ đơn vị có thể làm cách diễn giải",
+      "x": 655,
+      "baseline_y": 655,
+      "bbox": [
+        656,
+        638,
+        1212,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sai dù phép cộng đúng.",
+      "x": 655,
+      "baseline_y": 680,
+      "bbox": [
+        656,
+        664,
+        890,
+        684
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1241,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        178,
+        626,
+        215
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        236,
+        618,
+        383
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        398,
+        602,
+        562
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        368
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        378,
+        1232,
+        525
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        538,
+        1247,
+        684
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://docs.python.org/3.12/library/statistics.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P010/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P010/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P010/target_alpha_v0.png",
+        "sources/P010/target_alpha_v1.png"
+      ],
+      "target_color": "#263d58"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7271831597222222,
+        "coverage_70_80": true,
+        "M_pixels": 355,
+        "R_pixels": 2838,
+        "visible_word_count": 379,
+        "drawn_text_runs": 48,
+        "table_cells": 15,
+        "column_heights": [
+          392,
+          514
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Trung bình và trung vị của mẫu số",
+      "actual_layout_template": "table_notes"
+    }
+  }
+}

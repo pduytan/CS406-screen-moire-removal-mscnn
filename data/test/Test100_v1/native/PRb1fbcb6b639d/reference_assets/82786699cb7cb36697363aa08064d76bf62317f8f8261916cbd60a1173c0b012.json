@@ -1,0 +1,49 @@
+{
+  "format": "cs406.clean_reference_bundle",
+  "schema_version": "1.0.0",
+  "bundle_id": "cs406-test100-v1",
+  "bundle_revision": 3,
+  "purpose": "pre_capture_reference",
+  "phase": "pilot",
+  "created_at": "2026-11-21T19:56:38.020070+00:00",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "mode": "RGB",
+    "coordinate_frame": "clean_canvas_px",
+    "bbox_format": "xyxy_half_open"
+  },
+  "mask_policy": {
+    "roi_margin_px": 10,
+    "delta_threshold": 0,
+    "delta_dilation": 0,
+    "mask_source": "exact_clean_rgb_diff"
+  },
+  "pair_count": 100,
+  "manifest_path": "pairs.jsonl",
+  "manifest_sha256": "4696a11474042daef78897d2f64b85f6246bf5321e4c874b68df479bec018b02",
+  "inventory_path": "files.json",
+  "inventory_sha256": "1d8e0079d038b6d448cdae71caf3341df4bb2ad464b4d9281747cb9da13f9ae2",
+  "renderer": {
+    "name": "cs406_test100_preview",
+    "version": "1.0.0",
+    "engine": "Pillow CS406 Val40/Dev40",
+    "engine_version": "1.0.0"
+  },
+  "fonts": [
+    {
+      "font_id": "sans",
+      "file": "assets/fonts/DejaVuSans.ttf",
+      "family": "DejaVu Sans",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+      "license_path": "assets/fonts/LICENSE_DejaVuSans.txt"
+    },
+    {
+      "font_id": "mono",
+      "file": "assets/fonts/NotoSansMono.ttf",
+      "family": "Noto Sans Mono",
+      "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f",
+      "license_path": "assets/fonts/LICENSE_NotoSansMono.txt"
+    }
+  ]
+}

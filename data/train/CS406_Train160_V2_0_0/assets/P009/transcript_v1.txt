@@ -1,0 +1,46 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tách từ và ranh giới token
+Tách từ là bước xác định những đơn vị sẽ được đưa vào mô hình xử lý văn bản. Khoảng trắng giúp nhận ra
+ranh giới âm tiết, nhưng không luôn trùng ranh giới từ tiếng Việt. Bảng sau minh họa hai mức biểu diễn của
+cùng dữ liệu.
+Văn bản gốc
+Vị trí âm tiết
+Quy ước từ
+Dãy token
+Một từ có thể gồm một hoặc nhiều âm tiết. Nếu chỉ gọi
+split theo khoảng trắng, hệ thống nhận được các mảnh
+chuỗi chứ chưa có một phân tích từ vựng hoàn chỉnh. Khi
+xây bộ tách từ, cần nêu quy ước gán nhãn và cách xử lý
+tên riêng, chữ số, dấu câu. Các quy ước đó phải nhất quán
+giữa dữ liệu tham chiếu và kết quả cần đánh giá.
+Dữ kiện cần phân tích
+Mục từ đang khảo sát là “mẹ”. Hãy giữ nguyên chữ viết
+của mục từ khi đưa vào một câu do bạn tự đặt. Xác định
+ranh giới âm tiết trước, sau đó giải thích đơn vị từ trong
+câu ấy. Không dùng một câu mẫu để tự sửa dấu của dữ
+liệu đầu vào.
+Câu minh họa
+Tách khoảng
+trắng
+Một cách gộp từ
+sinh viên mới
+sinh | viên | mới
+sinh_viên | mới
+học sinh đến
+học | sinh | đến
+học_sinh | đến
+sân trường rộng
+sân | trường | rộng
+sân_trường | rộng
+Với một câu có nhiều cách phân đoạn, cần lưu cả câu gốc
+và căn cứ chọn cách phân tích. Bảng minh họa không phải
+đáp án của mục từ đang khảo sát. Không bỏ dấu trước khi
+đối chiếu vì phép biến đổi đó có thể làm mất khác biệt
+giữa các từ. Lỗi chuẩn hóa ký tự và lỗi quyết định ranh giới
+cần được thống kê riêng khi đánh giá.
+Bài tập: viết thêm một câu chứa tên người và một câu
+chứa số có đơn vị. Lập hai dãy token theo quy ước đã
+chọn, đánh dấu vị trí còn tranh luận rồi thảo luận. Đừng
+chỉ so số token; hãy chỉ ra đoạn ký tự nào được gán cho
+mỗi token và kiểm tra khả năng khôi phục văn bản gốc từ
+các khoảng vị trí.

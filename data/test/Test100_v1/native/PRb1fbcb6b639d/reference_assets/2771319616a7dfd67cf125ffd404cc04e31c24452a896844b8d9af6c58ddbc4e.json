@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Dòng so số khe PCI còn và cần trong máy giả lập",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "msg = \"free {target} requested\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Thay số vào biểu thức hiển thị, ghi ca cân bằng và giải thích tác vụ có thể chiếm hết khe dự phòng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 13,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "f4034eb832f439309e91cc5b147cdf02e03b782c42d1374d7923863693fc1a74"
+    },
+    "content": {
+      "intro": "Cấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng.",
+      "task": "msg = \"free {target} requested\"",
+      "analysis": "Thay số vào biểu thức hiển thị, ghi ca cân bằng và giải thích tác vụ có thể chiếm hết khe dự phòng.",
+      "data": [
+        [
+          "H1",
+          "5",
+          "6"
+        ],
+        [
+          "H2",
+          "7",
+          "7"
+        ],
+        [
+          "H3",
+          "10",
+          "4"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-098",
+    "reservation_id": "TEST-098",
+    "source_line": 98,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F098",
+    "source_content_id": "cs406-test100-v1:C098",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "msg = \"free {target} requested\"",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "code_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Dòng so số khe PCI còn và cần trong máy giả lập",
+      "Cấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng.",
+      "msg = \"free {target} requested\"",
+      "Thay số vào biểu thức hiển thị, ghi ca cân bằng và giải thích tác vụ có thể chiếm hết khe dự phòng.",
+      "H1, 5, 6",
+      "H2, 7, 7",
+      "H3, 10, 4"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Dòng so số khe PCI còn và cần trong máy giả lập\nCấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng.\nmsg = \"free - requested\"\nThay số vào biểu thức hiển thị, ghi ca cân bằng và giải thích tác vụ có thể chiếm hết khe dự phòng.\nH1, 5, 6\nH2, 7, 7\nH3, 10, 4",
+      "v1": "Dòng so số khe PCI còn và cần trong máy giả lập\nCấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng.\nmsg = \"free = requested\"\nThay số vào biểu thức hiển thị, ghi ca cân bằng và giải thích tác vụ có thể chiếm hết khe dự phòng.\nH1, 5, 6\nH2, 7, 7\nH3, 10, 4"
+    },
+    "source_review": {
+      "pair_id": "TEST-098",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đối chiếu khe PCI còn và khe thiết bị cần trong máy giả lập. Đã đối chiếu với P055 (Ngân sách thời gian một tác vụ), VAL-035 (Dòng hiển thị số tác vụ đã lưu và đã gửi), TEST-080 (Dòng hiển thị so hai chiều dài đường dẫn giả).",
+      "nearest": {
+        "train": {
+          "pair_id": "P055",
+          "score": 0.030276,
+          "title": "Ngân sách thời gian một tác vụ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ "
+        },
+        "val": {
+          "pair_id": "VAL-035",
+          "score": 0.033711,
+          "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Dòng hiển thị số tác vụ đã lưu và đã gửi Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B 09:00 12 10 09:05 16 16 09:10 16 18 Việc cần làm Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái. Đoạn cấu hình message = \"written {target} sent\" Đối chiếu phép đo ho"
+        },
+        "test": {
+          "pair_id": "TEST-080",
+          "score": 0.036376,
+          "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+          "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P055",
+            "score": 0.030276,
+            "title": "Ngân sách thời gian một tác vụ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ "
+          },
+          {
+            "pair_id": "P133",
+            "score": 0.027404,
+            "title": "Kiểm hệ hai hàm khả năng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm hệ hai hàm khả năng Một dữ kiện bất khả dĩ có thể cho khả năng bằng không trong mô hình, nhưng hai khả năng bằng nhau có thể cùng dương. Cố định quan sát Tính hai khả năng Đối chiếu Dữ kiện cần phân tích Xét giá trị L₁ {target} L₂ = 0 trong một mô hình rời rạc. Trình bày thứ tự kiểm: Cố định quan sát → Tính hai khả năng → Đối chiếu. Ca B có thể xuất hiện khi quan sát nằm ngoài miền"
+          },
+          {
+            "pair_id": "P086",
+            "score": 0.027083,
+            "title": "Điểm cân bằng hai kênh màu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Điểm cân bằng hai kênh màu Giá trị hai kênh có thể cùng lớn hoặc cùng nhỏ. Đẳng thức liên hoàn buộc từng kênh bằng giá trị cuối. Đọc RGB Xét R và G Giữ B Cho các cặp (12,12), (0,0), (0,12), lập bảng đúng sai và giữ nguyên kênh xanh lam. Dữ kiện cần phân tích Xét R {target} G = 0 tại một điểm ảnh. Các số R và G đều ở thang 8 bit. Ghi kết quả biểu thức theo từng pixel. Lấy giá trị kênh B "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-035",
+            "score": 0.033711,
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Dòng hiển thị số tác vụ đã lưu và đã gửi Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B 09:00 12 10 09:05 16 16 09:10 16 18 Việc cần làm Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái. Đoạn cấu hình message = \"written {target} sent\" Đối chiếu phép đo ho"
+          },
+          {
+            "pair_id": "VAL-030",
+            "score": 0.033653,
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Đưa dòng log đủ thời lượng vào nhật ký kiểm Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 249 ms Tác vụ đọc L2 250 ms Tác vụ ghi L3 251 ms Tác vụ sao Việc cần làm Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại. Đoạn cấu hình rule = \"duration_ms {target} 250\" Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.024856,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-080",
+            "score": 0.036376,
+            "title": "Dòng hiển thị so hai chiều dài đường dẫn giả",
+            "text_preview": "Dòng hiển thị so hai chiều dài đường dẫn giả Hai vị trí được ghi thành chuỗi phân đoạn trong mô phỏng quản lý thư mục. Bảng chỉ đếm đoạn có tên. label = \"segments_a {target} segments_b\" Giải thích ký hiệu trong dòng cho ba ca. Khi hai đường dẫn có cùng số đoạn, kiểm đoạn khác nhau trước khi hợp nhất. A, 4, 5 B, 6, 6 C, 8, 3"
+          },
+          {
+            "pair_id": "TEST-070",
+            "score": 0.030546,
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+          },
+          {
+            "pair_id": "TEST-085",
+            "score": 0.029938,
+            "title": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+            "text_preview": "So số frame hoạt ảnh bị loại giữa hai tốc độ Ứng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10 giây kể từ lần bắt đầu. label = \"skipped_fast {target} skipped_slow\" Thay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác. K1, 32, 30 K2, 46, 46 K3, 35, 38"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 13,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "f4034eb832f439309e91cc5b147cdf02e03b782c42d1374d7923863693fc1a74"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      623,
+      201,
+      1007,
+      585
+    ],
+    "roi_bbox": [
+      800,
+      380,
+      830,
+      407
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.347470703125,
+    "target_anchor": {
+      "x": 809,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "inputs_sha256": "f4034eb832f439309e91cc5b147cdf02e03b782c42d1374d7923863693fc1a74"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nDòng so số khe PCI còn và cần trong máy giả lập\nCấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nH1\n5\n6\nH2\n7\n7\nH3\n10\n4\nViệc cần làm\nThay số vào biểu thức hiển thị, ghi ca cân\nbằng và giải thích tác vụ có thể chiếm hết\nkhe dự phòng.\nĐoạn cấu hình\nmsg = \"free {target} requested\"\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      623,
+      201,
+      1007,
+      585
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dòng so số khe PCI còn và cần trong máy giả lập",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        829,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Cấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1225,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H1",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        77,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        249,
+        248,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        249,
+        453,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H2",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        77,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        287,
+        249,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        287,
+        453,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H3",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        78,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        239,
+        325,
+        262,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        441,
+        325,
+        453,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thay số vào biểu thức hiển thị, ghi ca cân",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        676,
+        203,
+        1212,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bằng và giải thích tác vụ có thể chiếm hết",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        679,
+        237,
+        1219,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khe dự phòng.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        679,
+        274,
+        861,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        834,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "msg = \"free ",
+      "x": 677,
+      "baseline_y": 401,
+      "bbox": [
+        677,
+        387,
+        797,
+        405
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " requested\"",
+      "x": 821,
+      "baseline_y": 401,
+      "bbox": [
+        833,
+        387,
+        939,
+        405
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    }
+  ]
+}

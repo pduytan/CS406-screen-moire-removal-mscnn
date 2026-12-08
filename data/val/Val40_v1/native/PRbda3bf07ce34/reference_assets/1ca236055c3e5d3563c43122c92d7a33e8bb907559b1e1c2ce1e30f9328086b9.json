@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-024",
+    "reservation_id": "VAL-024",
+    "source_family_id": "cs406-val40-v1:F024",
+    "source_content_id": "cs406-val40-v1:C024",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Giới hạn số dòng cho nhãn kệ sách",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "In nhãn nếu số dòng n {target} 4.",
+    "presentation": "prose_slide",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 24,
+    "content": {
+      "intro": "Phòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng.",
+      "task": "In nhãn nếu số dòng n {target} 4.",
+      "analysis": "Rà mẫu đúng bốn dòng theo điều kiện hiện tại. Dùng cùng khổ chữ với bản phát hành khi so các nhãn.",
+      "detail": "Mỗi lần đổi chiều rộng khung cần lưu bản xem mới. Mã kệ gốc nối được về nhãn dù nội dung in được rút gọn.",
+      "data": [
+        [
+          "K1",
+          "3 dòng",
+          "Kệ báo"
+        ],
+        [
+          "K2",
+          "4 dòng",
+          "Kệ sách ảnh"
+        ],
+        [
+          "K3",
+          "5 dòng",
+          "Kệ truyện"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      738,
+      33,
+      1122,
+      417
+    ],
+    "roi_bbox": [
+      911,
+      208,
+      949,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.4558615451388889,
+    "target_anchor": {
+      "x": 919,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nGiới hạn số dòng cho nhãn kệ sách\nPhòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK1\n3 dòng\nKệ báo\nK2\n4 dòng\nKệ sách ảnh\nK3\n5 dòng\nKệ truyện\nDữ kiện của bài\nIn nhãn nếu số dòng n {target} 4.\nViệc cần làm\nRà mẫu đúng bốn dòng theo điều kiện hiện\ntại. Dùng cùng khổ chữ với bản phát hành khi\nso các nhãn.\nĐối chiếu phép đo hoặc bản ghi\nMỗi lần đổi chiều rộng khung cần lưu bản xem mới. Mã kệ gốc nối được về nhãn dù nội dung\nin được rút gọn.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      738,
+      33,
+      1122,
+      417
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giới hạn số dòng cho nhãn kệ sách",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        603,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phòng đọc kiểm bản in nhãn kệ trước khi đóng gáy. Số dòng được đếm từ bản đã ngắt dòng.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1157,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K1",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        75,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 dòng",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        248,
+        303,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kệ báo",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        248,
+        487,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K2",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        75,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 dòng",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        235,
+        286,
+        303,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kệ sách ảnh",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        538,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K3",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        76,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 dòng",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        324,
+        303,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kệ truyện",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        324,
+        514,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        633,
+        179,
+        801,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "In nhãn nếu số dòng n ",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        633,
+        213,
+        909,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 4.",
+      "x": 941,
+      "baseline_y": 233,
+      "bbox": [
+        950,
+        215,
+        971,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Rà mẫu đúng bốn dòng theo điều kiện hiện",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        633,
+        308,
+        1189,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tại. Dùng cùng khổ chữ với bản phát hành khi",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        631,
+        343,
+        1215,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "so các nhãn.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        379,
+        791,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mỗi lần đổi chiều rộng khung cần lưu bản xem mới. Mã kệ gốc nối được về nhãn dù nội dung",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        47,
+        465,
+        1202,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "in được rút gọn.",
+      "x": 45,
+      "baseline_y": 521,
+      "bbox": [
+        47,
+        501,
+        242,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "pair_id": "P072",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 1068,
+    "baseline_y": 425,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1070,
+      409,
+      1082,
+      422
+    ],
+    [
+      1069,
+      409,
+      1082,
+      425
+    ]
+  ],
+  "allowed_target_bbox": [
+    1069,
+    409,
+    1082,
+    425
+  ],
+  "roi_bbox": [
+    1059,
+    399,
+    1092,
+    435
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nDò ứng viên ký tự bằng khoảng cách\nKhoảng cách thao tác giữa hai chuỗi là số nguyên. Bước lọc chỉ giữ ứng viên để chấm sau.\ndef keep_candidate(distance, rule):\n    return rule(distance)\nD(0,0)\nD(0,1)\nD(0,2)\nD(0,3)\nD(1,0)\nD(1,1)\nD(1,2)\nD(1,3)\nD(2,0)\nD(2,1)\nD(2,2)\nD(2,3)\nKhoảng cách ở đây là số phép chèn, xóa và\nthay ký tự nhỏ nhất. Sơ đồ ô D(i,j) biểu diễn\nchi phí so hai tiền tố. Cần xác định ký tự được\nđếm sau chuẩn hóa Unicode theo chính sách\nbài.\nTrình bày thứ tự kiểm: Căn chuỗi → Đếm phép\n→ Lọc.\nỨng viên\nd\nTrạng thái\nA\n1\nTự xét\nB\n2\nĐúng mốc\nC\n3\nTự xét\nThử d bằng 1, 2, 3, tách chọn ứng viên khỏi\nquyết định nhãn cuối và nêu trường hợp đúng\nbiên.\nGiữ ứng viên nếu khoảng cách d {target} 2 phép sửa.\nVới ba khoảng cách trên, lọc theo dòng đề rồi\nghi các ứng viên đi sang bước chấm. Quyết\nđịnh giữ lại ở bộ lọc và dự đoán nhãn cuối là\nhai kết quả riêng. Thử một ví dụ chỉ phải thay\ndấu để rà cách đếm đơn vị.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1016,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        412,
+        172
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        48,
+        191,
+        608,
+        311
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        347,
+        604,
+        487
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        512,
+        606,
+        569
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1230,
+        377
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        405,
+        1237,
+        430
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        451,
+        1227,
+        596
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Dò ứng viên ký tự bằng khoảng cách",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        661,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Khoảng cách thao tác giữa hai chuỗi là số nguyên. Bước lọc chỉ giữ ứng viên để chấm sau.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1016,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def keep_candidate(distance, rule):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        412,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return rule(distance)",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        303,
+        172
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,0)",
+      "x": 60,
+      "baseline_y": 219,
+      "bbox": [
+        61,
+        205,
+        115,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,1)",
+      "x": 200,
+      "baseline_y": 219,
+      "bbox": [
+        201,
+        205,
+        255,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,2)",
+      "x": 340,
+      "baseline_y": 219,
+      "bbox": [
+        341,
+        205,
+        395,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(0,3)",
+      "x": 480,
+      "baseline_y": 219,
+      "bbox": [
+        481,
+        205,
+        535,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,0)",
+      "x": 60,
+      "baseline_y": 259,
+      "bbox": [
+        61,
+        245,
+        115,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,1)",
+      "x": 200,
+      "baseline_y": 259,
+      "bbox": [
+        201,
+        245,
+        255,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,2)",
+      "x": 340,
+      "baseline_y": 259,
+      "bbox": [
+        341,
+        245,
+        395,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(1,3)",
+      "x": 480,
+      "baseline_y": 259,
+      "bbox": [
+        481,
+        245,
+        535,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,0)",
+      "x": 60,
+      "baseline_y": 299,
+      "bbox": [
+        61,
+        285,
+        115,
+        301
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,1)",
+      "x": 200,
+      "baseline_y": 299,
+      "bbox": [
+        201,
+        285,
+        255,
+        301
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,2)",
+      "x": 340,
+      "baseline_y": 299,
+      "bbox": [
+        341,
+        285,
+        395,
+        301
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "D(2,3)",
+      "x": 480,
+      "baseline_y": 299,
+      "bbox": [
+        481,
+        285,
+        535,
+        301
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Khoảng cách ở đây là số phép chèn, xóa và",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        33,
+        347,
+        573,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thay ký tự nhỏ nhất. Sơ đồ ô D(i,j) biểu diễn",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        31,
+        375,
+        578,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chi phí so hai tiền tố. Cần xác định ký tự được",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        32,
+        407,
+        604,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đếm sau chuẩn hóa Unicode theo chính sách",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        32,
+        436,
+        591,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bài.",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        33,
+        467,
+        75,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Căn chuỗi → Đếm phép",
+      "x": 31,
+      "baseline_y": 534,
+      "bbox": [
+        30,
+        512,
+        606,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Lọc.",
+      "x": 31,
+      "baseline_y": 564,
+      "bbox": [
+        32,
+        546,
+        109,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ứng viên",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        131,
+        751,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "d",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        135,
+        858,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trạng thái",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1050,
+        134,
+        1152,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        858,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        172,
+        1114,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        858,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        209,
+        1153,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        859,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        248,
+        1114,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thử d bằng 1, 2, 3, tách chọn ứng viên khỏi",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1200,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quyết định nhãn cuối và nêu trường hợp đúng",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        327,
+        1230,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "biên.",
+      "x": 655,
+      "baseline_y": 377,
+      "bbox": [
+        657,
+        357,
+        715,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giữ ứng viên nếu khoảng cách d ",
+      "x": 655,
+      "baseline_y": 425,
+      "bbox": [
+        656,
+        405,
+        1058,
+        430
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 2 phép sửa.",
+      "x": 1084,
+      "baseline_y": 425,
+      "bbox": [
+        1093,
+        405,
+        1237,
+        430
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với ba khoảng cách trên, lọc theo dòng đề rồi",
+      "x": 655,
+      "baseline_y": 471,
+      "bbox": [
+        655,
+        451,
+        1223,
+        476
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ghi các ứng viên đi sang bước chấm. Quyết",
+      "x": 655,
+      "baseline_y": 501,
+      "bbox": [
+        656,
+        481,
+        1199,
+        506
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "định giữ lại ở bộ lọc và dự đoán nhãn cuối là",
+      "x": 655,
+      "baseline_y": 531,
+      "bbox": [
+        656,
+        511,
+        1208,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai kết quả riêng. Thử một ví dụ chỉ phải thay",
+      "x": 655,
+      "baseline_y": 561,
+      "bbox": [
+        657,
+        541,
+        1227,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dấu để rà cách đếm đơn vị.",
+      "x": 655,
+      "baseline_y": 591,
+      "bbox": [
+        656,
+        570,
+        995,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5718109809027778,
+    "coverage_70_80": false,
+    "M_pixels": 92,
+    "R_pixels": 1188,
+    "visible_word_count": 206,
+    "drawn_text_runs": 46,
+    "table_cells": 12,
+    "column_heights": [
+      452,
+      479
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Căn chuỗi",
+      "Đếm phép",
+      "Lọc"
+    ],
+    "table": {
+      "headers": [
+        "Ứng viên",
+        "d",
+        "Trạng thái"
+      ],
+      "rows": [
+        [
+          "A",
+          "1",
+          "Tự xét"
+        ],
+        [
+          "B",
+          "2",
+          "Đúng mốc"
+        ],
+        [
+          "C",
+          "3",
+          "Tự xét"
+        ]
+      ]
+    },
+    "analysis": "Khoảng cách ở đây là số phép chèn, xóa và thay ký tự nhỏ nhất. Sơ đồ ô D(i,j) biểu diễn chi phí so hai tiền tố. Cần xác định ký tự được đếm sau chuẩn hóa Unicode theo chính sách bài.",
+    "detail": "Với ba khoảng cách trên, lọc theo dòng đề rồi ghi các ứng viên đi sang bước chấm. Quyết định giữ lại ở bộ lọc và dự đoán nhãn cuối là hai kết quả riêng. Thử một ví dụ chỉ phải thay dấu để rà cách đếm đơn vị.",
+    "intro": "Khoảng cách thao tác giữa hai chuỗi là số nguyên. Bước lọc chỉ giữ ứng viên để chấm sau.",
+    "figure": "dp",
+    "concept": "Thử d bằng 1, 2, 3, tách chọn ứng viên khỏi quyết định nhãn cuối và nêu trường hợp đúng biên.",
+    "task": "Giữ ứng viên nếu khoảng cách d {target} 2 phép sửa.",
+    "practice": "Trình bày thứ tự kiểm: Căn chuỗi → Đếm phép → Lọc.",
+    "code": "def keep_candidate(distance, rule):\n    return rule(distance)\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "afce3799239ab7332dbe085c8b85d225917ae7e537c7e3aa24b497788f6dde87",
+    "v1.png": "7058ef45fd3f1db7a64779ea7888c05f81b94c6246aa15c1f4a9aedb125270b8",
+    "R.png": "fcf5facb2b3298926b71690ee985a9eee3b9f1283215ab4de3f2d7dedc6a9562",
+    "M.png": "ce911553b8fef8ee094b184751deeb624aae913fec5df6f1e574d4d03b3b527f",
+    "common_canvas.png": "e0bcbc00d2ed7207f63ff3294838bd985ba57daa29be64c5eb0418e2f95a05a8",
+    "target_alpha_v0.png": "20f26f9cf1316cac13f0c104f7a1e76e0d71697f593d3e28b6a1eb14b6e7f9f7",
+    "target_alpha_v1.png": "eb26cba282655a6e2eb484f2338a39c750f4a4f9d1d905acffbce34af1308fe2",
+    "transcript_v0.txt": "b7709fcae5bcdcd9addd142d9186ccae8ecefcdedfbcdf73e9ac84c4417b6444",
+    "transcript_v1.txt": "c0d6311a4d5e279ad63a79dc0cfb05b074d83dcb161a8aef51d9ab995780eb53"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F072",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    883,
+    225,
+    1267,
+    609
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

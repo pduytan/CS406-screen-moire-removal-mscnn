@@ -1,0 +1,767 @@
+{
+  "pair_id": "P031",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F031",
+  "source_content_id": "cs406-pilot40-contextual:C031",
+  "title": "Lặp số và kiểm tra hội tụ",
+  "topic": "Tách tiêu chuẩn chênh lệch hai bước với sai số thực đến nghiệm; xét giá trị bằng ngưỡng.",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "soft_mint",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 935,
+    "baseline_y": 422,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLặp số và kiểm tra hội tụ\nMột thuật toán lặp tạo dãy x_k từ một giá trị khởi đầu. Tiêu chuẩn dựa trên chênh lệch hai bước liên tiếp kiểm\nsự thay đổi của dãy, không trực tiếp cho sai số tới nghiệm. Bảng là log ký hiệu để thiết kế kiểm thử, không\nchứa dãy đáp án.\nGiá trị cũ\nTính g\nKiểm điều kiện\nLưu trạng thái\nCó thể mô tả phép lặp bằng x_k = g(x_(k-1)). Tính chất hội tụ\nphụ thuộc hàm g, miền xét và giá trị khởi đầu. Một bước thay\nđổi nhỏ có thể xuất hiện dù chưa có bảo đảm gần nghiệm của\nbài toán gốc. Khi cần một kết luận sai số, phải dùng giả thiết\nhoặc ước lượng phù hợp thay vì xem một số nhỏ trong log là\nchứng minh chung.\nMột triển khai còn cần giới hạn số vòng lặp và cách báo không\nhội tụ hoặc giá trị không hữu hạn. Hãy lưu nguyên nhân dừng\nthay vì chỉ lưu x cuối. Nếu thêm tiêu chuẩn phần dư, phải ghi\ncông thức và cách kết hợp hai điều kiện. Khác biệt giữa dừng\ndo bước nhỏ và dừng do hết giới hạn có ý nghĩa khi phân tích\nđộ tin cậy của kết quả.\nTrường log\nKý hiệu\nMục đích\nChỉ số lặp\nk\nTheo thứ tự\nHai giá trị\nx_(k-1), x_k\nKiểm thay đổi\nLý do dừng\nMã trạng thái\nTách các nguyên\nnhân\nDữ kiện cần phân tích\nDừng khi |x_k - x_(k-1)| {target} ε. Cho ε dương và kiểm\nriêng lần lặp có chênh lệch đúng bằng ε. Dòng này là\nđiều kiện toán học, không được chép trực tiếp ký hiệu\nUnicode vào một toán tử Python rồi gọi đó là mã chạy\nđược.\nBài tập: chọn một hàm lặp có thể kiểm bằng tay vài\nbước đầu. Ghi x cũ, x mới, độ thay đổi và lý do tiếp tục\nhoặc kết thúc. Thử dữ liệu tạo ra một bước đúng\nngưỡng và dữ liệu tạo ra số không hữu hạn. Đối chiếu\ncác quyết định mà không đổi ε sau khi đã nhìn thấy\nkết quả để làm cho phép thử có vẻ đạt.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P031/v0.png",
+      "transcript_path": "pairs/P031/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        937,
+        407,
+        955,
+        421
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P031/v1.png",
+      "transcript_path": "pairs/P031/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        937,
+        407,
+        955,
+        422
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    937,
+    407,
+    955,
+    422
+  ],
+  "roi_bbox": [
+    927,
+    397,
+    965,
+    432
+  ],
+  "roi_path": "pairs/P031/R.png",
+  "delta_mask_path": "pairs/P031/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Lặp số và kiểm tra hội tụ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        454,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một thuật toán lặp tạo dãy x_k từ một giá trị khởi đầu. Tiêu chuẩn dựa trên chênh lệch hai bước liên tiếp kiểm",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1240,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "sự thay đổi của dãy, không trực tiếp cho sai số tới nghiệm. Bảng là log ký hiệu để thiết kế kiểm thử, không",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1204,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chứa dãy đáp án.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        139,
+        218,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giá trị cũ",
+      "x": 35,
+      "baseline_y": 203,
+      "bbox": [
+        36,
+        189,
+        116,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính g",
+      "x": 371,
+      "baseline_y": 203,
+      "bbox": [
+        370,
+        189,
+        425,
+        207
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm điều kiện",
+      "x": 35,
+      "baseline_y": 253,
+      "bbox": [
+        36,
+        238,
+        167,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu trạng thái",
+      "x": 371,
+      "baseline_y": 253,
+      "bbox": [
+        372,
+        239,
+        495,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Có thể mô tả phép lặp bằng x_k = g(x_(k-1)). Tính chất hội tụ",
+      "x": 31,
+      "baseline_y": 304,
+      "bbox": [
+        32,
+        286,
+        646,
+        309
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phụ thuộc hàm g, miền xét và giá trị khởi đầu. Một bước thay",
+      "x": 31,
+      "baseline_y": 329,
+      "bbox": [
+        32,
+        312,
+        645,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đổi nhỏ có thể xuất hiện dù chưa có bảo đảm gần nghiệm của",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        32,
+        337,
+        651,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bài toán gốc. Khi cần một kết luận sai số, phải dùng giả thiết",
+      "x": 31,
+      "baseline_y": 379,
+      "bbox": [
+        32,
+        362,
+        640,
+        383
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hoặc ước lượng phù hợp thay vì xem một số nhỏ trong log là",
+      "x": 31,
+      "baseline_y": 404,
+      "bbox": [
+        32,
+        387,
+        634,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chứng minh chung.",
+      "x": 31,
+      "baseline_y": 429,
+      "bbox": [
+        32,
+        413,
+        225,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một triển khai còn cần giới hạn số vòng lặp và cách báo không",
+      "x": 31,
+      "baseline_y": 463,
+      "bbox": [
+        32,
+        446,
+        655,
+        467
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hội tụ hoặc giá trị không hữu hạn. Hãy lưu nguyên nhân dừng",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        32,
+        472,
+        650,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thay vì chỉ lưu x cuối. Nếu thêm tiêu chuẩn phần dư, phải ghi",
+      "x": 31,
+      "baseline_y": 513,
+      "bbox": [
+        31,
+        496,
+        644,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "công thức và cách kết hợp hai điều kiện. Khác biệt giữa dừng",
+      "x": 31,
+      "baseline_y": 538,
+      "bbox": [
+        32,
+        521,
+        644,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "do bước nhỏ và dừng do hết giới hạn có ý nghĩa khi phân tích",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        32,
+        546,
+        646,
+        567
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "độ tin cậy của kết quả.",
+      "x": 31,
+      "baseline_y": 588,
+      "bbox": [
+        32,
+        571,
+        259,
+        592
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trường log",
+      "x": 701,
+      "baseline_y": 204,
+      "bbox": [
+        700,
+        188,
+        807,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 887,
+      "baseline_y": 204,
+      "bbox": [
+        888,
+        188,
+        960,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục đích",
+      "x": 1073,
+      "baseline_y": 204,
+      "bbox": [
+        1074,
+        188,
+        1161,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ số lặp",
+      "x": 701,
+      "baseline_y": 242,
+      "bbox": [
+        702,
+        225,
+        798,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "k",
+      "x": 887,
+      "baseline_y": 242,
+      "bbox": [
+        888,
+        227,
+        899,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo thứ tự",
+      "x": 1073,
+      "baseline_y": 242,
+      "bbox": [
+        1072,
+        226,
+        1190,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai giá trị",
+      "x": 701,
+      "baseline_y": 280,
+      "bbox": [
+        702,
+        264,
+        797,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x_(k-1), x_k",
+      "x": 887,
+      "baseline_y": 280,
+      "bbox": [
+        887,
+        265,
+        1003,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm thay đổi",
+      "x": 1073,
+      "baseline_y": 280,
+      "bbox": [
+        1074,
+        263,
+        1209,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lý do dừng",
+      "x": 701,
+      "baseline_y": 318,
+      "bbox": [
+        702,
+        302,
+        811,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã trạng thái",
+      "x": 887,
+      "baseline_y": 318,
+      "bbox": [
+        888,
+        302,
+        1019,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tách các nguyên",
+      "x": 1073,
+      "baseline_y": 318,
+      "bbox": [
+        1072,
+        302,
+        1241,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhân",
+      "x": 1073,
+      "baseline_y": 343,
+      "bbox": [
+        1074,
+        327,
+        1122,
+        343
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 386,
+      "bbox": [
+        697,
+        367,
+        935,
+        391
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dừng khi |x_k - x_(k-1)| ",
+      "x": 695,
+      "baseline_y": 422,
+      "bbox": [
+        696,
+        406,
+        927,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "điều kiện toán học, không được chép trực tiếp ký hiệu",
+      "x": 695,
+      "baseline_y": 471,
+      "bbox": [
+        696,
+        454,
+        1235,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Unicode vào một toán tử Python rồi gọi đó là mã chạy",
+      "x": 695,
+      "baseline_y": 496,
+      "bbox": [
+        696,
+        479,
+        1233,
+        500
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "được.",
+      "x": 695,
+      "baseline_y": 521,
+      "bbox": [
+        696,
+        506,
+        749,
+        525
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn một hàm lặp có thể kiểm bằng tay vài",
+      "x": 695,
+      "baseline_y": 555,
+      "bbox": [
+        696,
+        537,
+        1212,
+        559
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bước đầu. Ghi x cũ, x mới, độ thay đổi và lý do tiếp tục",
+      "x": 695,
+      "baseline_y": 580,
+      "bbox": [
+        696,
+        563,
+        1242,
+        584
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hoặc kết thúc. Thử dữ liệu tạo ra một bước đúng",
+      "x": 695,
+      "baseline_y": 605,
+      "bbox": [
+        696,
+        588,
+        1177,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ngưỡng và dữ liệu tạo ra số không hữu hạn. Đối chiếu",
+      "x": 695,
+      "baseline_y": 630,
+      "bbox": [
+        696,
+        613,
+        1232,
+        634
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các quyết định mà không đổi ε sau khi đã nhìn thấy",
+      "x": 695,
+      "baseline_y": 655,
+      "bbox": [
+        696,
+        638,
+        1215,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kết quả để làm cho phép thử có vẻ đạt.",
+      "x": 695,
+      "baseline_y": 680,
+      "bbox": [
+        696,
+        663,
+        1087,
+        684
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1240,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        178,
+        668,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        286,
+        651,
+        433
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        446,
+        655,
+        592
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        367,
+        1235,
+        525
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        537,
+        1242,
+        684
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P031/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P031/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P031/target_alpha_v0.png",
+        "sources/P031/target_alpha_v1.png"
+      ],
+      "target_color": "#253d35"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7423708767361111,
+        "coverage_70_80": true,
+        "M_pixels": 178,
+        "R_pixels": 1330,
+        "visible_word_count": 384,
+        "drawn_text_runs": 47,
+        "table_cells": 12,
+        "column_heights": [
+          422,
+          514
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Lặp số và kiểm tra hội tụ",
+      "actual_layout_template": "formula_flow"
+    }
+  }
+}

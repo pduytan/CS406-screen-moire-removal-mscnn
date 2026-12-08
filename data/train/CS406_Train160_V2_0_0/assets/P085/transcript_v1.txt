@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Giữ thành phần liên thông đủ lớn
+Diện tích được tính theo số pixel thuộc cùng nhãn sau khi đã chọn loại liên thông.
+Tìm thành phần
+Đếm pixel
+Giữ vùng
+Dữ kiện cần phân tích
+Giữ vùng khi diện tích A ≥ 32 px².
+Mỗi vùng trong bảng đã có một nhãn thành
+phần. Đếm cả pixel thuộc vùng, giữ quy
+ước liên thông cố định giữa hai lần. Sau khi
+đếm, mới áp dụng điều kiện diện tích để
+chọn các nhãn giữ lại.
+Trình bày thứ tự kiểm: Tìm thành phần →
+Đếm pixel → Giữ vùng.
+Vùng
+Diện tích (px²)
+Rà
+A
+31
+Dưới mốc
+B
+32
+Đúng mốc
+C
+33
+Trên mốc
+So sánh các diện tích 31, 32, 33. Giải thích vì sao
+đổi liên thông có thể đổi trước cả bước ngưỡng.
+Đặt hai điểm tiếp xúc chéo trong một ảnh nhị
+phân nhỏ và mô tả chuyện gì xảy ra nếu đổi từ 4
+sang 8 láng giềng. Riêng vùng B có diện tích
+đúng 32 nên quyết định phải đọc từ ký hiệu trong
+đề. Lưu nhãn và diện tích trước khi xóa.

@@ -1,0 +1,754 @@
+{
+  "pair_id": "P028",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F028",
+  "source_content_id": "cs406-pilot40-contextual:C028",
+  "title": "Vectơ và điều kiện với vectơ không",
+  "topic": "Phân biệt hai vectơ bằng nhau với hai vectơ cùng là vectơ không.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "soft_mint",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 159,
+    "baseline_y": 591,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nVectơ và điều kiện với vectơ không\nVectơ trong không gian thực có thể được mô tả bằng các thành phần theo một cơ sở. Hiệu vectơ và quan hệ\nbằng nhau có ý nghĩa xác định theo từng thành phần. Hình minh họa hai hướng e₁, e₂ của một mặt phẳng tọa\nđộ; không gán độ dài hoặc hướng cho các vectơ u, v đang xét.\ne₁\ne₂\nx\ny\nCho u và v thuộc R³. Vectơ không có ba thành phần\nđều bằng không trong mọi cơ sở. Phép cộng và trừ\nđược thực hiện theo từng thành phần khi hai vectơ\nbiểu diễn trong cùng một cơ sở. Nếu đổi cơ sở, cần đổi\ntọa độ theo quy tắc tương ứng; không lấy hai bộ tọa\nđộ thuộc hai cơ sở khác nhau rồi so trực tiếp như cùng\nmột hệ.\nDữ kiện cần phân tích\nĐiều kiện: u {target} v = 0. Số 0 ở đây là vectơ không trong\nR³. Hãy viết lại thành các quan hệ thành phần rồi mô\ntả những cặp vectơ thỏa điều kiện. Không có một bộ\ntọa độ số nào được gán sẵn cho u hoặc v trong hình.\nThành phần\nVectơ u\nVectơ v\nTheo e₁\nu₁\nv₁\nTheo e₂\nu₂\nv₂\nTheo e₃\nu₃\nv₃\nĐộ dài là một số vô hướng, còn vectơ chứa cả thông tin theo\ncác hướng cơ sở. Hai vectơ cùng độ dài chưa nhất thiết bằng\nnhau. Bảng ký hiệu giúp giữ việc kiểm cả ba thành phần. Khi\ndùng thư viện tính toán, cần phân biệt mảng một chiều, vectơ\ncột và hình dạng của ma trận biến đổi để không để một phép\nbroadcast làm thay đổi bài toán.\nBài tập: chọn một cơ sở rồi tự đặt hai bộ tọa độ để kiểm dòng\nđiều kiện. Nêu một cách kiểm đại số và một cách giải thích\nhình học. Thử thêm trường hợp có một thành phần không\nbằng không để tránh chỉ dùng ví dụ vectơ không. Khi trình\nbày, ghi rõ hệ tọa độ và ý nghĩa của phép bằng nhau, không\nchỉ so các mũi tên vẽ có độ phân giải hữu hạn.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P028/v0.png",
+      "transcript_path": "pairs/P028/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        159,
+        584,
+        166,
+        586
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P028/v1.png",
+      "transcript_path": "pairs/P028/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        161,
+        582,
+        174,
+        588
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    159,
+    582,
+    174,
+    588
+  ],
+  "roi_bbox": [
+    149,
+    572,
+    184,
+    598
+  ],
+  "roi_path": "pairs/P028/R.png",
+  "delta_mask_path": "pairs/P028/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Vectơ và điều kiện với vectơ không",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        629,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Vectơ trong không gian thực có thể được mô tả bằng các thành phần theo một cơ sở. Hiệu vectơ và quan hệ",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        83,
+        1222,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng nhau có ý nghĩa xác định theo từng thành phần. Hình minh họa hai hướng e₁, e₂ của một mặt phẳng tọa",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        110,
+        1236,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "độ; không gán độ dài hoặc hướng cho các vectơ u, v đang xét.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        139,
+        713,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "e₁",
+      "x": 220,
+      "baseline_y": 220,
+      "bbox": [
+        221,
+        209,
+        239,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e₂",
+      "x": 350,
+      "baseline_y": 280,
+      "bbox": [
+        351,
+        269,
+        369,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x",
+      "x": 553,
+      "baseline_y": 335,
+      "bbox": [
+        553,
+        325,
+        563,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 31,
+      "baseline_y": 206,
+      "bbox": [
+        31,
+        196,
+        42,
+        210
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cho u và v thuộc R³. Vectơ không có ba thành phần",
+      "x": 31,
+      "baseline_y": 373,
+      "bbox": [
+        32,
+        356,
+        546,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đều bằng không trong mọi cơ sở. Phép cộng và trừ",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        32,
+        380,
+        538,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "được thực hiện theo từng thành phần khi hai vectơ",
+      "x": 31,
+      "baseline_y": 423,
+      "bbox": [
+        32,
+        406,
+        543,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biểu diễn trong cùng một cơ sở. Nếu đổi cơ sở, cần đổi",
+      "x": 31,
+      "baseline_y": 448,
+      "bbox": [
+        32,
+        431,
+        572,
+        452
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tọa độ theo quy tắc tương ứng; không lấy hai bộ tọa",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        31,
+        455,
+        553,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "độ thuộc hai cơ sở khác nhau rồi so trực tiếp như cùng",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        32,
+        481,
+        574,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một hệ.",
+      "x": 31,
+      "baseline_y": 523,
+      "bbox": [
+        32,
+        507,
+        106,
+        527
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 561,
+      "bbox": [
+        33,
+        542,
+        271,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "R³. Hãy viết lại thành các quan hệ thành phần rồi mô",
+      "x": 31,
+      "baseline_y": 616,
+      "bbox": [
+        32,
+        599,
+        562,
+        620
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tả những cặp vectơ thỏa điều kiện. Không có một bộ",
+      "x": 31,
+      "baseline_y": 641,
+      "bbox": [
+        31,
+        624,
+        556,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tọa độ số nào được gán sẵn cho u hoặc v trong hình.",
+      "x": 31,
+      "baseline_y": 666,
+      "bbox": [
+        31,
+        649,
+        554,
+        670
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thành phần",
+      "x": 621,
+      "baseline_y": 204,
+      "bbox": [
+        620,
+        187,
+        739,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vectơ u",
+      "x": 819,
+      "baseline_y": 204,
+      "bbox": [
+        819,
+        189,
+        893,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vectơ v",
+      "x": 1036,
+      "baseline_y": 204,
+      "bbox": [
+        1036,
+        189,
+        1111,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo e₁",
+      "x": 621,
+      "baseline_y": 242,
+      "bbox": [
+        620,
+        227,
+        695,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "u₁",
+      "x": 819,
+      "baseline_y": 242,
+      "bbox": [
+        820,
+        231,
+        839,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "v₁",
+      "x": 1036,
+      "baseline_y": 242,
+      "bbox": [
+        1036,
+        231,
+        1055,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo e₂",
+      "x": 621,
+      "baseline_y": 280,
+      "bbox": [
+        620,
+        265,
+        695,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "u₂",
+      "x": 819,
+      "baseline_y": 280,
+      "bbox": [
+        820,
+        269,
+        839,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "v₂",
+      "x": 1036,
+      "baseline_y": 280,
+      "bbox": [
+        1036,
+        269,
+        1055,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo e₃",
+      "x": 621,
+      "baseline_y": 318,
+      "bbox": [
+        620,
+        303,
+        695,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "u₃",
+      "x": 819,
+      "baseline_y": 318,
+      "bbox": [
+        820,
+        307,
+        839,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "v₃",
+      "x": 1036,
+      "baseline_y": 318,
+      "bbox": [
+        1036,
+        307,
+        1055,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ dài là một số vô hướng, còn vectơ chứa cả thông tin theo",
+      "x": 615,
+      "baseline_y": 358,
+      "bbox": [
+        615,
+        341,
+        1219,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các hướng cơ sở. Hai vectơ cùng độ dài chưa nhất thiết bằng",
+      "x": 615,
+      "baseline_y": 383,
+      "bbox": [
+        616,
+        365,
+        1221,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhau. Bảng ký hiệu giúp giữ việc kiểm cả ba thành phần. Khi",
+      "x": 615,
+      "baseline_y": 408,
+      "bbox": [
+        616,
+        391,
+        1225,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dùng thư viện tính toán, cần phân biệt mảng một chiều, vectơ",
+      "x": 615,
+      "baseline_y": 433,
+      "bbox": [
+        616,
+        416,
+        1240,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cột và hình dạng của ma trận biến đổi để không để một phép",
+      "x": 615,
+      "baseline_y": 458,
+      "bbox": [
+        616,
+        441,
+        1229,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "broadcast làm thay đổi bài toán.",
+      "x": 615,
+      "baseline_y": 483,
+      "bbox": [
+        616,
+        466,
+        938,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn một cơ sở rồi tự đặt hai bộ tọa độ để kiểm dòng",
+      "x": 615,
+      "baseline_y": 517,
+      "bbox": [
+        616,
+        500,
+        1226,
+        521
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "điều kiện. Nêu một cách kiểm đại số và một cách giải thích",
+      "x": 615,
+      "baseline_y": 542,
+      "bbox": [
+        616,
+        525,
+        1204,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hình học. Thử thêm trường hợp có một thành phần không",
+      "x": 615,
+      "baseline_y": 567,
+      "bbox": [
+        616,
+        550,
+        1190,
+        571
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bằng không để tránh chỉ dùng ví dụ vectơ không. Khi trình",
+      "x": 615,
+      "baseline_y": 592,
+      "bbox": [
+        616,
+        574,
+        1202,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bày, ghi rõ hệ tọa độ và ý nghĩa của phép bằng nhau, không",
+      "x": 615,
+      "baseline_y": 617,
+      "bbox": [
+        616,
+        599,
+        1219,
+        621
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chỉ so các mũi tên vẽ có độ phân giải hữu hạn.",
+      "x": 615,
+      "baseline_y": 642,
+      "bbox": [
+        616,
+        626,
+        1080,
+        646
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1236,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        187,
+        565,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        356,
+        574,
+        527
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        542,
+        565,
+        670
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        341,
+        1240,
+        487
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        500,
+        1226,
+        646
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P028/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P028/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P028/target_alpha_v0.png",
+        "sources/P028/target_alpha_v1.png"
+      ],
+      "target_color": "#253d35"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7593120659722222,
+        "coverage_70_80": true,
+        "M_pixels": 66,
+        "R_pixels": 910,
+        "visible_word_count": 378,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          500,
+          476
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Vectơ và điều kiện với vectơ không",
+      "actual_layout_template": "vector_notes"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Chọn đỉnh biên trên ảnh gradient
+Biên độ gradient G đo độ thay đổi cường độ cục bộ và khác với mức xám gốc của pixel.
+Tính độ lớn
+Đối chiếu ngưỡng
+Lập mask
+Đối chiếu ba pixel G bằng 127, 128, 129. Giải
+thích pixel bằng ngưỡng có được chọn không.
+Trình bày thứ tự kiểm: Tính độ lớn → Đối chiếu
+ngưỡng → Lập mask.
+Khi dựng bản đồ giá trị G, mỗi hàng của bảng có
+thể được gắn tọa độ pixel để giữ vị trí trong ảnh.
+Phép gắn nhãn từ ngưỡng chỉ quyết định đưa
+pixel vào tập ứng viên. Nếu sau đó cần làm mảnh
+đường biên, bước đó xét thêm các lân cận. Trong
+ví dụ này, giữ riêng kết quả ngưỡng để kiểm đúng
+pixel ở mốc.
+Pixel
+G
+Gắn nhãn?
+p1
+127
+Tự xét
+p2
+128
+Tự xét
+p3
+129
+Tự xét
+Dữ kiện cần phân tích
+Đánh dấu nếu G > 128.
+Bảng chỉ chứa kết quả tính độ lớn trước
+phân loại. Đặt đơn vị cho ngưỡng cùng
+thang với G và đánh dấu đúng vị trí p2. Nếu
+ngưỡng lấy từ thang chuẩn hóa khác, đổi
+về cùng miền số trước khi lập mask.

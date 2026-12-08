@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Lấy mẫu trong khoảng cách rời rạc
+Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục.
+Chọn gốc
+Đếm bước
+So bán kính
+Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để
+phân loại và nêu lý do đối với điểm trên biên.
+Dữ kiện cần phân tích
+Chọn điểm có khoảng cách Manhattan d ≤ 4.
+Lập bảng khoảng cách cho ba điểm. Nếu đi theo
+trục khác trước, quãng đường tối thiểu vẫn bằng
+cùng tổng. Chỉ ra điểm trên biên và áp dụng đúng
+điều kiện ở dòng đề để quyết định điểm đó có
+được giữ.
+Điểm
+x
+y
+A
+3
+0
+B
+2
+2
+C
+1
+4
+Trên lưới ô vuông, mỗi bước đổi một tọa độ
+một đơn vị. Khoảng cách đến gốc bằng
+abs(x) + abs(y). Vẽ hình thoi của đường
+đồng mức d = 4 bằng cách nối bốn giao
+điểm với các trục.
+Trình bày thứ tự kiểm: Chọn gốc → Đếm
+bước → So bán kính.

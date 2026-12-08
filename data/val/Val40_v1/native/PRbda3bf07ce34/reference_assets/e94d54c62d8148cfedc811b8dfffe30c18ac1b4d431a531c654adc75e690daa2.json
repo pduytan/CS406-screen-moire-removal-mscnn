@@ -1,0 +1,423 @@
+{
+  "design": {
+    "pair_id": "VAL-020",
+    "reservation_id": "VAL-020",
+    "source_family_id": "cs406-val40-v1:F020",
+    "source_content_id": "cs406-val40-v1:C020",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Cấu hình phí dung lượng lưu nhật ký",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng.",
+    "target_values": [
+      "6.3",
+      "63"
+    ],
+    "target_slot": "unit_cost = {target}",
+    "presentation": "code",
+    "palette": "light_paper",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 20,
+    "content": {
+      "intro": "Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập.",
+      "task": "unit_cost = {target}",
+      "analysis": "Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng.",
+      "detail": "Ghi riêng nhật ký nén và chưa nén để so các tùy chọn. Chỉ số dung lượng lấy ở cùng một thời điểm trước khi luân phiên tệp.",
+      "data": [
+        [
+          "L1",
+          "2 GB",
+          "Nhật ký đọc"
+        ],
+        [
+          "L2",
+          "3 GB",
+          "Nhật ký ghi"
+        ],
+        [
+          "L3",
+          "3 GB",
+          "Nhật ký dò"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      594,
+      67,
+      978,
+      451
+    ],
+    "roi_bbox": [
+      754,
+      240,
+      819,
+      278
+    ],
+    "roi_xyxy_in_crop": [
+      160,
+      173,
+      225,
+      211
+    ],
+    "coverage": 0.47885308159722223,
+    "target_anchor": {
+      "x": 763,
+      "baseline_y": 268,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nCấu hình phí dung lượng lưu nhật ký\nNhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte\ngiả lập.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nL1\n2 GB\nNhật ký đọc\nL2\n3 GB\nNhật ký ghi\nL3\n3 GB\nNhật ký dò\nĐoạn cấu hình\nunit_cost = {target}\nViệc cần làm\nTính chi phí cho thư mục 8 GB và nêu cách xử\nlý phần lẻ khi cần làm tròn đến nghìn đồng.\nĐối chiếu phép đo hoặc bản ghi\nGhi riêng nhật ký nén và chưa nén để so các tùy chọn. Chỉ số dung lượng lấy ở cùng một thời\nđiểm trước khi luân phiên tệp.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      594,
+      67,
+      978,
+      451
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cấu hình phí dung lượng lưu nhật ký",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        621,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        111,
+        1234,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "giả lập.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        131,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L1",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        73,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 GB",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        283,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhật ký đọc",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        280,
+        538,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L2",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        73,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 GB",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        283,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhật ký ghi",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        318,
+        533,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L3",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        74,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 GB",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        283,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhật ký dò",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        356,
+        528,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        788,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "unit_cost = ",
+      "x": 631,
+      "baseline_y": 268,
+      "bbox": [
+        632,
+        254,
+        751,
+        271
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 318,
+      "bbox": [
+        631,
+        299,
+        770,
+        323
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính chi phí cho thư mục 8 GB và nêu cách xử",
+      "x": 631,
+      "baseline_y": 354,
+      "bbox": [
+        630,
+        333,
+        1221,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lý phần lẻ khi cần làm tròn đến nghìn đồng.",
+      "x": 631,
+      "baseline_y": 389,
+      "bbox": [
+        633,
+        368,
+        1191,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 441,
+      "bbox": [
+        45,
+        422,
+        392,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi riêng nhật ký nén và chưa nén để so các tùy chọn. Chỉ số dung lượng lấy ở cùng một thời",
+      "x": 45,
+      "baseline_y": 476,
+      "bbox": [
+        46,
+        455,
+        1213,
+        481
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm trước khi luân phiên tệp.",
+      "x": 45,
+      "baseline_y": 510,
+      "bbox": [
+        46,
+        489,
+        420,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

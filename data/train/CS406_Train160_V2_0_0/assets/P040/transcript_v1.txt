@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Hiệu hai dãy và dãy không
+Một dãy rời rạc là một ánh xạ từ chỉ số đến giá trị. Phép trừ hai dãy được định nghĩa theo từng chỉ số trong
+miền chung. Hình dưới chỉ là trục chỉ số và ký hiệu mẫu, không vẽ một nghiệm số của điều kiện cần phân tích.
+n₀
+n₀ + 1
+n₀ + 2
+Cho x[n] và y[n] là các dãy thực trên cùng miền chỉ số
+đã nêu. Dãy không nhận giá trị không tại mọi chỉ số
+trong miền ấy. Hai dãy có cùng một vài mẫu chưa đủ
+để kết luận chúng bằng nhau trên một miền rộng hơn.
+Khi lưu một đoạn hữu hạn, cần giữ chỉ số bắt đầu và
+bước lấy mẫu để không so các vị trí có cùng chỉ số
+mảng nhưng khác thời điểm.
+Bảng dùng chỉ số ký hiệu thay cho dữ liệu đã giải. Nếu
+hai đoạn tín hiệu có miền lưu khác nhau, phải xác định
+phần giao hoặc một quy tắc mở rộng trước khi trừ. Bù
+số không là một lựa chọn mô hình, không phải thông
+tin đo thêm. Việc hai đồ thị trông gần nhau cũng
+không thay phép so sánh các giá trị tại đúng các chỉ số
+đã căn.
+Chỉ số
+Mẫu của x
+Mẫu của y
+n₀
+x[n₀]
+y[n₀]
+n₀ + 1
+x[n₀ + 1]
+y[n₀ + 1]
+n₀ + 2
+x[n₀ + 2]
+y[n₀ + 2]
+Dữ kiện cần phân tích
+Điều kiện: x[n] = y[n] = 0. Hãy nêu rõ điều kiện được yêu cầu
+với mọi n trong miền chỉ số đang xét rồi phân tích các quan hệ
+mẫu. Số 0 được hiểu là dãy không tương ứng. Chưa gán một
+cặp dãy số cụ thể làm đáp án của dòng này.
+Bài tập: chọn hai đoạn hữu hạn có cùng miền chỉ số, kiểm điều
+kiện theo từng mẫu rồi mô tả kết quả ở mức dãy. Tiếp theo
+dịch một đoạn đi một mẫu và giải thích tại sao cần lưu mốc chỉ
+số khi đối chiếu. Phân biệt bài toán kiểm đẳng thức chính xác
+với bài toán đánh giá gần nhau có sai số; nếu dùng chuẩn
+hoặc dung sai, phải ghi rõ định nghĩa riêng.
+Hiệu dãy tại n: x[n] - y[n]

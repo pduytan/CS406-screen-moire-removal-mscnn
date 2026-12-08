@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Xét s_trước {target} s_sau.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Thay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 7,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "50e94516451543c8889f2659ff242f98295a36d54ca7bbe0de467514deb1ca26"
+    },
+    "content": {
+      "intro": "Xe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng.",
+      "task": "Xét s_trước {target} s_sau.",
+      "analysis": "Thay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau.",
+      "data": [
+        [
+          "Lượt 1",
+          "38 cm",
+          "36 cm"
+        ],
+        [
+          "Lượt 2",
+          "29 cm",
+          "29 cm"
+        ],
+        [
+          "Lượt 3",
+          "31 cm",
+          "33 cm"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-079",
+    "reservation_id": "TEST-079",
+    "source_line": 79,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F079",
+    "source_content_id": "cs406-test100-v1:C079",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Xét s_trước {target} s_sau.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+      "Xe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng.",
+      "Xét s_trước {target} s_sau.",
+      "Thay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau.",
+      "Lượt 1, 38 cm, 36 cm",
+      "Lượt 2, 29 cm, 29 cm",
+      "Lượt 3, 31 cm, 33 cm"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Hai quãng đường trên mặt phẳng nghiêng có phanh\nXe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng.\nXét s_trước - s_sau.\nThay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau.\nLượt 1, 38 cm, 36 cm\nLượt 2, 29 cm, 29 cm\nLượt 3, 31 cm, 33 cm",
+      "v1": "Hai quãng đường trên mặt phẳng nghiêng có phanh\nXe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng.\nXét s_trước = s_sau.\nThay các giá trị đã đọc theo ký hiệu và ghi đơn vị cm. Báo riêng khi hai quãng đường bằng nhau.\nLượt 1, 38 cm, 36 cm\nLượt 2, 29 cm, 29 cm\nLượt 3, 31 cm, 33 cm"
+    },
+    "source_review": {
+      "pair_id": "TEST-079",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đối chiếu hai quãng đường trên dốc khi có phanh. Đã đối chiếu với P146 (Hai gia tốc trên bệ đo), VAL-039 (Biểu thức đối chiếu hai mức nước mưa theo ngày), TEST-087 (Đối chiếu chu kỳ con lắc ở các đầu treo).",
+      "nearest": {
+        "train": {
+          "pair_id": "P146",
+          "score": 0.041074,
+          "title": "Hai gia tốc trên bệ đo",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai gia tốc trên bệ đo Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị. t s(t) Dữ kiện cần phân tích Điều kiện là a₁ {target} a₂ = 0. Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tr"
+        },
+        "val": {
+          "pair_id": "VAL-039",
+          "score": 0.04403,
+          "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+        },
+        "test": {
+          "pair_id": "TEST-087",
+          "score": 0.046261,
+          "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+          "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P146",
+            "score": 0.041074,
+            "title": "Hai gia tốc trên bệ đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai gia tốc trên bệ đo Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị. t s(t) Dữ kiện cần phân tích Điều kiện là a₁ {target} a₂ = 0. Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tr"
+          },
+          {
+            "pair_id": "P126",
+            "score": 0.039643,
+            "title": "Hai mẫu của tín hiệu DC",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai mẫu của tín hiệu DC Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng. t s(t) Dữ kiện cần phân tích Điều kiện đối chiếu là s[0] {target} s[1] = 0. Hai mẫu liên tiếp giúp kiểm một điều kiện cục bộ. Để đánh giá thành phần một chiều của toàn cửa sổ, cần nhiều mẫu hơn và một phép tổng hợp phù hợp. Ghi đơn vị, chỉ số mẫu và cách chọn gốc"
+          },
+          {
+            "pair_id": "P101",
+            "score": 0.034572,
+            "title": "Mã nhóm cuộn dây kiểm nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã nhóm cuộn dây kiểm nghiệm Nhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn. Gán nhãn Ghi thiết lập Đo cuộn Nhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn. Số vòng, chiều quấn và tần số đo phải giữ trường riêng. Khi đối chiếu cảm kháng giữa các phiếu, chọn cùng tần số thử và ghi điều kiện mạch đo. Lập một bảng ghi thêm giá trị cảm kháng với "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-039",
+            "score": 0.04403,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.039151,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-016",
+            "score": 0.036488,
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Chiều cao minh họa chữ nổi đánh vần Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Bìa Mặt phẳng B Nhựa Mặt nhám C Gỗ Mặt nhẵn Dữ kiện của bài Độ nổi được ghi là {target} mm. Việc cần làm Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước. Đối chiếu phép đo hoặ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-087",
+            "score": 0.046261,
+            "title": "Đối chiếu chu kỳ con lắc ở các đầu treo",
+            "text_preview": "Đối chiếu chu kỳ con lắc ở các đầu treo Hai đầu treo được đưa về cùng góc nhỏ. Các giá trị biểu diễn thời gian trên cùng một dao động khi đã giảm nhiễu bấm giờ. Xét chu kỳ T_A {target} T_B. Tính hiệu có dấu hoặc kiểm bằng nhau. Đọc cột mô tả ca để tách số đo lặp và ca đổi chiều dây. Ca 3, 1,4 s, 1,2 s Ca 6, 1,6 s, 1,6 s Ca 8, 1,2 s, 1,5 s"
+          },
+          {
+            "pair_id": "TEST-082",
+            "score": 0.040937,
+            "title": "Hai thể tích bơm thử qua nhịp trễ",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hai thể tích bơm thử qua nhịp trễ Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Lần 2 33 mL 30 mL Lần 8 41 mL 41 mL Lần 9 38 mL 42 mL Việc cần làm Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để "
+          },
+          {
+            "pair_id": "TEST-091",
+            "score": 0.037659,
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 7,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "50e94516451543c8889f2659ff242f98295a36d54ca7bbe0de467514deb1ca26"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      12,
+      203,
+      396,
+      587
+    ],
+    "roi_bbox": [
+      185,
+      382,
+      224,
+      409
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.32643663194444444,
+    "target_anchor": {
+      "x": 194,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "inputs_sha256": "50e94516451543c8889f2659ff242f98295a36d54ca7bbe0de467514deb1ca26"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nHai quãng đường trên mặt phẳng nghiêng có phanh\nXe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nLượt 1\n38 cm\n36 cm\nLượt 2\n29 cm\n29 cm\nLượt 3\n31 cm\n33 cm\nViệc cần làm\nThay các giá trị đã đọc theo ký hiệu và ghi\nđơn vị cm. Báo riêng khi hai quãng đường\nbằng nhau.\nDữ kiện của bài\nXét s_trước {target} s_sau.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      12,
+      203,
+      396,
+      587
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hai quãng đường trên mặt phẳng nghiêng có phanh",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        62,
+        871,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Xe trượt thử theo cùng chiều trên máng. Số đo là quãng đường từ cùng mốc đến khi dừng.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        43,
+        110,
+        1129,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lượt 1",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        249,
+        744,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "38 cm",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        868,
+        249,
+        928,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "36 cm",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1112,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lượt 2",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        744,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "29 cm",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        287,
+        928,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "29 cm",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        287,
+        1112,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lượt 3",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        745,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31 cm",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        928,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33 cm",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        325,
+        1112,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thay các giá trị đã đọc theo ký hiệu và ghi",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        44,
+        204,
+        592,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đơn vị cm. Báo riêng khi hai quãng đường",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        46,
+        239,
+        583,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bằng nhau.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        272,
+        189,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        47,
+        350,
+        215,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét s_trước ",
+      "x": 45,
+      "baseline_y": 404,
+      "bbox": [
+        45,
+        384,
+        185,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " s_sau.",
+      "x": 216,
+      "baseline_y": 404,
+      "bbox": [
+        225,
+        390,
+        300,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

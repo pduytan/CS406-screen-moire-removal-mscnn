@@ -1,0 +1,569 @@
+{
+  "design": {
+    "title": "Năng lượng cung cấp cho ca thử chống ẩm",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Mức tiêu thụ theo báo cáo là {target} Wh.",
+    "target_values": [
+      "10.6",
+      "106"
+    ],
+    "learning_goal": "Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai ca có thời lượng khác nếu cần.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 10,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2"
+    },
+    "content": {
+      "intro": "Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công suất trung bình.",
+      "task": "Mức tiêu thụ theo báo cáo là {target} Wh.",
+      "analysis": "Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai ca có thời lượng khác nếu cần. Wh là đơn vị năng lượng. Đổi năng lượng về joule bằng số giây trong một giờ, còn công suất trung bình dùng thời lượng ca đã ghi.",
+      "data": [
+        [
+          "Ca chính",
+          "8 h",
+          "Theo đề"
+        ],
+        [
+          "Ca ngắn",
+          "2 h",
+          "So quy đổi"
+        ],
+        [
+          "Ca nghỉ",
+          "0 h",
+          "Đo nền"
+        ]
+      ],
+      "detail": "Ở ca rút ngắn, cần năng lượng của chính ca đó để tính mức trung bình. Một lần đọc ở cuối ca phải biết đồng hồ đã đặt lại từ lúc nào."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-046",
+    "reservation_id": "TEST-046",
+    "source_line": 46,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F046",
+    "source_content_id": "cs406-test100-v1:C046",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Mức tiêu thụ theo báo cáo là {target} Wh.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Năng lượng cung cấp cho ca thử chống ẩm",
+      "Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công suất trung bình.",
+      "Mức tiêu thụ theo báo cáo là {target} Wh.",
+      "Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai ca có thời lượng khác nếu cần. Wh là đơn vị năng lượng. Đổi năng lượng về joule bằng số giây trong một giờ, còn công suất trung bình dùng thời lượng ca đã ghi.",
+      "Ở ca rút ngắn, cần năng lượng của chính ca đó để tính mức trung bình. Một lần đọc ở cuối ca phải biết đồng hồ đã đặt lại từ lúc nào.",
+      "Ca chính, 8 h, Theo đề",
+      "Ca ngắn, 2 h, So quy đổi",
+      "Ca nghỉ, 0 h, Đo nền"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      890,
+      329,
+      1274,
+      713
+    ],
+    "roi_bbox": [
+      1036,
+      499,
+      1128,
+      543
+    ],
+    "roi_xyxy_in_crop": [
+      146,
+      170,
+      238,
+      214
+    ],
+    "coverage": 0.6759157986111111,
+    "target_anchor": {
+      "x": 1043,
+      "baseline_y": 533,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nNăng lượng cung cấp cho ca thử chống ẩm\nMột thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công\nsuất trung bình.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCa chính\n8 h\nTheo đề\nCa ngắn\n2 h\nSo quy đổi\nCa nghỉ\n0 h\nĐo nền\nĐọc các mốc trong bảng\nCa chính\nCa ngắn\nCa nghỉ\nViệc cần làm\nTính công suất trung bình rồi biểu diễn\nWh theo joule. Tính thí nghiệm qua hai ca\ncó thời lượng khác nếu cần. Wh là đơn vị\nnăng lượng. Đổi năng lượng về joule bằng\nsố giây trong một giờ, còn công suất\ntrung bình dùng thời lượng ca đã ghi.\nĐiều kiện hoặc biểu thức\nMức tiêu thụ theo báo cáo là {target} Wh.\nĐối chiếu phép đo hoặc bản ghi\nỞ ca rút ngắn, cần năng lượng của chính ca đó để tính mức trung bình. Một lần đọc ở cuối ca\nphải biết đồng hồ đã đặt lại từ lúc nào.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      890,
+      329,
+      1274,
+      713
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Năng lượng cung cấp cho ca thử chống ẩm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        728,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1194,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "suất trung bình.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        233,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca chính",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        280,
+        137,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 h",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        267,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        440,
+        279,
+        521,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca ngắn",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        316,
+        132,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 h",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        267,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So quy đổi",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        317,
+        545,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca nghỉ",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        356,
+        127,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 h",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        267,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đo nền",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        441,
+        355,
+        511,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ca chính",
+      "x": 557,
+      "baseline_y": 465,
+      "bbox": [
+        558,
+        450,
+        638,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca ngắn",
+      "x": 197,
+      "baseline_y": 531,
+      "bbox": [
+        198,
+        514,
+        275,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca nghỉ",
+      "x": 77,
+      "baseline_y": 554,
+      "bbox": [
+        78,
+        538,
+        149,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính công suất trung bình rồi biểu diễn",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        235,
+        1178,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Wh theo joule. Tính thí nghiệm qua hai ca",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        677,
+        271,
+        1212,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "có thời lượng khác nếu cần. Wh là đơn vị",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        678,
+        306,
+        1197,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "năng lượng. Đổi năng lượng về joule bằng",
+      "x": 677,
+      "baseline_y": 362,
+      "bbox": [
+        679,
+        339,
+        1215,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "số giây trong một giờ, còn công suất",
+      "x": 677,
+      "baseline_y": 397,
+      "bbox": [
+        678,
+        376,
+        1152,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trung bình dùng thời lượng ca đã ghi.",
+      "x": 677,
+      "baseline_y": 432,
+      "bbox": [
+        677,
+        411,
+        1155,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 492,
+      "bbox": [
+        677,
+        473,
+        951,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mức tiêu thụ theo báo cáo là ",
+      "x": 677,
+      "baseline_y": 533,
+      "bbox": [
+        679,
+        513,
+        1034,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " Wh.",
+      "x": 1119,
+      "baseline_y": 533,
+      "bbox": [
+        1127,
+        514,
+        1174,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 601,
+      "bbox": [
+        45,
+        582,
+        392,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ở ca rút ngắn, cần năng lượng của chính ca đó để tính mức trung bình. Một lần đọc ở cuối ca",
+      "x": 45,
+      "baseline_y": 636,
+      "bbox": [
+        46,
+        611,
+        1214,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phải biết đồng hồ đã đặt lại từ lúc nào.",
+      "x": 45,
+      "baseline_y": 670,
+      "bbox": [
+        47,
+        650,
+        529,
+        675
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

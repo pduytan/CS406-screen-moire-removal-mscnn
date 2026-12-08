@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Cờ độ tin cậy tách dòng OCR
+Điểm tự tin dùng cho đường tách, không đồng nhất với xác suất nhận đúng chữ trong dòng.
+def split_score(record):
+    return record['confidence']
+Đọc điểm p
+Kiểm mốc
+Giữ đường
+Cho p bằng 0.79, 0.80, 0.81. Liệt kê đường giữ
+và ghi vì sao nên kiểm trường hợp đúng mốc.
+Giữ đường tách nếu điểm tự tin p ≥ 0.80.
+Dòng điều kiện nằm trong mã giả của bộ lọc
+đường tách. Điểm p cho biết độ tin cậy của đề
+xuất đường tách theo mô hình. Một đường
+được giữ vẫn cần bước nhận dạng từ hoặc
+dòng phía sau.
+Đường
+p
+Ghi chú
+L1
+0.79
+Dưới mốc
+L2
+0.80
+Đúng mốc
+L3
+0.81
+Trên mốc
+Trình bày thứ tự kiểm: Đọc điểm p → Kiểm mốc
+→ Giữ đường.
+Dùng bảng để kiểm quyết định ở đúng 0.80 rồi
+chọn ít nhất một ví dụ ở hai phía mốc. Nếu p
+được hiển thị sau làm tròn, dùng giá trị gốc để
+đánh giá điều kiện và ghi rõ số trên màn hình
+có thể khác.

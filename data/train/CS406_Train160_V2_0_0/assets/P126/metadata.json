@@ -1,0 +1,661 @@
+{
+  "pair_id": "P126",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 365,
+    "baseline_y": 372,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      366,
+      362,
+      375,
+      365
+    ],
+    [
+      368,
+      357,
+      389,
+      367
+    ]
+  ],
+  "allowed_target_bbox": [
+    366,
+    357,
+    389,
+    367
+  ],
+  "roi_bbox": [
+    356,
+    347,
+    399,
+    377
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nHai mẫu của tín hiệu DC\nHai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng.\nt\ns(t)\nDữ kiện cần phân tích\nĐiều kiện đối chiếu là s[0] {target} s[1] = 0.\nHai mẫu liên tiếp giúp kiểm một điều kiện\ncục bộ. Để đánh giá thành phần một chiều\ncủa toàn cửa sổ, cần nhiều mẫu hơn và một\nphép tổng hợp phù hợp. Ghi đơn vị, chỉ số\nmẫu và cách chọn gốc điện áp để có thể so\nlại trên lần đo khác.\nCa\nMẫu đầu\nMẫu sau\nA\n2 mV\n2 mV\nB\n0 mV\n0 mV\nC\n−2 mV\n2 mV\nDùng các giá trị mẫu âm, dương và không để\nphân tích điều kiện trong đúng hai ô đã nêu.\nĐọc hai giá trị có dấu trên cùng một thang điện\náp rồi thay vào biểu thức được giao. Với chuỗi\nđẳng thức, mọi biểu thức liên kết phải có cùng giá\ntrị. Ghi kết quả từng ca theo đúng hình thức đang\nxét.\nTrình bày thứ tự kiểm: Chọn hai mẫu → Giữ dấu →\nKiểm đẳng thức.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1223,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        133,
+        565,
+        281
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        312,
+        508,
+        377
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        397,
+        581,
+        574
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        617,
+        295,
+        1182,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        374,
+        1244,
+        514
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        539,
+        1236,
+        596
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Hai mẫu của tín hiệu DC",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        446,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1223,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "t",
+      "x": 553,
+      "baseline_y": 281,
+      "bbox": [
+        553,
+        268,
+        560,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "s(t)",
+      "x": 31,
+      "baseline_y": 152,
+      "bbox": [
+        31,
+        138,
+        60,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        312,
+        271,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Điều kiện đối chiếu là s[0] ",
+      "x": 31,
+      "baseline_y": 372,
+      "bbox": [
+        31,
+        352,
+        355,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " s[1] = 0.",
+      "x": 392,
+      "baseline_y": 372,
+      "bbox": [
+        401,
+        353,
+        508,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai mẫu liên tiếp giúp kiểm một điều kiện",
+      "x": 31,
+      "baseline_y": 419,
+      "bbox": [
+        33,
+        397,
+        552,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cục bộ. Để đánh giá thành phần một chiều",
+      "x": 31,
+      "baseline_y": 449,
+      "bbox": [
+        32,
+        428,
+        564,
+        454
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "của toàn cửa sổ, cần nhiều mẫu hơn và một",
+      "x": 31,
+      "baseline_y": 479,
+      "bbox": [
+        32,
+        457,
+        581,
+        484
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phép tổng hợp phù hợp. Ghi đơn vị, chỉ số",
+      "x": 31,
+      "baseline_y": 509,
+      "bbox": [
+        33,
+        488,
+        557,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mẫu và cách chọn gốc điện áp để có thể so",
+      "x": 31,
+      "baseline_y": 539,
+      "bbox": [
+        33,
+        517,
+        574,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại trên lần đo khác.",
+      "x": 31,
+      "baseline_y": 569,
+      "bbox": [
+        33,
+        549,
+        277,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        135,
+        646,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu đầu",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        133,
+        903,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu sau",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1117,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 mV",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        871,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 mV",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1088,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mV",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        871,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mV",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1088,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "−2 mV",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        821,
+        249,
+        888,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 mV",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        249,
+        1088,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng các giá trị mẫu âm, dương và không để",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        617,
+        295,
+        1182,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân tích điều kiện trong đúng hai ô đã nêu.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        617,
+        327,
+        1171,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đọc hai giá trị có dấu trên cùng một thang điện",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        615,
+        374,
+        1209,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "áp rồi thay vào biểu thức được giao. Với chuỗi",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        616,
+        402,
+        1188,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đẳng thức, mọi biểu thức liên kết phải có cùng giá",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        432,
+        1244,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trị. Ghi kết quả từng ca theo đúng hình thức đang",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        615,
+        464,
+        1237,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xét.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        615,
+        494,
+        661,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn hai mẫu → Giữ dấu →",
+      "x": 615,
+      "baseline_y": 561,
+      "bbox": [
+        614,
+        539,
+        1236,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kiểm đẳng thức.",
+      "x": 615,
+      "baseline_y": 591,
+      "bbox": [
+        617,
+        569,
+        818,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.6247135416666667,
+    "coverage_70_80": false,
+    "M_pixels": 141,
+    "R_pixels": 1290,
+    "visible_word_count": 208,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      457,
+      479
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn hai mẫu",
+      "Giữ dấu",
+      "Kiểm đẳng thức"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "Mẫu đầu",
+        "Mẫu sau"
+      ],
+      "rows": [
+        [
+          "A",
+          "2 mV",
+          "2 mV"
+        ],
+        [
+          "B",
+          "0 mV",
+          "0 mV"
+        ],
+        [
+          "C",
+          "−2 mV",
+          "2 mV"
+        ]
+      ]
+    },
+    "analysis": "Đọc hai giá trị có dấu trên cùng một thang điện áp rồi thay vào biểu thức được giao. Với chuỗi đẳng thức, mọi biểu thức liên kết phải có cùng giá trị. Ghi kết quả từng ca theo đúng hình thức đang xét.",
+    "detail": "Hai mẫu liên tiếp giúp kiểm một điều kiện cục bộ. Để đánh giá thành phần một chiều của toàn cửa sổ, cần nhiều mẫu hơn và một phép tổng hợp phù hợp. Ghi đơn vị, chỉ số mẫu và cách chọn gốc điện áp để có thể so lại trên lần đo khác.",
+    "intro": "Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng.",
+    "figure": "wave",
+    "concept": "Dùng các giá trị mẫu âm, dương và không để phân tích điều kiện trong đúng hai ô đã nêu.",
+    "task": "Điều kiện đối chiếu là s[0] {target} s[1] = 0.",
+    "practice": "Trình bày thứ tự kiểm: Chọn hai mẫu → Giữ dấu → Kiểm đẳng thức."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d9992c6c489ddc680fc427e28e8f9f01a0fc9db46f690940d020d8ca23993991",
+    "v1.png": "4c7d84e18a6f9973f3b59f61fba1ac912e1fb661b78484f52b8475425f707af0",
+    "R.png": "8093941991493da24d711514adf287a946fc91175346cfda26e654f7d22c9c0d",
+    "M.png": "ace9c1ad14a456427e0d445f31203a0efda6f493e6aa4dd35461c7aa6a8d8cd6",
+    "common_canvas.png": "3d346c7f7271b45e171cdf027e174e884912ec111e58f3bb83db526fdd2d1671",
+    "target_alpha_v0.png": "cd3be3cb90618e3abd921a518a35e6827bc0bf10af8a95a6c94395bb4b559e81",
+    "target_alpha_v1.png": "77c54203bc8463e5aa8ba82537cd952f9792f1345bbe59955225b9c7d5c3f511",
+    "transcript_v0.txt": "99b5b8fdcaf549525b49e9ae87e5b393e8bebd6dd242a7f3144067c4f3849583",
+    "transcript_v1.txt": "a41c78686915ad6234703ed0b40d222fa9688157e0881532c6a82e4fb1367473"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F126",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    185,
+    170,
+    569,
+    554
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Chú giải lớp phủ ảnh
+Lớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc.
+Ảnh gốc
+Vùng chú giải
+Bản hiển thị
+Dữ kiện cần phân tích
+Đặt nhãn lớp phủ là “vẻ”.
+Khi kiểm, tách hai lần thao tác. Trước hết
+bật lớp phủ để tìm vùng chú giải. Tiếp theo
+tắt lớp và kiểm ảnh gốc vẫn cùng kích
+thước, kênh màu và dữ liệu. Tên lớp chỉ
+xuất hiện trong bảng quản lý lớp, kể cả khi
+vùng chú giải đang bị ẩn.
+Trình bày thứ tự kiểm: Ảnh gốc → Vùng chú
+giải → Bản hiển thị.
+Trạng thái
+Raster gốc
+Lớp phủ
+Tắt
+Giữ nguyên
+Ẩn
+Bật
+Giữ nguyên
+Hiện
+Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu
+nhãn có dấu ở hai trạng thái bật và tắt.
+Một trình xem đặt vùng sáng bán trong suốt ở nơi
+cần chú ý. Khi xuất ảnh gốc, trình xem chỉ đọc dữ
+liệu ảnh. Khi xuất bản có chú giải, chương trình
+kết hợp ảnh với lớp phủ. Hãy lập tên riêng cho hai
+nút xuất để người dùng chọn đúng dữ liệu. Xem
+lại ảnh xuất ở chế độ bỏ lớp phủ trước khi bàn
+giao.

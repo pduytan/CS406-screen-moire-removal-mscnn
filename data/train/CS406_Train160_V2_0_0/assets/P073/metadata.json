@@ -1,0 +1,674 @@
+{
+  "pair_id": "P073",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 219,
+    "baseline_y": 330,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      220,
+      320,
+      229,
+      323
+    ],
+    [
+      222,
+      315,
+      243,
+      325
+    ]
+  ],
+  "allowed_target_bbox": [
+    220,
+    315,
+    243,
+    325
+  ],
+  "roi_bbox": [
+    210,
+    305,
+    253,
+    335
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSo độ lệch hai mốc baseline\nĐộ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu.\nChọn baseline\nĐo lệch\nSo hai mốc\nXét hai độ lệch bằng nhau 2 px và hai độ lệch\n0 px. Ghi cách phân biệt bằng tọa độ mốc.\nDữ kiện cần phân tích\nĐiều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc\nchung.\nHai độ lệch được đo từ cùng baseline. Ghi\nchiều dương của trục ảnh và sự khác biệt giữa\ntọa độ tuyệt đối và khoảng lệch có dấu. Bảng\nchỉ có hai dòng chữ cần so, ngay cả khi trang\ncó nhiều baseline.\nBản ghi\ny₁ (px)\ny₂ (px)\nA\n2\n2\nB\n0\n0\nC\n−1\n0\nTrình bày thứ tự kiểm: Chọn baseline → Đo\nlệch → So hai mốc.\nThêm vào hai tọa độ tuyệt đối cùng lượng dịch\nrồi tính lại độ lệch theo baseline mới. Ghi phần\nnào giữ nguyên và phần nào đi theo mốc. Khi\nrà, dùng một ví dụ hai mốc tuyệt đối khác\nnhau để tránh nhầm hiệu với tọa độ.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1188,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        192,
+        604,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        270,
+        572,
+        365
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        387,
+        611,
+        527
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1187,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        374,
+        1238,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "So độ lệch hai mốc baseline",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        40,
+        510,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1188,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn baseline",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        161,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đo lệch",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        245,
+        135,
+        312,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So hai mốc",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        456,
+        134,
+        554,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xét hai độ lệch bằng nhau 2 px và hai độ lệch",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        192,
+        604,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "0 px. Ghi cách phân biệt bằng tọa độ mốc.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        222,
+        563,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Điều kiện là y₁ ",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        31,
+        310,
+        210,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " y₂ = 0 với độ lệch so mốc",
+      "x": 246,
+      "baseline_y": 330,
+      "bbox": [
+        254,
+        310,
+        572,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chung.",
+      "x": 31,
+      "baseline_y": 360,
+      "bbox": [
+        32,
+        341,
+        115,
+        365
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai độ lệch được đo từ cùng baseline. Ghi",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        33,
+        387,
+        551,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiều dương của trục ảnh và sự khác biệt giữa",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        32,
+        417,
+        611,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tọa độ tuyệt đối và khoảng lệch có dấu. Bảng",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        31,
+        447,
+        598,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chỉ có hai dòng chữ cần so, ngay cả khi trang",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        32,
+        477,
+        598,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có nhiều baseline.",
+      "x": 31,
+      "baseline_y": 527,
+      "bbox": [
+        32,
+        507,
+        256,
+        527
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bản ghi",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        134,
+        736,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "y₁ (px)",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        847,
+        135,
+        913,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "y₂ (px)",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        135,
+        1117,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        858,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1062,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1063,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "−1",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        849,
+        249,
+        875,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1063,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn baseline → Đo",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1187,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lệch → So hai mốc.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        657,
+        327,
+        888,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thêm vào hai tọa độ tuyệt đối cùng lượng dịch",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        654,
+        374,
+        1238,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rồi tính lại độ lệch theo baseline mới. Ghi phần",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        404,
+        1237,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nào giữ nguyên và phần nào đi theo mốc. Khi",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        657,
+        434,
+        1222,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rà, dùng một ví dụ hai mốc tuyệt đối khác",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        657,
+        464,
+        1180,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhau để tránh nhầm hiệu với tọa độ.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        493,
+        1111,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5477061631944444,
+    "coverage_70_80": false,
+    "M_pixels": 141,
+    "R_pixels": 1290,
+    "visible_word_count": 205,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      415,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn baseline",
+      "Đo lệch",
+      "So hai mốc"
+    ],
+    "table": {
+      "headers": [
+        "Bản ghi",
+        "y₁ (px)",
+        "y₂ (px)"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "2"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "−1",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của trục ảnh và sự khác biệt giữa tọa độ tuyệt đối và khoảng lệch có dấu. Bảng chỉ có hai dòng chữ cần so, ngay cả khi trang có nhiều baseline.",
+    "detail": "Thêm vào hai tọa độ tuyệt đối cùng lượng dịch rồi tính lại độ lệch theo baseline mới. Ghi phần nào giữ nguyên và phần nào đi theo mốc. Khi rà, dùng một ví dụ hai mốc tuyệt đối khác nhau để tránh nhầm hiệu với tọa độ.",
+    "intro": "Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu.",
+    "figure": "mapping",
+    "concept": "Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc.",
+    "task": "Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung.",
+    "practice": "Trình bày thứ tự kiểm: Chọn baseline → Đo lệch → So hai mốc."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "a51c61c4fa5d87100be158aae8026cd8f037b9a0095444ff02a8f608299ffb8b",
+    "v1.png": "ef574ccc36dc76fe9e4d572cb8207ad2bf7ba208d5c54c3c4d9a32abada69c99",
+    "R.png": "77a2dac389bde6080b697461513602e500dbe6d22adf67be25eb6668902c043e",
+    "M.png": "91c807c2d1d9960c10c49da1ad5897250c46de093361f86fb34c36a256f7d271",
+    "common_canvas.png": "452777c68c4c8171e440d2ffae9c5fa8b8bfaebfec4b03ff17ab4f2a0cc520dc",
+    "target_alpha_v0.png": "3d29158f33cf93acb7d5562ba0e1fcf3219d874666ea0c087917e009f69d23d3",
+    "target_alpha_v1.png": "9d4dc268726ed240e96803127e53092284012ae05dd0d00a97115c3766e41f68",
+    "transcript_v0.txt": "56514f1b8222f1f638c2b0052116d6a26cc8d538ee3b07d28e64ad942097c55b",
+    "transcript_v1.txt": "574b10a09f120b9da1af720c41d96b04895a3118677d23ec993e91aa5034fc69"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F073",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    39,
+    128,
+    423,
+    512
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

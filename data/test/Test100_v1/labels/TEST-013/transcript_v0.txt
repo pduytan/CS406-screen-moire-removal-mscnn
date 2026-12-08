@@ -1,0 +1,23 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Từ khóa tìm lại mẩu trong bộ nhớ clipboard
+Mỗi sự kiện sao chép có số thứ tự và loại nội dung. Bộ lọc văn bản đối chiếu nhãn rồi trả về danh
+sách khóa.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+CB21
+Text
+Phiên X
+CB22
+Ảnh
+Phiên X
+CB25
+Text
+Phiên Y
+Đoạn cấu hình
+query = "cat"
+Việc cần làm
+Ghi chuỗi truy vấn và lưu cả số thứ tự khi
+hai mẫu cùng chính tả. Trường ảnh cần
+được ra khỏi phép so chuỗi.

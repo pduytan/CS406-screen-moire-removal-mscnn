@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Tên mẫu lưới ở nhật ký phổ kế",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Tem mẫu ghi “{target}”.",
+    "target_values": [
+      "tru",
+      "trụ"
+    ],
+    "learning_goal": "So mã khay với cụm số đo rồi chép tên trên tem. Khi đặt lại khay cần ghi một lần đọc nền mới.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 22,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "3ed3bc64e07884171fe50cbddf717e9ed23c46d27c4b86a794f1e06952e2a886"
+    },
+    "content": {
+      "intro": "Phổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng lần đọc.",
+      "task": "Tem mẫu ghi “{target}”.",
+      "analysis": "So mã khay với cụm số đo rồi chép tên trên tem. Khi đặt lại khay cần ghi một lần đọc nền mới.",
+      "data": [
+        [
+          "K1",
+          "Khay chuẩn",
+          "Ánh nền"
+        ],
+        [
+          "K2",
+          "Khay đo",
+          "Đọc 1"
+        ],
+        [
+          "K3",
+          "Tấm che",
+          "Đọc tối"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-023",
+    "reservation_id": "TEST-023",
+    "source_line": 23,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F023",
+    "source_content_id": "cs406-test100-v1:C023",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Tem mẫu ghi “{target}”.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tên mẫu lưới ở nhật ký phổ kế",
+      "Phổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng lần đọc.",
+      "Tem mẫu ghi “{target}”.",
+      "So mã khay với cụm số đo rồi chép tên trên tem. Khi đặt lại khay cần ghi một lần đọc nền mới.",
+      "K1, Khay chuẩn, Ánh nền",
+      "K2, Khay đo, Đọc 1",
+      "K3, Tấm che, Đọc tối"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tên mẫu lưới ở nhật ký phổ kế\nPhổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng lần đọc.\nTem mẫu ghi “tru”.\nSo mã khay với cụm số đo rồi chép tên trên tem. Khi đặt lại khay cần ghi một lần đọc nền mới.\nK1, Khay chuẩn, Ánh nền\nK2, Khay đo, Đọc 1\nK3, Tấm che, Đọc tối",
+      "v1": "Tên mẫu lưới ở nhật ký phổ kế\nPhổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng lần đọc.\nTem mẫu ghi “trụ”.\nSo mã khay với cụm số đo rồi chép tên trên tem. Khi đặt lại khay cần ghi một lần đọc nền mới.\nK1, Khay chuẩn, Ánh nền\nK2, Khay đo, Đọc 1\nK3, Tấm che, Đọc tối"
+    },
+    "source_review": {
+      "pair_id": "TEST-023",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc tên mẫu lưới tại mốc đo của phổ kế. Đã đối chiếu với P099 (So hai mức khóa đệ quy), VAL-037 (So lần đọc khe siết của dụng cụ kẹp), TEST-002 (Tên biến thể trong kho hoa văn).",
+      "nearest": {
+        "train": {
+          "pair_id": "P099",
+          "score": 0.028773,
+          "title": "So hai mức khóa đệ quy",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+        },
+        "val": {
+          "pair_id": "VAL-037",
+          "score": 0.02487,
+          "title": "So lần đọc khe siết của dụng cụ kẹp",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+        },
+        "test": {
+          "pair_id": "TEST-002",
+          "score": 0.030772,
+          "title": "Tên biến thể trong kho hoa văn",
+          "text_preview": "Tên biến thể trong kho hoa văn Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt. Nhãn hoa văn kỳ này là “{target}”. Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh. H11, Sợi dọc, Ô 4 H17, Sợi ngang, Ô 2 H19, Sợi xiên, Ô 7"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P099",
+            "score": 0.028773,
+            "title": "So hai mức khóa đệ quy",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+          },
+          {
+            "pair_id": "P066",
+            "score": 0.026709,
+            "title": "Đối chiếu hai điện thế nút",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai điện thế nút Điện thế đo theo cùng nút chuẩn, còn hiệu điện thế chỉ phụ thuộc sai khác giữa hai nút. Nút V₁ Mốc chung Nút V₂ Thử (5,5), (0,0), (5,0) V rồi phân biệt hiệu điện thế và điện thế tuyệt đối theo chuẩn. Trình bày thứ tự kiểm: Nút V₁ → Mốc chung → Nút V₂. Đo từng nút so với cùng điểm nối tham chiếu trên mạch giả định. Ghi cực tính và giá trị chỉ báo để có thể kiểm"
+          },
+          {
+            "pair_id": "P081",
+            "score": 0.02564,
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tên phiên chỉnh cân bằng trắng Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế. Ghi mã Hiệu chỉnh RGB Lưu phiên Lập bảng liên kết mã phiên với ba hệ số kênh và kiểm mã không bị đổi dấu khi lưu. Dữ kiện cần phân tích Mã phiên chỉnh là “{target}”. Hệ số là dữ liệu riêng của từng kênh và lấy từ cùng một lần hiệu chỉnh. Mã phiên chỉ dùng để truy lại bảng"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-037",
+            "score": 0.02487,
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+          },
+          {
+            "pair_id": "VAL-004",
+            "score": 0.024089,
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Sơ đồ cọc mốc đường ven đầm Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 Bến 0 m K2 Cạnh cỏ 45 m K3 Đầm 90 m Đọc các mốc trong bảng K1 K2 K3 Điều kiện hoặc biểu thức Tên trên cọc giữa là “{target}”. Việc cần làm Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-019",
+            "score": 0.023927,
+            "title": "Lượng nước mẫu trong bể thu sương",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng nước mẫu trong bể thu sương Bể nhỏ thu sương từ hai bề mặt cùng kích thước. Nhật ký tính lượng thu trung bình theo giờ trong một ca ổn định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca 1 6 giờ Lưới A Ca 2 6 giờ Lưới B Đối chứng 6 giờ Khay kín Đọc các mốc trong bảng Ca 1 Ca 2 Đối chứng Việc cần làm Tìm tổng thể tích của ca rồi chọn cốc đong 100 mL hoặc 1 L. Xử lý từng ca riêng nếu thay bộ gom. "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-002",
+            "score": 0.030772,
+            "title": "Tên biến thể trong kho hoa văn",
+            "text_preview": "Tên biến thể trong kho hoa văn Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt. Nhãn hoa văn kỳ này là “{target}”. Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh. H11, Sợi dọc, Ô 4 H17, Sợi ngang, Ô 2 H19, Sợi xiên, Ô 7"
+          },
+          {
+            "pair_id": "TEST-006",
+            "score": 0.029849,
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.027997,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 22,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "3ed3bc64e07884171fe50cbddf717e9ed23c46d27c4b86a794f1e06952e2a886"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      60,
+      227,
+      444,
+      611
+    ],
+    "roi_bbox": [
+      220,
+      395,
+      284,
+      444
+    ],
+    "roi_xyxy_in_crop": [
+      160,
+      168,
+      224,
+      217
+    ],
+    "coverage": 0.4624750434027778,
+    "target_anchor": {
+      "x": 230,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "inputs_sha256": "3ed3bc64e07884171fe50cbddf717e9ed23c46d27c4b86a794f1e06952e2a886"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nTên mẫu lưới ở nhật ký phổ kế\nPhổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng\nlần đọc.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK1\nKhay chuẩn\nÁnh nền\nK2\nKhay đo\nĐọc 1\nK3\nTấm che\nĐọc tối\nĐọc các mốc trong bảng\nK1\nK2\nK3\nViệc cần làm\nSo mã khay với cụm số đo rồi chép tên trên\ntem. Khi đặt lại khay cần ghi một lần đọc nền\nmới.\nĐiều kiện hoặc biểu thức\nTem mẫu ghi “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      60,
+      227,
+      444,
+      611
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên mẫu lưới ở nhật ký phổ kế",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        63,
+        532,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phổ kế có khay chuẩn, khay đo và tấm che. Tên viết trên tem giữ riêng với bước sóng của từng",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1191,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "lần đọc.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        142,
+        137,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K1",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        707,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khay chuẩn",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        279,
+        983,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ánh nền",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1051,
+        277,
+        1133,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K2",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        707,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khay đo",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        319,
+        948,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc 1",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1051,
+        319,
+        1107,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K3",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        708,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tấm che",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        866,
+        355,
+        952,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc tối",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1051,
+        355,
+        1120,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "K1",
+      "x": 709,
+      "baseline_y": 465,
+      "bbox": [
+        710,
+        451,
+        732,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "K2",
+      "x": 926,
+      "baseline_y": 531,
+      "bbox": [
+        927,
+        517,
+        949,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "K3",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1166,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So mã khay với cụm số đo rồi chép tên trên",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        46,
+        236,
+        608,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tem. Khi đặt lại khay cần ghi một lần đọc nền",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        45,
+        271,
+        629,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mới.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        47,
+        306,
+        99,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        319,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tem mẫu ghi “",
+      "x": 45,
+      "baseline_y": 428,
+      "bbox": [
+        44,
+        406,
+        228,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 276,
+      "baseline_y": 428,
+      "bbox": [
+        278,
+        410,
+        295,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

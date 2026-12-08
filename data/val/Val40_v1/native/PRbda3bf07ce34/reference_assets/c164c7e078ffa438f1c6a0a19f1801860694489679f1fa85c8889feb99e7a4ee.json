@@ -1,0 +1,423 @@
+{
+  "design": {
+    "pair_id": "VAL-016",
+    "reservation_id": "VAL-016",
+    "source_family_id": "cs406-val40-v1:F016",
+    "source_content_id": "cs406-val40-v1:C016",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Chiều cao minh họa chữ nổi đánh vần",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước.",
+    "target_values": [
+      "2.8",
+      "28"
+    ],
+    "target_slot": "Độ nổi được ghi là {target} mm.",
+    "presentation": "prose_slide",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 16,
+    "content": {
+      "intro": "Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô.",
+      "task": "Độ nổi được ghi là {target} mm.",
+      "analysis": "Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước.",
+      "detail": "Các ô trên phiếu có một vị trí cố định cho số và đơn vị. Lưu văn bản gốc cùng số đã phân tích.",
+      "data": [
+        [
+          "A",
+          "Bìa",
+          "Mặt phẳng"
+        ],
+        [
+          "B",
+          "Nhựa",
+          "Mặt nhám"
+        ],
+        [
+          "C",
+          "Gỗ",
+          "Mặt nhẵn"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      693,
+      31,
+      1077,
+      415
+    ],
+    "roi_bbox": [
+      856,
+      204,
+      915,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      163,
+      173,
+      222,
+      212
+    ],
+    "coverage": 0.4163943142361111,
+    "target_anchor": {
+      "x": 865,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nChiều cao minh họa chữ nổi đánh vần\nPhiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\nBìa\nMặt phẳng\nB\nNhựa\nMặt nhám\nC\nGỗ\nMặt nhẵn\nDữ kiện của bài\nĐộ nổi được ghi là {target} mm.\nViệc cần làm\nĐọc giá trị dạng số thập phân và đo độ sâu\nkhay. So độ nổi với mẫu phẳng sau khi xác\nđịnh gốc thước.\nĐối chiếu phép đo hoặc bản ghi\nCác ô trên phiếu có một vị trí cố định cho số và đơn vị. Lưu văn bản gốc cùng số đã phân tích.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      693,
+      31,
+      1077,
+      415
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chiều cao minh họa chữ nổi đánh vần",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        646,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1175,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bìa",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        248,
+        266,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt phẳng",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        246,
+        524,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhựa",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        287,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt nhám",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        518,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gỗ",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        324,
+        263,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mặt nhẵn",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        323,
+        511,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        633,
+        179,
+        801,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Độ nổi được ghi là ",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        631,
+        212,
+        856,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " mm.",
+      "x": 907,
+      "baseline_y": 233,
+      "bbox": [
+        917,
+        219,
+        969,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc giá trị dạng số thập phân và đo độ sâu",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        631,
+        309,
+        1191,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khay. So độ nổi với mẫu phẳng sau khi xác",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        633,
+        341,
+        1183,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "định gốc thước.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        379,
+        828,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Các ô trên phiếu có một vị trí cố định cho số và đơn vị. Lưu văn bản gốc cùng số đã phân tích.",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        46,
+        467,
+        1223,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-007",
+    "reservation_id": "VAL-007",
+    "source_family_id": "cs406-val40-v1:F007",
+    "source_content_id": "cs406-val40-v1:C007",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Tem đựng linh kiện thử truyền nhiệt",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng.",
+    "target_values": [
+      "đong",
+      "đóng"
+    ],
+    "target_slot": "Nhãn của hộp thứ hai là “{target}”.",
+    "presentation": "table",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 7,
+    "content": {
+      "intro": "Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh.",
+      "task": "Nhãn của hộp thứ hai là “{target}”.",
+      "analysis": "Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng.",
+      "detail": "Hai mẫu cùng màu có thể có đáp ứng khác nhau. Cặp nhiệt được chuyển theo thứ tự ghi trong nhật ký.",
+      "data": [
+        [
+          "H1",
+          "Nhôm",
+          "20 giây"
+        ],
+        [
+          "H2",
+          "Gốm",
+          "20 giây"
+        ],
+        [
+          "H3",
+          "Gỗ",
+          "20 giây"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      199,
+      205,
+      583,
+      589
+    ],
+    "roi_bbox": [
+      357,
+      377,
+      425,
+      417
+    ],
+    "roi_xyxy_in_crop": [
+      158,
+      172,
+      226,
+      212
+    ],
+    "coverage": 0.4547200520833333,
+    "target_anchor": {
+      "x": 366,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nTem đựng linh kiện thử truyền nhiệt\nBa miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nH1\nNhôm\n20 giây\nH2\nGốm\n20 giây\nH3\nGỗ\n20 giây\nViệc cần làm\nMã hộp đi cùng bảng thời gian đo và dải\nnhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả\nvào bảng.\nÔ cần đọc\nNhãn của hộp thứ hai là “{target}”.\nĐối chiếu phép đo hoặc bản ghi\nHai mẫu cùng màu có thể có đáp ứng khác nhau. Cặp nhiệt được chuyển theo thứ tự ghi trong\nnhật ký.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      199,
+      205,
+      583,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tem đựng linh kiện thử truyền nhiệt",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        619,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1094,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H1",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        249,
+        709,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhôm",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        868,
+        248,
+        925,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 giây",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1126,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H2",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        709,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gốm",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        285,
+        913,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 giây",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        286,
+        1126,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H3",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        710,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gỗ",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        324,
+        895,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 giây",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        324,
+        1126,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã hộp đi cùng bảng thời gian đo và dải",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        47,
+        204,
+        564,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        47,
+        239,
+        619,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "vào bảng.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        45,
+        274,
+        172,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        46,
+        347,
+        153,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn của hộp thứ hai là “",
+      "x": 45,
+      "baseline_y": 403,
+      "bbox": [
+        47,
+        383,
+        364,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 417,
+      "baseline_y": 403,
+      "bbox": [
+        419,
+        385,
+        436,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 459,
+      "bbox": [
+        45,
+        440,
+        392,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hai mẫu cùng màu có thể có đáp ứng khác nhau. Cặp nhiệt được chuyển theo thứ tự ghi trong",
+      "x": 45,
+      "baseline_y": 494,
+      "bbox": [
+        47,
+        472,
+        1227,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhật ký.",
+      "x": 45,
+      "baseline_y": 528,
+      "bbox": [
+        47,
+        508,
+        145,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

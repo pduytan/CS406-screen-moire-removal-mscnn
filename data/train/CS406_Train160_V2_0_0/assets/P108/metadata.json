@@ -1,0 +1,687 @@
+{
+  "pair_id": "P108",
+  "target_values": [
+    "đâu",
+    "đậu"
+  ],
+  "target_anchor": {
+    "x": 1027,
+    "baseline_y": 476,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1028,
+      460,
+      1063,
+      476
+    ],
+    [
+      1028,
+      460,
+      1063,
+      480
+    ]
+  ],
+  "allowed_target_bbox": [
+    1028,
+    460,
+    1063,
+    480
+  ],
+  "roi_bbox": [
+    1018,
+    450,
+    1073,
+    490
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nBộ lọc từ khóa kho thơ\nTìm nguyên dạng khác tìm một phần từ. Căn cứ theo ranh giới từ ví dụ thay vì thay dấu đoán nghĩa.\nLập chỉ mục\nNhập truy vấn\nXem dòng\nKho thơ giữ nguyên dòng trong văn bản gốc.\nBộ lọc chính xác so token sau khi chuẩn hóa\nNFC. Cách lọc substring dò chuỗi con trong\ndòng đã chọn và có thể trả thêm trường hợp\nvới cửa sổ dài hơn.\nDựng thao tác gõ có trích dẫn và thao tác tìm\nchuỗi con theo cùng chính sách dấu. Lưu chuỗi\ntruy vấn gốc khi ghi các kết quả. Thêm một\ndòng chứa dấu câu sát từ để kiểm việc tách\ntoken rồi so lại với ảnh của dòng đó.\nDòng\nTrích đoạn tự tạo\nNguồn\n1\nHỏi thuyền đi đâu\nBài A\n2\nMột cánh chim\nđậu\nBài B\n3\nĐầu bến chiều\nnay\nBài C\nSo cách truy vấn có trích dẫn và truy substring\ntrên ba câu tự tạo, giữ nguyên nội dung dòng.\nDữ kiện cần phân tích\nTừ khóa tìm nguyên dạng là “{target}”.\nTrình bày thứ tự kiểm: Lập chỉ mục → Nhập\ntruy vấn → Xem dòng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1127,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        626,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        193,
+        590,
+        333
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        358,
+        620,
+        505
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        324
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        343,
+        1243,
+        400
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        422,
+        1084,
+        481
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        502,
+        1195,
+        558
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Bộ lọc từ khóa kho thơ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        42,
+        417,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tìm nguyên dạng khác tìm một phần từ. Căn cứ theo ranh giới từ ví dụ thay vì thay dấu đoán nghĩa.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1127,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lập chỉ mục",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        143,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhập truy vấn",
+      "x": 245,
+      "baseline_y": 149,
+      "bbox": [
+        246,
+        134,
+        371,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xem dòng",
+      "x": 455,
+      "baseline_y": 149,
+      "bbox": [
+        455,
+        135,
+        545,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kho thơ giữ nguyên dòng trong văn bản gốc.",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        590,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bộ lọc chính xác so token sau khi chuẩn hóa",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        222,
+        585,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "NFC. Cách lọc substring dò chuỗi con trong",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        251,
+        569,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng đã chọn và có thể trả thêm trường hợp",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        32,
+        282,
+        587,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "với cửa sổ dài hơn.",
+      "x": 31,
+      "baseline_y": 333,
+      "bbox": [
+        31,
+        312,
+        264,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dựng thao tác gõ có trích dẫn và thao tác tìm",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        358,
+        602,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuỗi con theo cùng chính sách dấu. Lưu chuỗi",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        32,
+        388,
+        620,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "truy vấn gốc khi ghi các kết quả. Thêm một",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        31,
+        420,
+        577,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng chứa dấu câu sát từ để kiểm việc tách",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        32,
+        449,
+        578,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "token rồi so lại với ảnh của dòng đó.",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        31,
+        480,
+        483,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dòng",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        134,
+        712,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trích đoạn tự tạo",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        846,
+        134,
+        1018,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nguồn",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        133,
+        1115,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        663,
+        173,
+        672,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hỏi thuyền đi đâu",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        171,
+        1024,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài A",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        172,
+        1103,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        672,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một cánh chim",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        210,
+        993,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đậu",
+      "x": 847,
+      "baseline_y": 251,
+      "bbox": [
+        848,
+        235,
+        883,
+        255
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1102,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 661,
+      "baseline_y": 288,
+      "bbox": [
+        662,
+        273,
+        673,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu bến chiều",
+      "x": 847,
+      "baseline_y": 288,
+      "bbox": [
+        847,
+        271,
+        991,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nay",
+      "x": 847,
+      "baseline_y": 313,
+      "bbox": [
+        848,
+        302,
+        884,
+        317
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài C",
+      "x": 1051,
+      "baseline_y": 288,
+      "bbox": [
+        1052,
+        272,
+        1102,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So cách truy vấn có trích dẫn và truy substring",
+      "x": 655,
+      "baseline_y": 365,
+      "bbox": [
+        656,
+        343,
+        1243,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trên ba câu tự tạo, giữ nguyên nội dung dòng.",
+      "x": 655,
+      "baseline_y": 395,
+      "bbox": [
+        655,
+        375,
+        1232,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 441,
+      "bbox": [
+        657,
+        422,
+        895,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ khóa tìm nguyên dạng là “",
+      "x": 655,
+      "baseline_y": 476,
+      "bbox": [
+        654,
+        456,
+        1025,
+        481
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1065,
+      "baseline_y": 476,
+      "bbox": [
+        1067,
+        458,
+        1084,
+        476
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Lập chỉ mục → Nhập",
+      "x": 655,
+      "baseline_y": 523,
+      "bbox": [
+        654,
+        502,
+        1195,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "truy vấn → Xem dòng.",
+      "x": 655,
+      "baseline_y": 553,
+      "bbox": [
+        655,
+        533,
+        930,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5453125,
+    "coverage_70_80": false,
+    "M_pixels": 9,
+    "R_pixels": 2200,
+    "visible_word_count": 211,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      388,
+      441
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Lập chỉ mục",
+      "Nhập truy vấn",
+      "Xem dòng"
+    ],
+    "table": {
+      "headers": [
+        "Dòng",
+        "Trích đoạn tự tạo",
+        "Nguồn"
+      ],
+      "rows": [
+        [
+          "1",
+          "Hỏi thuyền đi đâu",
+          "Bài A"
+        ],
+        [
+          "2",
+          "Một cánh chim đậu",
+          "Bài B"
+        ],
+        [
+          "3",
+          "Đầu bến chiều nay",
+          "Bài C"
+        ]
+      ]
+    },
+    "analysis": "Kho thơ giữ nguyên dòng trong văn bản gốc. Bộ lọc chính xác so token sau khi chuẩn hóa NFC. Cách lọc substring dò chuỗi con trong dòng đã chọn và có thể trả thêm trường hợp với cửa sổ dài hơn.",
+    "detail": "Dựng thao tác gõ có trích dẫn và thao tác tìm chuỗi con theo cùng chính sách dấu. Lưu chuỗi truy vấn gốc khi ghi các kết quả. Thêm một dòng chứa dấu câu sát từ để kiểm việc tách token rồi so lại với ảnh của dòng đó.",
+    "intro": "Tìm nguyên dạng khác tìm một phần từ. Căn cứ theo ranh giới từ ví dụ thay vì thay dấu đoán nghĩa.",
+    "figure": "mapping",
+    "concept": "So cách truy vấn có trích dẫn và truy substring trên ba câu tự tạo, giữ nguyên nội dung dòng.",
+    "task": "Từ khóa tìm nguyên dạng là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Lập chỉ mục → Nhập truy vấn → Xem dòng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "af983972699e175fa3a2e8ad8b8e0422d43d8df21bbfc766d1340ac38160098a",
+    "v1.png": "ad2dd25638dfec4479a7d71822d456a8a9ee335e2dc863461c88f6bc3ce7aad9",
+    "R.png": "11ea1e01c04544eef8c3a2cc6c40245bbba5b467f4ec1ced48c36c2e92ddd56e",
+    "M.png": "7548b4bcab146d10c8fa14954c4499c8756cbd4a04c1fea2de5a5b4ef16016c2",
+    "common_canvas.png": "a946fd4e73c46f5d66c84d6be4d75df1d158c54f4d9ccfa566828d16b5741505",
+    "target_alpha_v0.png": "9b05f9027e3a4f1b1cc844eeddb36c06a9c457cf6279ed54daa2cfb63e98de38",
+    "target_alpha_v1.png": "34935b287991d37eef426ccfbf80f79254a1889068bafea1108b764c8d32b6af",
+    "transcript_v0.txt": "ed6df34aebac1d56d4d0d112502b7a33fba53404d61856ff742bc628bc89d5bf",
+    "transcript_v1.txt": "8a8503bacf95d83516d84c5d90c04199841a066417b072798d5f1d3fdbb9c857"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F108",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    853,
+    278,
+    1237,
+    662
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,661 @@
+{
+  "pair_id": "P109",
+  "target_values": [
+    "bảo",
+    "bão"
+  ],
+  "target_anchor": {
+    "x": 381,
+    "baseline_y": 325,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      383,
+      304,
+      429,
+      325
+    ],
+    [
+      383,
+      305,
+      429,
+      325
+    ]
+  ],
+  "allowed_target_bbox": [
+    383,
+    304,
+    429,
+    325
+  ],
+  "roi_bbox": [
+    373,
+    294,
+    439,
+    335
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nDấu trong nhãn văn bản nhỏ\nTăng độ phóng đại giúp thấy dấu nhưng có thể làm thay cảm nhận về viền nét nếu dùng nội suy.\nMở ảnh\nPhóng đại\nGhi độ chắc\nSo hai cách phóng đại, chép từ rồi đánh dấu mức\nchắc chắn mà không tham chiếu đáp án.\nDữ kiện cần phân tích\nNhãn phải chép nguyên là “{target}”.\nPhải đọc đúng nét chữ của vùng trên ảnh. Một lần\nphóng to có thể làm lộ dấu thanh rõ hơn nhưng\ncũng có thể đổi cảm giác nét do nội suy. Ghi\nthuật toán phóng đại khi cho người khác lặp lại\nphép nhìn.\nLượt\nCách xem\nTrường ghi\nA\n100%\nNhãn tự chép\nB\n200%\nNhãn tự chép\nSoát\nCùng vùng\nĐộ chắc\nTrình bày thứ tự kiểm: Mở ảnh → Phóng đại\n→ Ghi độ chắc.\nỞ mỗi lượt, nhập nhãn trước rồi ghi độ chắc\nchắn. Giữ vùng ảnh và nguồn gốc độc lập\nvới đáp án đánh giá. Nếu hai lượt cho từ\nkhác, kiểm lại dạng NFC và vị trí nét dấu\ntrên cùng pixel nguồn.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1099,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        646,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        270,
+        449,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        351,
+        657,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1232,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        370,
+        1243,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Dấu trong nhãn văn bản nhỏ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        525,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tăng độ phóng đại giúp thấy dấu nhưng có thể làm thay cảm nhận về viền nét nếu dùng nội suy.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1099,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mở ảnh",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        100,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Phóng đại",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        135,
+        346,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi độ chắc",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        134,
+        588,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So hai cách phóng đại, chép từ rồi đánh dấu mức",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        32,
+        193,
+        646,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chắc chắn mà không tham chiếu đáp án.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        222,
+        540,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn phải chép nguyên là “",
+      "x": 31,
+      "baseline_y": 325,
+      "bbox": [
+        33,
+        305,
+        379,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 430,
+      "baseline_y": 325,
+      "bbox": [
+        432,
+        307,
+        449,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phải đọc đúng nét chữ của vùng trên ảnh. Một lần",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        351,
+        657,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phóng to có thể làm lộ dấu thanh rõ hơn nhưng",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        33,
+        380,
+        623,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cũng có thể đổi cảm giác nét do nội suy. Ghi",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        32,
+        410,
+        588,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thuật toán phóng đại khi cho người khác lặp lại",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        31,
+        441,
+        619,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phép nhìn.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        33,
+        471,
+        163,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lượt",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        745,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cách xem",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        985,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trường ghi",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1072,
+        134,
+        1180,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "100%",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        944,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhãn tự chép",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1207,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "200%",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        944,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhãn tự chép",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1207,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Soát",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        248,
+        746,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cùng vùng",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        248,
+        995,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ chắc",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1073,
+        246,
+        1153,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Mở ảnh → Phóng đại",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1232,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Ghi độ chắc.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        326,
+        878,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ở mỗi lượt, nhập nhãn trước rồi ghi độ chắc",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        696,
+        370,
+        1243,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chắn. Giữ vùng ảnh và nguồn gốc độc lập",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        696,
+        403,
+        1216,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "với đáp án đánh giá. Nếu hai lượt cho từ",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        695,
+        434,
+        1199,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác, kiểm lại dạng NFC và vị trí nét dấu",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        697,
+        463,
+        1201,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trên cùng pixel nguồn.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        695,
+        494,
+        977,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5140766059027778,
+    "coverage_70_80": false,
+    "M_pixels": 39,
+    "R_pixels": 2706,
+    "visible_word_count": 196,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Mở ảnh",
+      "Phóng đại",
+      "Ghi độ chắc"
+    ],
+    "table": {
+      "headers": [
+        "Lượt",
+        "Cách xem",
+        "Trường ghi"
+      ],
+      "rows": [
+        [
+          "A",
+          "100%",
+          "Nhãn tự chép"
+        ],
+        [
+          "B",
+          "200%",
+          "Nhãn tự chép"
+        ],
+        [
+          "Soát",
+          "Cùng vùng",
+          "Độ chắc"
+        ]
+      ]
+    },
+    "analysis": "Phải đọc đúng nét chữ của vùng trên ảnh. Một lần phóng to có thể làm lộ dấu thanh rõ hơn nhưng cũng có thể đổi cảm giác nét do nội suy. Ghi thuật toán phóng đại khi cho người khác lặp lại phép nhìn.",
+    "detail": "Ở mỗi lượt, nhập nhãn trước rồi ghi độ chắc chắn. Giữ vùng ảnh và nguồn gốc độc lập với đáp án đánh giá. Nếu hai lượt cho từ khác, kiểm lại dạng NFC và vị trí nét dấu trên cùng pixel nguồn.",
+    "intro": "Tăng độ phóng đại giúp thấy dấu nhưng có thể làm thay cảm nhận về viền nét nếu dùng nội suy.",
+    "figure": "mapping",
+    "concept": "So hai cách phóng đại, chép từ rồi đánh dấu mức chắc chắn mà không tham chiếu đáp án.",
+    "task": "Nhãn phải chép nguyên là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Mở ảnh → Phóng đại → Ghi độ chắc."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "40d809cee6f9ff6d01500d7a28b76fa7df548a67776d8ed0335cba323f2146cd",
+    "v1.png": "d891786b01b0be4e6269dbf6e6150ff5c6a0fdd638cd47fc2eb12f467bce64cc",
+    "R.png": "67ac335a28d9bf3885e35f050ab29a7221c6541a332903188f7b0e8e258a2446",
+    "M.png": "e027265f16fe5ef58dd5b095585b6079a052e222ed8e326ecb7d565d82872aef",
+    "common_canvas.png": "814832f298ca7368616fee0da525c5cc836fb7d89ad4441b7f813ccd5f36928d",
+    "target_alpha_v0.png": "2ad44926fac4d3e66f471760d42132db9014393d7633422576970267f1f75106",
+    "target_alpha_v1.png": "111dc6ad6089f09cd68b76a6652dcfefdc5be2f4eedf3e99f80830bea6bba2d6",
+    "transcript_v0.txt": "b5436fde72356908617eb806d48438a1010a4710866684d08f7a2f74a53188ce",
+    "transcript_v1.txt": "07530f22ba380f8c3e2c31eb6098e055fb3aa3c007b336d1502e8c292e14699a"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F109",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    214,
+    122,
+    598,
+    506
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

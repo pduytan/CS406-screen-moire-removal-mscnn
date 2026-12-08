@@ -1,0 +1,52 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Nhiễu Gaussian và độ lệch chuẩn
+Mô hình nhiễu Gaussian cộng mô tả một biến ngẫu nhiên theo trung bình và độ lệch chuẩn. Ô ảnh ở đây là
+ảnh xám gốc cố định; không sinh một ảnh nhiễu phụ thuộc tham số rồi giữ nó làm đáp án cho cả hai biến thể.
+0
+64
+128
+192
+255
+0
+64
+128
+192
+255
+Dữ kiện cần phân tích
+Tham số nhiễu σ = 4.8. Trong bài này I dùng thang mức
+xám từ 0 đến 255 trước khi đổi sang số thực để tính. Hãy
+lập mô tả phép sinh theo tham số đang có. Chưa công bố
+ảnh J, histogram nhiễu hoặc một giá trị sai số tính từ tham
+số này.
+Bài tập: chọn một patch có cường độ hằng khác biên rồi
+tạo nhiễu trong một chương trình riêng. Kiểm thống kê
+trước clipping và sau clipping, ghi seed chỉ để tái lập phép
+lấy mẫu của ví dụ đó. Khi chuẩn hóa ảnh sang [0,1], đổi cả
+đơn vị σ tương ứng. Không dùng một ảnh trông có vân
+tuần hoàn như bằng chứng rằng mô hình Gaussian độc lập
+đã mô phỏng được moiré.
+Đại lượng
+Vai trò
+Đơn vị xét
+I
+Ảnh gốc
+Mức xám
+σ
+Độ lệch chuẩn
+Mức xám
+σ²
+Phương sai
+Bình phương đơn
+vị
+Xét mô hình J = I + n với n có trung bình không và độ lệch
+chuẩn σ. Đơn vị của σ phải cùng thang số với I khi cộng
+trực tiếp. Phương sai bằng bình phương độ lệch chuẩn.
+Nếu giả thiết nhiễu độc lập giữa các pixel, đó là một giả
+thiết mô hình cần ghi, không suy ra chỉ từ việc mỗi biến có
+phân bố Gaussian.
+Khi cộng nhiễu, chuyển sang kiểu số có dấu hoặc số thực
+để tránh tràn uint8. Nếu cắt giá trị về khoảng hiển thị,
+phân bố quan sát sau clipping không còn giống hoàn toàn
+biến nhiễu ban đầu. Trung bình và độ lệch chuẩn ước
+lượng từ một mẫu hữu hạn có thể khác tham số lý thuyết;
+cần lưu số mẫu và quy trình lấy mẫu khi kiểm mô phỏng.

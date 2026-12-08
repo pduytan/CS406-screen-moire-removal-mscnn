@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Độ nâng nắp chặn từ chỉ số micromet",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Độ nâng đầu dò là {target} µm.",
+    "target_values": [
+      "2.08",
+      "208"
+    ],
+    "learning_goal": "Đổi sang milimét. So độ nâng với hành trình tối đa 0,8 mm và chọn dụng cụ báo cáo thích hợp.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 11,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "40b331545ff311446b3d69cd16af5f72e646459dd91f109d330b9e15b900a726"
+    },
+    "content": {
+      "intro": "Đầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở trạng thái đóng.",
+      "task": "Độ nâng đầu dò là {target} µm.",
+      "analysis": "Đổi sang milimét. So độ nâng với hành trình tối đa 0,8 mm và chọn dụng cụ báo cáo thích hợp.",
+      "data": [
+        [
+          "Đóng",
+          "0 mm",
+          "Gốc"
+        ],
+        [
+          "Nâng",
+          "Theo đề",
+          "Dọc trục"
+        ],
+        [
+          "Tới hạn",
+          "0,8 mm",
+          "Cơ khí"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-040",
+    "reservation_id": "TEST-040",
+    "source_line": 40,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F040",
+    "source_content_id": "cs406-test100-v1:C040",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Độ nâng đầu dò là {target} µm.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Độ nâng nắp chặn từ chỉ số micromet",
+      "Đầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở trạng thái đóng.",
+      "Độ nâng đầu dò là {target} µm.",
+      "Đổi sang milimét. So độ nâng với hành trình tối đa 0,8 mm và chọn dụng cụ báo cáo thích hợp.",
+      "Đóng, 0 mm, Gốc",
+      "Nâng, Theo đề, Dọc trục",
+      "Tới hạn, 0,8 mm, Cơ khí"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Độ nâng nắp chặn từ chỉ số micromet\nĐầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở trạng thái đóng.\nĐộ nâng đầu dò là 2.08 µm.\nĐổi sang milimét. So độ nâng với hành trình tối đa 0,8 mm và chọn dụng cụ báo cáo thích hợp.\nĐóng, 0 mm, Gốc\nNâng, Theo đề, Dọc trục\nTới hạn, 0,8 mm, Cơ khí",
+      "v1": "Độ nâng nắp chặn từ chỉ số micromet\nĐầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở trạng thái đóng.\nĐộ nâng đầu dò là 208 µm.\nĐổi sang milimét. So độ nâng với hành trình tối đa 0,8 mm và chọn dụng cụ báo cáo thích hợp.\nĐóng, 0 mm, Gốc\nNâng, Theo đề, Dọc trục\nTới hạn, 0,8 mm, Cơ khí"
+    },
+    "source_review": {
+      "pair_id": "TEST-040",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để diễn giải chỉ số micromet thành độ nâng của nắp chặn. Đã đối chiếu với P143 (Độ dày theo thước quang), VAL-037 (So lần đọc khe siết của dụng cụ kẹp), TEST-048 (Bước kéo thanh chọn tần số mô phỏng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P143",
+          "score": 0.033882,
+          "title": "Độ dày theo thước quang",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+        },
+        "val": {
+          "pair_id": "VAL-037",
+          "score": 0.031302,
+          "title": "So lần đọc khe siết của dụng cụ kẹp",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+        },
+        "test": {
+          "pair_id": "TEST-048",
+          "score": 0.028802,
+          "title": "Bước kéo thanh chọn tần số mô phỏng",
+          "text_preview": "Bước kéo thanh chọn tần số mô phỏng Bảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn ở biên. Bước cấu hình là {target} Hz. Tính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn. A, 300 Hz, Tăng B, 600 Hz, Giảm C, 1000 Hz, Tăng"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P143",
+            "score": 0.033882,
+            "title": "Độ dày theo thước quang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dày theo thước quang Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn. Đọc kích thước Đổi sang µm Tính số pixel Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần. Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho h"
+          },
+          {
+            "pair_id": "P077",
+            "score": 0.03374,
+            "title": "Tỷ lệ hoàn thành trên dashboard",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tỷ lệ hoàn thành trên dashboard Giá trị 0–100 biểu diễn phần trăm, không phải tỷ lệ 0–1. Cần giữ đơn vị ở schema và báo cáo. Đếm hoàn tất Chia tổng Hiển thị % Giữ cùng mẫu số khi so hai nhóm trong bài, sau đó lập thêm một trường hợp nhóm có tổng khác. Khi bảng hiển thị phần trăm, việc nhân tỷ lệ thô với một trăm chỉ dành cho lớp trình bày. Tách đó khỏi bước tính số tác vụ. Đặt một quy t"
+          },
+          {
+            "pair_id": "P043",
+            "score": 0.029071,
+            "title": "Tần số cắt của bộ lọc thấp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tần số cắt của bộ lọc thấp Bộ lọc thông thấp làm suy giảm thành phần phổ cao. Giá trị cắt chỉ có nghĩa khi đặt cạnh tốc độ lấy mẫu. t s(t) Dữ kiện cần phân tích Tần số cắt đặt ở {target} Hz. So vị trí của hai thành phần với tần số cắt. Mức suy giảm cụ thể còn phụ thuộc bậc lọc và đáp ứng chuyển tiếp. Thực hiện ở trạng thái ổn định và ghi riêng đoạn quá độ đầu tín hiệu. Sơ đồ sóng dùng đ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-037",
+            "score": 0.031302,
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.026782,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-016",
+            "score": 0.024583,
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Chiều cao minh họa chữ nổi đánh vần Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Bìa Mặt phẳng B Nhựa Mặt nhám C Gỗ Mặt nhẵn Dữ kiện của bài Độ nổi được ghi là {target} mm. Việc cần làm Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước. Đối chiếu phép đo hoặ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-048",
+            "score": 0.028802,
+            "title": "Bước kéo thanh chọn tần số mô phỏng",
+            "text_preview": "Bước kéo thanh chọn tần số mô phỏng Bảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn ở biên. Bước cấu hình là {target} Hz. Tính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn. A, 300 Hz, Tăng B, 600 Hz, Giảm C, 1000 Hz, Tăng"
+          },
+          {
+            "pair_id": "TEST-020",
+            "score": 0.028456,
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "text_preview": "Tên trường tùy chọn xuất phụ đề Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8. option = \"{target}\" Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất. D15, 00:04, 00:06 D21, 00:10, 00:12 D34, 00:21, Thiếu mốc"
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.028252,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 11,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "40b331545ff311446b3d69cd16af5f72e646459dd91f109d330b9e15b900a726"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      698,
+      64,
+      1082,
+      448
+    ],
+    "roi_bbox": [
+      859,
+      239,
+      922,
+      274
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      175,
+      224,
+      210
+    ],
+    "coverage": 0.38342990451388886,
+    "target_anchor": {
+      "x": 868,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "40b331545ff311446b3d69cd16af5f72e646459dd91f109d330b9e15b900a726"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nĐộ nâng nắp chặn từ chỉ số micromet\nĐầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở\ntrạng thái đóng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nĐóng\n0 mm\nGốc\nNâng\nTheo đề\nDọc trục\nTới hạn\n0,8 mm\nCơ khí\nDữ kiện của bài\nĐộ nâng đầu dò là {target} µm.\nViệc cần làm\nĐổi sang milimét. So độ nâng với hành trình\ntối đa 0,8 mm và chọn dụng cụ báo cáo thích\nhợp.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      698,
+      64,
+      1082,
+      448
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Độ nâng nắp chặn từ chỉ số micromet",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        62,
+        647,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Đầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        43,
+        109,
+        1194,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "trạng thái đóng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        144,
+        235,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đóng",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        280,
+        103,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mm",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        291,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gốc",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        279,
+        457,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nâng",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        318,
+        102,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        234,
+        317,
+        315,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dọc trục",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        319,
+        502,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tới hạn",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        50,
+        356,
+        123,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0,8 mm",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        310,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cơ khí",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        356,
+        482,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        633,
+        211,
+        801,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Độ nâng đầu dò là ",
+      "x": 631,
+      "baseline_y": 264,
+      "bbox": [
+        631,
+        244,
+        859,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " µm.",
+      "x": 913,
+      "baseline_y": 264,
+      "bbox": [
+        923,
+        250,
+        967,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đổi sang milimét. So độ nâng với hành trình",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        631,
+        340,
+        1198,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tối đa 0,8 mm và chọn dụng cụ báo cáo thích",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        631,
+        376,
+        1215,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hợp.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        412,
+        686,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Phiếu so chữ trên bản in vé triển lãm",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Chú thích dưới vé ghi “{target}”.",
+    "target_values": [
+      "mua",
+      "mùa"
+    ],
+    "learning_goal": "Chép chính xác nhãn nhìn thấy, so bản in thử với khuôn và ghi ca in. Giữ mã khuôn khi tra bản in lại.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 6,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "bbb77bd2b7564aafe91a864f006b8c039bd81d70d299d86555b9790a3ba98117"
+    },
+    "content": {
+      "intro": "Nhà in đánh mã theo lô và khuôn. Chữ trên vé có thể cần đọc dưới ánh sáng khác nhau vì giấy ánh kim.",
+      "task": "Chú thích dưới vé ghi “{target}”.",
+      "analysis": "Chép chính xác nhãn nhìn thấy, so bản in thử với khuôn và ghi ca in. Giữ mã khuôn khi tra bản in lại.",
+      "data": [
+        [
+          "K04",
+          "Khuôn A",
+          "Giấy mờ"
+        ],
+        [
+          "K05",
+          "Khuôn B",
+          "Giấy ánh kim"
+        ],
+        [
+          "K12",
+          "Khuôn C",
+          "Giấy trơn"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-022",
+    "reservation_id": "TEST-022",
+    "source_line": 22,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F022",
+    "source_content_id": "cs406-test100-v1:C022",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Chú thích dưới vé ghi “{target}”.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Phiếu so chữ trên bản in vé triển lãm",
+      "Nhà in đánh mã theo lô và khuôn. Chữ trên vé có thể cần đọc dưới ánh sáng khác nhau vì giấy ánh kim.",
+      "Chú thích dưới vé ghi “{target}”.",
+      "Chép chính xác nhãn nhìn thấy, so bản in thử với khuôn và ghi ca in. Giữ mã khuôn khi tra bản in lại.",
+      "K04, Khuôn A, Giấy mờ",
+      "K05, Khuôn B, Giấy ánh kim",
+      "K12, Khuôn C, Giấy trơn"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Phiếu so chữ trên bản in vé triển lãm\nNhà in đánh mã theo lô và khuôn. Chữ trên vé có thể cần đọc dưới ánh sáng khác nhau vì giấy ánh kim.\nChú thích dưới vé ghi “mua”.\nChép chính xác nhãn nhìn thấy, so bản in thử với khuôn và ghi ca in. Giữ mã khuôn khi tra bản in lại.\nK04, Khuôn A, Giấy mờ\nK05, Khuôn B, Giấy ánh kim\nK12, Khuôn C, Giấy trơn",
+      "v1": "Phiếu so chữ trên bản in vé triển lãm\nNhà in đánh mã theo lô và khuôn. Chữ trên vé có thể cần đọc dưới ánh sáng khác nhau vì giấy ánh kim.\nChú thích dưới vé ghi “mùa”.\nChép chính xác nhãn nhìn thấy, so bản in thử với khuôn và ghi ca in. Giữ mã khuôn khi tra bản in lại.\nK04, Khuôn A, Giấy mờ\nK05, Khuôn B, Giấy ánh kim\nK12, Khuôn C, Giấy trơn"
+    },
+    "source_review": {
+      "pair_id": "TEST-022",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so chữ thực tế trên các vùng in vé triển lãm. Đã đối chiếu với P135 (Sắp xếp khóa hiển thị tiếng Việt), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-075 (Chọn mục gửi rà khi nhiều cách đặt khoảng trắng).",
+      "nearest": {
+        "train": {
+          "pair_id": "P135",
+          "score": 0.028333,
+          "title": "Sắp xếp khóa hiển thị tiếng Việt",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Tr"
+        },
+        "val": {
+          "pair_id": "VAL-006",
+          "score": 0.035673,
+          "title": "Lời chú thích dưới bản đồ truyện dân gian",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+        },
+        "test": {
+          "pair_id": "TEST-075",
+          "score": 0.034361,
+          "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+          "text_preview": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường. Gửi mục đi rà nếu số dạng n {target} 4. So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên. A, 3 dạng, Tiêu đề B, 4 dạng, Đầu mục C, 5 dạng, Chú giải"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P135",
+            "score": 0.028333,
+            "title": "Sắp xếp khóa hiển thị tiếng Việt",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Sắp xếp khóa hiển thị tiếng Việt Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau. Nhập chuỗi Chuẩn hóa Xếp khóa Dữ kiện cần phân tích Nhãn cần đưa vào danh sách là “{target}”. Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác. Tr"
+          },
+          {
+            "pair_id": "P148",
+            "score": 0.028059,
+            "title": "Gõ nhãn có dấu sau khi quét",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Gõ nhãn có dấu sau khi quét Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ. Đọc bản quét Gõ nhãn Kiểm Unicode Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật. Dữ kiện cần phân tích Chuỗi kiểm là “{target}”. Phóng vùng chữ để định vị phần dấu trên và dấu dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồ"
+          },
+          {
+            "pair_id": "P101",
+            "score": 0.026483,
+            "title": "Mã nhóm cuộn dây kiểm nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã nhóm cuộn dây kiểm nghiệm Nhãn mẫu dùng để tìm bản ghi nối dây, còn tính chất điện được xác định từ số đo đã hiệu chuẩn. Gán nhãn Ghi thiết lập Đo cuộn Nhãn nhóm hỗ trợ truy lại hồ sơ của từng cuộn. Số vòng, chiều quấn và tần số đo phải giữ trường riêng. Khi đối chiếu cảm kháng giữa các phiếu, chọn cùng tần số thử và ghi điều kiện mạch đo. Lập một bảng ghi thêm giá trị cảm kháng với "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "score": 0.035673,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          },
+          {
+            "pair_id": "VAL-005",
+            "score": 0.03242,
+            "title": "Chuỗi nhãn trong mẫu in thẻ thư viện",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi nhãn trong mẫu in thẻ thư viện Mẫu in tách dữ liệu tên gọi khỏi mã vạch cố định để rà chữ có dấu. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B04 Hộp đầu Đã in B15 Hộp hai Chờ in B22 Hộp ba Giữ mẫu Đoạn cấu hình label = \"{target}\" Việc cần làm Đọc giá trị biến rồi ghi lại nhãn hiển thị và mã thẻ tương ứng. Một thẻ in thử cần giữ đúng vị trí họa tiết ở góc. Đối chiếu phép đo hoặc bản ghi Khi chuyển"
+          },
+          {
+            "pair_id": "VAL-026",
+            "score": 0.032257,
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-075",
+            "score": 0.034361,
+            "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+            "text_preview": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường. Gửi mục đi rà nếu số dạng n {target} 4. So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên. A, 3 dạng, Tiêu đề B, 4 dạng, Đầu mục C, 5 dạng, Chú giải"
+          },
+          {
+            "pair_id": "TEST-017",
+            "score": 0.03021,
+            "title": "Tên giọng đọc trong kịch bản lồng tiếng",
+            "text_preview": "Tên giọng đọc trong kịch bản lồng tiếng Kịch bản lồng tiếng tách người đọc, vai được phân công và số câu phải thu. Hai phiên ghi có thể đổi vai nhưng giữ mã câu. Phiếu giọng đọc ghi “{target}”. Tra phiếu theo mã giọng rồi đối chiếu danh sách câu. Ghi lại đúng từ in trên phiếu khi tham chiếu bản thu. GR7, Câu 11, Bản nháp GR8, Câu 13, Bản thu 1 GR9, Câu 18, Bản thu 2"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.030179,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 6,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "bbb77bd2b7564aafe91a864f006b8c039bd81d70d299d86555b9790a3ba98117"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      801,
+      220,
+      1185,
+      604
+    ],
+    "roi_bbox": [
+      957,
+      392,
+      1030,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      156,
+      172,
+      229,
+      213
+    ],
+    "coverage": 0.3836480034722222,
+    "target_anchor": {
+      "x": 965,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "inputs_sha256": "bbb77bd2b7564aafe91a864f006b8c039bd81d70d299d86555b9790a3ba98117"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nPhiếu so chữ trên bản in vé triển lãm\nNhà in đánh mã theo lô và khuôn. Chữ trên vé có thể cần đọc dưới ánh sáng khác nhau vì giấy\nánh kim.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK04\nKhuôn A\nGiấy mờ\nK05\nKhuôn B\nGiấy ánh kim\nK12\nKhuôn C\nGiấy trơn\nViệc cần làm\nChép chính xác nhãn nhìn thấy, so bản in\nthử với khuôn và ghi ca in. Giữ mã khuôn\nkhi tra bản in lại.\nÔ cần đọc\nChú thích dưới vé ghi “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      801,
+      220,
+      1185,
+      604
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Phiếu so chữ trên bản in vé triển lãm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        633,
+        91
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Nhà in đánh mã theo lô và khuôn. Chữ trên vé có thể cần đọc dưới ánh sáng khác nhau vì giấy",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1188,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "ánh kim.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        144,
+        146,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K04",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        89,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khuôn A",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        280,
+        321,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giấy mờ",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        279,
+        525,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K05",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        88,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khuôn B",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        318,
+        320,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giấy ánh kim",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        317,
+        573,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K12",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        88,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khuôn C",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        356,
+        320,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giấy trơn",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        355,
+        532,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chép chính xác nhãn nhìn thấy, so bản in",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        236,
+        1207,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thử với khuôn và ghi ca in. Giữ mã khuôn",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        677,
+        271,
+        1202,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khi tra bản in lại.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        892,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        678,
+        366,
+        785,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chú thích dưới vé ghi “",
+      "x": 677,
+      "baseline_y": 423,
+      "bbox": [
+        678,
+        403,
+        963,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1022,
+      "baseline_y": 423,
+      "bbox": [
+        1024,
+        405,
+        1041,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

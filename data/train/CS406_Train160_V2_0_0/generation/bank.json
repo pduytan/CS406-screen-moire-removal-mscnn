@@ -1,0 +1,908 @@
+{
+  "recipe_bank_id": "CS406_Train160_R01_R10",
+  "version": "1.0.0",
+  "protocol_version": "1.0",
+  "pairing_mode": "shared_recipe",
+  "origin": "R01–R03 preserved byte-for-byte at the recipe and asset level. R04–R10 explicitly locked.",
+  "replay_criteria": {
+    "normalized_max_abs": 1e-05,
+    "normalized_mean_abs": 1e-06,
+    "uint8_max_abs": 1
+  },
+  "bindings": {
+    "config": "82614f4617f31b74352017b0784aa48dfc0ee5e6b164e74c134ddfe74024aa72",
+    "checkpoint": "0eaf48c6ec9f3133ebbd1867bb551857769762ffeaf4ae53c9d51a11ad0e6dfb",
+    "code": {
+      "adapter": "cac1b83d43ff7070c3a03b9c2d9cf38b2d522f409db9f64694f94817f5cbad3b",
+      "shared_recipe": "7621ec6318a0d9bb37dee4471a41bc3864df7b035aa7662f1891690fb6a51220",
+      "MIB": "0bfc0bff86211f6ece3141a3455a84fc02b2f4c5ff62619abb01baa2f4b6c0c8",
+      "TRN": "206c9a98a5f126ac379af34d376ad876ed7525771d2e585eef2a6e5b8ec7cfd2"
+    }
+  },
+  "recipes": [
+    {
+      "recipe_id": "CS406_P001_history_v0_shared_v1_0_1_R01",
+      "round": "R01",
+      "draw": 1,
+      "recipe_origin": {
+        "type": "historical_v0_record",
+        "manifest_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_ma_maacute_20261116\\synthetic_run\\manifest.jsonl",
+        "manifest_sha256": "3dc946e07cebdaf8d7ee7639f0afab43a808845ba4f320d32cbca4a4eac786bb",
+        "line": 1,
+        "record_sha256": "56f9bb5d3091c500133bbc3278e3fdb6b200e0d939ca32aabb8c528e92ba7ac3",
+        "historical_seed": 3236243046,
+        "historical_variant": 0,
+        "selection": "values inherited without resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0052039.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0052039.png",
+        "sha256": "4ac3ed7347c608e1cef8225f28f47f6a6517df016476b016b996905a3254124d",
+        "crop_xyxy": [
+          241,
+          227,
+          625,
+          611
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "2bd70c8b461e9fb7ea7efcefb691ef4b1bf4e77152be7c1a0469ff3b00f5e458",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R01.png",
+      "patch_png_sha256": "b143cfac2dad6a43e764452d0bfc96decaa21ac4d1dfb76d1120bdbf3027c342",
+      "foreground_tensor": {
+        "sha256": "bc1c10263aa2395f04fc676e437925de8cab2efd5e384cf642b1caea8858f689",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R01.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.6822170615196228,
+        "complement": 0.3177829384803772,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "89b4a899841305fd515e6e417bd6f5c282765039caac393a97fe9ab3a566b95d"
+    },
+    {
+      "recipe_id": "CS406_P001_history_v0_shared_v1_0_1_R02",
+      "round": "R02",
+      "draw": 2,
+      "recipe_origin": {
+        "type": "historical_v0_record",
+        "manifest_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_ma_maacute_20261116\\synthetic_run\\manifest.jsonl",
+        "manifest_sha256": "3dc946e07cebdaf8d7ee7639f0afab43a808845ba4f320d32cbca4a4eac786bb",
+        "line": 2,
+        "record_sha256": "2052b76fb5e9e92a0c18ac77e5b05b491836c24c11388c147799d229d69c0c97",
+        "historical_seed": 2861226889,
+        "historical_variant": 0,
+        "selection": "values inherited without resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0090860.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0090860.png",
+        "sha256": "b0a94b7d128f05f21457836b3055b13b80bab4a72ca7f0ead45205f59beadda9",
+        "crop_xyxy": [
+          366,
+          69,
+          750,
+          453
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "7b0c510d2338c3a70501cf28394f9dd73440351045adbe062016653e27d2bcbe",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R02.png",
+      "patch_png_sha256": "c0084c2f1afe22aca919bf7162a701dea0650d68632c627b4815409fff7a7325",
+      "foreground_tensor": {
+        "sha256": "4cf72b24b696166982c8391992b5966e4ddaa96d2574051ad442cfdd81b701de",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R02.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.715342104434967,
+        "complement": 0.28465789556503296,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "4b1be8bf1aafa7d3d8afe0bcbb20bb8fca64df00342f221617c0d19ae274bad1"
+    },
+    {
+      "recipe_id": "CS406_P001_history_v0_shared_v1_0_1_R03",
+      "round": "R03",
+      "draw": 3,
+      "recipe_origin": {
+        "type": "historical_v0_record",
+        "manifest_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_ma_maacute_20261116\\synthetic_run\\manifest.jsonl",
+        "manifest_sha256": "3dc946e07cebdaf8d7ee7639f0afab43a808845ba4f320d32cbca4a4eac786bb",
+        "line": 3,
+        "record_sha256": "9a4ed32c8b6427da9ad7c95e6c20d3aaf1236b21ab19bfd78d73e5a1d0ed32ad",
+        "historical_seed": 2295414879,
+        "historical_variant": 0,
+        "selection": "values inherited without resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0076900.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0076900.png",
+        "sha256": "70e9a2b8bed6174b04add7fc7032403359bf9c2ab6d4e17201f24f48cf4e00a3",
+        "crop_xyxy": [
+          36,
+          77,
+          420,
+          461
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "b69864c13cde82f68a0d23c53c6aec7644b50f292c3afe7cb459a61f2b9f4676",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R03.png",
+      "patch_png_sha256": "597d3d60c14e14dc77ad03cc80339f991363cd588aa9d03a000b4b6895c402b3",
+      "foreground_tensor": {
+        "sha256": "b146b97dbbebbf2eedff86b5a3a2015d833b20b03c98f7aff6dae259f8f6618f",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R03.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.6944915056228638,
+        "complement": 0.30550849437713623,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "b0280889749f74bb644fbc2c5139bb4e086226dd9206755db595c7039a2bb49f"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R04",
+      "round": "R04",
+      "draw": 4,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0000909.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0000909.png",
+        "sha256": "c33e9b41f561de8e720e4457774a7eb7da19b30a20df629e995d25b5cf62c8fa",
+        "crop_xyxy": [
+          192,
+          192,
+          576,
+          576
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "5ad80d9c449dd93dbc23887a5707b6d6400cbfaebf4eaef1dd4dd73a5034b8e1",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R04.png",
+      "patch_png_sha256": "1326ee5bba723011339a215b2703d93eecd9e9af59ed22eb4a0bce32a4ed49c6",
+      "foreground_tensor": {
+        "sha256": "aba20e6c4ea224f7971d04599f32611232e2041bbc17665c460e0ae562534108",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R04.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.6499999761581421,
+        "complement": 0.3500000238418579,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "93f298f8df6342b56b07d43a4ee1aba4ff5350e770a6a2323ad37eef62bcbb0c"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R05",
+      "round": "R05",
+      "draw": 5,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0031459.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0031459.png",
+        "sha256": "123d00e82018314f3f2e0d1ee080b6266312f9f2e873b387fa25f3fc971eb0de",
+        "crop_xyxy": [
+          96,
+          224,
+          480,
+          608
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "89eaeb70e2098bb5a64be44b42a87787f1e2ecf117db0ef9fc906c49dcf030b2",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R05.png",
+      "patch_png_sha256": "4d94714bdcfcaf5b128e5fbf0b6a1f7b2e2f2da0871435c6e2f9a3683047db01",
+      "foreground_tensor": {
+        "sha256": "a8669b5b55d583cb534758add61c66b0f4604b2d7704afe7a651585ea462b41f",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R05.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.75,
+        "complement": 0.25,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "4aaa369cf1b6e140faa233646d06506abf32641a9c09d686aa7860e6784256e7"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R06",
+      "round": "R06",
+      "draw": 6,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0039804.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0039804.png",
+        "sha256": "627fc1270c7e24b35d27f226a132439f3341ebe494ded8b002cd72898d45391b",
+        "crop_xyxy": [
+          224,
+          64,
+          608,
+          448
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "d053bc11e99c64ab621eb6fcf3a7f47132dcb151c69bbc06aaffeef97f2fa65b",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R06.png",
+      "patch_png_sha256": "b668eb5cf116bf4c99b8454c3e645f169c360b86e8af121e2a723a291e75f00b",
+      "foreground_tensor": {
+        "sha256": "107d0733986b448c5cc34a6ed3332bdacaf210929e0470311675c2ddf4b09939",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R06.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.675000011920929,
+        "complement": 0.32499998807907104,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "081831a425718ab07996c27165dd2321e4cac8ce355935b4371fcce77712b51e"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R07",
+      "round": "R07",
+      "draw": 7,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0045071.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0045071.png",
+        "sha256": "8224a20fa5c066c69b664ea2dda32b19752027bd1381de76cbb4a81119fc56a0",
+        "crop_xyxy": [
+          264,
+          184,
+          648,
+          568
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "c1a68fee8e61ab9d3b5208ccf9f94fc30576b1f6489b0e930944a6740edb5bc5",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R07.png",
+      "patch_png_sha256": "3f1cd71ca33ae4333899317bfaa54ee0d0b0a6f088aeb21c4b28cbd7847da9fe",
+      "foreground_tensor": {
+        "sha256": "5d07c101017f8b1b87a1b65502293e3b2f90bd7d5cc0aed680a1f49938b29e1c",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R07.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.7250000238418579,
+        "complement": 0.2749999761581421,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "59e9415069bc362e4aad9a936cb1a006070b8c8e09407a12a73e207692126777"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R08",
+      "round": "R08",
+      "draw": 8,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0049334.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0049334.png",
+        "sha256": "55ab3e3d795b796eef9bb223498e7811ec3e79d4fa89e4d64634e9fc3db8f16a",
+        "crop_xyxy": [
+          64,
+          272,
+          448,
+          656
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "3be7871f3be7ff9da4a3b98c14558404f10a593ff521de6f7c1ff420d19356ff",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R08.png",
+      "patch_png_sha256": "af98831b232be2559060176ed3b101a28c19762e35d42678c9dbbe4ed37d2f17",
+      "foreground_tensor": {
+        "sha256": "d4c455a89e9c96f6476327dc77189afa74b3f645c1d132f256e03201b586703f",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R08.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.6499999761581421,
+        "complement": 0.3500000238418579,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "776cc2020ec07cf95316181881a7abdc52df82ad79cc81469aa3fa761b961959"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R09",
+      "round": "R09",
+      "draw": 9,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0064731.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0064731.png",
+        "sha256": "98c435275c7cef5aea52036e139f8c01148597d82c02ea0ba319bc682486644c",
+        "crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "2f0b208ea4e23d1c7d1256abfb5ddf0585d77ccefb7644119b4e5f4cd0021676",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R09.png",
+      "patch_png_sha256": "6e2c64a24b8d682b4c3e36416d49f756a0ea0baf87ca876da1fec1a6c809609d",
+      "foreground_tensor": {
+        "sha256": "c1f59c1934d16169dfc6dbc64b12004d579de8984768377c023df922b7849eb8",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R09.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.75,
+        "complement": 0.25,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "3736cb06a7637a027ed0a0491fa63df1a885f33654f9604bbde32c826cc456d1"
+    },
+    {
+      "recipe_id": "CS406_Train160_R01_R10_v1_0_0_R10",
+      "round": "R10",
+      "draw": 10,
+      "recipe_origin": {
+        "type": "stage3_explicit_condition",
+        "historical_seed": null,
+        "selection": "Fixed source ID, crop and weight before inference; no RNG resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0086681.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0086681.png",
+        "sha256": "26ca3fe77a6a3e69deaf6ab96312b4298faa487775b748a67a28b0b6ec4feb37",
+        "crop_xyxy": [
+          280,
+          280,
+          664,
+          664
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "bba853b710118f3b6ad4fffb9331ab0eb3f3e96c4d2c942e9e0e58428f704c59",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R10.png",
+      "patch_png_sha256": "5a4fdca16419cb3865f0549ca236df277ec0974c18268eae96348cb6ae2d2372",
+      "foreground_tensor": {
+        "sha256": "2287173d55067a381403c3d847bd2c5f6ce2a5e5a939fa632b92900f236fb92d",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R10.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.699999988079071,
+        "complement": 0.30000001192092896,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "a21bb0d1041607b273a5634522410f5852c50ddff39c1a3e0d1f81f6cf443ad8"
+    }
+  ],
+  "parent_bank": {
+    "path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_partB_shared_v1_final_20261116_174417\\recipe_bank\\bank.json",
+    "bank_id": "CS406_P001_history_v0_shared",
+    "version": "1.0.1",
+    "sha256": "0a909506514c37a3ae3aeac1930793597812021cce20341e5a9646461e851adb"
+  },
+  "expected_selected_rounds": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "selected_rounds_per_variant": 10
+}

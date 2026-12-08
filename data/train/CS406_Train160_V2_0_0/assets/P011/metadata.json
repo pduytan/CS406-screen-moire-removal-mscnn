@@ -1,0 +1,778 @@
+{
+  "pair_id": "P011",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F011",
+  "source_content_id": "cs406-pilot40-contextual:C011",
+  "title": "Biến cố trên không gian rời rạc",
+  "topic": "Lập tổng xác suất từ tập kết quả; xem vai trò của phần tử đúng tại biên.",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "light_paper",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 811,
+    "baseline_y": 392,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nBiến cố trên không gian rời rạc\nMột mô hình xác suất rời rạc gồm tập kết quả và xác suất gán cho từng kết quả. Ta xét một con xúc xắc cân\nđối lý tưởng để tách việc mô tả biến cố khỏi thao tác cộng xác suất. Hình và bảng chưa tô các phần tử của\nbiến cố cần tìm.\n1\n2\n3\n4\n5\n6\nĐặt X là số chấm xuất hiện sau một lần gieo. Không gian\nmẫu có sáu kết quả và mỗi kết quả có xác suất bằng nhau\ntrong mô hình lý tưởng. Một biến cố là một tập con của\nkhông gian mẫu. Chỉ sau khi xác định đúng tập ấy mới\ncộng xác suất của những kết quả thuộc tập; không suy\nxác suất từ độ đậm nhạt của hình minh họa.\nĐối với các kết quả đồng khả năng, tỉ số số phần tử thuận\nlợi trên tổng số phần tử cho xác suất biến cố. Công thức\nđếm này cần giả thiết đồng khả năng; khi mô hình gán các\nxác suất khác nhau thì phải cộng đúng các trọng số. Dấu ở\nđiều kiện định nghĩa biến cố là một phần của dữ liệu toán\nhọc, không phải ký hiệu trang trí.\nP(A) = tổng P(X = k) với k thuộc A\nKết quả X\nXác suất\nĐã xét vào A?\n1, 2\nMỗi kết quả 1/6\nTự xác định\n3, 4\nMỗi kết quả 1/6\nTự xác định\n5, 6\nMỗi kết quả 1/6\nTự xác định\nDữ kiện cần phân tích\nBiến cố A = {X {target} 3}. Hãy liệt kê các kết quả thuộc A theo\nđúng ký hiệu được giao. Xem riêng kết quả nằm đúng ở\ngiá trị biên trước khi tính xác suất. Không có nhãn chọn\nsẵn nào trong hình để thay cho bước đọc điều kiện.\nBài tập: viết biến cố đối rồi kiểm rằng hai tập phủ không\ngian mẫu và không giao nhau. Sau đó thay mô hình bằng\nmột bảng xác suất không đều do bạn tự chọn, có tổng\nbằng một. So sánh thao tác lập tập kết quả với thao tác\ntính tổng trọng số; ghi rõ giả thiết nào đã thay đổi và giữ\nlại danh sách kết quả để kiểm lại.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P011/v0.png",
+      "transcript_path": "pairs/P011/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        812,
+        379,
+        822,
+        390
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P011/v1.png",
+      "transcript_path": "pairs/P011/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        812,
+        380,
+        822,
+        393
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    812,
+    379,
+    822,
+    393
+  ],
+  "roi_bbox": [
+    802,
+    369,
+    832,
+    403
+  ],
+  "roi_path": "pairs/P011/R.png",
+  "delta_mask_path": "pairs/P011/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Biến cố trên không gian rời rạc",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        559,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một mô hình xác suất rời rạc gồm tập kết quả và xác suất gán cho từng kết quả. Ta xét một con xúc xắc cân",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1222,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đối lý tưởng để tách việc mô tả biến cố khỏi thao tác cộng xác suất. Hình và bảng chưa tô các phần tử của",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1199,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "biến cố cần tìm.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        33,
+        138,
+        205,
+        157
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "1",
+      "x": 49,
+      "baseline_y": 229,
+      "bbox": [
+        51,
+        211,
+        63,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "2",
+      "x": 149,
+      "baseline_y": 229,
+      "bbox": [
+        150,
+        211,
+        162,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "3",
+      "x": 249,
+      "baseline_y": 229,
+      "bbox": [
+        250,
+        211,
+        263,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "4",
+      "x": 349,
+      "baseline_y": 229,
+      "bbox": [
+        350,
+        211,
+        363,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "5",
+      "x": 449,
+      "baseline_y": 229,
+      "bbox": [
+        450,
+        211,
+        463,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "6",
+      "x": 549,
+      "baseline_y": 229,
+      "bbox": [
+        550,
+        211,
+        563,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Đặt X là số chấm xuất hiện sau một lần gieo. Không gian",
+      "x": 31,
+      "baseline_y": 292,
+      "bbox": [
+        31,
+        275,
+        597,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mẫu có sáu kết quả và mỗi kết quả có xác suất bằng nhau",
+      "x": 31,
+      "baseline_y": 317,
+      "bbox": [
+        32,
+        299,
+        613,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trong mô hình lý tưởng. Một biến cố là một tập con của",
+      "x": 31,
+      "baseline_y": 342,
+      "bbox": [
+        31,
+        325,
+        581,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không gian mẫu. Chỉ sau khi xác định đúng tập ấy mới",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        32,
+        350,
+        577,
+        371
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cộng xác suất của những kết quả thuộc tập; không suy",
+      "x": 31,
+      "baseline_y": 392,
+      "bbox": [
+        32,
+        375,
+        584,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xác suất từ độ đậm nhạt của hình minh họa.",
+      "x": 31,
+      "baseline_y": 417,
+      "bbox": [
+        31,
+        400,
+        473,
+        421
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối với các kết quả đồng khả năng, tỉ số số phần tử thuận",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        31,
+        434,
+        609,
+        455
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lợi trên tổng số phần tử cho xác suất biến cố. Công thức",
+      "x": 31,
+      "baseline_y": 476,
+      "bbox": [
+        32,
+        459,
+        591,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đếm này cần giả thiết đồng khả năng; khi mô hình gán các",
+      "x": 31,
+      "baseline_y": 501,
+      "bbox": [
+        32,
+        484,
+        622,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "xác suất khác nhau thì phải cộng đúng các trọng số. Dấu ở",
+      "x": 31,
+      "baseline_y": 526,
+      "bbox": [
+        31,
+        509,
+        621,
+        530
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "điều kiện định nghĩa biến cố là một phần của dữ liệu toán",
+      "x": 31,
+      "baseline_y": 551,
+      "bbox": [
+        32,
+        534,
+        609,
+        555
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "học, không phải ký hiệu trang trí.",
+      "x": 31,
+      "baseline_y": 576,
+      "bbox": [
+        32,
+        560,
+        365,
+        580
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P(A) = tổng P(X = k) với k thuộc A",
+      "x": 31,
+      "baseline_y": 612,
+      "bbox": [
+        33,
+        593,
+        407,
+        617
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kết quả X",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        662,
+        187,
+        758,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xác suất",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        847,
+        187,
+        933,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã xét vào A?",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1051,
+        188,
+        1189,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1, 2",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        663,
+        227,
+        697,
+        245
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mỗi kết quả 1/6",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        848,
+        225,
+        1002,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xác định",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1050,
+        226,
+        1166,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3, 4",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        265,
+        698,
+        283
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mỗi kết quả 1/6",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        848,
+        263,
+        1002,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xác định",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1050,
+        264,
+        1166,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5, 6",
+      "x": 661,
+      "baseline_y": 318,
+      "bbox": [
+        662,
+        303,
+        698,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mỗi kết quả 1/6",
+      "x": 847,
+      "baseline_y": 318,
+      "bbox": [
+        848,
+        301,
+        1002,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xác định",
+      "x": 1051,
+      "baseline_y": 318,
+      "bbox": [
+        1050,
+        302,
+        1166,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 362,
+      "bbox": [
+        657,
+        343,
+        895,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giá trị biên trước khi tính xác suất. Không có nhãn chọn",
+      "x": 655,
+      "baseline_y": 442,
+      "bbox": [
+        656,
+        425,
+        1210,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "sẵn nào trong hình để thay cho bước đọc điều kiện.",
+      "x": 655,
+      "baseline_y": 467,
+      "bbox": [
+        656,
+        450,
+        1169,
+        471
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: viết biến cố đối rồi kiểm rằng hai tập phủ không",
+      "x": 655,
+      "baseline_y": 501,
+      "bbox": [
+        656,
+        483,
+        1220,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "gian mẫu và không giao nhau. Sau đó thay mô hình bằng",
+      "x": 655,
+      "baseline_y": 526,
+      "bbox": [
+        656,
+        508,
+        1229,
+        530
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một bảng xác suất không đều do bạn tự chọn, có tổng",
+      "x": 655,
+      "baseline_y": 551,
+      "bbox": [
+        656,
+        534,
+        1196,
+        555
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bằng một. So sánh thao tác lập tập kết quả với thao tác",
+      "x": 655,
+      "baseline_y": 576,
+      "bbox": [
+        656,
+        558,
+        1211,
+        580
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tính tổng trọng số; ghi rõ giả thiết nào đã thay đổi và giữ",
+      "x": 655,
+      "baseline_y": 601,
+      "bbox": [
+        655,
+        584,
+        1227,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lại danh sách kết quả để kiểm lại.",
+      "x": 655,
+      "baseline_y": 626,
+      "bbox": [
+        656,
+        609,
+        991,
+        630
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1222,
+        157
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        34,
+        193,
+        620,
+        249
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        275,
+        613,
+        421
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        434,
+        622,
+        580
+      ]
+    },
+    {
+      "type": "math",
+      "bbox": [
+        33,
+        593,
+        407,
+        617
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        343,
+        1230,
+        471
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        483,
+        1229,
+        630
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P011/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P011/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P011/target_alpha_v0.png",
+        "sources/P011/target_alpha_v1.png"
+      ],
+      "target_color": "#213448"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.6899305555555556,
+        "coverage_70_80": false,
+        "M_pixels": 81,
+        "R_pixels": 1020,
+        "visible_word_count": 398,
+        "drawn_text_runs": 48,
+        "table_cells": 12,
+        "column_heights": [
+          446,
+          460
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Biến cố trên không gian rời rạc",
+      "actual_layout_template": "table_diagram"
+    }
+  }
+}

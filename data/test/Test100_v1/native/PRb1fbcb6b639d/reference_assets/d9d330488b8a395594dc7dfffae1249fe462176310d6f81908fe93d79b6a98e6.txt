@@ -1,0 +1,27 @@
+XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG
+Mức bù nền đọc cột của cảm biến tuyến tính
+Tấm che kín cảm biến giúp đo giá trị nền trong bóng tối. Dùng một mức bù trung bình cho ba mẫu
+12 bit trước khi ước lượng cường độ.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+Cột 11
+490 ADU
+Vùng mép
+Cột 12
+521 ADU
+Vùng giữa
+Cột 13
+865 ADU
+Vùng giữa
+Ô cần đọc
+Mức bù nền là 521 ADU.
+Việc cần làm
+Trừ mức bù theo từng mẫu và kiểm ca
+nào xuống dưới 0. Giữ số lẻ đến bước
+cuối, chỉ chặn giá trị âm lúc xuất bảng
+đọc. Mức bù có thể lẻ do lấy trung bình
+nhiều lượt đọc tối.
+Đối chiếu phép đo hoặc bản ghi
+Giữ giá trị âm trong bảng trung gian để truy sai lệch ở mép.

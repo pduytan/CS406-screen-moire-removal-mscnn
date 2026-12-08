@@ -1,0 +1,596 @@
+{
+  "design": {
+    "title": "Chọn tỷ lệ bản đồ cho atlas",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Dùng mẫu khi thang r {target} 1200.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Phân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 3,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "a42eb55b3ab096e826071deb8366089a09e4ceeaed49a68fa04b88e47e04e7b8"
+    },
+    "content": {
+      "intro": "Mỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy.",
+      "task": "Dùng mẫu khi thang r {target} 1200.",
+      "analysis": "Phân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét.",
+      "data": [
+        [
+          "A",
+          "1:1190",
+          "Đường đê"
+        ],
+        [
+          "B",
+          "1:1200",
+          "Đường rừng"
+        ],
+        [
+          "C",
+          "1:1210",
+          "Đường thôn"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-052",
+    "reservation_id": "TEST-052",
+    "source_line": 52,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F052",
+    "source_content_id": "cs406-test100-v1:C052",
+    "split": "test",
+    "revision": 2,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Dùng mẫu khi thang r {target} 1200.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "math_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn tỷ lệ bản đồ cho atlas",
+      "Mỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy.",
+      "Dùng mẫu khi thang r {target} 1200.",
+      "Phân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét.",
+      "A, 1:1190, Đường đê",
+      "B, 1:1200, Đường rừng",
+      "C, 1:1210, Đường thôn"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn tỷ lệ bản đồ cho atlas\nMỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy.\nDùng mẫu khi thang r < 1200.\nPhân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét.\nA, 1:1190, Đường đê\nB, 1:1200, Đường rừng\nC, 1:1210, Đường thôn",
+      "v1": "Chọn tỷ lệ bản đồ cho atlas\nMỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy.\nDùng mẫu khi thang r ≤ 1200.\nPhân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét.\nA, 1:1190, Đường đê\nB, 1:1200, Đường rừng\nC, 1:1210, Đường thôn"
+    },
+    "source_review": {
+      "pair_id": "TEST-052",
+      "revision": 2,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn bản đồ đưa vào atlas theo số mức thu nhỏ. Đã đối chiếu với P113 (Đối chiếu số dấu mất và dấu thêm), VAL-013 (Lượng vật liệu phủ mái mô hình), TEST-026 (Chu vi mỗi vòng trong biểu đồ cọc đánh số).",
+      "nearest": {
+        "train": {
+          "pair_id": "P113",
+          "score": 0.034459,
+          "title": "Đối chiếu số dấu mất và dấu thêm",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số dấu mất và dấu thêm Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn. Căn văn bản Đếm dấu So loại lỗi Tạo ví dụ một dấu bị mất và một dấu bị thêm. Lập bảng cho cùng số lỗi và không có lỗi. Trình bày thứ tự kiểm: Căn văn bản → Đếm dấu → So loại lỗi. Với mỗi hàng, lưu cả hai đếm và kết quả biểu thức. Thử một ví dụ xóa dấu sắc ở một từ rồi thêm vào "
+        },
+        "val": {
+          "pair_id": "VAL-013",
+          "score": 0.029176,
+          "title": "Lượng vật liệu phủ mái mô hình",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng vật liệu phủ mái mô hình Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B M1 0,5 m² Một tấm M2 1 m² Hai tấm M3 1,5 m² Ba tấm Ô cần đọc {target} g/m² Việc cần làm Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân. Đối chiếu phép đo ho"
+        },
+        "test": {
+          "pair_id": "TEST-026",
+          "score": 0.039934,
+          "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+          "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P113",
+            "score": 0.034459,
+            "title": "Đối chiếu số dấu mất và dấu thêm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số dấu mất và dấu thêm Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn. Căn văn bản Đếm dấu So loại lỗi Tạo ví dụ một dấu bị mất và một dấu bị thêm. Lập bảng cho cùng số lỗi và không có lỗi. Trình bày thứ tự kiểm: Căn văn bản → Đếm dấu → So loại lỗi. Với mỗi hàng, lưu cả hai đếm và kết quả biểu thức. Thử một ví dụ xóa dấu sắc ở một từ rồi thêm vào "
+          },
+          {
+            "pair_id": "P050",
+            "score": 0.034184,
+            "title": "Lấy mẫu trong khoảng cách rời rạc",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lấy mẫu trong khoảng cách rời rạc Khoảng cách Manhattan là tổng độ lệch tuyệt đối theo hai trục. Chọn gốc Đếm bước So bán kính Dùng các điểm (3,0), (2,2), (1,4) quanh gốc để phân loại và nêu lý do đối với điểm trên biên. Dữ kiện cần phân tích Chọn điểm có khoảng cách Manhattan d {target} 4. Lập bảng khoảng cách cho ba điểm. Nếu đi theo trục khác trước, quãng đường tối thiểu vẫn bằng cùn"
+          },
+          {
+            "pair_id": "P116",
+            "score": 0.03187,
+            "title": "Khoảng cách cộng dồn của tuyến",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khoảng cách cộng dồn của tuyến Tuyến gồm nhiều đoạn liên tiếp. Tính tổng phụ thuộc việc chọn đúng những đoạn hợp lệ và cùng đơn vị. Ghép đoạn Cộng km Đổi sang m Dùng đoạn đang xét cùng hai đoạn 0.1 km và 0.2 km. Đổi tổng sang mét và ghi phép kiểm đơn vị. Trình bày thứ tự kiểm: Ghép đoạn → Cộng km → Đổi sang m. Vẽ thứ tự các đoạn trên tuyến mà không suy độ dài từ hình. Nếu bảng nguồn có "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-013",
+            "score": 0.029176,
+            "title": "Lượng vật liệu phủ mái mô hình",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Lượng vật liệu phủ mái mô hình Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B M1 0,5 m² Một tấm M2 1 m² Hai tấm M3 1,5 m² Ba tấm Ô cần đọc {target} g/m² Việc cần làm Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân. Đối chiếu phép đo ho"
+          },
+          {
+            "pair_id": "VAL-026",
+            "score": 0.028102,
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+          },
+          {
+            "pair_id": "VAL-033",
+            "score": 0.024773,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-026",
+            "score": 0.039934,
+            "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+            "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+          },
+          {
+            "pair_id": "TEST-003",
+            "score": 0.035759,
+            "title": "Chú giải màu trên bản đồ đường ẩm",
+            "text_preview": "Chú giải màu trên bản đồ đường ẩm Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu. Tên mục chú giải là “{target}”. Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu. D01, Xanh nhạt, Mức 1 D08, Xanh vừa, Mức 2 D11, Xanh đậm, Mức 3"
+          },
+          {
+            "pair_id": "TEST-057",
+            "score": 0.031381,
+            "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+            "text_preview": "Khoảng thời gian nghỉ để thủy ngân ổn định Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp. Đưa bản ghi vào lô nhanh nếu t {target} 10 phút. So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định. A, 9 phút, Bể trái B, 10 phút, Bể giữa C, 11 phút, Bể phải"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 3,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "a42eb55b3ab096e826071deb8366089a09e4ceeaed49a68fa04b88e47e04e7b8"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 2,
+    "crop_xyxy": [
+      734,
+      68,
+      1118,
+      452
+    ],
+    "roi_bbox": [
+      906,
+      241,
+      947,
+      280
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.4815809461805556,
+    "target_anchor": {
+      "x": 913,
+      "baseline_y": 270,
+      "align": "left"
+    },
+    "inputs_sha256": "a42eb55b3ab096e826071deb8366089a09e4ceeaed49a68fa04b88e47e04e7b8"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nChọn tỷ lệ bản đồ cho atlas\nMỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên\ngiấy.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n1:1190\nĐường đê\nB\n1:1200\nĐường rừng\nC\n1:1210\nĐường thôn\nĐọc các mốc trong bảng\nA\nB\nC\nĐiều kiện hoặc biểu thức\nDùng mẫu khi thang r {target} 1200.\nViệc cần làm\nPhân loại ba mẫu dưới, đúng và trên mốc. Với\nmỗi mẫu được chọn, đổi đoạn 3 cm sang\nkhoảng cách thật tính bằng mét.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      734,
+      68,
+      1118,
+      452
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn tỷ lệ bản đồ cho atlas",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        482,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1226,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "giấy.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        100,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1:1190",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        281,
+        306,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đường đê",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        419,
+        280,
+        517,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1:1200",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        237,
+        319,
+        306,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đường rừng",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        419,
+        318,
+        537,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1:1210",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        237,
+        357,
+        306,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đường thôn",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        419,
+        356,
+        536,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        77,
+        451,
+        90,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 294,
+      "baseline_y": 531,
+      "bbox": [
+        295,
+        517,
+        306,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 511,
+      "baseline_y": 554,
+      "bbox": [
+        512,
+        540,
+        524,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        905,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng mẫu khi thang r ",
+      "x": 631,
+      "baseline_y": 270,
+      "bbox": [
+        633,
+        248,
+        906,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 1200.",
+      "x": 940,
+      "baseline_y": 270,
+      "bbox": [
+        950,
+        252,
+        1018,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Phân loại ba mẫu dưới, đúng và trên mốc. Với",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        633,
+        340,
+        1219,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mỗi mẫu được chọn, đổi đoạn 3 cm sang",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        633,
+        375,
+        1155,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khoảng cách thật tính bằng mét.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        409,
+        1051,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

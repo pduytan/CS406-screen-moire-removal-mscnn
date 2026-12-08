@@ -1,0 +1,715 @@
+{
+  "pair_id": "P015",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F015",
+  "source_content_id": "cs406-pilot40-contextual:C015",
+  "title": "Thời gian quan sát của chuyển động",
+  "topic": "Phân biệt khoảng quan sát mở/đóng khi mô tả bài toán chuyển động.",
+  "context_type": "math",
+  "edit_type": "compare",
+  "target_ref": "compare",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "dark_navy",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 823,
+    "baseline_y": 422,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nThời gian quan sát của chuyển động\nMột mô hình chuyển động cần miền thời gian áp dụng. Đồ thị vận tốc minh họa một diễn biến định tính, còn\nđiều kiện quan sát quyết định những thời điểm được xem xét. Không dùng cách tô đồ thị để ngầm chọn quy\ntắc tại thời điểm cuối.\nt\nv(t)\nĐặt mốc thời gian bắt đầu là t = 0 và cho T dương. Vị trí,\nvận tốc và gia tốc là những đại lượng khác nhau; nhãn\ntrục phải chỉ rõ đại lượng được biểu diễn. Với chuyển động\nmột chiều, độ dời được liên hệ với tích phân vận tốc trên\nkhoảng phù hợp. Không đồng nhất diện tích có dấu dưới\nđồ thị vận tốc với tổng quãng đường trong mọi trường hợp.\nMột thiết bị lấy mẫu thời gian tạo ra một tập thời điểm rời\nrạc chứ không phải toàn bộ trục liên tục. Bảng chỉ liệt kê\ncác thời điểm biểu diễn bằng T để bạn áp dụng điều kiện.\nCần nêu trước cách xử lý mẫu đúng thời điểm kết thúc;\nviệc làm tròn đồng hồ có thể làm phép so sánh trên máy\nkhác với một mô tả toán học lý tưởng.\nThời điểm minh\nhọa\nGiá trị t\nQuyết định\nBắt đầu\n0\nTự xét\nỞ giữa\nT/2\nTự xét\nMốc cuối\nT\nTự xét\nDữ kiện cần phân tích\nMiền quan sát: t {target} T. Kết hợp với giả thiết t không âm, hãy\nmô tả những thời điểm được quan sát và xử lý riêng thời\nđiểm bằng T. Đường cong v(t) trong hình không đánh dấu\ntrạng thái nhận hay loại ở đầu mút này.\nBài tập: chọn một bước lấy mẫu và lập danh sách thời\nđiểm trong một cửa sổ hữu hạn. Áp dụng quy tắc trên từng\ndòng rồi so với cách mô tả bằng khoảng. Nếu dùng vận tốc\nđể ước lượng độ dời, ghi rõ phương pháp xấp xỉ tích phân\nvà đơn vị. Hãy tách sai khác do chọn miền quan sát với sai\nkhác do phương pháp tính số.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P015/v0.png",
+      "transcript_path": "pairs/P015/transcript_v0.txt",
+      "target_text": "<",
+      "target_ink_bbox": [
+        825,
+        407,
+        843,
+        421
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P015/v1.png",
+      "transcript_path": "pairs/P015/transcript_v1.txt",
+      "target_text": "≤",
+      "target_ink_bbox": [
+        825,
+        407,
+        843,
+        422
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    825,
+    407,
+    843,
+    422
+  ],
+  "roi_bbox": [
+    815,
+    397,
+    853,
+    432
+  ],
+  "roi_path": "pairs/P015/R.png",
+  "delta_mask_path": "pairs/P015/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Thời gian quan sát của chuyển động",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        39,
+        655,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một mô hình chuyển động cần miền thời gian áp dụng. Đồ thị vận tốc minh họa một diễn biến định tính, còn",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1220,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều kiện quan sát quyết định những thời điểm được xem xét. Không dùng cách tô đồ thị để ngầm chọn quy",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1222,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tắc tại thời điểm cuối.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        31,
+        137,
+        268,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "t",
+      "x": 593,
+      "baseline_y": 335,
+      "bbox": [
+        593,
+        322,
+        600,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "v(t)",
+      "x": 31,
+      "baseline_y": 206,
+      "bbox": [
+        31,
+        192,
+        62,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đặt mốc thời gian bắt đầu là t = 0 và cho T dương. Vị trí,",
+      "x": 31,
+      "baseline_y": 373,
+      "bbox": [
+        31,
+        355,
+        598,
+        377
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vận tốc và gia tốc là những đại lượng khác nhau; nhãn",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        31,
+        381,
+        577,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trục phải chỉ rõ đại lượng được biểu diễn. Với chuyển động",
+      "x": 31,
+      "baseline_y": 423,
+      "bbox": [
+        31,
+        406,
+        617,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một chiều, độ dời được liên hệ với tích phân vận tốc trên",
+      "x": 31,
+      "baseline_y": 448,
+      "bbox": [
+        32,
+        431,
+        596,
+        452
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khoảng phù hợp. Không đồng nhất diện tích có dấu dưới",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        32,
+        456,
+        595,
+        477
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đồ thị vận tốc với tổng quãng đường trong mọi trường hợp.",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        32,
+        481,
+        622,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một thiết bị lấy mẫu thời gian tạo ra một tập thời điểm rời",
+      "x": 31,
+      "baseline_y": 532,
+      "bbox": [
+        32,
+        515,
+        606,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "rạc chứ không phải toàn bộ trục liên tục. Bảng chỉ liệt kê",
+      "x": 31,
+      "baseline_y": 557,
+      "bbox": [
+        32,
+        541,
+        601,
+        561
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "các thời điểm biểu diễn bằng T để bạn áp dụng điều kiện.",
+      "x": 31,
+      "baseline_y": 582,
+      "bbox": [
+        32,
+        564,
+        609,
+        586
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần nêu trước cách xử lý mẫu đúng thời điểm kết thúc;",
+      "x": 31,
+      "baseline_y": 607,
+      "bbox": [
+        32,
+        590,
+        583,
+        611
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "việc làm tròn đồng hồ có thể làm phép so sánh trên máy",
+      "x": 31,
+      "baseline_y": 632,
+      "bbox": [
+        31,
+        615,
+        596,
+        636
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khác với một mô tả toán học lý tưởng.",
+      "x": 31,
+      "baseline_y": 657,
+      "bbox": [
+        32,
+        641,
+        410,
+        661
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời điểm minh",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        660,
+        187,
+        815,
+        204
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "họa",
+      "x": 661,
+      "baseline_y": 229,
+      "bbox": [
+        662,
+        214,
+        697,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị t",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        848,
+        188,
+        923,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quyết định",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1052,
+        187,
+        1161,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bắt đầu",
+      "x": 661,
+      "baseline_y": 266,
+      "bbox": [
+        662,
+        248,
+        737,
+        266
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 266,
+      "bbox": [
+        848,
+        251,
+        859,
+        266
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 266,
+      "bbox": [
+        1050,
+        250,
+        1114,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ở giữa",
+      "x": 661,
+      "baseline_y": 304,
+      "bbox": [
+        662,
+        284,
+        728,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T/2",
+      "x": 847,
+      "baseline_y": 304,
+      "bbox": [
+        846,
+        289,
+        877,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 304,
+      "bbox": [
+        1050,
+        288,
+        1114,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc cuối",
+      "x": 661,
+      "baseline_y": 342,
+      "bbox": [
+        662,
+        325,
+        747,
+        342
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T",
+      "x": 847,
+      "baseline_y": 342,
+      "bbox": [
+        846,
+        327,
+        860,
+        342
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1051,
+      "baseline_y": 342,
+      "bbox": [
+        1050,
+        326,
+        1114,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 386,
+      "bbox": [
+        657,
+        367,
+        895,
+        391
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điểm bằng T. Đường cong v(t) trong hình không đánh dấu",
+      "x": 655,
+      "baseline_y": 471,
+      "bbox": [
+        656,
+        453,
+        1235,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trạng thái nhận hay loại ở đầu mút này.",
+      "x": 655,
+      "baseline_y": 496,
+      "bbox": [
+        655,
+        479,
+        1052,
+        500
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn một bước lấy mẫu và lập danh sách thời",
+      "x": 655,
+      "baseline_y": 530,
+      "bbox": [
+        656,
+        513,
+        1193,
+        534
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "điểm trong một cửa sổ hữu hạn. Áp dụng quy tắc trên từng",
+      "x": 655,
+      "baseline_y": 555,
+      "bbox": [
+        656,
+        536,
+        1245,
+        559
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dòng rồi so với cách mô tả bằng khoảng. Nếu dùng vận tốc",
+      "x": 655,
+      "baseline_y": 580,
+      "bbox": [
+        656,
+        562,
+        1245,
+        584
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "để ước lượng độ dời, ghi rõ phương pháp xấp xỉ tích phân",
+      "x": 655,
+      "baseline_y": 605,
+      "bbox": [
+        656,
+        588,
+        1229,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và đơn vị. Hãy tách sai khác do chọn miền quan sát với sai",
+      "x": 655,
+      "baseline_y": 630,
+      "bbox": [
+        655,
+        613,
+        1239,
+        634
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khác do phương pháp tính số.",
+      "x": 655,
+      "baseline_y": 655,
+      "bbox": [
+        656,
+        638,
+        953,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1222,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        187,
+        605,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        355,
+        622,
+        502
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        515,
+        609,
+        661
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        354
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        367,
+        1247,
+        500
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        513,
+        1245,
+        659
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P015/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P015/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P015/target_alpha_v0.png",
+        "sources/P015/target_alpha_v1.png"
+      ],
+      "target_color": "#eef3f9"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7668023003472222,
+        "coverage_70_80": true,
+        "M_pixels": 178,
+        "R_pixels": 1330,
+        "visible_word_count": 367,
+        "drawn_text_runs": 44,
+        "table_cells": 12,
+        "column_heights": [
+          491,
+          489
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Thời gian quan sát của chuyển động",
+      "actual_layout_template": "graph_notes"
+    }
+  }
+}

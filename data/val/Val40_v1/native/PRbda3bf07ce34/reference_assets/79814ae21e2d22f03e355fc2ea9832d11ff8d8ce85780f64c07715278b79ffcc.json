@@ -1,0 +1,449 @@
+{
+  "design": {
+    "pair_id": "VAL-001",
+    "reservation_id": "VAL-001",
+    "source_family_id": "cs406-val40-v1:F001",
+    "source_content_id": "cs406-val40-v1:C001",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Mục từ trong sổ tay sân khấu",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà và giữ nguyên ảnh gốc.",
+    "target_values": [
+      "canh",
+      "cảnh"
+    ],
+    "target_slot": "Từ đã đánh dấu là “{target}”.",
+    "presentation": "prose_slide",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 1,
+    "content": {
+      "intro": "Cảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu.",
+      "task": "Từ đã đánh dấu là “{target}”.",
+      "analysis": "Đọc bản trích, ghi chính tả như thấy rồi tra nghĩa. Nếu chuỗi chưa có trong từ điển, lưu trạng thái cần rà và giữ nguyên ảnh gốc.",
+      "detail": "Sổ có ba trường gồm mã màn, số trang và từ nhìn thấy. Bản sửa phải truy ngược được về dòng đã gõ.",
+      "data": [
+        [
+          "Màn 2",
+          "Trang 14",
+          "Từ bên lề"
+        ],
+        [
+          "Màn 3",
+          "Trang 21",
+          "Tên nhân vật"
+        ],
+        [
+          "Màn 4",
+          "Trang 29",
+          "Chỉ dẫn sân khấu"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      124,
+      32,
+      508,
+      416
+    ],
+    "roi_bbox": [
+      283,
+      206,
+      349,
+      242
+    ],
+    "roi_xyxy_in_crop": [
+      159,
+      174,
+      225,
+      210
+    ],
+    "coverage": 0.4530056423611111,
+    "target_anchor": {
+      "x": 292,
+      "baseline_y": 232,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nMục từ trong sổ tay sân khấu\nCảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nMàn 2\nTrang 14\nTừ bên lề\nMàn 3\nTrang 21\nTên nhân vật\nMàn 4\nTrang 29\nChỉ dẫn sân khấu\nDữ kiện của bài\nTừ đã đánh dấu là “{target}”.\nViệc cần làm\nĐọc bản trích, ghi chính tả như thấy rồi\ntra nghĩa. Nếu chuỗi chưa có trong từ\nđiển, lưu trạng thái cần rà và giữ nguyên\nảnh gốc.\nĐối chiếu phép đo hoặc bản ghi\nSổ có ba trường gồm mã màn, số trang và từ nhìn thấy. Bản sửa phải truy ngược được về\ndòng đã gõ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      124,
+      32,
+      508,
+      416
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mục từ trong sổ tay sân khấu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        511,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Cảnh trong kịch bản có mã riêng, tách khỏi từ mà người biên tập đã đánh dấu.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        991,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Màn 2",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        248,
+        696,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 14",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        822,
+        249,
+        912,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ bên lề",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1026,
+        247,
+        1120,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Màn 3",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        286,
+        697,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 21",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        822,
+        287,
+        911,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tên nhân vật",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1026,
+        286,
+        1159,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Màn 4",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        324,
+        697,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trang 29",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        822,
+        325,
+        912,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ dẫn sân khấu",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        323,
+        1199,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        47,
+        179,
+        215,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ đã đánh dấu là “",
+      "x": 45,
+      "baseline_y": 232,
+      "bbox": [
+        44,
+        212,
+        290,
+        232
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 341,
+      "baseline_y": 232,
+      "bbox": [
+        343,
+        214,
+        360,
+        232
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc bản trích, ghi chính tả như thấy rồi",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        45,
+        309,
+        546,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tra nghĩa. Nếu chuỗi chưa có trong từ",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        45,
+        343,
+        528,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "điển, lưu trạng thái cần rà và giữ nguyên",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        46,
+        378,
+        570,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ảnh gốc.",
+      "x": 45,
+      "baseline_y": 435,
+      "bbox": [
+        46,
+        414,
+        154,
+        440
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        45,
+        468,
+        392,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Sổ có ba trường gồm mã màn, số trang và từ nhìn thấy. Bản sửa phải truy ngược được về",
+      "x": 45,
+      "baseline_y": 522,
+      "bbox": [
+        46,
+        501,
+        1163,
+        527
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng đã gõ.",
+      "x": 45,
+      "baseline_y": 556,
+      "bbox": [
+        46,
+        536,
+        192,
+        561
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

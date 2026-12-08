@@ -1,0 +1,778 @@
+{
+  "pair_id": "P123",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 459,
+    "baseline_y": 332,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      462,
+      313,
+      483,
+      330
+    ],
+    [
+      462,
+      313,
+      483,
+      332
+    ]
+  ],
+  "allowed_target_bbox": [
+    462,
+    313,
+    483,
+    332
+  ],
+  "roi_bbox": [
+    452,
+    303,
+    493,
+    342
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nGiữ hệ số DCT có tần số thấp\nTổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối.\nk = 5\nk = 6\nk = 7\nk = 6\nk = 7\nk = 8\nk = 7\nk = 8\nk = 9\nTô nhạt các ô trên đường chéo k = 6\nDữ kiện cần phân tích\nGiữ hệ số khi chỉ số đường chéo k {target} 6.\nMỗi hệ số mang cặp chỉ số hàng và cột.\nĐường chéo ứng với tổng chỉ số không đổi.\nVới khối lớn hơn, có thể xuất hiện nhiều vị\ntrí thuộc cùng đường chéo. Tạo mask để\nthấy điều kiện tại mốc có tác động cùng lúc\nlên nhiều hệ số, sau đó đọc mask theo hàng\nđể đối chiếu bằng tay.\nÔ minh họa\nChỉ số hàng\nChỉ số cột\nA\n2\n3\nB\n3\n3\nC\n3\n4\nLiệt kê những ô có k bằng 5, 6, 7 được giữ theo\nđiều kiện. Không dùng biên độ làm tiêu chí.\nDùng thông tin hàng và cột làm đầu vào cho\nmask. Ô B ở đúng đường chéo mốc. Chỉ giải thích\nthao tác chọn theo chỉ số tại bước này, sau đó\nmới khảo sát cách biến đổi ngược thay đổi ảnh khi\nđặt các hệ số bị loại bằng không.\nTrình bày thứ tự kiểm: Chọn khối → Tính k → Lập\nmask.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1007,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        63,
+        131,
+        563,
+        249
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        272,
+        516,
+        337
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        357,
+        581,
+        564
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        296,
+        1206,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        374,
+        1243,
+        519
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        540,
+        1219,
+        591
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Giữ hệ số DCT có tần số thấp",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        529,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1007,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "k = 5",
+      "x": 144,
+      "baseline_y": 146,
+      "bbox": [
+        145,
+        132,
+        191,
+        146
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 6",
+      "x": 274,
+      "baseline_y": 146,
+      "bbox": [
+        275,
+        132,
+        322,
+        146
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 7",
+      "x": 404,
+      "baseline_y": 146,
+      "bbox": [
+        405,
+        132,
+        451,
+        146
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 6",
+      "x": 144,
+      "baseline_y": 177,
+      "bbox": [
+        145,
+        163,
+        192,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 7",
+      "x": 274,
+      "baseline_y": 177,
+      "bbox": [
+        275,
+        163,
+        321,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 8",
+      "x": 404,
+      "baseline_y": 177,
+      "bbox": [
+        405,
+        163,
+        452,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 7",
+      "x": 144,
+      "baseline_y": 208,
+      "bbox": [
+        145,
+        194,
+        191,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 8",
+      "x": 274,
+      "baseline_y": 208,
+      "bbox": [
+        275,
+        194,
+        322,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "k = 9",
+      "x": 404,
+      "baseline_y": 208,
+      "bbox": [
+        405,
+        194,
+        452,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tô nhạt các ô trên đường chéo k = 6",
+      "x": 64,
+      "baseline_y": 243,
+      "bbox": [
+        63,
+        229,
+        392,
+        247
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 291,
+      "bbox": [
+        33,
+        272,
+        271,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ hệ số khi chỉ số đường chéo k ",
+      "x": 31,
+      "baseline_y": 332,
+      "bbox": [
+        32,
+        312,
+        452,
+        337
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 6.",
+      "x": 486,
+      "baseline_y": 332,
+      "bbox": [
+        495,
+        314,
+        516,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mỗi hệ số mang cặp chỉ số hàng và cột.",
+      "x": 31,
+      "baseline_y": 379,
+      "bbox": [
+        33,
+        357,
+        525,
+        384
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đường chéo ứng với tổng chỉ số không đổi.",
+      "x": 31,
+      "baseline_y": 409,
+      "bbox": [
+        31,
+        388,
+        565,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với khối lớn hơn, có thể xuất hiện nhiều vị",
+      "x": 31,
+      "baseline_y": 439,
+      "bbox": [
+        31,
+        418,
+        557,
+        444
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trí thuộc cùng đường chéo. Tạo mask để",
+      "x": 31,
+      "baseline_y": 469,
+      "bbox": [
+        31,
+        448,
+        537,
+        474
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thấy điều kiện tại mốc có tác động cùng lúc",
+      "x": 31,
+      "baseline_y": 499,
+      "bbox": [
+        31,
+        479,
+        579,
+        504
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lên nhiều hệ số, sau đó đọc mask theo hàng",
+      "x": 31,
+      "baseline_y": 529,
+      "bbox": [
+        33,
+        509,
+        581,
+        534
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "để đối chiếu bằng tay.",
+      "x": 31,
+      "baseline_y": 559,
+      "bbox": [
+        32,
+        538,
+        309,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ô minh họa",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        131,
+        736,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ số hàng",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        133,
+        935,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ số cột",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        133,
+        1134,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        830,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1048,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        831,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1048,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        831,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1036,
+        249,
+        1048,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Liệt kê những ô có k bằng 5, 6, 7 được giữ theo",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        617,
+        296,
+        1206,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện. Không dùng biên độ làm tiêu chí.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        327,
+        1158,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng thông tin hàng và cột làm đầu vào cho",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        617,
+        374,
+        1174,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mask. Ô B ở đúng đường chéo mốc. Chỉ giải thích",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        617,
+        401,
+        1231,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thao tác chọn theo chỉ số tại bước này, sau đó",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        615,
+        434,
+        1193,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mới khảo sát cách biến đổi ngược thay đổi ảnh khi",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        463,
+        1243,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đặt các hệ số bị loại bằng không.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        616,
+        493,
+        1027,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn khối → Tính k → Lập",
+      "x": 615,
+      "baseline_y": 561,
+      "bbox": [
+        614,
+        540,
+        1219,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mask.",
+      "x": 615,
+      "baseline_y": 591,
+      "bbox": [
+        617,
+        572,
+        687,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5982139756944445,
+    "coverage_70_80": false,
+    "M_pixels": 239,
+    "R_pixels": 1599,
+    "visible_word_count": 258,
+    "drawn_text_runs": 44,
+    "table_cells": 12,
+    "column_heights": [
+      447,
+      479
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn khối",
+      "Tính k",
+      "Lập mask"
+    ],
+    "table": {
+      "headers": [
+        "Ô minh họa",
+        "Chỉ số hàng",
+        "Chỉ số cột"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "3"
+        ],
+        [
+          "B",
+          "3",
+          "3"
+        ],
+        [
+          "C",
+          "3",
+          "4"
+        ]
+      ]
+    },
+    "analysis": "Dùng thông tin hàng và cột làm đầu vào cho mask. Ô B ở đúng đường chéo mốc. Chỉ giải thích thao tác chọn theo chỉ số tại bước này, sau đó mới khảo sát cách biến đổi ngược thay đổi ảnh khi đặt các hệ số bị loại bằng không.",
+    "detail": "Mỗi hệ số mang cặp chỉ số hàng và cột. Đường chéo ứng với tổng chỉ số không đổi. Với khối lớn hơn, có thể xuất hiện nhiều vị trí thuộc cùng đường chéo. Tạo mask để thấy điều kiện tại mốc có tác động cùng lúc lên nhiều hệ số, sau đó đọc mask theo hàng để đối chiếu bằng tay.",
+    "intro": "Tổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối.",
+    "figure": "diagonal_grid",
+    "concept": "Liệt kê những ô có k bằng 5, 6, 7 được giữ theo điều kiện. Không dùng biên độ làm tiêu chí.",
+    "task": "Giữ hệ số khi chỉ số đường chéo k {target} 6.",
+    "practice": "Trình bày thứ tự kiểm: Chọn khối → Tính k → Lập mask."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "11659afd09d940347bfb110e8cc4691922069ba269d30d7d66a947ea849f530c",
+    "v1.png": "cfd578b895bd6c34ed304b69c5d384d234968d5ad68d8aba3fc922a607e6d392",
+    "R.png": "064bcc4be81d48a37782ea76d02d33f37b1c4fd6f8ceb60866c2befe2fe7d34d",
+    "M.png": "be08fad3bf33c548292736b5f6fcf3c6f52b7855608e92fb06d98109a8b4ee9e",
+    "common_canvas.png": "05df67d87364d601156a3fc9c11044a435eaf8dded660ed633bc874469f1c260",
+    "target_alpha_v0.png": "1526333651ed86322c016668da52325ac93426850513b06165c58ef22019605b",
+    "target_alpha_v1.png": "28afc1f921f1e484dc318211e019d11a32e9e57cab8728632db7d789092febff",
+    "transcript_v0.txt": "9a3ca98928b5f63e9fd3c26f785d09c3adc198091ba085067b47fd9e2c42bb8d",
+    "transcript_v1.txt": "dd8f55befd6e6c3c2a1e31eec4990f420790663c3a0164bd98d40259a1750c36"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F123",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    280,
+    130,
+    664,
+    514
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

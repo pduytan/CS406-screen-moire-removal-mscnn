@@ -1,0 +1,661 @@
+{
+  "pair_id": "P156",
+  "target_values": [
+    "bảo",
+    "bão"
+  ],
+  "target_anchor": {
+    "x": 937,
+    "baseline_y": 357,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      939,
+      331,
+      995,
+      357
+    ],
+    [
+      939,
+      332,
+      995,
+      357
+    ]
+  ],
+  "allowed_target_bbox": [
+    939,
+    331,
+    995,
+    357
+  ],
+  "roi_bbox": [
+    929,
+    321,
+    1005,
+    367
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMã ca phản hồi trong cột TSV\nTSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ.\nChuẩn bị cột\nGhi bằng tab\nĐọc thử\nXuất một phiếu ba cột, nhập lại và kiểm giá trị mã\nbằng so sánh chuỗi chính xác.\nTrình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng\ntab → Đọc thử.\nNếu trường tự do có tab hoặc xuống dòng, chọn\nvà ghi rõ một quy ước ghi và đọc tương ứng trước\nkhi xuất. Dùng UTF-8 nhất quán ở cả hai đầu.\nTrong bài tập, lưu ví dụ nhỏ rồi đối chiếu lại ID,\nmã ca và phiên để phát hiện lệch cột.\nCột\nGiá trị\nKiểm lại\nid\n142\nMột dòng dữ liệu\nma_ca\nTheo đề\nChuỗi UTF-8\nphien\nS1\nGiữ số cột\nDữ kiện cần phân tích\nMã ca cần xuất là “{target}”.\nTệp TSV phân cách các trường bằng tab.\nGhi một hàng rồi đọc lại bằng bộ tách dùng\nđúng ký tự TAB. So mã ca đọc ra với nhãn\ntrong phiếu, giữ nguyên dấu. Kiểm số\ntrường của hàng cùng với tiêu đề.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1109,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        652,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        233,
+        659,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        310,
+        623,
+        366
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        388,
+        653,
+        533
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        697,
+        297,
+        1016,
+        357
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        383,
+        1238,
+        529
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Mã ca phản hồi trong cột TSV",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        537,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        83,
+        1109,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chuẩn bị cột",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        179,
+        153,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi bằng tab",
+      "x": 291,
+      "baseline_y": 194,
+      "bbox": [
+        292,
+        179,
+        406,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc thử",
+      "x": 580,
+      "baseline_y": 194,
+      "bbox": [
+        580,
+        180,
+        652,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        31,
+        233,
+        659,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bằng so sánh chuỗi chính xác.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        262,
+        409,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        310,
+        623,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tab → Đọc thử.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        31,
+        341,
+        213,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu trường tự do có tab hoặc xuống dòng, chọn",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        33,
+        388,
+        631,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và ghi rõ một quy ước ghi và đọc tương ứng trước",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        31,
+        418,
+        653,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi xuất. Dùng UTF-8 nhất quán ở cả hai đầu.",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        33,
+        448,
+        598,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trong bài tập, lưu ví dụ nhỏ rồi đối chiếu lại ID,",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        30,
+        478,
+        617,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mã ca và phiên để phát hiện lệch cột.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        33,
+        507,
+        502,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Cột",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        735,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        947,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm lại",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1151,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "id",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        718,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "142",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        924,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một dòng dữ liệu",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1240,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ma_ca",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        215,
+        764,
+        231
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        886,
+        209,
+        967,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi UTF-8",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1195,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phien",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        756,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "S1",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        911,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữ số cột",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        247,
+        1173,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã ca cần xuất là “",
+      "x": 695,
+      "baseline_y": 357,
+      "bbox": [
+        697,
+        337,
+        935,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 997,
+      "baseline_y": 357,
+      "bbox": [
+        999,
+        339,
+        1016,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tệp TSV phân cách các trường bằng tab.",
+      "x": 695,
+      "baseline_y": 404,
+      "bbox": [
+        694,
+        383,
+        1203,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi một hàng rồi đọc lại bằng bộ tách dùng",
+      "x": 695,
+      "baseline_y": 434,
+      "bbox": [
+        696,
+        413,
+        1238,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng ký tự TAB. So mã ca đọc ra với nhãn",
+      "x": 695,
+      "baseline_y": 464,
+      "bbox": [
+        696,
+        444,
+        1218,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong phiếu, giữ nguyên dấu. Kiểm số",
+      "x": 695,
+      "baseline_y": 494,
+      "bbox": [
+        695,
+        473,
+        1166,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trường của hàng cùng với tiêu đề.",
+      "x": 695,
+      "baseline_y": 524,
+      "bbox": [
+        695,
+        504,
+        1118,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5122710503472222,
+    "coverage_70_80": false,
+    "M_pixels": 51,
+    "R_pixels": 3496,
+    "visible_word_count": 207,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      412
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chuẩn bị cột",
+      "Ghi bằng tab",
+      "Đọc thử"
+    ],
+    "table": {
+      "headers": [
+        "Cột",
+        "Giá trị",
+        "Kiểm lại"
+      ],
+      "rows": [
+        [
+          "id",
+          "142",
+          "Một dòng dữ liệu"
+        ],
+        [
+          "ma_ca",
+          "Theo đề",
+          "Chuỗi UTF-8"
+        ],
+        [
+          "phien",
+          "S1",
+          "Giữ số cột"
+        ]
+      ]
+    },
+    "analysis": "Tệp TSV phân cách các trường bằng tab. Ghi một hàng rồi đọc lại bằng bộ tách dùng đúng ký tự TAB. So mã ca đọc ra với nhãn trong phiếu, giữ nguyên dấu. Kiểm số trường của hàng cùng với tiêu đề.",
+    "detail": "Nếu trường tự do có tab hoặc xuống dòng, chọn và ghi rõ một quy ước ghi và đọc tương ứng trước khi xuất. Dùng UTF-8 nhất quán ở cả hai đầu. Trong bài tập, lưu ví dụ nhỏ rồi đối chiếu lại ID, mã ca và phiên để phát hiện lệch cột.",
+    "intro": "TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ.",
+    "figure": "sequence",
+    "concept": "Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã bằng so sánh chuỗi chính xác.",
+    "task": "Mã ca cần xuất là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng tab → Đọc thử."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "aa25a885e35f410c540e0f696538eeee0407c4dfe40e2c6a82fa6270f9a153e1",
+    "v1.png": "7f2980b8742aa2966c85f88023179c84eb6b1e8da67a5f8756f405d5ae6aaaf2",
+    "R.png": "0659cfa87706aa57ab9a0f95f0de5ba8d589bda2038f15c008808f6e9021feac",
+    "M.png": "c6e4806e20613031c2ae987ad2f58fd0fa251e1a7e97d7eeb01e045d5c874c31",
+    "common_canvas.png": "ce5312e5904818e1cc697a43ab5de2b6553e26fc1e478ec46b289fa9e108dc8e",
+    "target_alpha_v0.png": "96dc7c712493e9b1b2e1ea6848cd63ace6d3948fe73c8466e7b47316b5758168",
+    "target_alpha_v1.png": "7e8da28223a28bba2e2d0e581538428f021f5374e963a6ff0064a5b5233f3de8",
+    "transcript_v0.txt": "801795e30cadf92d86756d69e69bd8240ab8b4109a44a58ed187195cd265bb97",
+    "transcript_v1.txt": "e589604f93a9665d266ecb0946e065d4e6b3d87939ad87c5b3e4fae542e5ed21"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F156",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    775,
+    152,
+    1159,
+    536
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

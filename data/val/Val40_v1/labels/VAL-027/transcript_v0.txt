@@ -1,0 +1,25 @@
+LẬP TRÌNH VÀ HỆ THỐNG
+Quy tắc lấy mẫu trong bộ phân tích giá vé
+Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+S11
+11 vé
+Mã A
+S12
+12 vé
+Mã B
+S13
+13 vé
+Mã C
+Việc cần làm
+Dòng cấu hình lưu quan hệ dưới dạng văn
+bản. Diễn giải quy tắc cho các số vé 11, 12
+và 13 rồi chọn chỉ số thử.
+Đoạn cấu hình
+rule = "tickets > 12"
+Đối chiếu phép đo hoặc bản ghi
+Sau khi nhập cấu hình, in lại giá trị đã đọc. Sổ thử giữ số lượng gốc cùng mã chuyến để kiểm
+trường hợp bằng ngưỡng.

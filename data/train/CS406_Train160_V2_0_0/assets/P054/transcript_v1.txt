@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Mã hàng đợi công việc thủ công
+Hàng đợi công việc giữ mã tuyến ở metadata và xử lý theo thứ tự nạp khi cùng độ ưu tiên.
+Nhập mã
+Lọc đúng
+Lấy đầu
+Dữ kiện cần phân tích
+Mã tuyến công việc là “sữa”.
+Trình bày thứ tự kiểm: Nhập mã → Lọc đúng
+→ Lấy đầu.
+Nếu có nhiều việc trùng tuyến và ưu tiên,
+dùng thời điểm nhận và ID để sắp thứ tự ổn
+định. Ghi số việc còn lại sau lọc rồi ghi phần
+tử được chọn. Thử làm lại với bộ lọc đã bỏ
+dấu để quan sát trường hợp ghép nhầm.
+Việc
+Tuyến
+Ưu tiên
+T11
+sữa
+2
+T12
+sửa
+2
+T13
+sửa
+4
+Thử hai mã tương tự với cùng mức ưu tiên, đối
+chiếu bộ lọc chính xác trước khi lấy phần tử đầu.
+Mã tuyến chọn một luồng xử lý. Hãy so chuỗi
+đúng ký tự sau khi chuẩn hóa NFC. Thứ tự ưu tiên
+chỉ được áp dụng sau khi lọc tuyến, vì hai tuyến
+khác nhau có thể tình cờ dùng cùng mức ưu tiên.

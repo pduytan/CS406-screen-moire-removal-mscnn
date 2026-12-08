@@ -1,0 +1,674 @@
+{
+  "pair_id": "P080",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 778,
+    "baseline_y": 428,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      778,
+      421,
+      785,
+      423
+    ],
+    [
+      780,
+      419,
+      793,
+      425
+    ]
+  ],
+  "allowed_target_bbox": [
+    778,
+    419,
+    793,
+    425
+  ],
+  "roi_bbox": [
+    768,
+    409,
+    803,
+    435
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu số phiếu treo hai ca\nPhiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca.\nChốt ca 1\nChốt ca 2\nĐối chiếu\nBảng minh họa ghi đúng một giá trị mỗi ca tại\ncùng quy định chốt. Khi bàn giao ca sau, vẫn cần\ndanh sách phiếu theo ID để tránh thiếu hoặc đếm\nlại. Viết hai trường kết quả riêng cho dòng điều\nkiện và số phiếu cần xử lý.\nMột phiếu chuyển ca được nhận diện bằng ID và\ntrạng thái tại hai thời điểm chốt. Cùng số đếm có\nthể đến từ các tập ID khác nhau. Do đó sau khi\nxét biểu thức số học, đối chiếu tiếp hai danh sách\nđể biết phiếu nào mới thêm, phiếu nào đã đóng\nvà phiếu nào xuất hiện ở cả hai ca.\nKịch bản\nCa 1\nCa 2\nA\n4\n4\nB\n0\n0\nC\n4\n0\nTạo cặp 4,4 rồi 0,0 và 4,0. Diễn giải dòng\nđiều kiện và tách nhu cầu xử lý tồn.\nDữ kiện cần phân tích\nXét T₁ {target} T₂ = 0 sau chốt ngày.\nTrình bày thứ tự kiểm: Chốt ca 1 → Chốt ca\n2 → Đối chiếu.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1051,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        191,
+        652,
+        338
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        359,
+        653,
+        535
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        295,
+        1210,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        374,
+        1072,
+        433
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        454,
+        1231,
+        505
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu số phiếu treo hai ca",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        539,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1051,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chốt ca 1",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        120,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chốt ca 2",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        134,
+        344,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        483,
+        134,
+        566,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng minh họa ghi đúng một giá trị mỗi ca tại",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        191,
+        606,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng quy định chốt. Khi bàn giao ca sau, vẫn cần",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        221,
+        647,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "danh sách phiếu theo ID để tránh thiếu hoặc đếm",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        32,
+        252,
+        652,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại. Viết hai trường kết quả riêng cho dòng điều",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        33,
+        283,
+        620,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiện và số phiếu cần xử lý.",
+      "x": 31,
+      "baseline_y": 333,
+      "bbox": [
+        33,
+        313,
+        363,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một phiếu chuyển ca được nhận diện bằng ID và",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        359,
+        637,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trạng thái tại hai thời điểm chốt. Cùng số đếm có",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        31,
+        389,
+        645,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thể đến từ các tập ID khác nhau. Do đó sau khi",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        31,
+        419,
+        617,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xét biểu thức số học, đối chiếu tiếp hai danh sách",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        31,
+        449,
+        653,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "để biết phiếu nào mới thêm, phiếu nào đã đóng",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        32,
+        479,
+        625,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và phiếu nào xuất hiện ở cả hai ca.",
+      "x": 31,
+      "baseline_y": 530,
+      "bbox": [
+        31,
+        510,
+        468,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kịch bản",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        786,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 1",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        135,
+        930,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca 2",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        135,
+        1116,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        887,
+        173,
+        899,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1073,
+        173,
+        1085,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        887,
+        249,
+        899,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1085,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tạo cặp 4,4 rồi 0,0 và 4,0. Diễn giải dòng",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        295,
+        1210,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện và tách nhu cầu xử lý tồn.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        327,
+        1143,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 393,
+      "bbox": [
+        697,
+        374,
+        935,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét T₁ ",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        695,
+        408,
+        769,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " T₂ = 0 sau chốt ngày.",
+      "x": 795,
+      "baseline_y": 428,
+      "bbox": [
+        802,
+        408,
+        1072,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chốt ca 1 → Chốt ca",
+      "x": 695,
+      "baseline_y": 475,
+      "bbox": [
+        694,
+        454,
+        1231,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "2 → Đối chiếu.",
+      "x": 695,
+      "baseline_y": 505,
+      "bbox": [
+        696,
+        485,
+        871,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5288563368055555,
+    "coverage_70_80": false,
+    "M_pixels": 66,
+    "R_pixels": 910,
+    "visible_word_count": 219,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      418,
+      393
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chốt ca 1",
+      "Chốt ca 2",
+      "Đối chiếu"
+    ],
+    "table": {
+      "headers": [
+        "Kịch bản",
+        "Ca 1",
+        "Ca 2"
+      ],
+      "rows": [
+        [
+          "A",
+          "4",
+          "4"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "4",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý.",
+    "detail": "Một phiếu chuyển ca được nhận diện bằng ID và trạng thái tại hai thời điểm chốt. Cùng số đếm có thể đến từ các tập ID khác nhau. Do đó sau khi xét biểu thức số học, đối chiếu tiếp hai danh sách để biết phiếu nào mới thêm, phiếu nào đã đóng và phiếu nào xuất hiện ở cả hai ca.",
+    "intro": "Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca.",
+    "figure": "mapping",
+    "concept": "Tạo cặp 4,4 rồi 0,0 và 4,0. Diễn giải dòng điều kiện và tách nhu cầu xử lý tồn.",
+    "task": "Xét T₁ {target} T₂ = 0 sau chốt ngày.",
+    "practice": "Trình bày thứ tự kiểm: Chốt ca 1 → Chốt ca 2 → Đối chiếu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4ba9915b7855494642c3dafdd658edbba8294bc6d2309ba4567d7b0ced35bdca",
+    "v1.png": "ffeaeb2e075d0c9ca6b1d4bbcc4ad5faeb0bcfdb6135e685d86886233ef055f2",
+    "R.png": "bac04575c204b41c59f13e87e867798967395a1a075434704ffd8c735c5eecb0",
+    "M.png": "221b62a460c66c4decd01076b77d82d5c2c94a394c14b32d98372345e9485478",
+    "common_canvas.png": "a85cde692f69fab41da819d0a802307e917243931f034938396013f5d2732d7c",
+    "target_alpha_v0.png": "55cbda0c66b64e37abc5638ef8b45d308b764e3883504fc610d12041890906b8",
+    "target_alpha_v1.png": "b2a2fb37597537044120fa1dfcb4fd228b879aa94415ced4d221153cac118d94",
+    "transcript_v0.txt": "cd868aa6187620f8910fa4ede7bca58aaa773265123d85c7a3855d65900eee2b",
+    "transcript_v1.txt": "be7af2bbe0e06c108b79eab5fc7f99c89738630dca7f415d84976744c56586fa"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F080",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    593,
+    230,
+    977,
+    614
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

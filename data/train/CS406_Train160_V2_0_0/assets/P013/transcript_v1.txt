@@ -1,0 +1,51 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Danh sách chuỗi và hàm ánh xạ
+Một danh sách lưu một dãy phần tử có thứ tự. Hàm ánh xạ áp dụng một quy tắc cho từng phần tử để tạo dãy
+kết quả tương ứng. Ví dụ dùng chuỗi Unicode và không in sẵn kết quả chứa mục từ của biến thể.
+items = ["bò", "sông", "núi"]
+def frame(text):
+    return "[" + text + "]"
+
+result = [frame(x) for x in items]
+assert len(result) == len(items)
+Chuỗi đầu vào
+frame(text)
+Chuỗi đầu ra
+Bảng dùng ví dụ khác để mô tả vai trò của từng bước. Khi kiểm
+hàm, thêm chuỗi rỗng và một chuỗi có khoảng trắng ở giữa;
+không loại chúng trước nếu quy tắc cần giữ nội dung. Số phần
+tử đầu ra là một tính chất có thể kiểm mà không tiết lộ giá trị
+của mục từ đang khảo sát. Chuỗi đầu vào vẫn được lưu để đối
+chiếu sau phép biến đổi.
+Bài tập: thay hàm frame bằng một hàm thêm hậu tố cố định rồi
+dự đoán kết quả trên dữ liệu do bạn tự đặt. Viết kiểm thử cho
+thứ tự và độ dài danh sách. Nếu sau này dùng iterator, hãy nêu
+khi nào phép biến đổi thực sự được thực hiện. Không đồng nhất
+việc có thể duyệt một lần với việc luôn có một danh sách lưu sẵn
+trong bộ nhớ.
+Bước
+Đối tượng
+Kiểm được
+Đọc phần tử
+Một chuỗi
+Không đổi dấu
+Gọi hàm
+Quy tắc frame
+Đúng biểu thức
+Gom kết quả
+Danh sách mới
+Giữ thứ tự
+Trong list comprehension, biểu thức ở đầu được tính
+cho mỗi phần tử mà vòng lặp đưa ra. Các chuỗi là dữ
+liệu, không phải tên lệnh cần thực thi. Khi quy tắc là
+một hàm thuần trên chuỗi, có thể kiểm riêng một
+phần tử rồi đối chiếu cả danh sách. Cần phân biệt
+tạo danh sách mới với sửa cấu trúc đầu vào tại chỗ.
+Đoạn mã nhận ba chuỗi rồi tạo một danh sách mới.
+Giữ nguyên chữ và dấu trong literal đang có. Thứ tự
+kết quả đi theo thứ tự phần tử được duyệt; không tự
+sắp lại theo bảng chữ cái nếu đề bài không yêu cầu.
+Chưa có bảng đáp án của mã nguồn này.
+Chỉ số bắt đầu từ 0; items[1] là phần tử thứ hai. Chỉ
+số ngoài miền gây IndexError. Duyệt danh sách rỗng
+vẫn tạo danh sách rỗng.

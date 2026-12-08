@@ -1,0 +1,294 @@
+{
+  "recipe_bank_id": "CS406_P001_history_v0_shared",
+  "version": "1.0.1",
+  "protocol_version": "1.0",
+  "pairing_mode": "shared_recipe",
+  "origin": "Closed historical v0 recipes; no selection after visual inspection",
+  "replay_criteria": {
+    "normalized_max_abs": 1e-05,
+    "normalized_mean_abs": 1e-06,
+    "uint8_max_abs": 1
+  },
+  "bindings": {
+    "config": "82614f4617f31b74352017b0784aa48dfc0ee5e6b164e74c134ddfe74024aa72",
+    "checkpoint": "0eaf48c6ec9f3133ebbd1867bb551857769762ffeaf4ae53c9d51a11ad0e6dfb",
+    "code": {
+      "adapter": "cac1b83d43ff7070c3a03b9c2d9cf38b2d522f409db9f64694f94817f5cbad3b",
+      "shared_recipe": "7621ec6318a0d9bb37dee4471a41bc3864df7b035aa7662f1891690fb6a51220",
+      "MIB": "0bfc0bff86211f6ece3141a3455a84fc02b2f4c5ff62619abb01baa2f4b6c0c8",
+      "TRN": "206c9a98a5f126ac379af34d376ad876ed7525771d2e585eef2a6e5b8ec7cfd2"
+    }
+  },
+  "recipes": [
+    {
+      "recipe_id": "CS406_P001_history_v0_shared_v1_0_1_R01",
+      "round": "R01",
+      "draw": 1,
+      "recipe_origin": {
+        "type": "historical_v0_record",
+        "manifest_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_ma_maacute_20261116\\synthetic_run\\manifest.jsonl",
+        "manifest_sha256": "3dc946e07cebdaf8d7ee7639f0afab43a808845ba4f320d32cbca4a4eac786bb",
+        "line": 1,
+        "record_sha256": "56f9bb5d3091c500133bbc3278e3fdb6b200e0d939ca32aabb8c528e92ba7ac3",
+        "historical_seed": 3236243046,
+        "historical_variant": 0,
+        "selection": "values inherited without resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0052039.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0052039.png",
+        "sha256": "4ac3ed7347c608e1cef8225f28f47f6a6517df016476b016b996905a3254124d",
+        "crop_xyxy": [
+          241,
+          227,
+          625,
+          611
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "2bd70c8b461e9fb7ea7efcefb691ef4b1bf4e77152be7c1a0469ff3b00f5e458",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R01.png",
+      "patch_png_sha256": "b143cfac2dad6a43e764452d0bfc96decaa21ac4d1dfb76d1120bdbf3027c342",
+      "foreground_tensor": {
+        "sha256": "bc1c10263aa2395f04fc676e437925de8cab2efd5e384cf642b1caea8858f689",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R01.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.6822170615196228,
+        "complement": 0.3177829384803772,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "89b4a899841305fd515e6e417bd6f5c282765039caac393a97fe9ab3a566b95d"
+    },
+    {
+      "recipe_id": "CS406_P001_history_v0_shared_v1_0_1_R02",
+      "round": "R02",
+      "draw": 2,
+      "recipe_origin": {
+        "type": "historical_v0_record",
+        "manifest_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_ma_maacute_20261116\\synthetic_run\\manifest.jsonl",
+        "manifest_sha256": "3dc946e07cebdaf8d7ee7639f0afab43a808845ba4f320d32cbca4a4eac786bb",
+        "line": 2,
+        "record_sha256": "2052b76fb5e9e92a0c18ac77e5b05b491836c24c11388c147799d229d69c0c97",
+        "historical_seed": 2861226889,
+        "historical_variant": 0,
+        "selection": "values inherited without resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0090860.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0090860.png",
+        "sha256": "b0a94b7d128f05f21457836b3055b13b80bab4a72ca7f0ead45205f59beadda9",
+        "crop_xyxy": [
+          366,
+          69,
+          750,
+          453
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "7b0c510d2338c3a70501cf28394f9dd73440351045adbe062016653e27d2bcbe",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R02.png",
+      "patch_png_sha256": "c0084c2f1afe22aca919bf7162a701dea0650d68632c627b4815409fff7a7325",
+      "foreground_tensor": {
+        "sha256": "4cf72b24b696166982c8391992b5966e4ddaa96d2574051ad442cfdd81b701de",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R02.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.715342104434967,
+        "complement": 0.28465789556503296,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "4b1be8bf1aafa7d3d8afe0bcbb20bb8fca64df00342f221617c0d19ae274bad1"
+    },
+    {
+      "recipe_id": "CS406_P001_history_v0_shared_v1_0_1_R03",
+      "round": "R03",
+      "draw": 3,
+      "recipe_origin": {
+        "type": "historical_v0_record",
+        "manifest_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\P001_ma_maacute_20261116\\synthetic_run\\manifest.jsonl",
+        "manifest_sha256": "3dc946e07cebdaf8d7ee7639f0afab43a808845ba4f320d32cbca4a4eac786bb",
+        "line": 3,
+        "record_sha256": "9a4ed32c8b6427da9ad7c95e6c20d3aaf1236b21ab19bfd78d73e5a1d0ed32ad",
+        "historical_seed": 2295414879,
+        "historical_variant": 0,
+        "selection": "values inherited without resampling"
+      },
+      "pattern": {
+        "path": "source_patterns/0076900.png",
+        "original_path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\patterns\\0076900.png",
+        "sha256": "70e9a2b8bed6174b04add7fc7032403359bf9c2ab6d4e17201f24f48cf4e00a3",
+        "crop_xyxy": [
+          36,
+          77,
+          420,
+          461
+        ],
+        "size": [
+          384,
+          384
+        ]
+      },
+      "preprocessing": [
+        {
+          "op": "convert",
+          "mode": "RGB"
+        },
+        {
+          "op": "crop",
+          "convention": "xyxy_half_open"
+        }
+      ],
+      "patch_rgb": {
+        "sha256": "b69864c13cde82f68a0d23c53c6aec7644b50f292c3afe7cb459a61f2b9f4676",
+        "dtype": "|u1",
+        "shape": [
+          384,
+          384,
+          3
+        ],
+        "layout": "HWC",
+        "byte_order": "little",
+        "contiguous_order": "C"
+      },
+      "patch_png": "patches/R03.png",
+      "patch_png_sha256": "597d3d60c14e14dc77ad03cc80339f991363cd588aa9d03a000b4b6895c402b3",
+      "foreground_tensor": {
+        "sha256": "b146b97dbbebbf2eedff86b5a3a2015d833b20b03c98f7aff6dae259f8f6618f",
+        "dtype": "<f4",
+        "shape": [
+          1,
+          3,
+          384,
+          384
+        ],
+        "layout": "NCHW",
+        "byte_order": "little",
+        "contiguous_order": "C",
+        "torch_dtype": "torch.float32",
+        "device": "cuda:0",
+        "normalization": "RGB/255.0",
+        "hash_method": "detach->CPU->contiguous->raw_bytes; no dtype cast"
+      },
+      "foreground_npy": "foreground/R03.npy",
+      "mib": {
+        "method_1": "multiply",
+        "opacity_1": 1.0,
+        "method_2": "grain_merge",
+        "opacity_2": 0.800000011920929,
+        "foreground_alpha": 1.0,
+        "background_alpha": 1.0,
+        "weight": 0.6944915056228638,
+        "complement": 0.30550849437713623,
+        "component_clamp": [
+          0.0,
+          1.0
+        ],
+        "rgba_nan_to_num": true,
+        "dtype": "torch.float32",
+        "explicit_weight": true
+      },
+      "recipe_sha256": "b0280889749f74bb644fbc2c5139bb4e086226dd9206755db595c7039a2bb49f"
+    }
+  ]
+}

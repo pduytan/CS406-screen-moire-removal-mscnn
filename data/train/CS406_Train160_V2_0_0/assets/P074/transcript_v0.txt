@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Mã kệ mẫu trong dashboard
+Mã kệ là định danh; vị trí vật lý, số ô và ngày cập nhật nằm ở các trường riêng.
+Ghi ID
+Lập bảng
+Về bản gốc
+A và C tình cờ có cùng số ô. Cần lưu mã định danh
+ổn định khi sắp xếp, vì số thứ tự hàng có thể đổi.
+Nhãn hiển thị là khóa tra trong báo cáo; ID kệ dẫn
+về bản ghi lưu trữ.
+Thử sắp xếp số ô tăng dần rồi bổ sung điều kiện
+thứ hai theo ID. Khi bấm vào hàng, đối chiếu
+nhãn, vị trí và ngày cập nhật trong bản ghi gốc.
+Nêu cách phát hiện hai kệ bị nhập cùng nhãn hiển
+thị.
+Hàng
+ID kệ
+Số ô
+A
+K17
+5
+B
+K03
+8
+C
+K22
+5
+Lập số đếm theo mã và kiểm truy vết đến
+bản ghi gốc sau khi sắp xếp.
+Dữ kiện cần phân tích
+Mã kệ hiển thị là “cổ”.
+Trình bày thứ tự kiểm: Ghi ID → Lập bảng →
+Về bản gốc.

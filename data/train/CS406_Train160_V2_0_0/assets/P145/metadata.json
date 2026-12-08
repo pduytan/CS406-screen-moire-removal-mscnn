@@ -1,0 +1,674 @@
+{
+  "pair_id": "P145",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 449,
+    "baseline_y": 367,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      451,
+      352,
+      469,
+      366
+    ],
+    [
+      451,
+      352,
+      469,
+      367
+    ]
+  ],
+  "allowed_target_bbox": [
+    451,
+    352,
+    469,
+    367
+  ],
+  "roi_bbox": [
+    441,
+    342,
+    479,
+    377
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nPhân loại rung theo biên độ\nRMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương.\ne₁\ne₂\nx\ny\nDữ kiện cần phân tích\nChọn bản ghi nếu RMS vận tốc V {target} 4 mm/s.\nMột đỉnh tức thời và RMS mô tả hai đặc\ntrưng khác nhau. Ví dụ có thể có một xung\nngắn cao trong cửa sổ còn lại yên. Nếu so\ncửa sổ mới, ghi cả tần số lấy mẫu, hướng\ncảm biến và khoảng thời gian đã dùng để\ntính RMS.\nBản ghi\nRMS\nThời lượng\nA\n3 mm/s\n2 s\nB\n4 mm/s\n2 s\nC\n5 mm/s\n2 s\nDùng ba bản ghi RMS 3, 4, 5 mm/s. Giải thích vì\nsao giá trị tức thời không thay thế RMS.\nTất cả giá trị RMS tính từ vận tốc rung theo cùng\nmột phương đo, trên cửa sổ 2 s. Áp dụng quy tắc\nđược giao cho ba bản ghi. Nêu quyết định với bản\nB tại đúng ngưỡng.\nTrình bày thứ tự kiểm: Chọn cửa sổ → Tính RMS →\nSo ngưỡng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        954,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        31,
+        133,
+        565,
+        281
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        312,
+        578,
+        372
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        393,
+        566,
+        563
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        616,
+        297,
+        1215,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        374,
+        1238,
+        489
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        510,
+        1236,
+        566
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Phân loại rung theo biên độ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        42,
+        504,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        954,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "e₁",
+      "x": 220,
+      "baseline_y": 166,
+      "bbox": [
+        221,
+        155,
+        239,
+        166
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "e₂",
+      "x": 350,
+      "baseline_y": 226,
+      "bbox": [
+        351,
+        215,
+        369,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x",
+      "x": 553,
+      "baseline_y": 281,
+      "bbox": [
+        553,
+        271,
+        563,
+        281
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 31,
+      "baseline_y": 152,
+      "bbox": [
+        31,
+        142,
+        42,
+        156
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        312,
+        271,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn bản ghi nếu RMS vận tốc V ",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        32,
+        347,
+        441,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 4 mm/s.",
+      "x": 471,
+      "baseline_y": 367,
+      "bbox": [
+        480,
+        349,
+        578,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một đỉnh tức thời và RMS mô tả hai đặc",
+      "x": 31,
+      "baseline_y": 413,
+      "bbox": [
+        33,
+        393,
+        524,
+        418
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trưng khác nhau. Ví dụ có thể có một xung",
+      "x": 31,
+      "baseline_y": 443,
+      "bbox": [
+        31,
+        422,
+        566,
+        448
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngắn cao trong cửa sổ còn lại yên. Nếu so",
+      "x": 31,
+      "baseline_y": 473,
+      "bbox": [
+        33,
+        452,
+        555,
+        478
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cửa sổ mới, ghi cả tần số lấy mẫu, hướng",
+      "x": 31,
+      "baseline_y": 503,
+      "bbox": [
+        32,
+        481,
+        544,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cảm biến và khoảng thời gian đã dùng để",
+      "x": 31,
+      "baseline_y": 533,
+      "bbox": [
+        32,
+        512,
+        553,
+        538
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tính RMS.",
+      "x": 31,
+      "baseline_y": 563,
+      "bbox": [
+        31,
+        543,
+        149,
+        563
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bản ghi",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        134,
+        696,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "RMS",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        135,
+        862,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời lượng",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1035,
+        134,
+        1140,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 mm/s",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        893,
+        189
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 s",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1065,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 mm/s",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        819,
+        211,
+        893,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 s",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1065,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 mm/s",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        893,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 s",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        249,
+        1065,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng ba bản ghi RMS 3, 4, 5 mm/s. Giải thích vì",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        617,
+        297,
+        1215,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sao giá trị tức thời không thay thế RMS.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        327,
+        1110,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tất cả giá trị RMS tính từ vận tốc rung theo cùng",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        614,
+        374,
+        1226,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một phương đo, trên cửa sổ 2 s. Áp dụng quy tắc",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        617,
+        401,
+        1229,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được giao cho ba bản ghi. Nêu quyết định với bản",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        434,
+        1238,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "B tại đúng ngưỡng.",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        464,
+        853,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chọn cửa sổ → Tính RMS →",
+      "x": 615,
+      "baseline_y": 531,
+      "bbox": [
+        614,
+        510,
+        1236,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "So ngưỡng.",
+      "x": 615,
+      "baseline_y": 561,
+      "bbox": [
+        616,
+        542,
+        755,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.573994140625,
+    "coverage_70_80": false,
+    "M_pixels": 175,
+    "R_pixels": 1330,
+    "visible_word_count": 199,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      451,
+      449
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chọn cửa sổ",
+      "Tính RMS",
+      "So ngưỡng"
+    ],
+    "table": {
+      "headers": [
+        "Bản ghi",
+        "RMS",
+        "Thời lượng"
+      ],
+      "rows": [
+        [
+          "A",
+          "3 mm/s",
+          "2 s"
+        ],
+        [
+          "B",
+          "4 mm/s",
+          "2 s"
+        ],
+        [
+          "C",
+          "5 mm/s",
+          "2 s"
+        ]
+      ]
+    },
+    "analysis": "Tất cả giá trị RMS tính từ vận tốc rung theo cùng một phương đo, trên cửa sổ 2 s. Áp dụng quy tắc được giao cho ba bản ghi. Nêu quyết định với bản B tại đúng ngưỡng.",
+    "detail": "Một đỉnh tức thời và RMS mô tả hai đặc trưng khác nhau. Ví dụ có thể có một xung ngắn cao trong cửa sổ còn lại yên. Nếu so cửa sổ mới, ghi cả tần số lấy mẫu, hướng cảm biến và khoảng thời gian đã dùng để tính RMS.",
+    "intro": "RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương.",
+    "figure": "vectors",
+    "concept": "Dùng ba bản ghi RMS 3, 4, 5 mm/s. Giải thích vì sao giá trị tức thời không thay thế RMS.",
+    "task": "Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s.",
+    "practice": "Trình bày thứ tự kiểm: Chọn cửa sổ → Tính RMS → So ngưỡng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "06be63fab15673b9d4a501f089f529909bddfcf80930b29a0126704d3934c066",
+    "v1.png": "2dada3a1cb5f6c4ddee363953b64884035711978bbfc613bd07df973aeb081fc",
+    "R.png": "5b120f8abefd0f817821e024e936746836bbfbbe0a4aad7c205f16dc1652a807",
+    "M.png": "8328263f14a2f87055cb3f6fa6bd4b010604724ebee44715384cff74dbca7c13",
+    "common_canvas.png": "9f1bd50df3a0cfecdb10c317fc4c18b6aecd1f977c68b20a67a3e67c5bb56c0f",
+    "target_alpha_v0.png": "d9035f7ba130e6de8cab46d5d33f6eac80730e69149eecb407f691d2fc1f453a",
+    "target_alpha_v1.png": "dbd23d97318cbe7bea354f98bf26d8100402972c911858b3aaabb138b3b66090",
+    "transcript_v0.txt": "ce84fbb5f4721d71c53f73371e38074edce87675281594390ebe92ef0df4bd04",
+    "transcript_v1.txt": "257a717fb797ddce5ed3cad733c50c0befb9c837dcebb54298b7d7c82fdc325e"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F145",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    268,
+    167,
+    652,
+    551
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

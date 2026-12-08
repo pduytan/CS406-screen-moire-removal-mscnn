@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu số lần thử mạng
+Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian.
+Gom báo lỗi
+Tách worker
+Kiểm quan hệ
+Tạo ví dụ hai worker cùng có một lỗi, rồi hai
+worker không lỗi. So sánh tính đúng của quy tắc.
+Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker
+→ Kiểm quan hệ.
+Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung
+đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa hai
+worker có thể do các yêu cầu khác nhau. Để tìm
+nhóm lỗi chung, so theo mã yêu cầu gốc và loại
+lỗi trong bảng gốc.
+Ca
+Worker A
+Worker B
+Đợt 1
+2 lượt
+2 lượt
+Đợt 2
+0 lượt
+0 lượt
+Đợt 3
+1 lượt
+3 lượt
+Dữ kiện cần phân tích
+Xét số lượt báo lỗi a - b = 0 của hai worker.
+Đếm mỗi lượt đã báo lỗi theo mã lần thử,
+trong cùng cửa sổ theo dõi. Nếu một yêu
+cầu gửi lại nhiều lần, các mã lần thử có thể
+khác nhau. Điền kết quả cho từng đợt bằng
+biểu thức được giao.

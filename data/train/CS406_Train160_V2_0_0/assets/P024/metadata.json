@@ -1,0 +1,4380 @@
+{
+  "pair_id": "P024",
+  "pair_revision": 1,
+  "source_family_id": "cs406-pilot40-contextual:F024",
+  "source_content_id": "cs406-pilot40-contextual:C024",
+  "title": "Hàm số và điều kiện giao nhau",
+  "topic": "Phân biệt nghiệm của hiệu và nghiệm chung của hai hàm; chưa công bố đáp số.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "dark_navy",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 32
+  },
+  "target_anchor": {
+    "x": 743,
+    "baseline_y": 492,
+    "align": "left"
+  },
+  "transcript_template": "GIẢI TÍCH · PHƯƠNG TRÌNH VÀ NGHIỆM CHUNG\nHàm số và điều kiện giao nhau\nKhi có hai hàm số, cần xác định chính xác điều kiện cần tìm trước khi dựa vào đồ thị. Hiệu bằng không và hai\ngiá trị cùng bằng không là các cấu trúc điều kiện cần được phân tích riêng.\n1. Miền xác định trước phép biến đổi\nCho hai hàm thực f và g có miền xác định chung D.\nMọi phép biến đổi chỉ được thực hiện trên miền đang\nxét. Khi chia cho một biểu thức, cần kiểm tra khả\nnăng biểu thức đó bằng không. Một phép biến đổi\nkhông tương đương có thể làm mất nghiệm hoặc đưa\nthêm nghiệm, dù các bước biến đổi nhìn có vẻ quen\nthuộc. Giữ điều kiện xác định kèm nghiệm.\n2. Khung hình học minh họa\nx\ny\nO\nf\ng\n\nHai đường cong minh họa hai hàm tổng quát. Hình không\nđánh dấu nghiệm, không tô giao điểm và không khẳng\nđịnh số nghiệm của bài tập. Các trục chỉ hỗ trợ cách mô tả\ngiá trị của hàm.\n3. Kiểm tra nghiệm và phản ví dụ\nThay từng nghiệm tìm được vào dòng điều kiện ban\nđầu. Khi so sánh hai cách diễn giải, thử một giá trị mà\ncác hàm có cùng giá trị khác không và một giá trị mà\ncả hai bằng không. Đây là các ca để kiểm lập luận,\nkhông phải nghiệm đã được gán sẵn cho hình. Bài tập\nmở rộng: mô tả một tình huống có vô số nghiệm và\nmột tình huống không có nghiệm. Một phản ví dụ đủ\nbác bỏ khẳng định hai tập nghiệm luôn giống nhau\ntrong mọi trường hợp.\n4. Điều kiện được giao\nXét f(x) {target} g(x) = 0. Trước khi giải, viết rõ các quan\nhệ cần đồng thời thỏa mãn. Sau đó chọn cách xử lý\nbằng đại số hoặc bằng đồ thị theo điều kiện thực sự\nđã cho. Chưa dùng một kết luận về giao điểm làm đáp\nán mặc định cho cả hai cách viết. Mọi nghiệm đề xuất\nđều phải thuộc miền D. Nếu dùng phép thế, ghi rõ\nmỗi bước giữ nguyên hay chỉ suy ra điều kiện tiếp\ntheo.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P024/v0.png",
+      "transcript_path": "pairs/P024/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        744,
+        482,
+        753,
+        485
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P024/v1.png",
+      "transcript_path": "pairs/P024/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        746,
+        477,
+        767,
+        487
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    744,
+    477,
+    767,
+    487
+  ],
+  "roi_bbox": [
+    734,
+    467,
+    777,
+    497
+  ],
+  "roi_path": "pairs/P024/R.png",
+  "delta_mask_path": "pairs/P024/M.png",
+  "common_runs": [
+    {
+      "text": "GIẢI TÍCH · PHƯƠNG TRÌNH VÀ NGHIỆM CHUNG",
+      "x": 28,
+      "baseline_y": 27,
+      "bbox": [
+        28,
+        10,
+        432,
+        31
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Hàm số và điều kiện giao nhau",
+      "x": 28,
+      "baseline_y": 70,
+      "bbox": [
+        31,
+        41,
+        557,
+        77
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Khi",
+      "x": 28,
+      "baseline_y": 106,
+      "bbox": [
+        30,
+        89,
+        61,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 69,
+      "baseline_y": 106,
+      "bbox": [
+        70,
+        88,
+        94,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 101,
+      "baseline_y": 106,
+      "bbox": [
+        103,
+        89,
+        133,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hàm",
+      "x": 141,
+      "baseline_y": 106,
+      "bbox": [
+        143,
+        88,
+        188,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "số,",
+      "x": 196,
+      "baseline_y": 106,
+      "bbox": [
+        197,
+        87,
+        225,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cần",
+      "x": 234,
+      "baseline_y": 106,
+      "bbox": [
+        235,
+        87,
+        272,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xác",
+      "x": 280,
+      "baseline_y": 106,
+      "bbox": [
+        280,
+        88,
+        317,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "định",
+      "x": 325,
+      "baseline_y": 106,
+      "bbox": [
+        326,
+        89,
+        372,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chính",
+      "x": 380,
+      "baseline_y": 106,
+      "bbox": [
+        381,
+        88,
+        439,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xác",
+      "x": 447,
+      "baseline_y": 106,
+      "bbox": [
+        447,
+        88,
+        484,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều",
+      "x": 492,
+      "baseline_y": 106,
+      "bbox": [
+        493,
+        87,
+        538,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện",
+      "x": 547,
+      "baseline_y": 106,
+      "bbox": [
+        549,
+        88,
+        593,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cần",
+      "x": 601,
+      "baseline_y": 106,
+      "bbox": [
+        602,
+        87,
+        639,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tìm",
+      "x": 647,
+      "baseline_y": 106,
+      "bbox": [
+        647,
+        88,
+        682,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trước",
+      "x": 690,
+      "baseline_y": 106,
+      "bbox": [
+        690,
+        88,
+        746,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "khi",
+      "x": 754,
+      "baseline_y": 106,
+      "bbox": [
+        756,
+        89,
+        786,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dựa",
+      "x": 794,
+      "baseline_y": 106,
+      "bbox": [
+        795,
+        89,
+        834,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "vào",
+      "x": 842,
+      "baseline_y": 106,
+      "bbox": [
+        842,
+        88,
+        881,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đồ",
+      "x": 888,
+      "baseline_y": 106,
+      "bbox": [
+        889,
+        87,
+        915,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thị.",
+      "x": 922,
+      "baseline_y": 106,
+      "bbox": [
+        922,
+        89,
+        956,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hiệu",
+      "x": 965,
+      "baseline_y": 106,
+      "bbox": [
+        967,
+        88,
+        1014,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng",
+      "x": 1023,
+      "baseline_y": 106,
+      "bbox": [
+        1025,
+        86,
+        1076,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không",
+      "x": 1085,
+      "baseline_y": 106,
+      "bbox": [
+        1087,
+        88,
+        1151,
+        111
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "và",
+      "x": 1160,
+      "baseline_y": 106,
+      "bbox": [
+        1160,
+        88,
+        1185,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 1193,
+      "baseline_y": 106,
+      "bbox": [
+        1195,
+        89,
+        1225,
+        106
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giá",
+      "x": 28,
+      "baseline_y": 133,
+      "bbox": [
+        29,
+        115,
+        60,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trị",
+      "x": 68,
+      "baseline_y": 133,
+      "bbox": [
+        68,
+        116,
+        91,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cùng",
+      "x": 99,
+      "baseline_y": 133,
+      "bbox": [
+        100,
+        115,
+        151,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng",
+      "x": 160,
+      "baseline_y": 133,
+      "bbox": [
+        162,
+        113,
+        213,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không",
+      "x": 222,
+      "baseline_y": 133,
+      "bbox": [
+        224,
+        115,
+        288,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "là",
+      "x": 297,
+      "baseline_y": 133,
+      "bbox": [
+        299,
+        115,
+        315,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "các",
+      "x": 323,
+      "baseline_y": 133,
+      "bbox": [
+        324,
+        115,
+        359,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cấu",
+      "x": 367,
+      "baseline_y": 133,
+      "bbox": [
+        368,
+        114,
+        404,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trúc",
+      "x": 413,
+      "baseline_y": 133,
+      "bbox": [
+        413,
+        115,
+        456,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều",
+      "x": 464,
+      "baseline_y": 133,
+      "bbox": [
+        465,
+        114,
+        510,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện",
+      "x": 519,
+      "baseline_y": 133,
+      "bbox": [
+        521,
+        115,
+        565,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cần",
+      "x": 573,
+      "baseline_y": 133,
+      "bbox": [
+        574,
+        114,
+        611,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "được",
+      "x": 619,
+      "baseline_y": 133,
+      "bbox": [
+        620,
+        116,
+        671,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phân",
+      "x": 679,
+      "baseline_y": 133,
+      "bbox": [
+        681,
+        115,
+        733,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tích",
+      "x": 741,
+      "baseline_y": 133,
+      "bbox": [
+        741,
+        115,
+        781,
+        133
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "riêng.",
+      "x": 789,
+      "baseline_y": 133,
+      "bbox": [
+        791,
+        115,
+        851,
+        138
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "1. Miền xác định trước phép biến đổi",
+      "x": 28,
+      "baseline_y": 179,
+      "bbox": [
+        30,
+        157,
+        468,
+        184
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Cho",
+      "x": 28,
+      "baseline_y": 211,
+      "bbox": [
+        29,
+        194,
+        70,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 77,
+      "baseline_y": 211,
+      "bbox": [
+        79,
+        194,
+        109,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hàm",
+      "x": 117,
+      "baseline_y": 211,
+      "bbox": [
+        119,
+        193,
+        164,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thực",
+      "x": 172,
+      "baseline_y": 211,
+      "bbox": [
+        172,
+        194,
+        220,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "f",
+      "x": 228,
+      "baseline_y": 211,
+      "bbox": [
+        228,
+        194,
+        237,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "và",
+      "x": 243,
+      "baseline_y": 211,
+      "bbox": [
+        243,
+        193,
+        268,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "g",
+      "x": 276,
+      "baseline_y": 211,
+      "bbox": [
+        277,
+        199,
+        288,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 297,
+      "baseline_y": 211,
+      "bbox": [
+        298,
+        193,
+        322,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "miền",
+      "x": 329,
+      "baseline_y": 211,
+      "bbox": [
+        331,
+        192,
+        383,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xác",
+      "x": 391,
+      "baseline_y": 211,
+      "bbox": [
+        391,
+        193,
+        428,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "định",
+      "x": 436,
+      "baseline_y": 211,
+      "bbox": [
+        437,
+        194,
+        483,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chung",
+      "x": 491,
+      "baseline_y": 211,
+      "bbox": [
+        492,
+        194,
+        557,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "D.",
+      "x": 566,
+      "baseline_y": 211,
+      "bbox": [
+        568,
+        195,
+        588,
+        211
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mọi",
+      "x": 28,
+      "baseline_y": 238,
+      "bbox": [
+        30,
+        221,
+        65,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phép",
+      "x": 73,
+      "baseline_y": 238,
+      "bbox": [
+        75,
+        220,
+        128,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "biến",
+      "x": 136,
+      "baseline_y": 238,
+      "bbox": [
+        138,
+        219,
+        183,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đổi",
+      "x": 191,
+      "baseline_y": 238,
+      "bbox": [
+        192,
+        219,
+        223,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chỉ",
+      "x": 231,
+      "baseline_y": 238,
+      "bbox": [
+        232,
+        220,
+        263,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "được",
+      "x": 270,
+      "baseline_y": 238,
+      "bbox": [
+        271,
+        221,
+        322,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thực",
+      "x": 330,
+      "baseline_y": 238,
+      "bbox": [
+        330,
+        221,
+        378,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hiện",
+      "x": 386,
+      "baseline_y": 238,
+      "bbox": [
+        388,
+        220,
+        433,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trên",
+      "x": 441,
+      "baseline_y": 238,
+      "bbox": [
+        441,
+        220,
+        486,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "miền",
+      "x": 494,
+      "baseline_y": 238,
+      "bbox": [
+        496,
+        219,
+        548,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đang",
+      "x": 556,
+      "baseline_y": 238,
+      "bbox": [
+        557,
+        221,
+        609,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xét.",
+      "x": 28,
+      "baseline_y": 265,
+      "bbox": [
+        28,
+        247,
+        69,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "năng",
+      "x": 28,
+      "baseline_y": 292,
+      "bbox": [
+        30,
+        274,
+        81,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "biểu",
+      "x": 90,
+      "baseline_y": 292,
+      "bbox": [
+        92,
+        273,
+        136,
+        292
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thức",
+      "x": 145,
+      "baseline_y": 292,
+      "bbox": [
+        145,
+        274,
+        193,
+        292
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đó",
+      "x": 201,
+      "baseline_y": 292,
+      "bbox": [
+        202,
+        274,
+        228,
+        292
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng",
+      "x": 235,
+      "baseline_y": 292,
+      "bbox": [
+        237,
+        272,
+        288,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không.",
+      "x": 297,
+      "baseline_y": 292,
+      "bbox": [
+        299,
+        274,
+        370,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Một",
+      "x": 379,
+      "baseline_y": 292,
+      "bbox": [
+        381,
+        274,
+        420,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phép",
+      "x": 427,
+      "baseline_y": 292,
+      "bbox": [
+        429,
+        274,
+        482,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "biến",
+      "x": 490,
+      "baseline_y": 292,
+      "bbox": [
+        492,
+        273,
+        537,
+        292
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đổi",
+      "x": 545,
+      "baseline_y": 292,
+      "bbox": [
+        546,
+        273,
+        577,
+        292
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không",
+      "x": 28,
+      "baseline_y": 319,
+      "bbox": [
+        30,
+        301,
+        94,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tương",
+      "x": 103,
+      "baseline_y": 319,
+      "bbox": [
+        103,
+        304,
+        165,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đương",
+      "x": 174,
+      "baseline_y": 319,
+      "bbox": [
+        175,
+        302,
+        241,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 250,
+      "baseline_y": 319,
+      "bbox": [
+        251,
+        301,
+        275,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thể",
+      "x": 282,
+      "baseline_y": 319,
+      "bbox": [
+        282,
+        300,
+        319,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "làm",
+      "x": 326,
+      "baseline_y": 319,
+      "bbox": [
+        328,
+        301,
+        365,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mất",
+      "x": 373,
+      "baseline_y": 319,
+      "bbox": [
+        375,
+        300,
+        416,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm",
+      "x": 423,
+      "baseline_y": 319,
+      "bbox": [
+        425,
+        301,
+        505,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hoặc",
+      "x": 513,
+      "baseline_y": 319,
+      "bbox": [
+        515,
+        301,
+        564,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đưa",
+      "x": 572,
+      "baseline_y": 319,
+      "bbox": [
+        573,
+        302,
+        612,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thêm",
+      "x": 28,
+      "baseline_y": 346,
+      "bbox": [
+        28,
+        328,
+        85,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm,",
+      "x": 93,
+      "baseline_y": 346,
+      "bbox": [
+        95,
+        328,
+        181,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dù",
+      "x": 190,
+      "baseline_y": 346,
+      "bbox": [
+        191,
+        328,
+        216,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "các",
+      "x": 225,
+      "baseline_y": 346,
+      "bbox": [
+        226,
+        328,
+        261,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bước",
+      "x": 269,
+      "baseline_y": 346,
+      "bbox": [
+        271,
+        328,
+        321,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "biến",
+      "x": 329,
+      "baseline_y": 346,
+      "bbox": [
+        331,
+        327,
+        376,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đổi",
+      "x": 384,
+      "baseline_y": 346,
+      "bbox": [
+        385,
+        327,
+        416,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nhìn",
+      "x": 424,
+      "baseline_y": 346,
+      "bbox": [
+        426,
+        328,
+        471,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 479,
+      "baseline_y": 346,
+      "bbox": [
+        480,
+        328,
+        504,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "vẻ",
+      "x": 511,
+      "baseline_y": 346,
+      "bbox": [
+        511,
+        328,
+        537,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "quen",
+      "x": 545,
+      "baseline_y": 346,
+      "bbox": [
+        546,
+        334,
+        600,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thuộc.",
+      "x": 28,
+      "baseline_y": 373,
+      "bbox": [
+        28,
+        355,
+        95,
+        378
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ",
+      "x": 104,
+      "baseline_y": 373,
+      "bbox": [
+        105,
+        356,
+        142,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều",
+      "x": 148,
+      "baseline_y": 373,
+      "bbox": [
+        149,
+        354,
+        194,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện",
+      "x": 203,
+      "baseline_y": 373,
+      "bbox": [
+        205,
+        355,
+        249,
+        378
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xác",
+      "x": 257,
+      "baseline_y": 373,
+      "bbox": [
+        257,
+        355,
+        294,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "định",
+      "x": 302,
+      "baseline_y": 373,
+      "bbox": [
+        303,
+        356,
+        349,
+        378
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kèm",
+      "x": 357,
+      "baseline_y": 373,
+      "bbox": [
+        359,
+        355,
+        404,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "2. Khung hình học minh họa",
+      "x": 652,
+      "baseline_y": 179,
+      "bbox": [
+        653,
+        160,
+        989,
+        184
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "x",
+      "x": 1209,
+      "baseline_y": 311,
+      "bbox": [
+        1209,
+        301,
+        1219,
+        311
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "y",
+      "x": 702,
+      "baseline_y": 222,
+      "bbox": [
+        702,
+        212,
+        713,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "O",
+      "x": 702,
+      "baseline_y": 306,
+      "bbox": [
+        703,
+        293,
+        716,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "f",
+      "x": 1183,
+      "baseline_y": 230,
+      "bbox": [
+        1183,
+        215,
+        1191,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "g",
+      "x": 1183,
+      "baseline_y": 255,
+      "bbox": [
+        1184,
+        244,
+        1194,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai",
+      "x": 652,
+      "baseline_y": 340,
+      "bbox": [
+        653,
+        325,
+        683,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đường",
+      "x": 691,
+      "baseline_y": 340,
+      "bbox": [
+        692,
+        324,
+        753,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cong",
+      "x": 761,
+      "baseline_y": 340,
+      "bbox": [
+        762,
+        329,
+        808,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "minh",
+      "x": 816,
+      "baseline_y": 340,
+      "bbox": [
+        817,
+        325,
+        865,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "họa",
+      "x": 873,
+      "baseline_y": 340,
+      "bbox": [
+        874,
+        325,
+        909,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hai",
+      "x": 916,
+      "baseline_y": 340,
+      "bbox": [
+        917,
+        325,
+        945,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hàm",
+      "x": 953,
+      "baseline_y": 340,
+      "bbox": [
+        954,
+        324,
+        996,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tổng",
+      "x": 1003,
+      "baseline_y": 340,
+      "bbox": [
+        1003,
+        323,
+        1047,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "quát.",
+      "x": 1055,
+      "baseline_y": 340,
+      "bbox": [
+        1056,
+        324,
+        1106,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hình",
+      "x": 1113,
+      "baseline_y": 340,
+      "bbox": [
+        1114,
+        324,
+        1158,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không",
+      "x": 1166,
+      "baseline_y": 340,
+      "bbox": [
+        1167,
+        324,
+        1227,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đánh",
+      "x": 652,
+      "baseline_y": 364,
+      "bbox": [
+        653,
+        348,
+        701,
+        364
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dấu",
+      "x": 709,
+      "baseline_y": 364,
+      "bbox": [
+        710,
+        347,
+        745,
+        364
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nghiệm,",
+      "x": 753,
+      "baseline_y": 364,
+      "bbox": [
+        754,
+        348,
+        834,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không",
+      "x": 841,
+      "baseline_y": 364,
+      "bbox": [
+        842,
+        348,
+        902,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tô",
+      "x": 910,
+      "baseline_y": 364,
+      "bbox": [
+        910,
+        348,
+        930,
+        364
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giao",
+      "x": 936,
+      "baseline_y": 364,
+      "bbox": [
+        937,
+        349,
+        979,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "điểm",
+      "x": 985,
+      "baseline_y": 364,
+      "bbox": [
+        986,
+        347,
+        1034,
+        364
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "và",
+      "x": 1041,
+      "baseline_y": 364,
+      "bbox": [
+        1041,
+        348,
+        1064,
+        364
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không",
+      "x": 1071,
+      "baseline_y": 364,
+      "bbox": [
+        1072,
+        348,
+        1132,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khẳng",
+      "x": 1140,
+      "baseline_y": 364,
+      "bbox": [
+        1141,
+        346,
+        1201,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "định",
+      "x": 652,
+      "baseline_y": 388,
+      "bbox": [
+        653,
+        373,
+        695,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "số",
+      "x": 703,
+      "baseline_y": 388,
+      "bbox": [
+        704,
+        371,
+        725,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nghiệm",
+      "x": 731,
+      "baseline_y": 388,
+      "bbox": [
+        732,
+        372,
+        806,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "của",
+      "x": 813,
+      "baseline_y": 388,
+      "bbox": [
+        814,
+        372,
+        848,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bài",
+      "x": 855,
+      "baseline_y": 388,
+      "bbox": [
+        856,
+        372,
+        884,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tập.",
+      "x": 892,
+      "baseline_y": 388,
+      "bbox": [
+        892,
+        372,
+        930,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Các",
+      "x": 937,
+      "baseline_y": 388,
+      "bbox": [
+        938,
+        372,
+        973,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trục",
+      "x": 980,
+      "baseline_y": 388,
+      "bbox": [
+        980,
+        374,
+        1019,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chỉ",
+      "x": 1026,
+      "baseline_y": 388,
+      "bbox": [
+        1027,
+        372,
+        1055,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hỗ",
+      "x": 1062,
+      "baseline_y": 388,
+      "bbox": [
+        1063,
+        372,
+        1087,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trợ",
+      "x": 1093,
+      "baseline_y": 388,
+      "bbox": [
+        1093,
+        374,
+        1122,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cách",
+      "x": 1127,
+      "baseline_y": 388,
+      "bbox": [
+        1128,
+        372,
+        1172,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mô",
+      "x": 1180,
+      "baseline_y": 388,
+      "bbox": [
+        1181,
+        372,
+        1211,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tả",
+      "x": 1217,
+      "baseline_y": 388,
+      "bbox": [
+        1217,
+        372,
+        1236,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giá",
+      "x": 652,
+      "baseline_y": 412,
+      "bbox": [
+        653,
+        396,
+        682,
+        416
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trị",
+      "x": 689,
+      "baseline_y": 412,
+      "bbox": [
+        689,
+        397,
+        709,
+        416
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "của",
+      "x": 717,
+      "baseline_y": 412,
+      "bbox": [
+        718,
+        396,
+        752,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hàm.",
+      "x": 759,
+      "baseline_y": 412,
+      "bbox": [
+        760,
+        396,
+        808,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3. Kiểm tra nghiệm và phản ví dụ",
+      "x": 28,
+      "baseline_y": 451,
+      "bbox": [
+        29,
+        429,
+        431,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Thay",
+      "x": 28,
+      "baseline_y": 483,
+      "bbox": [
+        27,
+        466,
+        81,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "từng",
+      "x": 88,
+      "baseline_y": 483,
+      "bbox": [
+        88,
+        465,
+        137,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm",
+      "x": 146,
+      "baseline_y": 483,
+      "bbox": [
+        148,
+        465,
+        228,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tìm",
+      "x": 236,
+      "baseline_y": 483,
+      "bbox": [
+        236,
+        465,
+        271,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "được",
+      "x": 279,
+      "baseline_y": 483,
+      "bbox": [
+        280,
+        466,
+        331,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "vào",
+      "x": 339,
+      "baseline_y": 483,
+      "bbox": [
+        339,
+        465,
+        378,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dòng",
+      "x": 385,
+      "baseline_y": 483,
+      "bbox": [
+        386,
+        465,
+        438,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều",
+      "x": 447,
+      "baseline_y": 483,
+      "bbox": [
+        448,
+        464,
+        493,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện",
+      "x": 502,
+      "baseline_y": 483,
+      "bbox": [
+        504,
+        465,
+        548,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ban",
+      "x": 556,
+      "baseline_y": 483,
+      "bbox": [
+        558,
+        466,
+        596,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đầu.",
+      "x": 28,
+      "baseline_y": 510,
+      "bbox": [
+        29,
+        491,
+        74,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khi",
+      "x": 83,
+      "baseline_y": 510,
+      "bbox": [
+        85,
+        493,
+        116,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "so",
+      "x": 124,
+      "baseline_y": 510,
+      "bbox": [
+        125,
+        498,
+        148,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "sánh",
+      "x": 155,
+      "baseline_y": 510,
+      "bbox": [
+        156,
+        492,
+        206,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 214,
+      "baseline_y": 510,
+      "bbox": [
+        216,
+        493,
+        246,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cách",
+      "x": 254,
+      "baseline_y": 510,
+      "bbox": [
+        255,
+        492,
+        304,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "diễn",
+      "x": 312,
+      "baseline_y": 510,
+      "bbox": [
+        313,
+        491,
+        359,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giải,",
+      "x": 367,
+      "baseline_y": 510,
+      "bbox": [
+        368,
+        492,
+        411,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thử",
+      "x": 420,
+      "baseline_y": 510,
+      "bbox": [
+        420,
+        492,
+        458,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "một",
+      "x": 464,
+      "baseline_y": 510,
+      "bbox": [
+        466,
+        492,
+        507,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giá",
+      "x": 514,
+      "baseline_y": 510,
+      "bbox": [
+        515,
+        492,
+        546,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trị",
+      "x": 554,
+      "baseline_y": 510,
+      "bbox": [
+        554,
+        493,
+        577,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mà",
+      "x": 585,
+      "baseline_y": 510,
+      "bbox": [
+        587,
+        492,
+        618,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "các",
+      "x": 28,
+      "baseline_y": 537,
+      "bbox": [
+        29,
+        519,
+        64,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hàm",
+      "x": 72,
+      "baseline_y": 537,
+      "bbox": [
+        74,
+        519,
+        119,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 127,
+      "baseline_y": 537,
+      "bbox": [
+        128,
+        519,
+        152,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cùng",
+      "x": 159,
+      "baseline_y": 537,
+      "bbox": [
+        160,
+        519,
+        211,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giá",
+      "x": 220,
+      "baseline_y": 537,
+      "bbox": [
+        221,
+        519,
+        252,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trị",
+      "x": 260,
+      "baseline_y": 537,
+      "bbox": [
+        260,
+        520,
+        283,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "khác",
+      "x": 291,
+      "baseline_y": 537,
+      "bbox": [
+        293,
+        519,
+        342,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không",
+      "x": 350,
+      "baseline_y": 537,
+      "bbox": [
+        352,
+        519,
+        416,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "và",
+      "x": 425,
+      "baseline_y": 537,
+      "bbox": [
+        425,
+        519,
+        450,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "một",
+      "x": 458,
+      "baseline_y": 537,
+      "bbox": [
+        460,
+        519,
+        501,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giá",
+      "x": 508,
+      "baseline_y": 537,
+      "bbox": [
+        509,
+        519,
+        540,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trị",
+      "x": 548,
+      "baseline_y": 537,
+      "bbox": [
+        548,
+        520,
+        571,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mà",
+      "x": 579,
+      "baseline_y": 537,
+      "bbox": [
+        581,
+        519,
+        612,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cả",
+      "x": 28,
+      "baseline_y": 564,
+      "bbox": [
+        29,
+        546,
+        52,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 60,
+      "baseline_y": 564,
+      "bbox": [
+        62,
+        547,
+        92,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng",
+      "x": 100,
+      "baseline_y": 564,
+      "bbox": [
+        102,
+        544,
+        153,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không.",
+      "x": 162,
+      "baseline_y": 564,
+      "bbox": [
+        164,
+        546,
+        235,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đây",
+      "x": 244,
+      "baseline_y": 564,
+      "bbox": [
+        244,
+        546,
+        287,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "là",
+      "x": 294,
+      "baseline_y": 564,
+      "bbox": [
+        296,
+        546,
+        312,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "các",
+      "x": 320,
+      "baseline_y": 564,
+      "bbox": [
+        321,
+        546,
+        356,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ca",
+      "x": 364,
+      "baseline_y": 564,
+      "bbox": [
+        365,
+        552,
+        388,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "để",
+      "x": 396,
+      "baseline_y": 564,
+      "bbox": [
+        397,
+        545,
+        424,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiểm",
+      "x": 431,
+      "baseline_y": 564,
+      "bbox": [
+        433,
+        545,
+        484,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "lập",
+      "x": 492,
+      "baseline_y": 564,
+      "bbox": [
+        494,
+        546,
+        524,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "luận,",
+      "x": 532,
+      "baseline_y": 564,
+      "bbox": [
+        534,
+        546,
+        584,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không",
+      "x": 28,
+      "baseline_y": 591,
+      "bbox": [
+        30,
+        573,
+        94,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phải",
+      "x": 103,
+      "baseline_y": 591,
+      "bbox": [
+        105,
+        573,
+        149,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm",
+      "x": 157,
+      "baseline_y": 591,
+      "bbox": [
+        159,
+        573,
+        239,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đã",
+      "x": 247,
+      "baseline_y": 591,
+      "bbox": [
+        248,
+        574,
+        273,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "được",
+      "x": 281,
+      "baseline_y": 591,
+      "bbox": [
+        282,
+        574,
+        333,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "gán",
+      "x": 341,
+      "baseline_y": 591,
+      "bbox": [
+        342,
+        573,
+        381,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "sẵn",
+      "x": 389,
+      "baseline_y": 591,
+      "bbox": [
+        390,
+        572,
+        426,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cho",
+      "x": 434,
+      "baseline_y": 591,
+      "bbox": [
+        435,
+        574,
+        473,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hình.",
+      "x": 480,
+      "baseline_y": 591,
+      "bbox": [
+        482,
+        573,
+        533,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bài",
+      "x": 542,
+      "baseline_y": 591,
+      "bbox": [
+        544,
+        573,
+        575,
+        591
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tập",
+      "x": 583,
+      "baseline_y": 591,
+      "bbox": [
+        583,
+        573,
+        618,
+        596
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mở",
+      "x": 28,
+      "baseline_y": 618,
+      "bbox": [
+        30,
+        600,
+        63,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rộng:",
+      "x": 69,
+      "baseline_y": 618,
+      "bbox": [
+        71,
+        600,
+        124,
+        623
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mô",
+      "x": 133,
+      "baseline_y": 618,
+      "bbox": [
+        135,
+        600,
+        167,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tả",
+      "x": 174,
+      "baseline_y": 618,
+      "bbox": [
+        174,
+        600,
+        195,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "một",
+      "x": 203,
+      "baseline_y": 618,
+      "bbox": [
+        205,
+        600,
+        246,
+        623
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tình",
+      "x": 253,
+      "baseline_y": 618,
+      "bbox": [
+        253,
+        600,
+        295,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "huống",
+      "x": 303,
+      "baseline_y": 618,
+      "bbox": [
+        305,
+        599,
+        370,
+        623
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 379,
+      "baseline_y": 618,
+      "bbox": [
+        380,
+        600,
+        404,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "vô",
+      "x": 411,
+      "baseline_y": 618,
+      "bbox": [
+        411,
+        600,
+        437,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "số",
+      "x": 444,
+      "baseline_y": 618,
+      "bbox": [
+        445,
+        599,
+        469,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm",
+      "x": 475,
+      "baseline_y": 618,
+      "bbox": [
+        477,
+        600,
+        557,
+        623
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "và",
+      "x": 565,
+      "baseline_y": 618,
+      "bbox": [
+        565,
+        600,
+        590,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "một",
+      "x": 28,
+      "baseline_y": 645,
+      "bbox": [
+        30,
+        627,
+        71,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tình",
+      "x": 78,
+      "baseline_y": 645,
+      "bbox": [
+        78,
+        627,
+        120,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "huống",
+      "x": 128,
+      "baseline_y": 645,
+      "bbox": [
+        130,
+        626,
+        195,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "không",
+      "x": 204,
+      "baseline_y": 645,
+      "bbox": [
+        206,
+        627,
+        270,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có",
+      "x": 279,
+      "baseline_y": 645,
+      "bbox": [
+        280,
+        627,
+        304,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm.",
+      "x": 311,
+      "baseline_y": 645,
+      "bbox": [
+        313,
+        627,
+        399,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Một",
+      "x": 408,
+      "baseline_y": 645,
+      "bbox": [
+        410,
+        627,
+        449,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phản",
+      "x": 456,
+      "baseline_y": 645,
+      "bbox": [
+        458,
+        627,
+        510,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ví",
+      "x": 518,
+      "baseline_y": 645,
+      "bbox": [
+        518,
+        627,
+        538,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dụ",
+      "x": 544,
+      "baseline_y": 645,
+      "bbox": [
+        545,
+        628,
+        570,
+        650
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đủ",
+      "x": 579,
+      "baseline_y": 645,
+      "bbox": [
+        580,
+        627,
+        605,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bác",
+      "x": 28,
+      "baseline_y": 672,
+      "bbox": [
+        30,
+        654,
+        66,
+        672
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bỏ",
+      "x": 74,
+      "baseline_y": 672,
+      "bbox": [
+        76,
+        654,
+        101,
+        672
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "khẳng",
+      "x": 108,
+      "baseline_y": 672,
+      "bbox": [
+        110,
+        652,
+        174,
+        677
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "định",
+      "x": 183,
+      "baseline_y": 672,
+      "bbox": [
+        184,
+        655,
+        230,
+        677
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 238,
+      "baseline_y": 672,
+      "bbox": [
+        240,
+        655,
+        270,
+        672
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tập",
+      "x": 278,
+      "baseline_y": 672,
+      "bbox": [
+        278,
+        654,
+        313,
+        677
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm",
+      "x": 321,
+      "baseline_y": 672,
+      "bbox": [
+        323,
+        654,
+        403,
+        677
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "luôn",
+      "x": 411,
+      "baseline_y": 672,
+      "bbox": [
+        413,
+        654,
+        457,
+        672
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giống",
+      "x": 465,
+      "baseline_y": 672,
+      "bbox": [
+        466,
+        653,
+        524,
+        677
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nhau",
+      "x": 533,
+      "baseline_y": 672,
+      "bbox": [
+        535,
+        655,
+        586,
+        672
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trong",
+      "x": 28,
+      "baseline_y": 699,
+      "bbox": [
+        28,
+        684,
+        85,
+        704
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mọi",
+      "x": 94,
+      "baseline_y": 699,
+      "bbox": [
+        96,
+        682,
+        133,
+        704
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "trường",
+      "x": 141,
+      "baseline_y": 699,
+      "bbox": [
+        141,
+        681,
+        212,
+        704
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hợp.",
+      "x": 221,
+      "baseline_y": 699,
+      "bbox": [
+        223,
+        682,
+        267,
+        704
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "4. Điều kiện được giao",
+      "x": 652,
+      "baseline_y": 451,
+      "bbox": [
+        653,
+        430,
+        923,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Xét",
+      "x": 652,
+      "baseline_y": 492,
+      "bbox": [
+        652,
+        474,
+        690,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hệ",
+      "x": 652,
+      "baseline_y": 519,
+      "bbox": [
+        654,
+        501,
+        679,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cần",
+      "x": 687,
+      "baseline_y": 519,
+      "bbox": [
+        688,
+        500,
+        725,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đồng",
+      "x": 733,
+      "baseline_y": 519,
+      "bbox": [
+        734,
+        500,
+        786,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thời",
+      "x": 795,
+      "baseline_y": 519,
+      "bbox": [
+        795,
+        501,
+        836,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thỏa",
+      "x": 844,
+      "baseline_y": 519,
+      "bbox": [
+        844,
+        501,
+        892,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mãn.",
+      "x": 900,
+      "baseline_y": 519,
+      "bbox": [
+        902,
+        502,
+        953,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Sau",
+      "x": 962,
+      "baseline_y": 519,
+      "bbox": [
+        963,
+        503,
+        1001,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đó",
+      "x": 1010,
+      "baseline_y": 519,
+      "bbox": [
+        1011,
+        501,
+        1037,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chọn",
+      "x": 1044,
+      "baseline_y": 519,
+      "bbox": [
+        1045,
+        502,
+        1096,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cách",
+      "x": 1104,
+      "baseline_y": 519,
+      "bbox": [
+        1105,
+        501,
+        1154,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xử",
+      "x": 1162,
+      "baseline_y": 519,
+      "bbox": [
+        1162,
+        501,
+        1190,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "lý",
+      "x": 1196,
+      "baseline_y": 519,
+      "bbox": [
+        1198,
+        501,
+        1215,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng",
+      "x": 652,
+      "baseline_y": 546,
+      "bbox": [
+        654,
+        526,
+        705,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đại",
+      "x": 714,
+      "baseline_y": 546,
+      "bbox": [
+        715,
+        529,
+        746,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "số",
+      "x": 754,
+      "baseline_y": 546,
+      "bbox": [
+        755,
+        527,
+        779,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hoặc",
+      "x": 785,
+      "baseline_y": 546,
+      "bbox": [
+        787,
+        528,
+        836,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng",
+      "x": 844,
+      "baseline_y": 546,
+      "bbox": [
+        846,
+        526,
+        897,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đồ",
+      "x": 906,
+      "baseline_y": 546,
+      "bbox": [
+        907,
+        527,
+        933,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thị",
+      "x": 940,
+      "baseline_y": 546,
+      "bbox": [
+        940,
+        529,
+        968,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "theo",
+      "x": 976,
+      "baseline_y": 546,
+      "bbox": [
+        976,
+        529,
+        1026,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều",
+      "x": 1033,
+      "baseline_y": 546,
+      "bbox": [
+        1034,
+        527,
+        1079,
+        546
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện",
+      "x": 1088,
+      "baseline_y": 546,
+      "bbox": [
+        1090,
+        528,
+        1134,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thực",
+      "x": 1142,
+      "baseline_y": 546,
+      "bbox": [
+        1142,
+        529,
+        1190,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "sự",
+      "x": 1198,
+      "baseline_y": 546,
+      "bbox": [
+        1199,
+        533,
+        1224,
+        551
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đã",
+      "x": 652,
+      "baseline_y": 573,
+      "bbox": [
+        653,
+        556,
+        678,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cho.",
+      "x": 686,
+      "baseline_y": 573,
+      "bbox": [
+        687,
+        556,
+        730,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chưa",
+      "x": 739,
+      "baseline_y": 573,
+      "bbox": [
+        740,
+        556,
+        794,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dùng",
+      "x": 802,
+      "baseline_y": 573,
+      "bbox": [
+        803,
+        555,
+        856,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "một",
+      "x": 865,
+      "baseline_y": 573,
+      "bbox": [
+        867,
+        555,
+        908,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kết",
+      "x": 915,
+      "baseline_y": 573,
+      "bbox": [
+        917,
+        554,
+        951,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "luận",
+      "x": 958,
+      "baseline_y": 573,
+      "bbox": [
+        960,
+        555,
+        1004,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "về",
+      "x": 1012,
+      "baseline_y": 573,
+      "bbox": [
+        1012,
+        554,
+        1038,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giao",
+      "x": 1046,
+      "baseline_y": 573,
+      "bbox": [
+        1047,
+        556,
+        1092,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điểm",
+      "x": 1099,
+      "baseline_y": 573,
+      "bbox": [
+        1100,
+        554,
+        1153,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "làm",
+      "x": 1161,
+      "baseline_y": 573,
+      "bbox": [
+        1163,
+        555,
+        1200,
+        573
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đáp",
+      "x": 1208,
+      "baseline_y": 573,
+      "bbox": [
+        1209,
+        555,
+        1248,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "án",
+      "x": 652,
+      "baseline_y": 600,
+      "bbox": [
+        653,
+        582,
+        678,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mặc",
+      "x": 686,
+      "baseline_y": 600,
+      "bbox": [
+        688,
+        582,
+        731,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "định",
+      "x": 739,
+      "baseline_y": 600,
+      "bbox": [
+        740,
+        583,
+        786,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cho",
+      "x": 794,
+      "baseline_y": 600,
+      "bbox": [
+        795,
+        583,
+        833,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cả",
+      "x": 840,
+      "baseline_y": 600,
+      "bbox": [
+        841,
+        582,
+        864,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hai",
+      "x": 872,
+      "baseline_y": 600,
+      "bbox": [
+        874,
+        583,
+        904,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "cách",
+      "x": 912,
+      "baseline_y": 600,
+      "bbox": [
+        913,
+        582,
+        962,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "viết.",
+      "x": 970,
+      "baseline_y": 600,
+      "bbox": [
+        970,
+        581,
+        1017,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mọi",
+      "x": 1026,
+      "baseline_y": 600,
+      "bbox": [
+        1028,
+        583,
+        1063,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nghiệm",
+      "x": 1071,
+      "baseline_y": 600,
+      "bbox": [
+        1073,
+        582,
+        1153,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đề",
+      "x": 1161,
+      "baseline_y": 600,
+      "bbox": [
+        1162,
+        581,
+        1188,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "xuất",
+      "x": 1196,
+      "baseline_y": 600,
+      "bbox": [
+        1196,
+        581,
+        1245,
+        600
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "đều",
+      "x": 652,
+      "baseline_y": 627,
+      "bbox": [
+        653,
+        608,
+        692,
+        627
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phải",
+      "x": 701,
+      "baseline_y": 627,
+      "bbox": [
+        703,
+        609,
+        747,
+        632
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thuộc",
+      "x": 755,
+      "baseline_y": 627,
+      "bbox": [
+        755,
+        609,
+        816,
+        632
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "miền",
+      "x": 824,
+      "baseline_y": 627,
+      "bbox": [
+        826,
+        608,
+        878,
+        627
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "D.",
+      "x": 886,
+      "baseline_y": 627,
+      "bbox": [
+        888,
+        611,
+        908,
+        627
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu",
+      "x": 917,
+      "baseline_y": 627,
+      "bbox": [
+        919,
+        608,
+        959,
+        627
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dùng",
+      "x": 968,
+      "baseline_y": 627,
+      "bbox": [
+        969,
+        609,
+        1022,
+        632
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "phép",
+      "x": 1031,
+      "baseline_y": 627,
+      "bbox": [
+        1033,
+        609,
+        1086,
+        632
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "thế,",
+      "x": 1094,
+      "baseline_y": 627,
+      "bbox": [
+        1094,
+        608,
+        1136,
+        629
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ghi",
+      "x": 1145,
+      "baseline_y": 627,
+      "bbox": [
+        1146,
+        610,
+        1178,
+        632
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rõ",
+      "x": 1186,
+      "baseline_y": 627,
+      "bbox": [
+        1188,
+        610,
+        1208,
+        627
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "mỗi",
+      "x": 652,
+      "baseline_y": 654,
+      "bbox": [
+        654,
+        635,
+        691,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bước",
+      "x": 699,
+      "baseline_y": 654,
+      "bbox": [
+        701,
+        636,
+        751,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "giữ",
+      "x": 759,
+      "baseline_y": 654,
+      "bbox": [
+        760,
+        637,
+        794,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nguyên",
+      "x": 800,
+      "baseline_y": 654,
+      "bbox": [
+        802,
+        636,
+        882,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "hay",
+      "x": 890,
+      "baseline_y": 654,
+      "bbox": [
+        892,
+        637,
+        930,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "chỉ",
+      "x": 937,
+      "baseline_y": 654,
+      "bbox": [
+        938,
+        636,
+        969,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "suy",
+      "x": 976,
+      "baseline_y": 654,
+      "bbox": [
+        977,
+        642,
+        1014,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ra",
+      "x": 1021,
+      "baseline_y": 654,
+      "bbox": [
+        1023,
+        642,
+        1042,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "điều",
+      "x": 1050,
+      "baseline_y": 654,
+      "bbox": [
+        1051,
+        635,
+        1096,
+        654
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "kiện",
+      "x": 1105,
+      "baseline_y": 654,
+      "bbox": [
+        1107,
+        636,
+        1151,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tiếp",
+      "x": 1159,
+      "baseline_y": 654,
+      "bbox": [
+        1159,
+        635,
+        1201,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "theo.",
+      "x": 652,
+      "baseline_y": 681,
+      "bbox": [
+        652,
+        664,
+        707,
+        681
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        28,
+        10,
+        432,
+        31
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        41,
+        557,
+        77
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        29,
+        86,
+        1225,
+        138
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        28,
+        157,
+        612,
+        378
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        653,
+        160,
+        1236,
+        416
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        27,
+        429,
+        618,
+        704
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        652,
+        430,
+        1248,
+        681
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P024/scene.json",
+    "notes": "Fixed independently authored educational source; procedural illustration, no external image. Both variants semantically reviewed separately. Preview raster/transcript bytes preserved."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P024/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P024/target_alpha_v0.png",
+        "sources/P024/target_alpha_v1.png"
+      ],
+      "target_color": "#eef3f9"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": true,
+      "preview_input_sha256": "3e5d63bc1529b859cc3b305d3b1f9b0fae2d00cdde1349fc3f11fff32893c470",
+      "renderer_provenance": {
+        "name": "cs406_dev40_design_preview",
+        "version": "0.1.0",
+        "python": "3.12.14",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC",
+        "fonts": [
+          {
+            "file": "DejaVuSans.ttf",
+            "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+          },
+          {
+            "file": "NotoSansMono.ttf",
+            "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+          }
+        ]
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7378960503472223,
+        "coverage_70_80": true,
+        "M_pixels": 141,
+        "R_pixels": 1290,
+        "main_text_contrast": 13.799319256475057,
+        "accent_contrast": 9.683081257463968,
+        "outside_allowed_difference_pixels": 0,
+        "visible_word_count": 381
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Hàm số và điều kiện giao nhau",
+      "integer_anchor_adapter": {
+        "source_x": 742.984375,
+        "effective_x": 743,
+        "both_alpha_rasters_equal": true,
+        "reason": "Strict contract has integer anchors; source fractional position retained in evidence"
+      },
+      "actual_layout_template": "graph_notes"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu số phiếu treo hai ca
+Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca.
+Chốt ca 1
+Chốt ca 2
+Đối chiếu
+Bảng minh họa ghi đúng một giá trị mỗi ca tại
+cùng quy định chốt. Khi bàn giao ca sau, vẫn cần
+danh sách phiếu theo ID để tránh thiếu hoặc đếm
+lại. Viết hai trường kết quả riêng cho dòng điều
+kiện và số phiếu cần xử lý.
+Một phiếu chuyển ca được nhận diện bằng ID và
+trạng thái tại hai thời điểm chốt. Cùng số đếm có
+thể đến từ các tập ID khác nhau. Do đó sau khi
+xét biểu thức số học, đối chiếu tiếp hai danh sách
+để biết phiếu nào mới thêm, phiếu nào đã đóng
+và phiếu nào xuất hiện ở cả hai ca.
+Kịch bản
+Ca 1
+Ca 2
+A
+4
+4
+B
+0
+0
+C
+4
+0
+Tạo cặp 4,4 rồi 0,0 và 4,0. Diễn giải dòng
+điều kiện và tách nhu cầu xử lý tồn.
+Dữ kiện cần phân tích
+Xét T₁ - T₂ = 0 sau chốt ngày.
+Trình bày thứ tự kiểm: Chốt ca 1 → Chốt ca
+2 → Đối chiếu.

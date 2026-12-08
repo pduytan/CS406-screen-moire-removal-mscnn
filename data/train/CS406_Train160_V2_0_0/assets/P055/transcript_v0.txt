@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Ngân sách thời gian một tác vụ
+Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi.
+def running_ms(start, stop):
+    return stop - start
+Vào hàng
+Bắt đầu
+Kết thúc
+Từ các mốc vào hàng, bắt đầu và hết, tính thời
+gian chạy riêng rồi so với ngân sách.
+Nếu cùng một yêu cầu bị thử lại, lưu mã của
+lần chạy để ghép đúng ba mốc. Lấy giờ từ
+cùng đồng hồ đơn điệu. Thử phương án đo từ
+khi vào hàng để thấy số đo tổng thay đổi và
+giải thích ảnh hưởng lên quyết định.
+Tác vụ
+Mốc (ms)
+Giá trị
+A
+Vào hàng
+4
+A
+Bắt đầu
+15
+A
+Kết thúc
+33
+Ngân sách cho mỗi tác vụ là 7.5 ms.
+Thời gian chạy bằng mốc kết thúc trừ mốc bắt
+đầu. Thời gian chờ hàng là khoảng từ lúc vào
+hàng đến lúc bắt đầu. Hai số cần ghi riêng để
+xác định giới hạn nào đang bị vượt.
+Trình bày thứ tự kiểm: Vào hàng → Bắt đầu →
+Kết thúc.

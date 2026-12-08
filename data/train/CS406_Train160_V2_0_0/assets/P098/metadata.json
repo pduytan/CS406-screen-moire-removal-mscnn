@@ -1,0 +1,684 @@
+{
+  "pair_id": "P098",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 151,
+    "baseline_y": 388,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      154,
+      380,
+      163,
+      382
+    ],
+    [
+      152,
+      375,
+      165,
+      382
+    ]
+  ],
+  "allowed_target_bbox": [
+    152,
+    375,
+    165,
+    382
+  ],
+  "roi_bbox": [
+    142,
+    365,
+    175,
+    392
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKiểm hai chỉ số trong deque\nDeque vòng cần thêm số phần tử hoặc cờ trạng thái để phân biệt đầy và rỗng.\ndef advance(index, capacity):\n    return (index + 1) % capacity\nĐọc head/tail\nXét biểu thức\nKiểm trạng thái\nThử (3,3), (0,0), (3,0), ghi ba kết quả và giải\nthích điều kiện này một mình chưa cho kích\nthước deque.\nXét head {target} tail = 0 với hai chỉ số nguyên.\nHai chỉ số nằm trong bộ đệm vòng. Khi head\nvà tail trùng nhau, cần quy ước bổ sung để\nbiết số phần tử. Ví dụ có thể giữ một biến size\nvà xác nhận trạng thái theo biến đó.\nCa\nhead\ntail\nA\n3\n3\nB\n0\n0\nC\n3\n0\nTrình bày thứ tự kiểm: Đọc head/tail → Xét biểu\nthức → Kiểm trạng thái.\nGhi kết quả của biểu thức ở từng hàng rồi đặt\nmột giá trị size hợp lệ để phân biệt hai trường\nhợp cùng chỉ số. Vẽ chiều tăng chỉ số và mô tả\nlúc đi qua ô cuối. Giữ điều kiện so chỉ số tách\nkhỏi phép kiểm đầy hoặc rỗng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        894,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        393,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        191,
+        626,
+        228
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        260,
+        583,
+        345
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        368,
+        547,
+        393
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        413,
+        608,
+        529
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1245,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        373,
+        1240,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Kiểm hai chỉ số trong deque",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        511,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Deque vòng cần thêm số phần tử hoặc cờ trạng thái để phân biệt đầy và rỗng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        894,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def advance(index, capacity):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        346,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return (index + 1) % capacity",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        393,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc head/tail",
+      "x": 35,
+      "baseline_y": 216,
+      "bbox": [
+        35,
+        202,
+        153,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xét biểu thức",
+      "x": 245,
+      "baseline_y": 216,
+      "bbox": [
+        245,
+        201,
+        363,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm trạng thái",
+      "x": 455,
+      "baseline_y": 216,
+      "bbox": [
+        456,
+        201,
+        593,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thử (3,3), (0,0), (3,0), ghi ba kết quả và giải",
+      "x": 31,
+      "baseline_y": 280,
+      "bbox": [
+        30,
+        260,
+        583,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thích điều kiện này một mình chưa cho kích",
+      "x": 31,
+      "baseline_y": 310,
+      "bbox": [
+        31,
+        290,
+        577,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thước deque.",
+      "x": 31,
+      "baseline_y": 340,
+      "bbox": [
+        31,
+        320,
+        194,
+        345
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Xét head ",
+      "x": 31,
+      "baseline_y": 388,
+      "bbox": [
+        31,
+        368,
+        141,
+        388
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " tail = 0 với hai chỉ số nguyên.",
+      "x": 167,
+      "baseline_y": 388,
+      "bbox": [
+        175,
+        368,
+        547,
+        393
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai chỉ số nằm trong bộ đệm vòng. Khi head",
+      "x": 31,
+      "baseline_y": 434,
+      "bbox": [
+        33,
+        413,
+        586,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và tail trùng nhau, cần quy ước bổ sung để",
+      "x": 31,
+      "baseline_y": 464,
+      "bbox": [
+        31,
+        443,
+        572,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "biết số phần tử. Ví dụ có thể giữ một biến size",
+      "x": 31,
+      "baseline_y": 494,
+      "bbox": [
+        33,
+        473,
+        608,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và xác nhận trạng thái theo biến đó.",
+      "x": 31,
+      "baseline_y": 524,
+      "bbox": [
+        31,
+        504,
+        486,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        662,
+        135,
+        686,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "head",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        135,
+        895,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tail",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        135,
+        1081,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        859,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1063,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1063,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        859,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1063,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc head/tail → Xét biểu",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1245,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thức → Kiểm trạng thái.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        655,
+        326,
+        947,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi kết quả của biểu thức ở từng hàng rồi đặt",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        656,
+        373,
+        1227,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một giá trị size hợp lệ để phân biệt hai trường",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        403,
+        1227,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hợp cùng chỉ số. Vẽ chiều tăng chỉ số và mô tả",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        657,
+        434,
+        1240,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lúc đi qua ô cuối. Giữ điều kiện so chỉ số tách",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        657,
+        464,
+        1219,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khỏi phép kiểm đầy hoặc rỗng.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        657,
+        492,
+        1039,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.49659288194444445,
+    "coverage_70_80": false,
+    "M_pixels": 38,
+    "R_pixels": 891,
+    "visible_word_count": 201,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      412,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc head/tail",
+      "Xét biểu thức",
+      "Kiểm trạng thái"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "head",
+        "tail"
+      ],
+      "rows": [
+        [
+          "A",
+          "3",
+          "3"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "3",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Hai chỉ số nằm trong bộ đệm vòng. Khi head và tail trùng nhau, cần quy ước bổ sung để biết số phần tử. Ví dụ có thể giữ một biến size và xác nhận trạng thái theo biến đó.",
+    "detail": "Ghi kết quả của biểu thức ở từng hàng rồi đặt một giá trị size hợp lệ để phân biệt hai trường hợp cùng chỉ số. Vẽ chiều tăng chỉ số và mô tả lúc đi qua ô cuối. Giữ điều kiện so chỉ số tách khỏi phép kiểm đầy hoặc rỗng.",
+    "intro": "Deque vòng cần thêm số phần tử hoặc cờ trạng thái để phân biệt đầy và rỗng.",
+    "figure": "mapping",
+    "concept": "Thử (3,3), (0,0), (3,0), ghi ba kết quả và giải thích điều kiện này một mình chưa cho kích thước deque.",
+    "task": "Xét head {target} tail = 0 với hai chỉ số nguyên.",
+    "practice": "Trình bày thứ tự kiểm: Đọc head/tail → Xét biểu thức → Kiểm trạng thái.",
+    "code": "def advance(index, capacity):\n    return (index + 1) % capacity\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "5f8ee2caa1534eba1fe3ba446b001fc66b15559ab4c2db6e43061246278fb47b",
+    "v1.png": "be8cce6949842de9cf939caca48386898be5da1838932bf5f33d15fb351285a7",
+    "R.png": "0cda3ffbf4b2582652d9a0ca29ad29b36df365d21c1d4cb55cbef7f49ca40a6a",
+    "M.png": "4f34fde2a134315774a9c797d00849b7301fbb76fed5c24692fd07a0c22699bc",
+    "common_canvas.png": "459d0bcf0993d233985cef869c785e4e5311fe126ab817240d85dac6de67f05a",
+    "target_alpha_v0.png": "4ed3da11e50ccd3382a27a198d9d2f464063a729f7d61f912bd14ceba71bfa3f",
+    "target_alpha_v1.png": "6b64ddc32f1742418c7d1605c7ff9c0bfb7986e4de8a56bf12a9c967b412eaf0",
+    "transcript_v0.txt": "dc43dcd35020893d1771dcfb9fc3a36594475396ed6e40aa81011fedce6f5dad",
+    "transcript_v1.txt": "fe6f01a689dd49a2b45d52fe6e393fa97a38200c386c8e155b34a3dc84d68b29"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F098",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    0,
+    186,
+    384,
+    570
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

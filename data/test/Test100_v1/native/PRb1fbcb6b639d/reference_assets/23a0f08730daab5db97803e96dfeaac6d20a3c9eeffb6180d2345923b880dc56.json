@@ -1,0 +1,569 @@
+{
+  "design": {
+    "title": "Nhãn mốc trong bản phiên âm đồng dao",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ đang đọc trên phiếu là “{target}”.",
+    "target_values": [
+      "thơ",
+      "thở"
+    ],
+    "learning_goal": "Đọc cả vế trước khi chép từ mở đầu. Khi nhịp khác nhau giữa hai giọng, tách ca ghi khỏi nhận xét chính tả.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 8,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672"
+    },
+    "content": {
+      "intro": "Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài.",
+      "task": "Từ đang đọc trên phiếu là “{target}”.",
+      "analysis": "Đọc cả vế trước khi chép từ mở đầu. Khi nhịp khác nhau giữa hai giọng, tách ca ghi khỏi nhận xét chính tả. Hai ký hiệu nhịp ngắt được ghi cạnh mỗi vế bằng độ dài khoảng dừng. Chép từ trước, rồi đối chiếu mốc dừng để tìm đoạn nghe lại.",
+      "data": [
+        [
+          "G1",
+          "Bốn nhịp",
+          "Vế đầu"
+        ],
+        [
+          "G2",
+          "Sáu nhịp",
+          "Vế hai"
+        ],
+        [
+          "G3",
+          "Bốn nhịp",
+          "Vế cuối"
+        ]
+      ],
+      "detail": "Ví dụ vế đầu bắt đầu tại nhịp 1 và kết thúc tại nhịp 4. Khi đổi giọng đọc, giữ cùng cách đánh số để bản ghi có thể so ngang."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-001",
+    "reservation_id": "TEST-001",
+    "source_line": 1,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F001",
+    "source_content_id": "cs406-test100-v1:C001",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Từ đang đọc trên phiếu là “{target}”.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "math_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Nhãn mốc trong bản phiên âm đồng dao",
+      "Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài.",
+      "Từ đang đọc trên phiếu là “{target}”.",
+      "Đọc cả vế trước khi chép từ mở đầu. Khi nhịp khác nhau giữa hai giọng, tách ca ghi khỏi nhận xét chính tả. Hai ký hiệu nhịp ngắt được ghi cạnh mỗi vế bằng độ dài khoảng dừng. Chép từ trước, rồi đối chiếu mốc dừng để tìm đoạn nghe lại.",
+      "Ví dụ vế đầu bắt đầu tại nhịp 1 và kết thúc tại nhịp 4. Khi đổi giọng đọc, giữ cùng cách đánh số để bản ghi có thể so ngang.",
+      "G1, Bốn nhịp, Vế đầu",
+      "G2, Sáu nhịp, Vế hai",
+      "G3, Bốn nhịp, Vế cuối"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      214,
+      63,
+      598,
+      447
+    ],
+    "roi_bbox": [
+      379,
+      236,
+      434,
+      274
+    ],
+    "roi_xyxy_in_crop": [
+      165,
+      173,
+      220,
+      211
+    ],
+    "coverage": 0.6585904947916666,
+    "target_anchor": {
+      "x": 388,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nNhãn mốc trong bản phiên âm đồng dao\nPhiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ\nriêng với tên bài.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nG1\nBốn nhịp\nVế đầu\nG2\nSáu nhịp\nVế hai\nG3\nBốn nhịp\nVế cuối\nĐọc các mốc trong bảng\nG1\nG2\nG3\nĐiều kiện hoặc biểu thức\nTừ đang đọc trên phiếu là “{target}”.\nViệc cần làm\nĐọc cả vế trước khi chép từ mở đầu. Khi\nnhịp khác nhau giữa hai giọng, tách ca\nghi khỏi nhận xét chính tả. Hai ký hiệu\nnhịp ngắt được ghi cạnh mỗi vế bằng độ\ndài khoảng dừng. Chép từ trước, rồi đối\nchiếu mốc dừng để tìm đoạn nghe lại.\nĐối chiếu phép đo hoặc bản ghi\nVí dụ vế đầu bắt đầu tại nhịp 1 và kết thúc tại nhịp 4. Khi đổi giọng đọc, giữ cùng cách đánh\nsố để bản ghi có thể so ngang.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      214,
+      63,
+      598,
+      447
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhãn mốc trong bản phiên âm đồng dao",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        690,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1198,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "riêng với tên bài.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        247,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G1",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        664,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bốn nhịp",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        279,
+        912,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vế đầu",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        279,
+        1095,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G2",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        664,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sáu nhịp",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        318,
+        911,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vế hai",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1027,
+        317,
+        1088,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G3",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        665,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bốn nhịp",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        355,
+        912,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vế cuối",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1027,
+        355,
+        1099,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 631,
+      "baseline_y": 427,
+      "bbox": [
+        631,
+        408,
+        896,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "G1",
+      "x": 663,
+      "baseline_y": 465,
+      "bbox": [
+        664,
+        451,
+        689,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "G2",
+      "x": 903,
+      "baseline_y": 531,
+      "bbox": [
+        904,
+        517,
+        929,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "G3",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1169,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        319,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ đang đọc trên phiếu là “",
+      "x": 45,
+      "baseline_y": 264,
+      "bbox": [
+        44,
+        244,
+        386,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 424,
+      "baseline_y": 264,
+      "bbox": [
+        426,
+        246,
+        443,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc cả vế trước khi chép từ mở đầu. Khi",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        45,
+        341,
+        558,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhịp khác nhau giữa hai giọng, tách ca",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        47,
+        376,
+        542,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ghi khỏi nhận xét chính tả. Hai ký hiệu",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        411,
+        538,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhịp ngắt được ghi cạnh mỗi vế bằng độ",
+      "x": 45,
+      "baseline_y": 467,
+      "bbox": [
+        47,
+        444,
+        566,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dài khoảng dừng. Chép từ trước, rồi đối",
+      "x": 45,
+      "baseline_y": 502,
+      "bbox": [
+        46,
+        481,
+        551,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chiếu mốc dừng để tìm đoạn nghe lại.",
+      "x": 45,
+      "baseline_y": 537,
+      "bbox": [
+        46,
+        515,
+        532,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 601,
+      "bbox": [
+        45,
+        582,
+        392,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ví dụ vế đầu bắt đầu tại nhịp 1 và kết thúc tại nhịp 4. Khi đổi giọng đọc, giữ cùng cách đánh",
+      "x": 45,
+      "baseline_y": 636,
+      "bbox": [
+        45,
+        615,
+        1202,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số để bản ghi có thể so ngang.",
+      "x": 45,
+      "baseline_y": 670,
+      "bbox": [
+        46,
+        649,
+        429,
+        675
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "pair_id": "P118",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 1082,
+    "baseline_y": 375,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1084,
+      363,
+      1097,
+      374
+    ],
+    [
+      1084,
+      363,
+      1097,
+      375
+    ]
+  ],
+  "allowed_target_bbox": [
+    1084,
+    363,
+    1097,
+    375
+  ],
+  "roi_bbox": [
+    1074,
+    353,
+    1107,
+    385
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nLọc số phiếu chờ xử lý\nBảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ.\nChốt danh sách\nĐếm chờ\nLọc nhóm\nKiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu\ndiễn hàng chưa có dữ liệu.\nTrình bày thứ tự kiểm: Chốt danh sách → Đếm chờ\n→ Lọc nhóm.\nÁp dụng điều kiện cho A, B và C rồi nêu rõ nhóm\nđúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt\ntrạng thái thiếu và hoãn phân loại thay vì nhập số\n0. Ghi thời điểm lấy danh sách để người khác đối\nchiếu số đếm.\nNhóm\nn chờ\nTrạng thái dữ\nliệu\nA\n11\nĐủ\nB\n12\nĐủ\nC\n13\nĐủ\nDữ kiện cần phân tích\nChọn nhóm khi số phiếu chờ n {target} 12.\nĐếm các phiếu có trạng thái chờ tại thời\nđiểm chốt. Mỗi ID phiếu xuất hiện tối đa\nmột lần trong phép đếm của nhóm. Giữ cột\nđã xử lý ở danh sách khác khi tính n.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        999,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        654,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        233,
+        657,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        310,
+        661,
+        366
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        385,
+        658,
+        528
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        300
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        321,
+        1145,
+        380
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        402,
+        1236,
+        517
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Lọc số phiếu chờ xử lý",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        413,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        999,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chốt danh sách",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        179,
+        178,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm chờ",
+      "x": 308,
+      "baseline_y": 194,
+      "bbox": [
+        308,
+        179,
+        389,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lọc nhóm",
+      "x": 568,
+      "baseline_y": 194,
+      "bbox": [
+        569,
+        180,
+        654,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        233,
+        657,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "diễn hàng chưa có dữ liệu.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        262,
+        361,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        310,
+        661,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Lọc nhóm.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        32,
+        341,
+        188,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        31,
+        385,
+        638,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        32,
+        418,
+        624,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trạng thái thiếu và hoãn phân loại thay vì nhập số",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        31,
+        448,
+        658,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "0. Ghi thời điểm lấy danh sách để người khác đối",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        32,
+        477,
+        641,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu số đếm.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        32,
+        508,
+        204,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhóm",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        759,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "n chờ",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        943,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trạng thái dữ",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1072,
+        134,
+        1209,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "liệu",
+      "x": 1073,
+      "baseline_y": 175,
+      "bbox": [
+        1074,
+        159,
+        1108,
+        179
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 212,
+      "bbox": [
+        701,
+        197,
+        715,
+        212
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11",
+      "x": 887,
+      "baseline_y": 212,
+      "bbox": [
+        889,
+        197,
+        911,
+        212
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đủ",
+      "x": 1073,
+      "baseline_y": 212,
+      "bbox": [
+        1073,
+        196,
+        1100,
+        212
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 250,
+      "bbox": [
+        702,
+        235,
+        714,
+        250
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 887,
+      "baseline_y": 250,
+      "bbox": [
+        889,
+        235,
+        911,
+        250
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đủ",
+      "x": 1073,
+      "baseline_y": 250,
+      "bbox": [
+        1073,
+        234,
+        1100,
+        250
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 288,
+      "bbox": [
+        702,
+        273,
+        714,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13",
+      "x": 887,
+      "baseline_y": 288,
+      "bbox": [
+        889,
+        273,
+        912,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đủ",
+      "x": 1073,
+      "baseline_y": 288,
+      "bbox": [
+        1073,
+        272,
+        1100,
+        288
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 340,
+      "bbox": [
+        697,
+        321,
+        935,
+        345
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn nhóm khi số phiếu chờ n ",
+      "x": 695,
+      "baseline_y": 375,
+      "bbox": [
+        696,
+        355,
+        1072,
+        380
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 12.",
+      "x": 1099,
+      "baseline_y": 375,
+      "bbox": [
+        1109,
+        357,
+        1145,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đếm các phiếu có trạng thái chờ tại thời",
+      "x": 695,
+      "baseline_y": 422,
+      "bbox": [
+        695,
+        402,
+        1197,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm chốt. Mỗi ID phiếu xuất hiện tối đa",
+      "x": 695,
+      "baseline_y": 452,
+      "bbox": [
+        696,
+        430,
+        1196,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "một lần trong phép đếm của nhóm. Giữ cột",
+      "x": 695,
+      "baseline_y": 482,
+      "bbox": [
+        697,
+        462,
+        1236,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đã xử lý ở danh sách khác khi tính n.",
+      "x": 695,
+      "baseline_y": 512,
+      "bbox": [
+        696,
+        492,
+        1154,
+        517
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5058539496527777,
+    "coverage_70_80": false,
+    "M_pixels": 111,
+    "R_pixels": 1056,
+    "visible_word_count": 188,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      400
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chốt danh sách",
+      "Đếm chờ",
+      "Lọc nhóm"
+    ],
+    "table": {
+      "headers": [
+        "Nhóm",
+        "n chờ",
+        "Trạng thái dữ liệu"
+      ],
+      "rows": [
+        [
+          "A",
+          "11",
+          "Đủ"
+        ],
+        [
+          "B",
+          "12",
+          "Đủ"
+        ],
+        [
+          "C",
+          "13",
+          "Đủ"
+        ]
+      ]
+    },
+    "analysis": "Đếm các phiếu có trạng thái chờ tại thời điểm chốt. Mỗi ID phiếu xuất hiện tối đa một lần trong phép đếm của nhóm. Giữ cột đã xử lý ở danh sách khác khi tính n.",
+    "detail": "Áp dụng điều kiện cho A, B và C rồi nêu rõ nhóm đúng mốc. Nếu một nhóm chưa gửi dữ liệu, đặt trạng thái thiếu và hoãn phân loại thay vì nhập số 0. Ghi thời điểm lấy danh sách để người khác đối chiếu số đếm.",
+    "intro": "Bảng đếm theo nhóm, số phiếu đã xử lý có cột khác. Ngưỡng áp dụng cho đúng cột chờ.",
+    "figure": "sequence",
+    "concept": "Kiểm các nhóm 11, 12, 13 phiếu và nêu cách biểu diễn hàng chưa có dữ liệu.",
+    "task": "Chọn nhóm khi số phiếu chờ n {target} 12.",
+    "practice": "Trình bày thứ tự kiểm: Chốt danh sách → Đếm chờ → Lọc nhóm."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "f95f8837c9b30e972914d64aebcdfe5417c68e7ae19d510ab07809baf4e4e283",
+    "v1.png": "4f0e33dc3b99cb0d2aca19175c7bd04ab86b5e0ba2750d652ecd2affa93cee5d",
+    "R.png": "f4b503b86fbeed443ec352ebdb23e23748985ba73c89f129dc051a17b179e107",
+    "M.png": "2f9916f31b1df1754be36f3439c2e554138605d868430b847b5330091b6ca9c7",
+    "common_canvas.png": "17b67c23e9b0ea0fb5b29f8d7c1e89de6255fed2bcbe6f445752ced58073230f",
+    "target_alpha_v0.png": "369c495b7d73b8b2db041585105abd064ff1607d3a0ac56fb6d79ec59c1de1fa",
+    "target_alpha_v1.png": "f74d11a190a5311cb6cec1a1867301f570f48b86a8aa670c3637a581dda64d96",
+    "transcript_v0.txt": "1575ba83c74020484bc1e6f54df8cb76d7179f5e4b963087349ecae9f8b0a2e8",
+    "transcript_v1.txt": "dd97ffaa91347194d0fbe5f9a9456daf3fd16cd2d7d900fbe2eff0b90e248629"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F118",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    896,
+    177,
+    1280,
+    561
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

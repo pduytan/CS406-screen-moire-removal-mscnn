@@ -1,0 +1,562 @@
+{
+  "pair_id": "P002",
+  "pair_revision": 1,
+  "source_family_id": "cs406-pilot40-contextual:F002",
+  "source_content_id": "cs406-pilot40-contextual:C002",
+  "title": "Đọc số liệu trong bảng đo minh họa",
+  "topic": "Đọc và lưu điện áp đầu vào",
+  "context_type": "table",
+  "edit_type": "decimal",
+  "target_ref": "dec_35",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "compact_table",
+  "style_id": "light_measurement_table",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 240,
+    "baseline_y": 338,
+    "align": "left"
+  },
+  "transcript_template": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐọc số liệu trong bảng đo minh họa\nBảng ghi lại các giá trị đầu vào để luyện cách đọc số. Các dòng là dữ liệu minh họa, không đại\ndiện một phép đo thực hoặc giới hạn của thiết bị.\nMẫu\nĐiện áp (V)\nGhi chú đầu vào\nA\n1.8\nBản ghi mở đầu\nB\n{target}\nGiá trị đang đọc\nC\n9.2\nBản ghi tiếp theo\nChu trình ghi nhận\nNguồn số được ghi vào bảng, sau\nđó người đọc kiểm tra token đang\ncó trước khi sử dụng.\nNguồn số\nLưu bảng\nĐọc token\nCách sử dụng bảng\nGiữ nguyên chuỗi số đã ghi. Dấu thập phân thuộc nội\ndung của token; không thêm hoặc bỏ dấu theo suy đoán\nkhi chép lại. Đọc cả tên cột và đơn vị trước khi lưu.\nChỉ diễn giải ý nghĩa của đại lượng sau khi có đủ thông tin về nguồn, đơn vị và mục đích sử\ndụng. Cả hai giá trị thử đều được xem là dữ liệu đầu vào.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P002/v0.png",
+      "transcript_path": "pairs/P002/transcript_v0.txt",
+      "target_text": "3.5",
+      "target_ink_bbox": [
+        241,
+        319,
+        280,
+        338
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P002/v1.png",
+      "transcript_path": "pairs/P002/transcript_v1.txt",
+      "target_text": "35",
+      "target_ink_bbox": [
+        241,
+        319,
+        272,
+        338
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    241,
+    319,
+    280,
+    338
+  ],
+  "roi_bbox": [
+    231,
+    309,
+    290,
+    348
+  ],
+  "roi_path": "pairs/P002/R.png",
+  "delta_mask_path": "pairs/P002/M.png",
+  "common_runs": [
+    {
+      "text": "DỮ LIỆU MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 48,
+      "baseline_y": 36,
+      "bbox": [
+        49,
+        21,
+        424,
+        39
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Đọc số liệu trong bảng đo minh họa",
+      "x": 48,
+      "baseline_y": 87,
+      "bbox": [
+        48,
+        58,
+        660,
+        94
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Bảng ghi lại các giá trị đầu vào để luyện cách đọc số. Các dòng là dữ liệu minh họa, không đại",
+      "x": 48,
+      "baseline_y": 153,
+      "bbox": [
+        50,
+        131,
+        1190,
+        158
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "diện một phép đo thực hoặc giới hạn của thiết bị.",
+      "x": 48,
+      "baseline_y": 185,
+      "bbox": [
+        49,
+        164,
+        642,
+        190
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Mẫu",
+      "x": 64,
+      "baseline_y": 250,
+      "bbox": [
+        66,
+        229,
+        114,
+        250
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Điện áp (V)",
+      "x": 210,
+      "baseline_y": 250,
+      "bbox": [
+        210,
+        231,
+        345,
+        255
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Ghi chú đầu vào",
+      "x": 422,
+      "baseline_y": 250,
+      "bbox": [
+        423,
+        229,
+        618,
+        250
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "A",
+      "x": 64,
+      "baseline_y": 294,
+      "bbox": [
+        64,
+        276,
+        81,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "1.8",
+      "x": 240,
+      "baseline_y": 294,
+      "bbox": [
+        242,
+        275,
+        280,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Bản ghi mở đầu",
+      "x": 422,
+      "baseline_y": 294,
+      "bbox": [
+        424,
+        273,
+        611,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "B",
+      "x": 64,
+      "baseline_y": 338,
+      "bbox": [
+        66,
+        320,
+        79,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Giá trị đang đọc",
+      "x": 422,
+      "baseline_y": 338,
+      "bbox": [
+        423,
+        319,
+        615,
+        343
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "C",
+      "x": 64,
+      "baseline_y": 382,
+      "bbox": [
+        65,
+        364,
+        80,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "9.2",
+      "x": 240,
+      "baseline_y": 382,
+      "bbox": [
+        241,
+        363,
+        279,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Bản ghi tiếp theo",
+      "x": 422,
+      "baseline_y": 382,
+      "bbox": [
+        424,
+        361,
+        628,
+        387
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Chu trình ghi nhận",
+      "x": 802,
+      "baseline_y": 244,
+      "bbox": [
+        803,
+        223,
+        1039,
+        249
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Nguồn số được ghi vào bảng, sau",
+      "x": 802,
+      "baseline_y": 284,
+      "bbox": [
+        804,
+        263,
+        1205,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đó người đọc kiểm tra token đang",
+      "x": 802,
+      "baseline_y": 316,
+      "bbox": [
+        803,
+        294,
+        1210,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "có trước khi sử dụng.",
+      "x": 802,
+      "baseline_y": 348,
+      "bbox": [
+        803,
+        328,
+        1054,
+        353
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Nguồn số",
+      "x": 842,
+      "baseline_y": 422,
+      "bbox": [
+        844,
+        403,
+        945,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lưu bảng",
+      "x": 842,
+      "baseline_y": 489,
+      "bbox": [
+        844,
+        471,
+        942,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc token",
+      "x": 842,
+      "baseline_y": 556,
+      "bbox": [
+        842,
+        539,
+        953,
+        561
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cách sử dụng bảng",
+      "x": 48,
+      "baseline_y": 455,
+      "bbox": [
+        49,
+        434,
+        296,
+        460
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Giữ nguyên chuỗi số đã ghi. Dấu thập phân thuộc nội",
+      "x": 48,
+      "baseline_y": 496,
+      "bbox": [
+        49,
+        475,
+        690,
+        501
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "dung của token; không thêm hoặc bỏ dấu theo suy đoán",
+      "x": 48,
+      "baseline_y": 528,
+      "bbox": [
+        49,
+        507,
+        731,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "khi chép lại. Đọc cả tên cột và đơn vị trước khi lưu.",
+      "x": 48,
+      "baseline_y": 560,
+      "bbox": [
+        50,
+        540,
+        662,
+        565
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Chỉ diễn giải ý nghĩa của đại lượng sau khi có đủ thông tin về nguồn, đơn vị và mục đích sử",
+      "x": 48,
+      "baseline_y": 615,
+      "bbox": [
+        49,
+        594,
+        1154,
+        620
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "dụng. Cả hai giá trị thử đều được xem là dữ liệu đầu vào.",
+      "x": 48,
+      "baseline_y": 647,
+      "bbox": [
+        49,
+        626,
+        737,
+        652
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        21,
+        424,
+        39
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        48,
+        58,
+        660,
+        94
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        131,
+        1190,
+        190
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        64,
+        229,
+        628,
+        387
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        803,
+        223,
+        1039,
+        249
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        803,
+        263,
+        1210,
+        353
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        820,
+        390,
+        1191,
+        572
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        434,
+        296,
+        460
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        475,
+        731,
+        565
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        49,
+        594,
+        1154,
+        652
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": null,
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P002/scene.json",
+    "notes": "Fixed original educational content. Diagrams authored as deterministic Pillow primitives, CC0-1.0. No solved answer, physical bound or solution shading determines the target. Family relationship reviewed against P001 and the other three original scenes; no related family declared."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P002/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P002/target_alpha_v0.png",
+        "sources/P002/target_alpha_v1.png"
+      ],
+      "target_color": "#213448"
+    },
+    "cs406.partC": {
+      "pair_id": "P002",
+      "layout_coverage": 0.46375108506944446,
+      "coverage_method": "union of measured paragraph/table/figure content blocks; excludes background and decorative borders",
+      "word_count": 181,
+      "drawn_text_runs": 28,
+      "table_cells": 12,
+      "target_font_px": 26,
+      "body_font_px": [
+        24,
+        26
+      ],
+      "title_font_px": 34,
+      "M_pixels": 235,
+      "R_bbox": [
+        231,
+        309,
+        290,
+        348
+      ]
+    }
+  }
+}

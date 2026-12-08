@@ -1,0 +1,795 @@
+{
+  "pair_id": "P033",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F033",
+  "source_content_id": "cs406-pilot40-contextual:C033",
+  "title": "CSV và trường văn bản có dấu",
+  "topic": "Đọc/ghi CSV theo trường, tránh tách chuỗi bằng dấu phẩy thủ công.",
+  "context_type": "code",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_ma",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "dark_navy",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 119,
+    "baseline_y": 225,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nCSV và trường văn bản có dấu\nCSV lưu dữ liệu dạng bảng nhưng không phải mọi dấu phẩy đều là ranh giới trường. Dấu nháy, ký tự xuống\ndòng và encoding cần được xử lý theo quy tắc của định dạng. Ví dụ dùng thư viện csv thay vì tách một dòng\nbằng split.\nimport csv, io\nrow = [\"{target}\", \"nhóm A\", \"đạt\"]\nbuf = io.StringIO(newline=\"\")\ncsv.writer(buf).writerow(row)\nbuf.seek(0); restored = next(csv.reader(buf))\nassert restored == row\nMột writer nhận các trường riêng rồi tạo văn bản theo dialect đã\nchọn. Khi một trường chứa dấu phân cách hoặc dấu nháy, thư\nviện áp dụng quy tắc quoting thích hợp. Khi đọc, reader cần\ncùng quy ước để khôi phục cấu trúc bảng. Việc tệp có đuôi csv\nchưa đủ nói rõ delimiter, encoding hoặc cách biểu diễn dòng kết\nthúc.\nMột hàng có ba trường không nhất thiết có đúng hai dấu phẩy\nnhìn thấy trong văn bản tệp, vì bản thân dữ liệu có thể chứa dấu\nphẩy. So sánh danh sách trường sau khi parse giúp tách lỗi cấu\ntrúc khỏi lỗi ký tự Unicode. Khi ghi ra tệp thật bằng Python, mở\ntheo encoding đã chọn và cách xử lý newline phù hợp với thư\nviện để tránh thêm dòng ngoài ý muốn.\nDữ liệu phụ\nTình huống\nCách xử lý\nHà Nội, Việt\nNam\nCó dấu phẩy\nDùng writer\nMột dấu \" trong\nô\nCó dấu nháy\nTheo quoting\nĐường xuống\ndòng\nCó LF trong\ntrường\nTheo dialect\nĐoạn mã ghi một hàng vào bộ đệm rồi đọc lại. Giữ\nnguyên literal trường đầu, kiểm số trường sau round\ntrip. Ví dụ dấu phẩy trong bảng là dữ liệu phụ,\nkhông là đáp án của mã nguồn.\nBài tập: thêm một hàng phụ có dấu phẩy trong một\ntrường và một hàng có dấu nháy kép. Ghi rồi đọc lại\nbằng cùng dialect; kiểm cả giá trị lẫn số trường. Sau\nđó thử đọc với delimiter khác để thấy vì sao cần lưu\ncấu hình định dạng cùng dữ liệu. Không sửa nội\ndung trường chỉ để làm cho cách tách chuỗi thủ\ncông của một chương trình có vẻ chạy đúng.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P033/v0.png",
+      "transcript_path": "pairs/P033/transcript_v0.txt",
+      "target_text": "ma",
+      "target_ink_bbox": [
+        120,
+        214,
+        142,
+        225
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P033/v1.png",
+      "transcript_path": "pairs/P033/transcript_v1.txt",
+      "target_text": "má",
+      "target_ink_bbox": [
+        120,
+        210,
+        142,
+        225
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    120,
+    210,
+    142,
+    225
+  ],
+  "roi_bbox": [
+    110,
+    200,
+    152,
+    235
+  ],
+  "roi_path": "pairs/P033/R.png",
+  "delta_mask_path": "pairs/P033/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "CSV và trường văn bản có dấu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        551,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "CSV lưu dữ liệu dạng bảng nhưng không phải mọi dấu phẩy đều là ranh giới trường. Dấu nháy, ký tự xuống",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        1204,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "dòng và encoding cần được xử lý theo quy tắc của định dạng. Ví dụ dùng thư viện csv thay vì tách một dòng",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        110,
+        1223,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "bằng split.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        33,
+        137,
+        144,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "csv.writer(buf).writerow(row)",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        32,
+        259,
+        347,
+        276
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "buf.seek(0); restored = next(csv.reader(buf))",
+      "x": 31,
+      "baseline_y": 298,
+      "bbox": [
+        32,
+        284,
+        523,
+        301
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "assert restored == row",
+      "x": 31,
+      "baseline_y": 323,
+      "bbox": [
+        32,
+        309,
+        273,
+        323
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Một writer nhận các trường riêng rồi tạo văn bản theo dialect đã",
+      "x": 31,
+      "baseline_y": 356,
+      "bbox": [
+        32,
+        339,
+        672,
+        360
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chọn. Khi một trường chứa dấu phân cách hoặc dấu nháy, thư",
+      "x": 31,
+      "baseline_y": 381,
+      "bbox": [
+        32,
+        364,
+        652,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "viện áp dụng quy tắc quoting thích hợp. Khi đọc, reader cần",
+      "x": 31,
+      "baseline_y": 406,
+      "bbox": [
+        31,
+        388,
+        632,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cùng quy ước để khôi phục cấu trúc bảng. Việc tệp có đuôi csv",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        32,
+        414,
+        660,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chưa đủ nói rõ delimiter, encoding hoặc cách biểu diễn dòng kết",
+      "x": 31,
+      "baseline_y": 456,
+      "bbox": [
+        32,
+        439,
+        678,
+        460
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thúc.",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        31,
+        465,
+        81,
+        481
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một hàng có ba trường không nhất thiết có đúng hai dấu phẩy",
+      "x": 31,
+      "baseline_y": 515,
+      "bbox": [
+        32,
+        498,
+        656,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nhìn thấy trong văn bản tệp, vì bản thân dữ liệu có thể chứa dấu",
+      "x": 31,
+      "baseline_y": 540,
+      "bbox": [
+        32,
+        523,
+        679,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phẩy. So sánh danh sách trường sau khi parse giúp tách lỗi cấu",
+      "x": 31,
+      "baseline_y": 565,
+      "bbox": [
+        32,
+        548,
+        664,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trúc khỏi lỗi ký tự Unicode. Khi ghi ra tệp thật bằng Python, mở",
+      "x": 31,
+      "baseline_y": 590,
+      "bbox": [
+        31,
+        572,
+        666,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "theo encoding đã chọn và cách xử lý newline phù hợp với thư",
+      "x": 31,
+      "baseline_y": 615,
+      "bbox": [
+        31,
+        599,
+        649,
+        619
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "viện để tránh thêm dòng ngoài ý muốn.",
+      "x": 31,
+      "baseline_y": 640,
+      "bbox": [
+        31,
+        623,
+        428,
+        644
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu phụ",
+      "x": 721,
+      "baseline_y": 204,
+      "bbox": [
+        722,
+        188,
+        835,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tình huống",
+      "x": 901,
+      "baseline_y": 204,
+      "bbox": [
+        900,
+        187,
+        1013,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cách xử lý",
+      "x": 1081,
+      "baseline_y": 204,
+      "bbox": [
+        1082,
+        188,
+        1186,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hà Nội, Việt",
+      "x": 721,
+      "baseline_y": 242,
+      "bbox": [
+        722,
+        226,
+        839,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nam",
+      "x": 721,
+      "baseline_y": 267,
+      "bbox": [
+        722,
+        252,
+        766,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có dấu phẩy",
+      "x": 901,
+      "baseline_y": 242,
+      "bbox": [
+        902,
+        225,
+        1027,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng writer",
+      "x": 1081,
+      "baseline_y": 242,
+      "bbox": [
+        1082,
+        226,
+        1200,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một dấu \" trong",
+      "x": 721,
+      "baseline_y": 304,
+      "bbox": [
+        722,
+        287,
+        875,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ô",
+      "x": 721,
+      "baseline_y": 329,
+      "bbox": [
+        722,
+        313,
+        733,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có dấu nháy",
+      "x": 901,
+      "baseline_y": 304,
+      "bbox": [
+        902,
+        287,
+        1027,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo quoting",
+      "x": 1081,
+      "baseline_y": 304,
+      "bbox": [
+        1080,
+        289,
+        1212,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đường xuống",
+      "x": 721,
+      "baseline_y": 366,
+      "bbox": [
+        721,
+        349,
+        855,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dòng",
+      "x": 721,
+      "baseline_y": 391,
+      "bbox": [
+        722,
+        375,
+        770,
+        395
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có LF trong",
+      "x": 901,
+      "baseline_y": 366,
+      "bbox": [
+        902,
+        350,
+        1014,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trường",
+      "x": 901,
+      "baseline_y": 391,
+      "bbox": [
+        901,
+        375,
+        966,
+        395
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo dialect",
+      "x": 1081,
+      "baseline_y": 366,
+      "bbox": [
+        1080,
+        351,
+        1204,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn mã ghi một hàng vào bộ đệm rồi đọc lại. Giữ",
+      "x": 715,
+      "baseline_y": 430,
+      "bbox": [
+        715,
+        413,
+        1220,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nguyên literal trường đầu, kiểm số trường sau round",
+      "x": 715,
+      "baseline_y": 455,
+      "bbox": [
+        716,
+        438,
+        1238,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trip. Ví dụ dấu phẩy trong bảng là dữ liệu phụ,",
+      "x": 715,
+      "baseline_y": 480,
+      "bbox": [
+        715,
+        463,
+        1180,
+        484
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không là đáp án của mã nguồn.",
+      "x": 715,
+      "baseline_y": 505,
+      "bbox": [
+        716,
+        488,
+        1031,
+        509
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: thêm một hàng phụ có dấu phẩy trong một",
+      "x": 715,
+      "baseline_y": 539,
+      "bbox": [
+        716,
+        522,
+        1232,
+        543
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trường và một hàng có dấu nháy kép. Ghi rồi đọc lại",
+      "x": 715,
+      "baseline_y": 564,
+      "bbox": [
+        715,
+        547,
+        1235,
+        568
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bằng cùng dialect; kiểm cả giá trị lẫn số trường. Sau",
+      "x": 715,
+      "baseline_y": 589,
+      "bbox": [
+        716,
+        571,
+        1238,
+        593
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đó thử đọc với delimiter khác để thấy vì sao cần lưu",
+      "x": 715,
+      "baseline_y": 614,
+      "bbox": [
+        716,
+        597,
+        1232,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cấu hình định dạng cùng dữ liệu. Không sửa nội",
+      "x": 715,
+      "baseline_y": 639,
+      "bbox": [
+        716,
+        622,
+        1193,
+        643
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dung trường chỉ để làm cho cách tách chuỗi thủ",
+      "x": 715,
+      "baseline_y": 664,
+      "bbox": [
+        716,
+        647,
+        1194,
+        668
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "công của một chương trình có vẻ chạy đúng.",
+      "x": 715,
+      "baseline_y": 689,
+      "bbox": [
+        716,
+        673,
+        1162,
+        693
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1223,
+        162
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        184,
+        523,
+        323
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        339,
+        678,
+        481
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        498,
+        679,
+        644
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        712,
+        178,
+        1252,
+        402
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        715,
+        413,
+        1238,
+        509
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        715,
+        522,
+        1238,
+        693
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://docs.python.org/3.12/library/csv.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P033/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P033/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P033/target_alpha_v0.png",
+        "sources/P033/target_alpha_v1.png"
+      ],
+      "target_color": "#eef3f9"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7543109809027778,
+        "coverage_70_80": true,
+        "M_pixels": 11,
+        "R_pixels": 1470,
+        "visible_word_count": 376,
+        "drawn_text_runs": 51,
+        "table_cells": 12,
+        "column_heights": [
+          474,
+          523
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "CSV và trường văn bản có dấu",
+      "actual_layout_template": "code_table"
+    }
+  }
+}

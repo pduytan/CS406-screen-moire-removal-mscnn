@@ -1,0 +1,763 @@
+{
+  "pair_id": "P040",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F040",
+  "source_content_id": "cs406-pilot40-contextual:C040",
+  "title": "Hiệu hai dãy và dãy không",
+  "topic": "Phân biệt hai dãy trùng nhau với hai dãy đều không; liên hệ phép toán từng mẫu.",
+  "context_type": "math",
+  "edit_type": "operator",
+  "target_ref": "operator",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "diagram",
+  "style_id": "soft_blue",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 771,
+    "baseline_y": 371,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nHiệu hai dãy và dãy không\nMột dãy rời rạc là một ánh xạ từ chỉ số đến giá trị. Phép trừ hai dãy được định nghĩa theo từng chỉ số trong\nmiền chung. Hình dưới chỉ là trục chỉ số và ký hiệu mẫu, không vẽ một nghiệm số của điều kiện cần phân tích.\nn₀\nn₀ + 1\nn₀ + 2\nCho x[n] và y[n] là các dãy thực trên cùng miền chỉ số\nđã nêu. Dãy không nhận giá trị không tại mọi chỉ số\ntrong miền ấy. Hai dãy có cùng một vài mẫu chưa đủ\nđể kết luận chúng bằng nhau trên một miền rộng hơn.\nKhi lưu một đoạn hữu hạn, cần giữ chỉ số bắt đầu và\nbước lấy mẫu để không so các vị trí có cùng chỉ số\nmảng nhưng khác thời điểm.\nBảng dùng chỉ số ký hiệu thay cho dữ liệu đã giải. Nếu\nhai đoạn tín hiệu có miền lưu khác nhau, phải xác định\nphần giao hoặc một quy tắc mở rộng trước khi trừ. Bù\nsố không là một lựa chọn mô hình, không phải thông\ntin đo thêm. Việc hai đồ thị trông gần nhau cũng\nkhông thay phép so sánh các giá trị tại đúng các chỉ số\nđã căn.\nChỉ số\nMẫu của x\nMẫu của y\nn₀\nx[n₀]\ny[n₀]\nn₀ + 1\nx[n₀ + 1]\ny[n₀ + 1]\nn₀ + 2\nx[n₀ + 2]\ny[n₀ + 2]\nDữ kiện cần phân tích\nĐiều kiện: x[n] {target} y[n] = 0. Hãy nêu rõ điều kiện được yêu cầu\nvới mọi n trong miền chỉ số đang xét rồi phân tích các quan hệ\nmẫu. Số 0 được hiểu là dãy không tương ứng. Chưa gán một\ncặp dãy số cụ thể làm đáp án của dòng này.\nBài tập: chọn hai đoạn hữu hạn có cùng miền chỉ số, kiểm điều\nkiện theo từng mẫu rồi mô tả kết quả ở mức dãy. Tiếp theo\ndịch một đoạn đi một mẫu và giải thích tại sao cần lưu mốc chỉ\nsố khi đối chiếu. Phân biệt bài toán kiểm đẳng thức chính xác\nvới bài toán đánh giá gần nhau có sai số; nếu dùng chuẩn\nhoặc dung sai, phải ghi rõ định nghĩa riêng.\nHiệu dãy tại n: x[n] - y[n]\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P040/v0.png",
+      "transcript_path": "pairs/P040/transcript_v0.txt",
+      "target_text": "-",
+      "target_ink_bbox": [
+        772,
+        363,
+        780,
+        365
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P040/v1.png",
+      "transcript_path": "pairs/P040/transcript_v1.txt",
+      "target_text": "=",
+      "target_ink_bbox": [
+        773,
+        359,
+        791,
+        366
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    772,
+    359,
+    791,
+    366
+  ],
+  "roi_bbox": [
+    762,
+    349,
+    801,
+    376
+  ],
+  "roi_path": "pairs/P040/R.png",
+  "delta_mask_path": "pairs/P040/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Hiệu hai dãy và dãy không",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        42,
+        487,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Một dãy rời rạc là một ánh xạ từ chỉ số đến giá trị. Phép trừ hai dãy được định nghĩa theo từng chỉ số trong",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1199,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "miền chung. Hình dưới chỉ là trục chỉ số và ký hiệu mẫu, không vẽ một nghiệm số của điều kiện cần phân tích.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        33,
+        111,
+        1245,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "n₀",
+      "x": 56,
+      "baseline_y": 243,
+      "bbox": [
+        57,
+        233,
+        74,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "n₀ + 1",
+      "x": 286,
+      "baseline_y": 243,
+      "bbox": [
+        287,
+        230,
+        341,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "n₀ + 2",
+      "x": 516,
+      "baseline_y": 243,
+      "bbox": [
+        517,
+        230,
+        571,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cho x[n] và y[n] là các dãy thực trên cùng miền chỉ số",
+      "x": 31,
+      "baseline_y": 299,
+      "bbox": [
+        32,
+        282,
+        575,
+        303
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đã nêu. Dãy không nhận giá trị không tại mọi chỉ số",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        32,
+        307,
+        550,
+        328
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trong miền ấy. Hai dãy có cùng một vài mẫu chưa đủ",
+      "x": 31,
+      "baseline_y": 349,
+      "bbox": [
+        31,
+        332,
+        560,
+        353
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "để kết luận chúng bằng nhau trên một miền rộng hơn.",
+      "x": 31,
+      "baseline_y": 374,
+      "bbox": [
+        32,
+        356,
+        576,
+        378
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khi lưu một đoạn hữu hạn, cần giữ chỉ số bắt đầu và",
+      "x": 31,
+      "baseline_y": 399,
+      "bbox": [
+        32,
+        381,
+        553,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "bước lấy mẫu để không so các vị trí có cùng chỉ số",
+      "x": 31,
+      "baseline_y": 424,
+      "bbox": [
+        32,
+        407,
+        535,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mảng nhưng khác thời điểm.",
+      "x": 31,
+      "baseline_y": 449,
+      "bbox": [
+        32,
+        432,
+        319,
+        453
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bảng dùng chỉ số ký hiệu thay cho dữ liệu đã giải. Nếu",
+      "x": 31,
+      "baseline_y": 483,
+      "bbox": [
+        32,
+        466,
+        577,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hai đoạn tín hiệu có miền lưu khác nhau, phải xác định",
+      "x": 31,
+      "baseline_y": 508,
+      "bbox": [
+        32,
+        491,
+        581,
+        512
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phần giao hoặc một quy tắc mở rộng trước khi trừ. Bù",
+      "x": 31,
+      "baseline_y": 533,
+      "bbox": [
+        32,
+        515,
+        567,
+        537
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "số không là một lựa chọn mô hình, không phải thông",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        32,
+        541,
+        559,
+        562
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tin đo thêm. Việc hai đồ thị trông gần nhau cũng",
+      "x": 31,
+      "baseline_y": 583,
+      "bbox": [
+        31,
+        566,
+        518,
+        587
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "không thay phép so sánh các giá trị tại đúng các chỉ số",
+      "x": 31,
+      "baseline_y": 608,
+      "bbox": [
+        32,
+        591,
+        583,
+        612
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đã căn.",
+      "x": 31,
+      "baseline_y": 633,
+      "bbox": [
+        32,
+        617,
+        103,
+        633
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chỉ số",
+      "x": 621,
+      "baseline_y": 177,
+      "bbox": [
+        622,
+        160,
+        682,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu của x",
+      "x": 819,
+      "baseline_y": 177,
+      "bbox": [
+        820,
+        161,
+        921,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu của y",
+      "x": 1036,
+      "baseline_y": 177,
+      "bbox": [
+        1037,
+        161,
+        1138,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "n₀",
+      "x": 621,
+      "baseline_y": 215,
+      "bbox": [
+        622,
+        204,
+        642,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x[n₀]",
+      "x": 819,
+      "baseline_y": 215,
+      "bbox": [
+        819,
+        200,
+        867,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "y[n₀]",
+      "x": 1036,
+      "baseline_y": 215,
+      "bbox": [
+        1036,
+        200,
+        1084,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "n₀ + 1",
+      "x": 621,
+      "baseline_y": 253,
+      "bbox": [
+        622,
+        238,
+        682,
+        254
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x[n₀ + 1]",
+      "x": 819,
+      "baseline_y": 253,
+      "bbox": [
+        819,
+        238,
+        909,
+        256
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "y[n₀ + 1]",
+      "x": 1036,
+      "baseline_y": 253,
+      "bbox": [
+        1036,
+        238,
+        1126,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "n₀ + 2",
+      "x": 621,
+      "baseline_y": 291,
+      "bbox": [
+        622,
+        276,
+        682,
+        292
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "x[n₀ + 2]",
+      "x": 819,
+      "baseline_y": 291,
+      "bbox": [
+        819,
+        276,
+        909,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "y[n₀ + 2]",
+      "x": 1036,
+      "baseline_y": 291,
+      "bbox": [
+        1036,
+        276,
+        1126,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 615,
+      "baseline_y": 335,
+      "bbox": [
+        617,
+        316,
+        855,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "với mọi n trong miền chỉ số đang xét rồi phân tích các quan hệ",
+      "x": 615,
+      "baseline_y": 395,
+      "bbox": [
+        615,
+        378,
+        1243,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mẫu. Số 0 được hiểu là dãy không tương ứng. Chưa gán một",
+      "x": 615,
+      "baseline_y": 420,
+      "bbox": [
+        616,
+        403,
+        1219,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cặp dãy số cụ thể làm đáp án của dòng này.",
+      "x": 615,
+      "baseline_y": 445,
+      "bbox": [
+        616,
+        428,
+        1056,
+        449
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn hai đoạn hữu hạn có cùng miền chỉ số, kiểm điều",
+      "x": 615,
+      "baseline_y": 479,
+      "bbox": [
+        616,
+        462,
+        1244,
+        483
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kiện theo từng mẫu rồi mô tả kết quả ở mức dãy. Tiếp theo",
+      "x": 615,
+      "baseline_y": 504,
+      "bbox": [
+        616,
+        487,
+        1205,
+        508
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dịch một đoạn đi một mẫu và giải thích tại sao cần lưu mốc chỉ",
+      "x": 615,
+      "baseline_y": 529,
+      "bbox": [
+        616,
+        512,
+        1244,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "số khi đối chiếu. Phân biệt bài toán kiểm đẳng thức chính xác",
+      "x": 615,
+      "baseline_y": 554,
+      "bbox": [
+        616,
+        536,
+        1232,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "với bài toán đánh giá gần nhau có sai số; nếu dùng chuẩn",
+      "x": 615,
+      "baseline_y": 579,
+      "bbox": [
+        615,
+        562,
+        1194,
+        583
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "hoặc dung sai, phải ghi rõ định nghĩa riêng.",
+      "x": 615,
+      "baseline_y": 604,
+      "bbox": [
+        616,
+        588,
+        1052,
+        608
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hiệu dãy tại n: x[n] - y[n]",
+      "x": 615,
+      "baseline_y": 640,
+      "bbox": [
+        617,
+        622,
+        893,
+        645
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1245,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        52,
+        199,
+        571,
+        244
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        282,
+        576,
+        453
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        466,
+        583,
+        633
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        151,
+        1252,
+        303
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        316,
+        1243,
+        449
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        462,
+        1244,
+        608
+      ]
+    },
+    {
+      "type": "math",
+      "bbox": [
+        617,
+        622,
+        893,
+        645
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P040/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P040/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P040/target_alpha_v0.png",
+        "sources/P040/target_alpha_v1.png"
+      ],
+      "target_color": "#263d58"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.6924175347222222,
+        "coverage_70_80": false,
+        "M_pixels": 76,
+        "R_pixels": 1053,
+        "visible_word_count": 399,
+        "drawn_text_runs": 46,
+        "table_cells": 12,
+        "column_heights": [
+          494,
+          501
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Hiệu hai dãy và dãy không",
+      "actual_layout_template": "signal_notes"
+    }
+  }
+}

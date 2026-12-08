@@ -1,0 +1,23 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Tên cờ trong bản ghi bàn phím trợ năng
+Phần mềm lưu nhãn phím và mã scan theo hai trường. Một phím có thể đổi nhãn khi người dùng
+đổi sơ đồ gõ.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+K1
+Mã 42
+Bấm
+K2
+Mã 54
+Nhả
+K3
+Mã 29
+Bấm
+Đoạn cấu hình
+label = "bằng"
+Việc cần làm
+Thử ba mã phím giả lập. Ghép theo mã scan
+để đối chiếu trình tự, rồi ghi nhãn thực đã in
+ra cho người đọc.

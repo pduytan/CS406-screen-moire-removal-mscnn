@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-009",
+    "reservation_id": "VAL-009",
+    "source_family_id": "cs406-val40-v1:F009",
+    "source_content_id": "cs406-val40-v1:C009",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Tìm bản ghi theo cả mã luống và khay. Ghi lại nhãn dưới dạng chuỗi Unicode để tìm lại sau mùa gieo.",
+    "target_values": [
+      "rẻ",
+      "rẽ"
+    ],
+    "target_slot": "tag = \"{target}\"",
+    "presentation": "code",
+    "palette": "soft_blue",
+    "font_id": "mono",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 9,
+    "content": {
+      "intro": "Trạm vườn ươm đưa một nhãn chữ vào phiếu lấy mẫu, đi cùng mã luống và số khay.",
+      "task": "tag = \"{target}\"",
+      "analysis": "Tìm bản ghi theo cả mã luống và khay. Ghi lại nhãn dưới dạng chuỗi Unicode để tìm lại sau mùa gieo.",
+      "detail": "Số khay trùng giữa hai luống vẫn là hai vị trí khác nhau. Đọc mã luống trước khi điền bảng tưới.",
+      "data": [
+        [
+          "L04",
+          "Khay 3",
+          "Húng"
+        ],
+        [
+          "L08",
+          "Khay 3",
+          "Cải"
+        ],
+        [
+          "L19",
+          "Khay 6",
+          "Mùi"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      37,
+      384,
+      421
+    ],
+    "roi_bbox": [
+      113,
+      206,
+      169,
+      253
+    ],
+    "roi_xyxy_in_crop": [
+      113,
+      169,
+      169,
+      216
+    ],
+    "coverage": 0.42778211805555555,
+    "target_anchor": {
+      "x": 122,
+      "baseline_y": 243,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nTên điểm chứa mẫu cho nhật ký vườn ươm\nTrạm vườn ươm đưa một nhãn chữ vào phiếu lấy mẫu, đi cùng mã luống và số khay.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nL04\nKhay 3\nHúng\nL08\nKhay 3\nCải\nL19\nKhay 6\nMùi\nĐoạn cấu hình\ntag = \"{target}\"\nViệc cần làm\nTìm bản ghi theo cả mã luống và khay.\nGhi lại nhãn dưới dạng chuỗi Unicode để\ntìm lại sau mùa gieo.\nĐối chiếu phép đo hoặc bản ghi\nSố khay trùng giữa hai luống vẫn là hai vị trí khác nhau. Đọc mã luống trước khi điền bảng\ntưới.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      37,
+      384,
+      421
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tên điểm chứa mẫu cho nhật ký vườn ươm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        63,
+        729,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Trạm vườn ươm đưa một nhãn chữ vào phiếu lấy mẫu, đi cùng mã luống và số khay.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1063,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L04",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        249,
+        673,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khay 3",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        249,
+        891,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Húng",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        248,
+        1079,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L08",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        673,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khay 3",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        287,
+        891,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cải",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        286,
+        1057,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L19",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        673,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khay 6",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        325,
+        891,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mùi",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        324,
+        1061,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        45,
+        178,
+        202,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "tag = \"",
+      "x": 45,
+      "baseline_y": 243,
+      "bbox": [
+        46,
+        230,
+        119,
+        247
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 160,
+      "baseline_y": 243,
+      "bbox": [
+        162,
+        230,
+        168,
+        235
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        45,
+        273,
+        184,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tìm bản ghi theo cả mã luống và khay.",
+      "x": 45,
+      "baseline_y": 328,
+      "bbox": [
+        44,
+        307,
+        546,
+        333
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ghi lại nhãn dưới dạng chuỗi Unicode để",
+      "x": 45,
+      "baseline_y": 363,
+      "bbox": [
+        46,
+        341,
+        567,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tìm lại sau mùa gieo.",
+      "x": 45,
+      "baseline_y": 398,
+      "bbox": [
+        45,
+        377,
+        314,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 450,
+      "bbox": [
+        45,
+        431,
+        392,
+        455
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Số khay trùng giữa hai luống vẫn là hai vị trí khác nhau. Đọc mã luống trước khi điền bảng",
+      "x": 45,
+      "baseline_y": 485,
+      "bbox": [
+        46,
+        463,
+        1177,
+        490
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tưới.",
+      "x": 45,
+      "baseline_y": 519,
+      "bbox": [
+        45,
+        499,
+        99,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

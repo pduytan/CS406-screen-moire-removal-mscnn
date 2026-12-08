@@ -1,0 +1,517 @@
+{
+  "design": {
+    "title": "Hai thể tích bơm thử qua nhịp trễ",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Kiểm thể tích V_A {target} V_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 9,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c"
+    },
+    "content": {
+      "intro": "Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống.",
+      "task": "line = \"V_A {target} V_B\"",
+      "analysis": "Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để ghi đúng số. Cả hai ống được tháo khỏi đầu góp tại cùng mốc thời gian.",
+      "data": [
+        [
+          "Lần 2",
+          "33 mL",
+          "30 mL"
+        ],
+        [
+          "Lần 8",
+          "41 mL",
+          "41 mL"
+        ],
+        [
+          "Lần 9",
+          "38 mL",
+          "42 mL"
+        ]
+      ],
+      "detail": "Mã lần thử truy được vị trí hai ống. Cần giữ thứ tự hai toán hạng khi diễn giải biểu thức cho lần 2 và lần 9."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-082",
+    "reservation_id": "TEST-082",
+    "source_line": 82,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F082",
+    "source_content_id": "cs406-test100-v1:C082",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "line = \"V_A {target} V_B\"",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "code_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Hai thể tích bơm thử qua nhịp trễ",
+      "Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống.",
+      "line = \"V_A {target} V_B\"",
+      "Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để ghi đúng số. Cả hai ống được tháo khỏi đầu góp tại cùng mốc thời gian.",
+      "Mã lần thử truy được vị trí hai ống. Cần giữ thứ tự hai toán hạng khi diễn giải biểu thức cho lần 2 và lần 9.",
+      "Lần 2, 33 mL, 30 mL",
+      "Lần 8, 41 mL, 41 mL",
+      "Lần 9, 38 mL, 42 mL"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      623,
+      325,
+      1007,
+      709
+    ],
+    "roi_bbox": [
+      800,
+      504,
+      830,
+      531
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.5454513888888889,
+    "target_anchor": {
+      "x": 809,
+      "baseline_y": 525,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nHai thể tích bơm thử qua nhịp trễ\nỐng góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai\nống.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nLần 2\n33 mL\n30 mL\nLần 8\n41 mL\n41 mL\nLần 9\n38 mL\n42 mL\nViệc cần làm\nDiễn giải dòng được giao với đơn vị mL.\nGhi ca có hiện tượng hút lệch và các giá\ntrị bằng nhau. Hai ống chia vạch 1 mL.\nĐọc mặt khum ở cùng tầm mắt để ghi\nđúng số. Cả hai ống được tháo khỏi đầu\ngóp tại cùng mốc thời gian.\nĐoạn cấu hình\nline = \"V_A {target} V_B\"\nĐối chiếu phép đo hoặc bản ghi\nMã lần thử truy được vị trí hai ống. Cần giữ thứ tự hai toán hạng khi diễn giải biểu thức cho\nlần 2 và lần 9.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      623,
+      325,
+      1007,
+      709
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hai thể tích bơm thử qua nhịp trễ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        576,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        106,
+        1228,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "ống.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        94,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần 2",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        279,
+        104,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33 mL",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        300,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30 mL",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        281,
+        504,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần 8",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        317,
+        105,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "41 mL",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        237,
+        319,
+        300,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "41 mL",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        441,
+        319,
+        504,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lần 9",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        355,
+        105,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "38 mL",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        300,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "42 mL",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        441,
+        357,
+        504,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Diễn giải dòng được giao với đơn vị mL.",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        679,
+        235,
+        1186,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ghi ca có hiện tượng hút lệch và các giá",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        678,
+        271,
+        1190,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trị bằng nhau. Hai ống chia vạch 1 mL.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        677,
+        304,
+        1175,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đọc mặt khum ở cùng tầm mắt để ghi",
+      "x": 677,
+      "baseline_y": 362,
+      "bbox": [
+        677,
+        339,
+        1166,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đúng số. Cả hai ống được tháo khỏi đầu",
+      "x": 677,
+      "baseline_y": 397,
+      "bbox": [
+        678,
+        376,
+        1190,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "góp tại cùng mốc thời gian.",
+      "x": 677,
+      "baseline_y": 432,
+      "bbox": [
+        678,
+        411,
+        1029,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 492,
+      "bbox": [
+        677,
+        473,
+        834,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "line = \"V_A ",
+      "x": 677,
+      "baseline_y": 525,
+      "bbox": [
+        678,
+        511,
+        798,
+        528
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " V_B\"",
+      "x": 821,
+      "baseline_y": 525,
+      "bbox": [
+        832,
+        512,
+        873,
+        528
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 570,
+      "bbox": [
+        45,
+        551,
+        392,
+        575
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã lần thử truy được vị trí hai ống. Cần giữ thứ tự hai toán hạng khi diễn giải biểu thức cho",
+      "x": 45,
+      "baseline_y": 605,
+      "bbox": [
+        47,
+        583,
+        1186,
+        610
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lần 2 và lần 9.",
+      "x": 45,
+      "baseline_y": 639,
+      "bbox": [
+        47,
+        619,
+        221,
+        639
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

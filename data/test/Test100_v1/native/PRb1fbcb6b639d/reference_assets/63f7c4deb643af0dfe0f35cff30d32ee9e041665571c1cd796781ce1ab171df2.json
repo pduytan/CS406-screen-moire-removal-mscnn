@@ -1,0 +1,517 @@
+{
+  "design": {
+    "title": "Đối chiếu độ dài hai đường đi trong lược đồ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Xét chiều dài L_1 {target} L_2.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 2,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c"
+    },
+    "content": {
+      "intro": "Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca.",
+      "task": "Xét chiều dài L_1 {target} L_2.",
+      "analysis": "Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên lưới. Mỗi ô ngang hoặc dọc cộng một đơn vị, còn công thức trong bài so tổng chiều dài.",
+      "data": [
+        [
+          "A",
+          "13 ô",
+          "14 ô"
+        ],
+        [
+          "B",
+          "16 ô",
+          "16 ô"
+        ],
+        [
+          "C",
+          "21 ô",
+          "18 ô"
+        ]
+      ],
+      "detail": "Thử bổ sung một vòng kín bốn bước vào một đường đi. Hai điểm đầu/cuối vẫn giữ nguyên trong khi số bước thay đổi."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-095",
+    "reservation_id": "TEST-095",
+    "source_line": 95,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F095",
+    "source_content_id": "cs406-test100-v1:C095",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Xét chiều dài L_1 {target} L_2.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đối chiếu độ dài hai đường đi trong lược đồ",
+      "Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca.",
+      "Xét chiều dài L_1 {target} L_2.",
+      "Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên lưới. Mỗi ô ngang hoặc dọc cộng một đơn vị, còn công thức trong bài so tổng chiều dài.",
+      "Thử bổ sung một vòng kín bốn bước vào một đường đi. Hai điểm đầu/cuối vẫn giữ nguyên trong khi số bước thay đổi.",
+      "A, 13 ô, 14 ô",
+      "B, 16 ô, 16 ô",
+      "C, 21 ô, 18 ô"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      88,
+      331,
+      472,
+      715
+    ],
+    "roi_bbox": [
+      259,
+      508,
+      302,
+      538
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.5639887152777778,
+    "target_anchor": {
+      "x": 268,
+      "baseline_y": 533,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nĐối chiếu độ dài hai đường đi trong lược đồ\nĐường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của\nhai đường theo ba ca.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n13 ô\n14 ô\nB\n16 ô\n16 ô\nC\n21 ô\n18 ô\nViệc cần làm\nĐọc quan hệ rồi tìm kết luận cho hàng có độ\ndài trùng; kiểm xem kết luận còn đúng nếu\ncộng một đường vòng. Đường đi gồm các\nbước rời rạc trên lưới. Mỗi ô ngang hoặc dọc\ncộng một đơn vị, còn công thức trong bài so\ntổng chiều dài.\nDữ kiện của bài\nXét chiều dài L_1 {target} L_2.\nĐối chiếu phép đo hoặc bản ghi\nThử bổ sung một vòng kín bốn bước vào một đường đi. Hai điểm đầu/cuối vẫn giữ nguyên\ntrong khi số bước thay đổi.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      88,
+      331,
+      472,
+      715
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu độ dài hai đường đi trong lược đồ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        732,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        43,
+        109,
+        1198,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "hai đường theo ba ca.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        305,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13 ô",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        869,
+        280,
+        911,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "14 ô",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1053,
+        280,
+        1095,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16 ô",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        869,
+        318,
+        911,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16 ô",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1053,
+        318,
+        1095,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "21 ô",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        356,
+        911,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 ô",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1053,
+        356,
+        1095,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc quan hệ rồi tìm kết luận cho hàng có độ",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        45,
+        236,
+        617,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dài trùng; kiểm xem kết luận còn đúng nếu",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        270,
+        602,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cộng một đường vòng. Đường đi gồm các",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        306,
+        579,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bước rời rạc trên lưới. Mỗi ô ngang hoặc dọc",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        47,
+        340,
+        613,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cộng một đơn vị, còn công thức trong bài so",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        376,
+        614,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tổng chiều dài.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        45,
+        410,
+        235,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 492,
+      "bbox": [
+        47,
+        474,
+        215,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét chiều dài L_1 ",
+      "x": 45,
+      "baseline_y": 533,
+      "bbox": [
+        45,
+        513,
+        258,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " L_2.",
+      "x": 295,
+      "baseline_y": 533,
+      "bbox": [
+        305,
+        515,
+        352,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 583,
+      "bbox": [
+        45,
+        564,
+        392,
+        588
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thử bổ sung một vòng kín bốn bước vào một đường đi. Hai điểm đầu/cuối vẫn giữ nguyên",
+      "x": 45,
+      "baseline_y": 618,
+      "bbox": [
+        44,
+        596,
+        1167,
+        623
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong khi số bước thay đổi.",
+      "x": 45,
+      "baseline_y": 652,
+      "bbox": [
+        45,
+        631,
+        378,
+        657
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

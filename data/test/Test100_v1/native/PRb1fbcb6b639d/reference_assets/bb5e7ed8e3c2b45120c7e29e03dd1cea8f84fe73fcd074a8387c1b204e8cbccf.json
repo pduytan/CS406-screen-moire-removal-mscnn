@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Chú giải màu trên bản đồ đường ẩm",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Tên mục chú giải là “{target}”.",
+    "target_values": [
+      "song",
+      "sóng"
+    ],
+    "learning_goal": "Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 19,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "7dc9cec1a980f11f98b266daf1d54f2c6048aab4271be0d470f5871c2db0f0bf"
+    },
+    "content": {
+      "intro": "Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu.",
+      "task": "Tên mục chú giải là “{target}”.",
+      "analysis": "Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu.",
+      "data": [
+        [
+          "D01",
+          "Xanh nhạt",
+          "Mức 1"
+        ],
+        [
+          "D08",
+          "Xanh vừa",
+          "Mức 2"
+        ],
+        [
+          "D11",
+          "Xanh đậm",
+          "Mức 3"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-003",
+    "reservation_id": "TEST-003",
+    "source_line": 3,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F003",
+    "source_content_id": "cs406-test100-v1:C003",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Tên mục chú giải là “{target}”.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chú giải màu trên bản đồ đường ẩm",
+      "Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu.",
+      "Tên mục chú giải là “{target}”.",
+      "Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu.",
+      "D01, Xanh nhạt, Mức 1",
+      "D08, Xanh vừa, Mức 2",
+      "D11, Xanh đậm, Mức 3"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chú giải màu trên bản đồ đường ẩm\nBản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu.\nTên mục chú giải là “song”.\nGhi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu.\nD01, Xanh nhạt, Mức 1\nD08, Xanh vừa, Mức 2\nD11, Xanh đậm, Mức 3",
+      "v1": "Chú giải màu trên bản đồ đường ẩm\nBản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu.\nTên mục chú giải là “sóng”.\nGhi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu.\nD01, Xanh nhạt, Mức 1\nD08, Xanh vừa, Mức 2\nD11, Xanh đậm, Mức 3"
+    },
+    "source_review": {
+      "pair_id": "TEST-003",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tra màu chú giải theo lớp vệt ẩm. Đã đối chiếu với P041 (Bản ghi chú âm thanh phổ), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-052 (Chọn tỷ lệ bản đồ cho atlas).",
+      "nearest": {
+        "train": {
+          "pair_id": "P041",
+          "score": 0.032278,
+          "title": "Bản ghi chú âm thanh phổ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bản ghi chú âm thanh phổ Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ. Nghe Đặt mốc Lưu nhãn Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên. Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đo"
+        },
+        "val": {
+          "pair_id": "VAL-006",
+          "score": 0.028076,
+          "title": "Lời chú thích dưới bản đồ truyện dân gian",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+        },
+        "test": {
+          "pair_id": "TEST-052",
+          "score": 0.035759,
+          "title": "Chọn tỷ lệ bản đồ cho atlas",
+          "text_preview": "Chọn tỷ lệ bản đồ cho atlas Mỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy. Dùng mẫu khi thang r {target} 1200. Phân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét. A, 1:1190, Đường đê B, 1:1200, Đường rừng C, 1:1210, Đường thôn"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P041",
+            "score": 0.032278,
+            "title": "Bản ghi chú âm thanh phổ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bản ghi chú âm thanh phổ Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ. Nghe Đặt mốc Lưu nhãn Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên. Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đo"
+          },
+          {
+            "pair_id": "P073",
+            "score": 0.031947,
+            "title": "So độ lệch hai mốc baseline",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của tr"
+          },
+          {
+            "pair_id": "P123",
+            "score": 0.029739,
+            "title": "Giữ hệ số DCT có tần số thấp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Giữ hệ số DCT có tần số thấp Tổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối. k = 5 k = 6 k = 7 k = 6 k = 7 k = 8 k = 7 k = 8 k = 9 Tô nhạt các ô trên đường chéo k = 6 Dữ kiện cần phân tích Giữ hệ số khi chỉ số đường chéo k {target} 6. Mỗi hệ số mang cặp chỉ số hàng và cột. Đường chéo ứng với tổng chỉ số không đổi. Với khối lớn hơn, có thể xuất hiệ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "score": 0.028076,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          },
+          {
+            "pair_id": "VAL-007",
+            "score": 0.025707,
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Tem đựng linh kiện thử truyền nhiệt Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H1 Nhôm 20 giây H2 Gốm 20 giây H3 Gỗ 20 giây Việc cần làm Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng. Ô cần đọc Nhãn của hộp thứ hai là “{target}”. Đối chiếu phép đo hoặc bản ghi Ha"
+          },
+          {
+            "pair_id": "VAL-004",
+            "score": 0.025434,
+            "title": "Sơ đồ cọc mốc đường ven đầm",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Sơ đồ cọc mốc đường ven đầm Các cọc của tuyến ven đầm có tên gợi nhớ bên cạnh mã địa chính cố định. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 Bến 0 m K2 Cạnh cỏ 45 m K3 Đầm 90 m Đọc các mốc trong bảng K1 K2 K3 Điều kiện hoặc biểu thức Tên trên cọc giữa là “{target}”. Việc cần làm Đọc theo hướng từ bến vào đầm để tránh đảo thứ tự. Ghi riêng tên nhìn thấy và khoảng cách dọc tuyến. Đối chiếu phép đo "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-052",
+            "score": 0.035759,
+            "title": "Chọn tỷ lệ bản đồ cho atlas",
+            "text_preview": "Chọn tỷ lệ bản đồ cho atlas Mỗi bản đồ có thang biểu diễn 1:r. Chọn bản đồ theo quy tắc trước khi quy đổi đoạn dài 3 cm trên giấy. Dùng mẫu khi thang r {target} 1200. Phân loại ba mẫu dưới, đúng và trên mốc. Với mỗi mẫu được chọn, đổi đoạn 3 cm sang khoảng cách thật tính bằng mét. A, 1:1190, Đường đê B, 1:1200, Đường rừng C, 1:1210, Đường thôn"
+          },
+          {
+            "pair_id": "TEST-011",
+            "score": 0.032609,
+            "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+            "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+          },
+          {
+            "pair_id": "TEST-034",
+            "score": 0.032258,
+            "title": "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Kích cỡ mẫu hình dấu kiểm trong bản chú thích Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và chú giải ở tỉ lệ khác. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 42 cm Khổ lớn Khung 24 cm Minh họa Dấu Theo đề Ghi chú Đọc các mốc trong bảng Trang Khung Dấu Việc cần làm Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằ"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 19,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "7dc9cec1a980f11f98b266daf1d54f2c6048aab4271be0d470f5871c2db0f0bf"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      142,
+      224,
+      526,
+      608
+    ],
+    "roi_bbox": [
+      302,
+      396,
+      367,
+      436
+    ],
+    "roi_xyxy_in_crop": [
+      160,
+      172,
+      225,
+      212
+    ],
+    "coverage": 0.3864474826388889,
+    "target_anchor": {
+      "x": 311,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "7dc9cec1a980f11f98b266daf1d54f2c6048aab4271be0d470f5871c2db0f0bf"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nChú giải màu trên bản đồ đường ẩm\nBản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử\ndụng một bảng màu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nD01\nXanh nhạt\nMức 1\nD08\nXanh vừa\nMức 2\nD11\nXanh đậm\nMức 3\nViệc cần làm\nGhi từ đọc được và đối chiếu ba dải màu theo\nchỉ số. Khi xem in xám, dùng chỉ số để tránh\nnhầm tên màu.\nDữ kiện của bài\nTên mục chú giải là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      142,
+      224,
+      526,
+      608
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chú giải màu trên bản đồ đường ẩm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        619,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1226,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "dụng một bảng màu.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        293,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D01",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        722,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xanh nhạt",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        867,
+        281,
+        971,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức 1",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        280,
+        1109,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D08",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        723,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xanh vừa",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        867,
+        318,
+        961,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức 2",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1109,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D11",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        722,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xanh đậm",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        867,
+        356,
+        968,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức 3",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1110,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi từ đọc được và đối chiếu ba dải màu theo",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        46,
+        236,
+        631,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chỉ số. Khi xem in xám, dùng chỉ số để tránh",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        270,
+        617,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhầm tên màu.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        47,
+        306,
+        239,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        47,
+        369,
+        215,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tên mục chú giải là “",
+      "x": 45,
+      "baseline_y": 422,
+      "bbox": [
+        44,
+        402,
+        309,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 359,
+      "baseline_y": 422,
+      "bbox": [
+        361,
+        404,
+        378,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

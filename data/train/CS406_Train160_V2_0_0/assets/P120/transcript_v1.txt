@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+So hai số dư trước khóa sổ
+Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng.
+Chốt số dư
+So hai ngăn
+Ghi quyết định
+Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số
+dư từng ngăn.
+Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn
+→ Ghi quyết định.
+Ghi kết quả biểu thức theo từng hàng và giữ
+nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai
+số dư bằng nhau ở mức khác 0, rồi giải thích vì
+sao so sánh chênh lệch và kiểm hết số dư phục vụ
+hai công việc khác nhau.
+Ca
+Số dư A
+Số dư B
+A
+10
+10
+B
+0
+0
+C
+10
+0
+Dữ kiện cần phân tích
+Xét số dư A = B = 0 ở cùng đơn vị.
+Hai số dư được ghi cùng đơn vị và thời điểm
+khóa sổ. Nếu còn giao dịch đang chờ, tách
+chúng ở bảng khác để biết các giá trị đang
+so thuộc trạng thái nào.

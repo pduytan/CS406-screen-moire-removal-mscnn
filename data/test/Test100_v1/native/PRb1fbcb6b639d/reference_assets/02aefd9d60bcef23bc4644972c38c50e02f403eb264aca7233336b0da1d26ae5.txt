@@ -1,0 +1,24 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Dòng so dấu thời gian của hai cạnh tín hiệu ngắt
+Thiết bị giả lập ghi cạnh xuống và cạnh lên của cùng một xung. Giá trị dấu thời gian được đo trên
+cùng bộ đếm và chưa qua điểm tràn.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+Xung A
+34 tick
+32 tick
+Xung B
+49 tick
+49 tick
+Xung C
+61 tick
+58 tick
+Đoạn cấu hình
+label = "fall_tick = rise_tick"
+Việc cần làm
+Đọc biểu thức để tính độ dài theo tick hoặc
+kiểm hai cạnh cùng mốc. Khi độ dài bằng 0,
+xem log thô để xác định cả hai cạnh có ghi
+được.

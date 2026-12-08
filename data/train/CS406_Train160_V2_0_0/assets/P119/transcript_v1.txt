@@ -1,0 +1,32 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Phân ngưỡng số lỗi sau nhập
+Số lỗi được đếm theo hàng thất bại, không cộng nhiều lỗi trên cùng một hàng vào hai nhóm.
+Ghép lỗi theo hàng
+Đếm
+Gắn cờ
+Thử 2, 3, 4 hàng lỗi, tính cờ và vẽ bảng lô theo
+mã.
+Dữ kiện cần phân tích
+Gắn cờ lô nếu số lỗi nhập L ≥ 3.
+Lập kết quả cờ theo điều kiện rồi liệt kê ID hàng
+lỗi của một lô. Thử thêm một lỗi khác vào hàng đã
+nằm trong danh sách và kiểm số hàng lỗi có đổi
+hay không. Đối chiếu đúng lô có 3 hàng.
+Lô
+Hàng lỗi L
+Kiểm
+A
+2
+Tự xét
+B
+3
+Đúng mốc
+C
+4
+Tự xét
+Mỗi hàng lỗi được tính một lần kể cả khi có
+nhiều trường sai. Dùng cặp mã lô và số thứ
+tự hàng làm khóa đếm. Ghi số lỗi chi tiết ở
+bảng phụ nếu cần chẩn đoán.
+Trình bày thứ tự kiểm: Ghép lỗi theo hàng
+→ Đếm → Gắn cờ.

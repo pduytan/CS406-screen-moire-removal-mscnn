@@ -1,0 +1,23 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Kiểm kích cỡ nhóm bảng điều khiển plugin
+Trang cài đặt có quy tắc bố trí widget trên thiết bị nhỏ. Biểu thức đếm cột đang hiện. Cột ẩn vẫn
+được lưu trong cấu hình.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+C1
+4 cột hiện
+Không có cột ẩn
+C2
+5 cột hiện
+1 ẩn, tổng 6 cột
+C3
+6 cột hiện
+Không có cột ẩn
+Việc cần làm
+Áp điều kiện cho số cột hiện của từng
+widget. Giải thích cách bố trí của C2 dựa
+trên ký hiệu trong cấu hình.
+Đoạn cấu hình
+rule = "columns < 5"

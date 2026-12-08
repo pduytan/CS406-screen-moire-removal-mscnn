@@ -1,0 +1,661 @@
+{
+  "pair_id": "P069",
+  "target_values": [
+    "la",
+    "lá"
+  ],
+  "target_anchor": {
+    "x": 1011,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      1012,
+      336,
+      1028,
+      351
+    ],
+    [
+      1012,
+      335,
+      1028,
+      351
+    ]
+  ],
+  "allowed_target_bbox": [
+    1012,
+    335,
+    1028,
+    351
+  ],
+  "roi_bbox": [
+    1002,
+    325,
+    1038,
+    361
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNhãn ảnh của trang nhật ký\nChỉ mục là một trường văn bản dùng để liên kết ảnh trang với lịch sử sửa nhãn.\nMở trang\nGhi nhãn\nTạo revision\nThêm tựa trang, ảnh và nhãn. Đổi nhãn ở một\nrevision mới và ghi điều kiện nào kích hoạt đối\nchiếu lại.\nTrang nhật ký được định danh bằng ID, ảnh rõ chữ\nvà thời điểm ghi. Nhãn giúp tìm mục trong chỉ\nmục nhưng có thể đổi khi soát lại nét chữ. Mỗi\nrevision lưu tham chiếu tới ảnh và trạng thái rà.\nTrình bày thứ tự kiểm: Mở trang → Ghi nhãn → Tạo\nrevision.\nBản\nTựa ảnh\nThời điểm\nr1\nNgày ở vườn\n08:10\nr2\nNgày ở vườn\n09:25\nr3\nNgày ở vườn\nChờ cập nhật\nDữ kiện cần phân tích\nChỉ mục trang ghi nhãn “{target}”.\nThử đổi nhãn trong r3 rồi giữ lại ảnh gốc để\nso vị trí chữ. Xác định những bản ghi dẫn\nxuất cần kiểm lại khi nhãn hoặc ảnh thay\nđổi. Nếu chỉ sửa tựa trang, ghi phạm vi\nchỉnh sửa để tránh coi đó là thay target.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        901,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        42,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        233,
+        611,
+        319
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        340,
+        664,
+        456
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        477,
+        660,
+        528
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        297,
+        1048,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        377,
+        1240,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Nhãn ảnh của trang nhật ký",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        513,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Chỉ mục là một trường văn bản dùng để liên kết ảnh trang với lịch sử sửa nhãn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        901,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mở trang",
+      "x": 41,
+      "baseline_y": 194,
+      "bbox": [
+        42,
+        180,
+        120,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi nhãn",
+      "x": 308,
+      "baseline_y": 194,
+      "bbox": [
+        309,
+        180,
+        387,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tạo revision",
+      "x": 547,
+      "baseline_y": 194,
+      "bbox": [
+        546,
+        180,
+        655,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thêm tựa trang, ảnh và nhãn. Đổi nhãn ở một",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        30,
+        233,
+        605,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "revision mới và ghi điều kiện nào kích hoạt đối",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        264,
+        611,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiếu lại.",
+      "x": 31,
+      "baseline_y": 314,
+      "bbox": [
+        32,
+        294,
+        142,
+        319
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trang nhật ký được định danh bằng ID, ảnh rõ chữ",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        30,
+        340,
+        664,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và thời điểm ghi. Nhãn giúp tìm mục trong chỉ",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        31,
+        370,
+        610,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mục nhưng có thể đổi khi soát lại nét chữ. Mỗi",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        33,
+        399,
+        609,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "revision lưu tham chiếu tới ảnh và trạng thái rà.",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        33,
+        431,
+        628,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Mở trang → Ghi nhãn → Tạo",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        30,
+        477,
+        660,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "revision.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        33,
+        509,
+        135,
+        528
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bản",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        738,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tựa ảnh",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        886,
+        134,
+        966,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời điểm",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1072,
+        133,
+        1171,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "r1",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        720,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngày ở vườn",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        172,
+        1011,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "08:10",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1131,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "r2",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        720,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngày ở vườn",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        210,
+        1011,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "09:25",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1130,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "r3",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        721,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngày ở vườn",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        248,
+        1011,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chờ cập nhật",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        248,
+        1206,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chỉ mục trang ghi nhãn “",
+      "x": 695,
+      "baseline_y": 351,
+      "bbox": [
+        696,
+        331,
+        1009,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1029,
+      "baseline_y": 351,
+      "bbox": [
+        1031,
+        333,
+        1048,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thử đổi nhãn trong r3 rồi giữ lại ảnh gốc để",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        694,
+        377,
+        1240,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "so vị trí chữ. Xác định những bản ghi dẫn",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        696,
+        406,
+        1210,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xuất cần kiểm lại khi nhãn hoặc ảnh thay",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        695,
+        437,
+        1211,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi. Nếu chỉ sửa tựa trang, ghi phạm vi",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        696,
+        467,
+        1182,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chỉnh sửa để tránh coi đó là thay target.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        696,
+        497,
+        1197,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4890082465277778,
+    "coverage_70_80": false,
+    "M_pixels": 14,
+    "R_pixels": 1296,
+    "visible_word_count": 198,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Mở trang",
+      "Ghi nhãn",
+      "Tạo revision"
+    ],
+    "table": {
+      "headers": [
+        "Bản",
+        "Tựa ảnh",
+        "Thời điểm"
+      ],
+      "rows": [
+        [
+          "r1",
+          "Ngày ở vườn",
+          "08:10"
+        ],
+        [
+          "r2",
+          "Ngày ở vườn",
+          "09:25"
+        ],
+        [
+          "r3",
+          "Ngày ở vườn",
+          "Chờ cập nhật"
+        ]
+      ]
+    },
+    "analysis": "Trang nhật ký được định danh bằng ID, ảnh rõ chữ và thời điểm ghi. Nhãn giúp tìm mục trong chỉ mục nhưng có thể đổi khi soát lại nét chữ. Mỗi revision lưu tham chiếu tới ảnh và trạng thái rà.",
+    "detail": "Thử đổi nhãn trong r3 rồi giữ lại ảnh gốc để so vị trí chữ. Xác định những bản ghi dẫn xuất cần kiểm lại khi nhãn hoặc ảnh thay đổi. Nếu chỉ sửa tựa trang, ghi phạm vi chỉnh sửa để tránh coi đó là thay target.",
+    "intro": "Chỉ mục là một trường văn bản dùng để liên kết ảnh trang với lịch sử sửa nhãn.",
+    "figure": "sequence",
+    "concept": "Thêm tựa trang, ảnh và nhãn. Đổi nhãn ở một revision mới và ghi điều kiện nào kích hoạt đối chiếu lại.",
+    "task": "Chỉ mục trang ghi nhãn “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Mở trang → Ghi nhãn → Tạo revision."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "96eb2b21e6614577587aa77af7893e9c6dcc6d9eec52b7588d350c538d3cdc63",
+    "v1.png": "b7ef6ae27130bd034885b8a45a57f1acbef7832304535a4815c33f1eac99dcaf",
+    "R.png": "215eac2287708d1066c336580a48f8097d27bed20db1bfe9409c60362ce2a9a8",
+    "M.png": "901c958beb20bdbf3a896f090355688a77032228a4157833f5fd7c58446c05d6",
+    "common_canvas.png": "3a0ca95c396322387a91a40bda60744d592aba4f1d46fa5b08412edad955d69c",
+    "target_alpha_v0.png": "727185e1b6785e72c2b71183fc8f829674ff03b814be0dbaa015ffe807bdd640",
+    "target_alpha_v1.png": "845f81703ff61f80b1546aceaa913b2e478d7c5bf80f513f4b3342ffb36367f0",
+    "transcript_v0.txt": "c5bca3c591dd7516414eaf51663c238e1acc849b1238f49f8450799ea387d3aa",
+    "transcript_v1.txt": "81f6340c26fccb26bc47af7ba7bf6f96cd7251cc3e465aaf2ef9dc96691a8154"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F069",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    828,
+    151,
+    1212,
+    535
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

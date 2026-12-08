@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Lọc xung lỗi theo độ dài
+Đoạn xung được xác định từ những mẫu liên tiếp thỏa quy tắc nhị phân.
+Đọc cờ mẫu
+Gộp đoạn
+So chiều dài
+Một đoạn gồm các mẫu kề nhau cùng mang cờ
+lỗi. Hai đầu mút đều thuộc đoạn, vì vậy chiều
+dài bằng hiệu chỉ số cộng một. Dùng điều kiện
+đã cho để xử lý từng đoạn và ghi riêng kết quả
+B.
+Thử thêm một chuỗi có một mẫu tốt chen giữa
+hai nhóm mẫu lỗi. Tách chuỗi đó thành hai
+đoạn độc lập trước khi tính độ dài. Lưu cả điểm
+đầu và điểm cuối của đoạn được chọn để
+người rà có thể đối chiếu lại chuỗi mẫu gốc.
+Đoạn
+Dãy chỉ số
+Chiều dài
+A
+12–15
+4 mẫu
+B
+21–25
+5 mẫu
+C
+33–38
+6 mẫu
+Dùng dãy độ dài 4, 5, 6 để tạo danh sách cờ
+và phân tích trường hợp một khoảng bị tách
+đôi.
+Dữ kiện cần phân tích
+Gắn cờ đoạn xung nếu độ dài L > 5 mẫu.
+Trình bày thứ tự kiểm: Đọc cờ mẫu → Gộp đoạn
+→ So chiều dài.

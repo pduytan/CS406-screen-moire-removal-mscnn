@@ -1,0 +1,674 @@
+{
+  "pair_id": "P060",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 820,
+    "baseline_y": 357,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      821,
+      347,
+      830,
+      350
+    ],
+    [
+      823,
+      342,
+      844,
+      352
+    ]
+  ],
+  "allowed_target_bbox": [
+    821,
+    342,
+    844,
+    352
+  ],
+  "roi_bbox": [
+    811,
+    332,
+    854,
+    362
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu số byte còn thừa\nSố byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn.\nChia khối\nLấy phần dư\nĐối chiếu\nDùng phần dư (7,7), (0,0), (7,0). Xác định\nsự khác nhau giữa chia hết và cùng phần\ndư.\nMỗi phần dư là số byte còn lại sau khi chia\nkích thước một tệp cho độ dài khối. Dùng\ncùng độ dài khối lớn hơn 7 byte. So sánh\nhai phần dư và kiểm từng tệp có chia hết\ntheo quy ước đó.\nTrình bày thứ tự kiểm: Chia khối → Lấy\nphần dư → Đối chiếu.\nKịch bản\nDư tệp 1\nDư tệp 2\nA\n7\n7\nB\n0\n0\nC\n7\n0\nDữ kiện cần phân tích\nĐiều kiện là dư₁ {target} dư₂ = 0 sau khi phân khối.\nChọn kích thước khối 16 byte và tìm một cặp kích\nthước cụ thể cho mỗi hàng. Thử tăng một tệp\nthêm 16 byte rồi ghi các cột thay đổi. Kết quả\nphân khối và điều kiện so dư cần ghi thành hai\nmục để có thể rà độc lập.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        965,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        193,
+        552,
+        273
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        298,
+        562,
+        445
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        466,
+        512,
+        522
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        297,
+        1184,
+        362
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        384,
+        1235,
+        529
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu số byte còn thừa",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        487,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Số byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        965,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chia khối",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        117,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lấy phần dư",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        134,
+        344,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        429,
+        134,
+        512,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng phần dư (7,7), (0,0), (7,0). Xác định",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        552,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sự khác nhau giữa chia hết và cùng phần",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        223,
+        546,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dư.",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        32,
+        254,
+        69,
+        273
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mỗi phần dư là số byte còn lại sau khi chia",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        33,
+        298,
+        562,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kích thước một tệp cho độ dài khối. Dùng",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        33,
+        330,
+        546,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng độ dài khối lớn hơn 7 byte. So sánh",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        32,
+        360,
+        540,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai phần dư và kiểm từng tệp có chia hết",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        33,
+        389,
+        547,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "theo quy ước đó.",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        31,
+        420,
+        240,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chia khối → Lấy",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        30,
+        466,
+        512,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phần dư → Đối chiếu.",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        33,
+        497,
+        294,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kịch bản",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        134,
+        706,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dư tệp 1",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        903,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dư tệp 2",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1120,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        831,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        173,
+        1048,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        831,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        211,
+        1048,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        831,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        249,
+        1048,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 615,
+      "baseline_y": 316,
+      "bbox": [
+        617,
+        297,
+        855,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Điều kiện là dư₁ ",
+      "x": 615,
+      "baseline_y": 357,
+      "bbox": [
+        615,
+        337,
+        811,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " dư₂ = 0 sau khi phân khối.",
+      "x": 847,
+      "baseline_y": 357,
+      "bbox": [
+        856,
+        337,
+        1184,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Chọn kích thước khối 16 byte và tìm một cặp kích",
+      "x": 615,
+      "baseline_y": 404,
+      "bbox": [
+        616,
+        384,
+        1235,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thước cụ thể cho mỗi hàng. Thử tăng một tệp",
+      "x": 615,
+      "baseline_y": 434,
+      "bbox": [
+        615,
+        412,
+        1184,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thêm 16 byte rồi ghi các cột thay đổi. Kết quả",
+      "x": 615,
+      "baseline_y": 464,
+      "bbox": [
+        615,
+        443,
+        1190,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân khối và điều kiện so dư cần ghi thành hai",
+      "x": 615,
+      "baseline_y": 494,
+      "bbox": [
+        617,
+        474,
+        1199,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mục để có thể rà độc lập.",
+      "x": 615,
+      "baseline_y": 524,
+      "bbox": [
+        617,
+        503,
+        932,
+        529
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5231065538194445,
+    "coverage_70_80": false,
+    "M_pixels": 141,
+    "R_pixels": 1290,
+    "visible_word_count": 200,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      405,
+      412
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chia khối",
+      "Lấy phần dư",
+      "Đối chiếu"
+    ],
+    "table": {
+      "headers": [
+        "Kịch bản",
+        "Dư tệp 1",
+        "Dư tệp 2"
+      ],
+      "rows": [
+        [
+          "A",
+          "7",
+          "7"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "7",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Mỗi phần dư là số byte còn lại sau khi chia kích thước một tệp cho độ dài khối. Dùng cùng độ dài khối lớn hơn 7 byte. So sánh hai phần dư và kiểm từng tệp có chia hết theo quy ước đó.",
+    "detail": "Chọn kích thước khối 16 byte và tìm một cặp kích thước cụ thể cho mỗi hàng. Thử tăng một tệp thêm 16 byte rồi ghi các cột thay đổi. Kết quả phân khối và điều kiện so dư cần ghi thành hai mục để có thể rà độc lập.",
+    "intro": "Số byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn.",
+    "figure": "mapping",
+    "concept": "Dùng phần dư (7,7), (0,0), (7,0). Xác định sự khác nhau giữa chia hết và cùng phần dư.",
+    "task": "Điều kiện là dư₁ {target} dư₂ = 0 sau khi phân khối.",
+    "practice": "Trình bày thứ tự kiểm: Chia khối → Lấy phần dư → Đối chiếu."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "2f7dae89821d3e46495b3c215d7582722d51ff3933b0018fdba30826384a4f0b",
+    "v1.png": "fbcfa5d9b34387b2886e9fb8f7590f328982c72751b48b1dc3cdfc1ded63e401",
+    "R.png": "6733952b1d35ba6af9d84d3db1174062b3a05c40a7b92ce7d93d752da0fc3c22",
+    "M.png": "bab9963a830c552f6abe2ead1e00b6a84c63802873c473f03a6ccf53c8b8a35e",
+    "common_canvas.png": "12d460f57b85c6a00b9d280cc7ef7b3f8347cb2e30eae755da655951a3be63ce",
+    "target_alpha_v0.png": "01045caa249c63bbbde6ef8ac3cc984358285e293b328fa2c30d3344ee499d0d",
+    "target_alpha_v1.png": "c6b879ec7a45568565fc5591845ca9ec7662127b4d6efd6c2589828d87b50a0f",
+    "transcript_v0.txt": "8ea59a14b5e3b3962f3902a8acd8ff99805076679ec15987c679ffa248d2a23f",
+    "transcript_v1.txt": "5e20c9e6f947c7ae281541e6cfcb23b5940f30dd9e79ba1c7c7188be4297a40c"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F060",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    640,
+    155,
+    1024,
+    539
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

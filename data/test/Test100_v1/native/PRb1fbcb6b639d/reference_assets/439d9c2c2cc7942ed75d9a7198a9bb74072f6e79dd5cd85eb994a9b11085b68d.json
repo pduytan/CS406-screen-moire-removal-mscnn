@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "title = \"local {target} remote\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 14,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "ed47d965eff8c587133ccabf5d746869dbbc40e82ada6334f87479cd8e3cfe46"
+    },
+    "content": {
+      "intro": "Công cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng.",
+      "task": "title = \"local {target} remote\"",
+      "analysis": "Tính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung.",
+      "data": [
+        [
+          "Thư mục 7",
+          "32",
+          "35"
+        ],
+        [
+          "Thư mục 8",
+          "84",
+          "84"
+        ],
+        [
+          "Thư mục 9",
+          "62",
+          "50"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-083",
+    "reservation_id": "TEST-083",
+    "source_line": 83,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F083",
+    "source_content_id": "cs406-test100-v1:C083",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "title = \"local {target} remote\"",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "code_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Thông báo đối chiếu hai số tệp đã đồng bộ hóa",
+      "Công cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng.",
+      "title = \"local {target} remote\"",
+      "Tính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung.",
+      "Thư mục 7, 32, 35",
+      "Thư mục 8, 84, 84",
+      "Thư mục 9, 62, 50"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa\nCông cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng.\ntitle = \"local - remote\"\nTính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung.\nThư mục 7, 32, 35\nThư mục 8, 84, 84\nThư mục 9, 62, 50",
+      "v1": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa\nCông cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng.\ntitle = \"local = remote\"\nTính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung.\nThư mục 7, 32, 35\nThư mục 8, 84, 84\nThư mục 9, 62, 50"
+    },
+    "source_review": {
+      "pair_id": "TEST-083",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để diễn giải bộ đếm tệp đồng bộ hóa trên thông báo. Đã đối chiếu với P153 (Đối chiếu hai số lỗi dấu), VAL-036 (So số trang của hai bản tài liệu sau ghép), TEST-091 (Đối chiếu hai số nghịch thế trong trò xếp thẻ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P153",
+          "score": 0.036447,
+          "title": "Đối chiếu hai số lỗi dấu",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+        },
+        "val": {
+          "pair_id": "VAL-036",
+          "score": 0.039565,
+          "title": "So số trang của hai bản tài liệu sau ghép",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+        },
+        "test": {
+          "pair_id": "TEST-091",
+          "score": 0.05631,
+          "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+          "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P153",
+            "score": 0.036447,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P139",
+            "score": 0.032952,
+            "title": "Đối chiếu số lần thử mạng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số lần thử mạng Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian. Gom báo lỗi Tách worker Kiểm quan hệ Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc. Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ. Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa "
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.030463,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-036",
+            "score": 0.039565,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.036991,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-020",
+            "score": 0.035453,
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Cấu hình phí dung lượng lưu nhật ký Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 2 GB Nhật ký đọc L2 3 GB Nhật ký ghi L3 3 GB Nhật ký dò Đoạn cấu hình unit_cost = {target} Việc cần làm Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng. Đối chiếu phép đo hoặc bản"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-091",
+            "score": 0.05631,
+            "title": "Đối chiếu hai số nghịch thế trong trò xếp thẻ",
+            "text_preview": "Đối chiếu hai số nghịch thế trong trò xếp thẻ Một nghịch thế là cặp thẻ đứng sai thứ tự tăng. Sổ ghi hai tổng sau hai lượt đổi chỗ khác nhau. Xét tổng nghịch thế I_1 {target} I_2. Tính hoặc kiểm quan hệ theo ký hiệu. Thử tìm hai thứ tự có cùng số nghịch thế nhưng khác thẻ đứng đầu. A, 5, 3 B, 4, 4 C, 2, 6"
+          },
+          {
+            "pair_id": "TEST-077",
+            "score": 0.044044,
+            "title": "Kiểm hai số người đổi chỗ trong bàn tròn",
+            "text_preview": "Kiểm hai số người đổi chỗ trong bàn tròn Sổ chỗ ngồi có đánh số ghế. Sau mỗi trò, một số người đổi ghế; mã người giữ nguyên. Dòng kiểm là m_A {target} m_B. Tính hoặc đối chiếu hai tổng rồi thử lập danh sách vị trí thay đổi. Tổng bằng nhau vẫn có thể do những người khác nhau. A, 9, 8 B, 6, 6 C, 4, 7"
+          },
+          {
+            "pair_id": "TEST-088",
+            "score": 0.038523,
+            "title": "So số nút trắng trong mẫu chấm đối xứng",
+            "text_preview": "So số nút trắng trong mẫu chấm đối xứng Hình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên. Ghi biểu thức w_L {target} w_R. Xét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng. A, 15, 18 B, 24, 24 C, 31, 26"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 14,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "ed47d965eff8c587133ccabf5d746869dbbc40e82ada6334f87479cd8e3cfe46"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      25,
+      205,
+      409,
+      589
+    ],
+    "roi_bbox": [
+      201,
+      384,
+      234,
+      411
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      179,
+      209,
+      206
+    ],
+    "coverage": 0.3347884114583333,
+    "target_anchor": {
+      "x": 210,
+      "baseline_y": 407,
+      "align": "left"
+    },
+    "inputs_sha256": "ed47d965eff8c587133ccabf5d746869dbbc40e82ada6334f87479cd8e3cfe46"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nThông báo đối chiếu hai số tệp đã đồng bộ hóa\nCông cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nThư mục 7\n32\n35\nThư mục 8\n84\n84\nThư mục 9\n62\n50\nViệc cần làm\nTính hoặc kiểm quan hệ ở ba thư mục. Số\nbằng nhau cần được kiểm qua ID nếu muốn\nkhẳng định cùng nội dung.\nĐoạn cấu hình\ntitle = \"local {target} remote\"\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      25,
+      205,
+      409,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        795,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Công cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1159,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thư mục 7",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        682,
+        249,
+        788,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "32",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        868,
+        249,
+        891,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "35",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1075,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thư mục 8",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        682,
+        287,
+        788,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "84",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        287,
+        892,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "84",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        287,
+        1076,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thư mục 9",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        682,
+        325,
+        788,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "62",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        325,
+        891,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "50",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        325,
+        1076,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc kiểm quan hệ ở ba thư mục. Số",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        44,
+        203,
+        581,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bằng nhau cần được kiểm qua ID nếu muốn",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        47,
+        237,
+        608,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khẳng định cùng nội dung.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        271,
+        387,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        202,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "title = \"local ",
+      "x": 45,
+      "baseline_y": 407,
+      "bbox": [
+        46,
+        393,
+        198,
+        407
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " remote\"",
+      "x": 226,
+      "baseline_y": 407,
+      "bbox": [
+        238,
+        394,
+        311,
+        407
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    }
+  ]
+}

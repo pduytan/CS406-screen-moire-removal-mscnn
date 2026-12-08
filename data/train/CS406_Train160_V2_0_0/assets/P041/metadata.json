@@ -1,0 +1,674 @@
+{
+  "pair_id": "P041",
+  "target_values": [
+    "nghỉ",
+    "nghĩ"
+  ],
+  "target_anchor": {
+    "x": 922,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      923,
+      335,
+      966,
+      355
+    ],
+    [
+      923,
+      335,
+      967,
+      355
+    ]
+  ],
+  "allowed_target_bbox": [
+    923,
+    335,
+    967,
+    355
+  ],
+  "roi_bbox": [
+    913,
+    325,
+    977,
+    365
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nBản ghi chú âm thanh phổ\nNhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ.\nNghe\nĐặt mốc\nLưu nhãn\nChỉ rõ trường nào thay đổi khi kéo mốc thời\ngian và trường nào vẫn giữ nguyên.\nMỗi chú thích có mã riêng, một vị trí thời\ngian và nhãn do người nghe nhập. Khi kéo\nmốc, lưu vị trí mới và giữ khóa chú thích để\ncó thể tìm lại lịch sử. Nếu vùng là một\nđoạn, lưu hai đầu thay vì dùng một mốc\nduy nhất.\nTrình bày thứ tự kiểm: Nghe → Đặt mốc →\nLưu nhãn.\nBản ghi\nMốc (s)\nGhi chú\nT01\n0.80\nTiếng cửa\nT02\n1.25\nĐoạn ngắt\nT03\n2.10\nTiếng nền\nDữ kiện cần phân tích\nMục đánh dấu có nhãn “{target}”.\nMở bảng chú thích cạnh phổ và đối chiếu trục\nngang với đơn vị giây. Thử đưa T02 sang thời\nđiểm giữa T01 và T03 rồi mở lại. Kiểm dữ liệu phổ,\nthứ tự hiển thị và nhãn của T02 theo ba bước độc\nlập. Ghi thứ tự mới nếu hai mục có cùng thời gian.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1057,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        54,
+        157,
+        575,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        233,
+        571,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        309,
+        576,
+        486
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        507,
+        553,
+        558
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        617,
+        297,
+        986,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        377,
+        1243,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Bản ghi chú âm thanh phổ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        487,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1057,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nghe",
+      "x": 58,
+      "baseline_y": 194,
+      "bbox": [
+        59,
+        180,
+        104,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đặt mốc",
+      "x": 270,
+      "baseline_y": 194,
+      "bbox": [
+        270,
+        179,
+        346,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu nhãn",
+      "x": 494,
+      "baseline_y": 194,
+      "bbox": [
+        495,
+        180,
+        575,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chỉ rõ trường nào thay đổi khi kéo mốc thời",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        32,
+        233,
+        571,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "gian và trường nào vẫn giữ nguyên.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        262,
+        477,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mỗi chú thích có mã riêng, một vị trí thời",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        33,
+        309,
+        540,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "gian và nhãn do người nghe nhập. Khi kéo",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        32,
+        341,
+        559,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mốc, lưu vị trí mới và giữ khóa chú thích để",
+      "x": 31,
+      "baseline_y": 391,
+      "bbox": [
+        33,
+        370,
+        576,
+        396
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có thể tìm lại lịch sử. Nếu vùng là một",
+      "x": 31,
+      "baseline_y": 421,
+      "bbox": [
+        32,
+        400,
+        508,
+        426
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoạn, lưu hai đầu thay vì dùng một mốc",
+      "x": 31,
+      "baseline_y": 451,
+      "bbox": [
+        32,
+        431,
+        532,
+        456
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "duy nhất.",
+      "x": 31,
+      "baseline_y": 481,
+      "bbox": [
+        32,
+        461,
+        149,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Nghe → Đặt mốc →",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        30,
+        507,
+        553,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Lưu nhãn.",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        33,
+        539,
+        154,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bản ghi",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        134,
+        696,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc (s)",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        133,
+        890,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1112,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T01",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        620,
+        173,
+        657,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.80",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        863,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tiếng cửa",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1035,
+        171,
+        1133,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T02",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        620,
+        211,
+        657,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1.25",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        821,
+        211,
+        862,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn ngắt",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1036,
+        208,
+        1141,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T03",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        620,
+        249,
+        658,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2.10",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        863,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tiếng nền",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1035,
+        247,
+        1134,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 615,
+      "baseline_y": 316,
+      "bbox": [
+        617,
+        297,
+        855,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mục đánh dấu có nhãn “",
+      "x": 615,
+      "baseline_y": 351,
+      "bbox": [
+        617,
+        331,
+        920,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 967,
+      "baseline_y": 351,
+      "bbox": [
+        969,
+        333,
+        986,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mở bảng chú thích cạnh phổ và đối chiếu trục",
+      "x": 615,
+      "baseline_y": 398,
+      "bbox": [
+        617,
+        377,
+        1189,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngang với đơn vị giây. Thử đưa T02 sang thời",
+      "x": 615,
+      "baseline_y": 428,
+      "bbox": [
+        617,
+        408,
+        1180,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm giữa T01 và T03 rồi mở lại. Kiểm dữ liệu phổ,",
+      "x": 615,
+      "baseline_y": 458,
+      "bbox": [
+        616,
+        437,
+        1243,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thứ tự hiển thị và nhãn của T02 theo ba bước độc",
+      "x": 615,
+      "baseline_y": 488,
+      "bbox": [
+        615,
+        467,
+        1235,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lập. Ghi thứ tự mới nếu hai mục có cùng thời gian.",
+      "x": 615,
+      "baseline_y": 518,
+      "bbox": [
+        617,
+        498,
+        1243,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5259006076388889,
+    "coverage_70_80": false,
+    "M_pixels": 21,
+    "R_pixels": 2560,
+    "visible_word_count": 206,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      446,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Nghe",
+      "Đặt mốc",
+      "Lưu nhãn"
+    ],
+    "table": {
+      "headers": [
+        "Bản ghi",
+        "Mốc (s)",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "T01",
+          "0.80",
+          "Tiếng cửa"
+        ],
+        [
+          "T02",
+          "1.25",
+          "Đoạn ngắt"
+        ],
+        [
+          "T03",
+          "2.10",
+          "Tiếng nền"
+        ]
+      ]
+    },
+    "analysis": "Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đoạn, lưu hai đầu thay vì dùng một mốc duy nhất.",
+    "detail": "Mở bảng chú thích cạnh phổ và đối chiếu trục ngang với đơn vị giây. Thử đưa T02 sang thời điểm giữa T01 và T03 rồi mở lại. Kiểm dữ liệu phổ, thứ tự hiển thị và nhãn của T02 theo ba bước độc lập. Ghi thứ tự mới nếu hai mục có cùng thời gian.",
+    "intro": "Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ.",
+    "figure": "sequence",
+    "concept": "Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên.",
+    "task": "Mục đánh dấu có nhãn “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Nghe → Đặt mốc → Lưu nhãn."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "63716ffe274155c4aefae73d4c82b43eb1901f074b12d0f76c286e3d0c1ade9b",
+    "v1.png": "f769566a23562b82948c92ba2285cbe39fce5469557b2e85fca76d64915ce789",
+    "R.png": "bf428ec5bfb6875d211b491d5ecc5059f68cdba020f9a56091314396ce3819a6",
+    "M.png": "1881fc3d5660974089a080b2c43e500f80cd2641d697720ca7b0049b88f452c0",
+    "common_canvas.png": "114cefa72b6b8dc321e90d7b90267496fcdf7e8a583ef18b69100be94f0d9c00",
+    "target_alpha_v0.png": "5f1808fba3a04ffbd7b03160914cef4daacee34b58c382f610a6b498b0d8135a",
+    "target_alpha_v1.png": "601dd56faa89e704bb9dcddd14ae278f66831fd5dc01e8d68e5ced78c96a036f",
+    "transcript_v0.txt": "d40e8efd4ee859da1ed0507355825867ddfb4042d4f27efbc91c39c371b947d2",
+    "transcript_v1.txt": "4ef0604beed3fc72e07e57fbdd3b1718b9983ae9a51c22ceb5614647bad0a701"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F041",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    753,
+    153,
+    1137,
+    537
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Chọn lớp học theo trung điểm đoạn điểm",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Chọn lớp nếu trung điểm m {target} 52.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "Tính m theo bảng, so theo ký hiệu và chỉ ra lớp nằm đúng mốc. Giữ cả hai đầu dải trong báo cáo.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 1,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "6a025c07a73bcabdc8a3f61792f8d203ed0c5b918782f8f3c6b344cd52229e06"
+    },
+    "content": {
+      "intro": "Báo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải.",
+      "task": "Chọn lớp nếu trung điểm m {target} 52.",
+      "analysis": "Tính m theo bảng, so theo ký hiệu và chỉ ra lớp nằm đúng mốc. Giữ cả hai đầu dải trong báo cáo.",
+      "data": [
+        [
+          "A",
+          "40",
+          "60"
+        ],
+        [
+          "B",
+          "44",
+          "60"
+        ],
+        [
+          "C",
+          "50",
+          "58"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-068",
+    "reservation_id": "TEST-068",
+    "source_line": 68,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F068",
+    "source_content_id": "cs406-test100-v1:C068",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Chọn lớp nếu trung điểm m {target} 52.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "table_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn lớp học theo trung điểm đoạn điểm",
+      "Báo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải.",
+      "Chọn lớp nếu trung điểm m {target} 52.",
+      "Tính m theo bảng, so theo ký hiệu và chỉ ra lớp nằm đúng mốc. Giữ cả hai đầu dải trong báo cáo.",
+      "A, 40, 60",
+      "B, 44, 60",
+      "C, 50, 58"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn lớp học theo trung điểm đoạn điểm\nBáo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải.\nChọn lớp nếu trung điểm m > 52.\nTính m theo bảng, so theo ký hiệu và chỉ ra lớp nằm đúng mốc. Giữ cả hai đầu dải trong báo cáo.\nA, 40, 60\nB, 44, 60\nC, 50, 58",
+      "v1": "Chọn lớp học theo trung điểm đoạn điểm\nBáo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải.\nChọn lớp nếu trung điểm m ≥ 52.\nTính m theo bảng, so theo ký hiệu và chỉ ra lớp nằm đúng mốc. Giữ cả hai đầu dải trong báo cáo.\nA, 40, 60\nB, 44, 60\nC, 50, 58"
+    },
+    "source_review": {
+      "pair_id": "TEST-068",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để dùng trung điểm khoảng điểm để chọn lớp. Đã đối chiếu với P106 (So dịch chuyển hai đầu đo), VAL-022 (Bảng tuổi của các thư được xử lý trong ngày), TEST-090 (Biểu thức so hai tổng đầu mục trong mục lục).",
+      "nearest": {
+        "train": {
+          "pair_id": "P106",
+          "score": 0.034497,
+          "title": "So dịch chuyển hai đầu đo",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So dịch chuyển hai đầu đo Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí ngoài gốc. Chọn mốc Đọc hai đầu So chuyển vị Cả hai đầu đo dùng cùng gốc và chiều dương. Độ dịch chung có thể khác không trong khi hiệu bằng không. Ghi các số đọc trước rồi mới đánh giá biểu thức để thấy mỗi đầu đã di chuyển bao nhiêu. Vẽ một cơ cấu trong đó "
+        },
+        "val": {
+          "pair_id": "VAL-022",
+          "score": 0.031342,
+          "title": "Bảng tuổi của các thư được xử lý trong ngày",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng tuổi của các thư được xử lý trong ngày Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H01 7 giờ Thư tay H06 8 giờ Bản sao H09 9 giờ Phiếu kèm Việc cần làm Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu. Ô cần đọc Tuổi thư a"
+        },
+        "test": {
+          "pair_id": "TEST-090",
+          "score": 0.03803,
+          "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+          "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P106",
+            "score": 0.034497,
+            "title": "So dịch chuyển hai đầu đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So dịch chuyển hai đầu đo Dịch chuyển gắn với cùng gốc và chiều dương trong thử nghiệm. Hiệu bằng không có thể xuất hiện ở vị trí ngoài gốc. Chọn mốc Đọc hai đầu So chuyển vị Cả hai đầu đo dùng cùng gốc và chiều dương. Độ dịch chung có thể khác không trong khi hiệu bằng không. Ghi các số đọc trước rồi mới đánh giá biểu thức để thấy mỗi đầu đã di chuyển bao nhiêu. Vẽ một cơ cấu trong đó "
+          },
+          {
+            "pair_id": "P082",
+            "score": 0.03321,
+            "title": "Khoảng cách lấy mẫu theo trục",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khoảng cách lấy mẫu theo trục Các mẫu rời rạc giữ thứ tự không gian nhưng không giữ được dao động nhỏ hơn khả năng phân giải. Chọn đoạn Đặt điểm mẫu So cấu trúc Tính số khoảng lấy mẫu trên đoạn dài 80 mm và chỉ ra ảnh hưởng lên việc quan sát cấu trúc tuần hoàn. Chia chiều dài đoạn cho bước để đếm số khoảng. Nếu lấy cả hai đầu đoạn và bước chia hết, số điểm mẫu nhiều hơn số khoảng đúng m"
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.032929,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-022",
+            "score": 0.031342,
+            "title": "Bảng tuổi của các thư được xử lý trong ngày",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng tuổi của các thư được xử lý trong ngày Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H01 7 giờ Thư tay H06 8 giờ Bản sao H09 9 giờ Phiếu kèm Việc cần làm Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu. Ô cần đọc Tuổi thư a"
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.030364,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.03,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-090",
+            "score": 0.03803,
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+          },
+          {
+            "pair_id": "TEST-062",
+            "score": 0.037808,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.036145,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 1,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "6a025c07a73bcabdc8a3f61792f8d203ed0c5b918782f8f3c6b344cd52229e06"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      801,
+      33,
+      1185,
+      417
+    ],
+    "roi_bbox": [
+      974,
+      208,
+      1012,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.33656901041666665,
+    "target_anchor": {
+      "x": 982,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "inputs_sha256": "6a025c07a73bcabdc8a3f61792f8d203ed0c5b918782f8f3c6b344cd52229e06"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nChọn lớp học theo trung điểm đoạn điểm\nBáo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n40\n60\nB\n44\n60\nC\n50\n58\nÔ cần đọc\nChọn lớp nếu trung điểm m {target} 52.\nViệc cần làm\nTính m theo bảng, so theo ký hiệu và chỉ ra\nlớp nằm đúng mốc. Giữ cả hai đầu dải trong\nbáo cáo.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      801,
+      33,
+      1185,
+      417
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn lớp học theo trung điểm đoạn điểm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        699,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Báo cáo dùng đầu thấp và đầu cao của dải điểm để lấy trung điểm, mỗi lớp có một dải.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1098,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        235,
+        249,
+        260,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "60",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        249,
+        444,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "44",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        235,
+        287,
+        260,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "60",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        287,
+        444,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "50",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        325,
+        260,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "58",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        325,
+        444,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        632,
+        176,
+        739,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn lớp nếu trung điểm m ",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        632,
+        212,
+        973,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 52.",
+      "x": 1004,
+      "baseline_y": 233,
+      "bbox": [
+        1013,
+        215,
+        1050,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính m theo bảng, so theo ký hiệu và chỉ ra",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        630,
+        309,
+        1189,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lớp nằm đúng mốc. Giữ cả hai đầu dải trong",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        633,
+        342,
+        1198,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "báo cáo.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        633,
+        379,
+        740,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

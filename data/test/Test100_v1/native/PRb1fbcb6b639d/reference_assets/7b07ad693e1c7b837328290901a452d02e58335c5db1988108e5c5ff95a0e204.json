@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Hệ số dịch con trỏ theo vòng núm mã hóa",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "gain = {target}",
+    "target_values": [
+      "8.76",
+      "876"
+    ],
+    "learning_goal": "Tính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 15,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "e1f7d6fb7c0183bb42c13e0c76cc0dc21495e713f6a6b1a9d9c1723d7ce1bea6"
+    },
+    "content": {
+      "intro": "Bộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt đầu tại x = 100 trên dải rộng 2048 pixel.",
+      "task": "gain = {target}",
+      "analysis": "Tính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy.",
+      "data": [
+        [
+          "A",
+          "0,25 vòng",
+          "Xoay chậm"
+        ],
+        [
+          "B",
+          "1 vòng",
+          "Đủ một vòng"
+        ],
+        [
+          "C",
+          "2 vòng",
+          "Lặp lại"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-049",
+    "reservation_id": "TEST-049",
+    "source_line": 49,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F049",
+    "source_content_id": "cs406-test100-v1:C049",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "gain = {target}",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Hệ số dịch con trỏ theo vòng núm mã hóa",
+      "Bộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt đầu tại x = 100 trên dải rộng 2048 pixel.",
+      "gain = {target}",
+      "Tính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy.",
+      "A, 0,25 vòng, Xoay chậm",
+      "B, 1 vòng, Đủ một vòng",
+      "C, 2 vòng, Lặp lại"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Hệ số dịch con trỏ theo vòng núm mã hóa\nBộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt đầu tại x = 100 trên dải rộng 2048 pixel.\ngain = 8.76\nTính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy.\nA, 0,25 vòng, Xoay chậm\nB, 1 vòng, Đủ một vòng\nC, 2 vòng, Lặp lại",
+      "v1": "Hệ số dịch con trỏ theo vòng núm mã hóa\nBộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt đầu tại x = 100 trên dải rộng 2048 pixel.\ngain = 876\nTính vị trí thực cho từng lượt, sau đó mới làm tròn khi vẽ. Giữ phần lẻ giữa các lượt để kiểm sai số tích lũy.\nA, 0,25 vòng, Xoay chậm\nB, 1 vòng, Đủ một vòng\nC, 2 vòng, Lặp lại"
+    },
+    "source_review": {
+      "pair_id": "TEST-049",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính độ dịch con trỏ theo số vòng núm mã hóa và sai số làm tròn. Đã đối chiếu với P140 (Đối chiếu vị trí hai con trỏ), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-026 (Chu vi mỗi vòng trong biểu đồ cọc đánh số). Đã thay bài tính phí theo độ dài sau khi đọc VAL-020. Bản hiện tại mô phỏng vị trí con trỏ từ số vòng núm và theo dõi phần lẻ tích lũy.",
+      "nearest": {
+        "train": {
+          "pair_id": "P140",
+          "score": 0.034204,
+          "title": "Đối chiếu vị trí hai con trỏ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+        },
+        "val": {
+          "pair_id": "VAL-017",
+          "score": 0.044842,
+          "title": "Chu kỳ bánh quay chụp stroboscope",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+        },
+        "test": {
+          "pair_id": "TEST-026",
+          "score": 0.034687,
+          "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+          "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P140",
+            "score": 0.034204,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P052",
+            "score": 0.033424,
+            "title": "Kiểm cặp nghiệm trên hệ tọa độ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kiểm cặp nghiệm trên hệ tọa độ Một điều kiện có thể chọn đường chéo hoặc chỉ chọn gốc tùy cách đọc dấu. Đặt u,v Xét điểm Ghi tập Vẽ vị trí (0,0), (1,1), (1,0), (−1,−1) và lập bảng tập điểm thỏa dòng điều kiện. Dữ kiện cần phân tích Điều kiện là u {target} v = 0 cho hai tọa độ đã đổi biến. Tên u và v mô tả hệ tọa độ sau khi đổi biến. Hãy dựng hai trục vuông góc, đặt từng điểm theo tọa độ"
+          },
+          {
+            "pair_id": "P129",
+            "score": 0.032887,
+            "title": "Tính diện tích cột histogram",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tính diện tích cột histogram Histogram mật độ được đọc bằng diện tích cột, nên hai cột có cùng chiều cao có thể mang khối lượng khác. A B Sơ đồ quy ước hai cột có cùng diện tích Dữ kiện cần phân tích Độ rộng lớp đang xét là {target} đơn vị. Khi ghép hai lớp kề nhau, diện tích mới phải bằng tổng diện tích hai lớp. Nếu chọn mật độ chung cho lớp hợp nhất, tính từ độ rộng mới và tổng khối l"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "score": 0.044842,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-020",
+            "score": 0.031647,
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Cấu hình phí dung lượng lưu nhật ký Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 2 GB Nhật ký đọc L2 3 GB Nhật ký ghi L3 3 GB Nhật ký dò Đoạn cấu hình unit_cost = {target} Việc cần làm Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng. Đối chiếu phép đo hoặc bản"
+          },
+          {
+            "pair_id": "VAL-027",
+            "score": 0.027978,
+            "title": "Quy tắc lấy mẫu trong bộ phân tích giá vé",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Quy tắc lấy mẫu trong bộ phân tích giá vé Trình phân tích chỉ đưa một mã chuyến vào lượt dò nếu số vé đủ theo cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B S11 11 vé Mã A S12 12 vé Mã B S13 13 vé Mã C Việc cần làm Dòng cấu hình lưu quan hệ dưới dạng văn bản. Diễn giải quy tắc cho các số vé 11, 12 và 13 rồi chọn chỉ số thử. Đoạn cấu hình rule = \"tickets {target} 12\" Đối chiếu phép đo hoặc bản ghi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-026",
+            "score": 0.034687,
+            "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+            "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+          },
+          {
+            "pair_id": "TEST-036",
+            "score": 0.033069,
+            "title": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+            "text_preview": "Độ xê dịch cột số bài trong sổ kho tư liệu Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy. Cột số bài dịch sang trái {target} px. Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải. Gốc, 0 px, Mép trái Gáy, 200 px, Biên an toàn Cột, 620 px, Trước chỉnh"
+          },
+          {
+            "pair_id": "TEST-039",
+            "score": 0.032305,
+            "title": "Tính vị trí dịch tâm vệt huỳnh quang",
+            "text_preview": "Tính vị trí dịch tâm vệt huỳnh quang Hai phép đọc được quy về cùng mốc của băng chuẩn. Hệ đo quy đổi 10 µm cho mỗi vạch trên màn. Vệt giữa dịch {target} µm. Tính số vạch tương đương. Ghi rõ thước đọc có thể cho phần lẻ vạch do nội suy. Gốc, 0 vạch, Mốc đọc Mẫu giữa, Theo đề, Dịch phải Đối chứng, 50 µm, Dịch trái"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 15,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "e1f7d6fb7c0183bb42c13e0c76cc0dc21495e713f6a6b1a9d9c1723d7ce1bea6"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      0,
+      63,
+      384,
+      447
+    ],
+    "roi_bbox": [
+      113,
+      238,
+      179,
+      272
+    ],
+    "roi_xyxy_in_crop": [
+      113,
+      175,
+      179,
+      209
+    ],
+    "coverage": 0.3794997829861111,
+    "target_anchor": {
+      "x": 122,
+      "baseline_y": 262,
+      "align": "left"
+    },
+    "inputs_sha256": "e1f7d6fb7c0183bb42c13e0c76cc0dc21495e713f6a6b1a9d9c1723d7ce1bea6"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nHệ số dịch con trỏ theo vòng núm mã hóa\nBộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt\nđầu tại x = 100 trên dải rộng 2048 pixel.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n0,25 vòng\nXoay chậm\nB\n1 vòng\nĐủ một vòng\nC\n2 vòng\nLặp lại\nĐoạn cấu hình\ngain = {target}\nViệc cần làm\nTính vị trí thực cho từng lượt, sau đó mới\nlàm tròn khi vẽ. Giữ phần lẻ giữa các lượt\nđể kiểm sai số tích lũy.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      63,
+      384,
+      447
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hệ số dịch con trỏ theo vòng núm mã hóa",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        716,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1219,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đầu tại x = 100 trên dải rộng 2048 pixel.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        535,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        651,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0,25 vòng",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        280,
+        922,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xoay chậm",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        280,
+        1137,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        650,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 vòng",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        825,
+        318,
+        890,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đủ một vòng",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1027,
+        318,
+        1155,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        650,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 vòng",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        356,
+        890,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lặp lại",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        356,
+        1091,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        202,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "gain = ",
+      "x": 45,
+      "baseline_y": 262,
+      "bbox": [
+        46,
+        248,
+        110,
+        266
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 313,
+      "bbox": [
+        45,
+        294,
+        184,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính vị trí thực cho từng lượt, sau đó mới",
+      "x": 45,
+      "baseline_y": 349,
+      "bbox": [
+        44,
+        328,
+        565,
+        354
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "làm tròn khi vẽ. Giữ phần lẻ giữa các lượt",
+      "x": 45,
+      "baseline_y": 384,
+      "bbox": [
+        47,
+        363,
+        575,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "để kiểm sai số tích lũy.",
+      "x": 45,
+      "baseline_y": 419,
+      "bbox": [
+        46,
+        397,
+        339,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

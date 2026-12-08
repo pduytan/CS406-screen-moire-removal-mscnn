@@ -1,0 +1,27 @@
+TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT
+Khóa chữ của vùng phiếu đồng thiết kế
+Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều
+hàng để nối bản góp ý.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+X04
+Nhóm 1
+Lần 1
+X12
+Nhóm 1
+Lần 2
+X16
+Nhóm 2
+Lần 3
+Đọc các mốc trong bảng
+X04
+X12
+X16
+Việc cần làm
+Đọc từ khóa cùng ID vùng và ghi riêng các
+lựa chọn. Khi gộp số liệu, chỉ gộp theo mã
+vùng đã thống nhất.
+Điều kiện hoặc biểu thức
+Từ khóa vùng là “co”.

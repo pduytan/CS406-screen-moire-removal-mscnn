@@ -1,0 +1,684 @@
+{
+  "pair_id": "P112",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 455,
+    "baseline_y": 363,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      457,
+      343,
+      472,
+      360
+    ],
+    [
+      457,
+      343,
+      473,
+      363
+    ]
+  ],
+  "allowed_target_bbox": [
+    457,
+    343,
+    473,
+    363
+  ],
+  "roi_bbox": [
+    447,
+    333,
+    483,
+    373
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nCờ độ tin cậy tách dòng OCR\nĐiểm tự tin dùng cho đường tách, không đồng nhất với xác suất nhận đúng chữ trong dòng.\ndef split_score(record):\n    return record['confidence']\nĐọc điểm p\nKiểm mốc\nGiữ đường\nCho p bằng 0.79, 0.80, 0.81. Liệt kê đường giữ\nvà ghi vì sao nên kiểm trường hợp đúng mốc.\nGiữ đường tách nếu điểm tự tin p {target} 0.80.\nDòng điều kiện nằm trong mã giả của bộ lọc\nđường tách. Điểm p cho biết độ tin cậy của đề\nxuất đường tách theo mô hình. Một đường\nđược giữ vẫn cần bước nhận dạng từ hoặc\ndòng phía sau.\nĐường\np\nGhi chú\nL1\n0.79\nDưới mốc\nL2\n0.80\nĐúng mốc\nL3\n0.81\nTrên mốc\nTrình bày thứ tự kiểm: Đọc điểm p → Kiểm mốc\n→ Giữ đường.\nDùng bảng để kiểm quyết định ở đúng 0.80 rồi\nchọn ít nhất một ví dụ ở hai phía mốc. Nếu p\nđược hiển thị sau làm tròn, dùng giá trị gốc để\nđánh giá điều kiện và ghi rõ số trên màn hình\ncó thể khác.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        1039,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        368,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        191,
+        626,
+        228
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        259,
+        616,
+        315
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        342,
+        544,
+        368
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        389,
+        611,
+        535
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        296,
+        1242,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        373,
+        1240,
+        514
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Cờ độ tin cậy tách dòng OCR",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        42,
+        525,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Điểm tự tin dùng cho đường tách, không đồng nhất với xác suất nhận đúng chữ trong dòng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1039,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def split_score(record):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        291,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return record['confidence']",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        368,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc điểm p",
+      "x": 35,
+      "baseline_y": 216,
+      "bbox": [
+        35,
+        201,
+        138,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm mốc",
+      "x": 245,
+      "baseline_y": 216,
+      "bbox": [
+        246,
+        201,
+        335,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giữ đường",
+      "x": 455,
+      "baseline_y": 216,
+      "bbox": [
+        456,
+        202,
+        545,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cho p bằng 0.79, 0.80, 0.81. Liệt kê đường giữ",
+      "x": 31,
+      "baseline_y": 280,
+      "bbox": [
+        32,
+        259,
+        616,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và ghi vì sao nên kiểm trường hợp đúng mốc.",
+      "x": 31,
+      "baseline_y": 310,
+      "bbox": [
+        31,
+        289,
+        597,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giữ đường tách nếu điểm tự tin p ",
+      "x": 31,
+      "baseline_y": 363,
+      "bbox": [
+        32,
+        342,
+        446,
+        368
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 0.80.",
+      "x": 474,
+      "baseline_y": 363,
+      "bbox": [
+        483,
+        345,
+        544,
+        363
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dòng điều kiện nằm trong mã giả của bộ lọc",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        33,
+        389,
+        585,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đường tách. Điểm p cho biết độ tin cậy của đề",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        32,
+        419,
+        611,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xuất đường tách theo mô hình. Một đường",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        31,
+        450,
+        559,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được giữ vẫn cần bước nhận dạng từ hoặc",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        32,
+        478,
+        558,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng phía sau.",
+      "x": 31,
+      "baseline_y": 530,
+      "bbox": [
+        32,
+        510,
+        214,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đường",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        661,
+        134,
+        726,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "p",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        139,
+        859,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1127,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L1",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        662,
+        173,
+        683,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.79",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        891,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dưới mốc",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        171,
+        1144,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L2",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        683,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.80",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        891,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1051,
+        209,
+        1153,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "L3",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        684,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.81",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        890,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trên mốc",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        247,
+        1143,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc điểm p → Kiểm mốc",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        296,
+        1242,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Giữ đường.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        656,
+        327,
+        819,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng bảng để kiểm quyết định ở đúng 0.80 rồi",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        657,
+        373,
+        1240,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chọn ít nhất một ví dụ ở hai phía mốc. Nếu p",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        656,
+        404,
+        1214,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được hiển thị sau làm tròn, dùng giá trị gốc để",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        433,
+        1238,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đánh giá điều kiện và ghi rõ số trên màn hình",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        656,
+        464,
+        1223,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có thể khác.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        656,
+        493,
+        806,
+        514
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5116905381944444,
+    "coverage_70_80": false,
+    "M_pixels": 134,
+    "R_pixels": 1440,
+    "visible_word_count": 194,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      418,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc điểm p",
+      "Kiểm mốc",
+      "Giữ đường"
+    ],
+    "table": {
+      "headers": [
+        "Đường",
+        "p",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "L1",
+          "0.79",
+          "Dưới mốc"
+        ],
+        [
+          "L2",
+          "0.80",
+          "Đúng mốc"
+        ],
+        [
+          "L3",
+          "0.81",
+          "Trên mốc"
+        ]
+      ]
+    },
+    "analysis": "Dòng điều kiện nằm trong mã giả của bộ lọc đường tách. Điểm p cho biết độ tin cậy của đề xuất đường tách theo mô hình. Một đường được giữ vẫn cần bước nhận dạng từ hoặc dòng phía sau.",
+    "detail": "Dùng bảng để kiểm quyết định ở đúng 0.80 rồi chọn ít nhất một ví dụ ở hai phía mốc. Nếu p được hiển thị sau làm tròn, dùng giá trị gốc để đánh giá điều kiện và ghi rõ số trên màn hình có thể khác.",
+    "intro": "Điểm tự tin dùng cho đường tách, không đồng nhất với xác suất nhận đúng chữ trong dòng.",
+    "figure": "mapping",
+    "concept": "Cho p bằng 0.79, 0.80, 0.81. Liệt kê đường giữ và ghi vì sao nên kiểm trường hợp đúng mốc.",
+    "task": "Giữ đường tách nếu điểm tự tin p {target} 0.80.",
+    "practice": "Trình bày thứ tự kiểm: Đọc điểm p → Kiểm mốc → Giữ đường.",
+    "code": "def split_score(record):\n    return record['confidence']\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "e50df7d2a7920d69db6186717d8e7a896c7b691fe6b3dcee6cd2a979a85a044b",
+    "v1.png": "41d5e9f994887f80a07be970da65aa987491c969036e4af9e94f8a738aca9464",
+    "R.png": "c1b4d516be0e0b78f7c08922c2704e57c302bd45f3934211f5cc8cb98c07a27a",
+    "M.png": "e4c63d3169f115757162e41e639d047e17a8c965e13aca4d1be50fa0126b712c",
+    "common_canvas.png": "2b3e3bc5eb4b9fe62a1e2aa71a1373733fd3c7b4cee9c9fef44dbb73acb14e2e",
+    "target_alpha_v0.png": "e0f848b3bc4826d0aee07a70e28529341c74de6321a239d833d6d79c6cf9e651",
+    "target_alpha_v1.png": "5e46f91fbfe7ec7db96b4c6c0c7a00d8062c5948741ca294c33ee8d7fe314ddd",
+    "transcript_v0.txt": "4cf0387ab7e5f06fee40f2f5f24fa84d531557249d59fae6324f6abd799736b7",
+    "transcript_v1.txt": "fa233e0297d13e200eb263e5e00d4c517050de282cc027007d0df500c4aa8b27"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F112",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    273,
+    161,
+    657,
+    545
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

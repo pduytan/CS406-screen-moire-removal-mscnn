@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Mô men quán tính của bánh gỗ đối chứng",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Trị số J trong sổ là {target} g·cm².",
+    "target_values": [
+      "3.14",
+      "314"
+    ],
+    "learning_goal": "Đổi J sang kg·m² rồi tính mô men với gia tốc góc 40 rad/s². Giữ đơn vị ở từng bước.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 6,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "02fb337d316329a12c7e0221413d9685af13a6ed8ccf32aabe0aa23176f7c547"
+    },
+    "content": {
+      "intro": "Một bánh mẫu nhận mô men trong thời gian ngắn. Mô men tác dụng và gia tốc góc liên hệ qua mô men quán tính.",
+      "task": "Trị số J trong sổ là {target} g·cm².",
+      "analysis": "Đổi J sang kg·m² rồi tính mô men với gia tốc góc 40 rad/s². Giữ đơn vị ở từng bước.",
+      "data": [
+        [
+          "A",
+          "20 rad/s²",
+          "Mốc đầu"
+        ],
+        [
+          "B",
+          "40 rad/s²",
+          "Đọc chính"
+        ],
+        [
+          "C",
+          "80 rad/s²",
+          "Mốc kiểm"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-027",
+    "reservation_id": "TEST-027",
+    "source_line": 27,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F027",
+    "source_content_id": "cs406-test100-v1:C027",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Trị số J trong sổ là {target} g·cm².",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "math_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Mô men quán tính của bánh gỗ đối chứng",
+      "Một bánh mẫu nhận mô men trong thời gian ngắn. Mô men tác dụng và gia tốc góc liên hệ qua mô men quán tính.",
+      "Trị số J trong sổ là {target} g·cm².",
+      "Đổi J sang kg·m² rồi tính mô men với gia tốc góc 40 rad/s². Giữ đơn vị ở từng bước.",
+      "A, 20 rad/s², Mốc đầu",
+      "B, 40 rad/s², Đọc chính",
+      "C, 80 rad/s², Mốc kiểm"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Mô men quán tính của bánh gỗ đối chứng\nMột bánh mẫu nhận mô men trong thời gian ngắn. Mô men tác dụng và gia tốc góc liên hệ qua mô men quán tính.\nTrị số J trong sổ là 3.14 g·cm².\nĐổi J sang kg·m² rồi tính mô men với gia tốc góc 40 rad/s². Giữ đơn vị ở từng bước.\nA, 20 rad/s², Mốc đầu\nB, 40 rad/s², Đọc chính\nC, 80 rad/s², Mốc kiểm",
+      "v1": "Mô men quán tính của bánh gỗ đối chứng\nMột bánh mẫu nhận mô men trong thời gian ngắn. Mô men tác dụng và gia tốc góc liên hệ qua mô men quán tính.\nTrị số J trong sổ là 314 g·cm².\nĐổi J sang kg·m² rồi tính mô men với gia tốc góc 40 rad/s². Giữ đơn vị ở từng bước.\nA, 20 rad/s², Mốc đầu\nB, 40 rad/s², Đọc chính\nC, 80 rad/s², Mốc kiểm"
+    },
+    "source_review": {
+      "pair_id": "TEST-027",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để dùng mô men quán tính của bánh gỗ trong bài so đối chứng. Đã đối chiếu với P142 (Lưu lượng qua ống đo), VAL-030 (Đưa dòng log đủ thời lượng vào nhật ký kiểm), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "nearest": {
+        "train": {
+          "pair_id": "P142",
+          "score": 0.033873,
+          "title": "Lưu lượng qua ống đo",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lưu lượng qua ống đo Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống. e₁ e₂ x y Dữ kiện cần phân tích Lưu lượng đo được là {target} L/min. Kết quả biểu diễn vận tốc trung bình theo mặt cắt. Tại từng điểm, vận tốc cục bộ có thể khác do hình dạng phân bố dòng. Khi so hai lần đo cần giữ cùng tiết diện và ghi vị trí đồng hồ để tránh trộn số liệu từ các đoạn ố"
+        },
+        "val": {
+          "pair_id": "VAL-030",
+          "score": 0.027901,
+          "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Đưa dòng log đủ thời lượng vào nhật ký kiểm Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 249 ms Tác vụ đọc L2 250 ms Tác vụ ghi L3 251 ms Tác vụ sao Việc cần làm Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại. Đoạn cấu hình rule = \"duration_ms {target} 250\" Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-043",
+          "score": 0.031424,
+          "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+          "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P142",
+            "score": 0.033873,
+            "title": "Lưu lượng qua ống đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lưu lượng qua ống đo Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống. e₁ e₂ x y Dữ kiện cần phân tích Lưu lượng đo được là {target} L/min. Kết quả biểu diễn vận tốc trung bình theo mặt cắt. Tại từng điểm, vận tốc cục bộ có thể khác do hình dạng phân bố dòng. Khi so hai lần đo cần giữ cùng tiết diện và ghi vị trí đồng hồ để tránh trộn số liệu từ các đoạn ố"
+          },
+          {
+            "pair_id": "P159",
+            "score": 0.031491,
+            "title": "Tiêu hao vật tư theo giờ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tiêu hao vật tư theo giờ Suất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời. Đọc suất dùng Nhân số giờ Đổi đơn vị Nhân suất tiêu hao trong đề với 8 giờ. Đổi tồn đầu từ kg sang g trước khi so kết quả. Nếu tồn đầu thấp hơn mức dự kiến, tính số giờ vận hành có thể đáp ứng với giả định suất tiêu hao đều. Suất dùng trung bình có thể thay đổi nếu thiết bị c"
+          },
+          {
+            "pair_id": "P146",
+            "score": 0.029425,
+            "title": "Hai gia tốc trên bệ đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hai gia tốc trên bệ đo Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị. t s(t) Dữ kiện cần phân tích Điều kiện là a₁ {target} a₂ = 0. Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tr"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-030",
+            "score": 0.027901,
+            "title": "Đưa dòng log đủ thời lượng vào nhật ký kiểm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Đưa dòng log đủ thời lượng vào nhật ký kiểm Một cấu hình dòng ngắn xác định tác vụ nào cần giữ trong khung nhật ký chi tiết. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 249 ms Tác vụ đọc L2 250 ms Tác vụ ghi L3 251 ms Tác vụ sao Việc cần làm Giải thích tác vụ 249, 250 và 251 ms theo điều kiện. Chuỗi trong mã là giá trị lưu để bài tập đọc lại. Đoạn cấu hình rule = \"duration_ms {target} 250\" Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-012",
+            "score": 0.02706,
+            "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Suất đặt cọc trong sổ mượn nhạc cụ Chi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một loại nhạc cụ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Đàn gỗ 2 tuần B Sáo 3 tuần C Trống 5 tuần Ô cần đọc {target} nghìn đồng/tuần Việc cần làm Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngà"
+          },
+          {
+            "pair_id": "VAL-015",
+            "score": 0.026861,
+            "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Thiết lập tốc độ đọc bộ dữ liệu âm Một tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 295 kB Mở ngay B 590 kB Mở ngay C 1180 kB Có độ trễ Việc cần làm Ước tính số giây cần cho một khối 590 kilobyte ở tốc độ đã ghi. Tính riêng thời gian đọc dữ liệu và thời gian đợi mở tệp. Đoạn cấu hình rate_kb = {target} Đối chi"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-043",
+            "score": 0.031424,
+            "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+            "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+          },
+          {
+            "pair_id": "TEST-092",
+            "score": 0.028557,
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+          },
+          {
+            "pair_id": "TEST-055",
+            "score": 0.028547,
+            "title": "Giới hạn điện lượng khi nạp bộ tụ mô hình",
+            "text_preview": "Giới hạn điện lượng khi nạp bộ tụ mô hình Một bộ đo ghi tổng điện lượng đi qua từng lần nạp. Mọi phép đo đều dùng cùng chiều quy ước. Dùng chế độ này nếu điện lượng Q {target} 40 µC. Kiểm ba bản ghi rồi ghi nghĩa của mức đúng 40 µC. Đổi đơn vị nếu so với một bảng dùng coulomb. A, 35 µC, Lần một B, 40 µC, Lần hai C, 45 µC, Lần ba"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 6,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "02fb337d316329a12c7e0221413d9685af13a6ed8ccf32aabe0aa23176f7c547"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      114,
+      202,
+      498,
+      586
+    ],
+    "roi_bbox": [
+      268,
+      375,
+      345,
+      414
+    ],
+    "roi_xyxy_in_crop": [
+      154,
+      173,
+      231,
+      212
+    ],
+    "coverage": 0.4464789496527778,
+    "target_anchor": {
+      "x": 277,
+      "baseline_y": 404,
+      "align": "left"
+    },
+    "inputs_sha256": "02fb337d316329a12c7e0221413d9685af13a6ed8ccf32aabe0aa23176f7c547"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nMô men quán tính của bánh gỗ đối chứng\nMột bánh mẫu nhận mô men trong thời gian ngắn. Mô men tác dụng và gia tốc góc liên hệ qua\nmô men quán tính.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n20 rad/s²\nMốc đầu\nB\n40 rad/s²\nĐọc chính\nC\n80 rad/s²\nMốc kiểm\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nĐổi J sang kg·m² rồi tính mô men với gia tốc\ngóc 40 rad/s². Giữ đơn vị ở từng bước.\nĐiều kiện hoặc biểu thức\nTrị số J trong sổ là {target} g·cm².\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      114,
+      202,
+      498,
+      586
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mô men quán tính của bánh gỗ đối chứng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        707,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một bánh mẫu nhận mô men trong thời gian ngắn. Mô men tác dụng và gia tốc góc liên hệ qua",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1191,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "mô men quán tính.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        270,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 rad/s²",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        956,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc đầu",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1133,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40 rad/s²",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        867,
+        319,
+        956,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc chính",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1051,
+        318,
+        1150,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "80 rad/s²",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        357,
+        956,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc kiểm",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        355,
+        1145,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 427,
+      "bbox": [
+        677,
+        408,
+        942,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 709,
+      "baseline_y": 465,
+      "bbox": [
+        709,
+        451,
+        722,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 854,
+      "baseline_y": 531,
+      "bbox": [
+        855,
+        517,
+        866,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 1143,
+      "baseline_y": 554,
+      "bbox": [
+        1144,
+        540,
+        1156,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đổi J sang kg·m² rồi tính mô men với gia tốc",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        45,
+        235,
+        612,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "góc 40 rad/s². Giữ đơn vị ở từng bước.",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        271,
+        533,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        319,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Trị số J trong sổ là ",
+      "x": 45,
+      "baseline_y": 404,
+      "bbox": [
+        44,
+        383,
+        268,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " g·cm².",
+      "x": 336,
+      "baseline_y": 404,
+      "bbox": [
+        345,
+        386,
+        422,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

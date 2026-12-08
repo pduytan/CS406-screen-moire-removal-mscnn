@@ -1,0 +1,661 @@
+{
+  "pair_id": "P135",
+  "target_values": [
+    "vẻ",
+    "vẽ"
+  ],
+  "target_anchor": {
+    "x": 446,
+    "baseline_y": 248,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      446,
+      227,
+      476,
+      248
+    ],
+    [
+      446,
+      228,
+      476,
+      248
+    ]
+  ],
+  "allowed_target_bbox": [
+    446,
+    227,
+    476,
+    248
+  ],
+  "roi_bbox": [
+    436,
+    217,
+    486,
+    258
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSắp xếp khóa hiển thị tiếng Việt\nThứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau.\nNhập chuỗi\nChuẩn hóa\nXếp khóa\nDữ kiện cần phân tích\nNhãn cần đưa vào danh sách là “{target}”.\nVí dụ lưu nguyên nhãn hiển thị cùng với\nkhóa dùng để sắp xếp. Chuẩn hóa NFC\ntrước khi tạo khóa. Ghi cấu hình ngôn ngữ\nvà phiên bản bộ đối chiếu nếu cần tái lập\nchính xác thứ tự trên máy khác.\nTrình bày thứ tự kiểm: Nhập chuỗi → Chuẩn\nhóa → Xếp khóa.\nMục\nTrường lưu\nTrường xếp\nNhãn gốc\nChuỗi đã nhập\nChưa tính\nNhãn NFC\nChuỗi chuẩn hóa\nDữ liệu cho bộ so\nKhóa hiển thị\nKhông ghi đè\nQuy tắc ngôn ngữ\nĐưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và\nghi một phép kiểm tránh làm mất dấu.\nThêm hai nhãn có chung chữ cơ sở và khác dấu\nvào một danh sách kiểm. Đọc lại giá trị từng mục\nsau khi sắp và dùng ID riêng cho mỗi mục. Nếu\ncần tìm gần đúng, tạo chỉ mục phụ cho tìm kiếm\nvà giữ nguyên chuỗi chính trong dữ liệu hiển thị.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        801,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        193,
+        496,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        273,
+        559,
+        419
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        439,
+        574,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        297,
+        1226,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        374,
+        1231,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Sắp xếp khóa hiển thị tiếng Việt",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        39,
+        580,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        801,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhập chuỗi",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        133,
+        134,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chuẩn hóa",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        134,
+        327,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xếp khóa",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        429,
+        134,
+        511,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 212,
+      "bbox": [
+        33,
+        193,
+        271,
+        217
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn cần đưa vào danh sách là “",
+      "x": 31,
+      "baseline_y": 248,
+      "bbox": [
+        33,
+        228,
+        444,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 477,
+      "baseline_y": 248,
+      "bbox": [
+        479,
+        230,
+        496,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ví dụ lưu nguyên nhãn hiển thị cùng với",
+      "x": 31,
+      "baseline_y": 294,
+      "bbox": [
+        31,
+        273,
+        531,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khóa dùng để sắp xếp. Chuẩn hóa NFC",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        33,
+        303,
+        516,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi tạo khóa. Ghi cấu hình ngôn ngữ",
+      "x": 31,
+      "baseline_y": 354,
+      "bbox": [
+        31,
+        334,
+        559,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và phiên bản bộ đối chiếu nếu cần tái lập",
+      "x": 31,
+      "baseline_y": 384,
+      "bbox": [
+        31,
+        364,
+        548,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chính xác thứ tự trên máy khác.",
+      "x": 31,
+      "baseline_y": 414,
+      "bbox": [
+        32,
+        394,
+        430,
+        419
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        30,
+        439,
+        574,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hóa → Xếp khóa.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        33,
+        471,
+        236,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mục",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        135,
+        661,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trường lưu",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        818,
+        134,
+        926,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trường xếp",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1035,
+        133,
+        1149,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhãn gốc",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        622,
+        171,
+        715,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi đã nhập",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        172,
+        964,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chưa tính",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1037,
+        172,
+        1132,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhãn NFC",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        210,
+        720,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chuỗi chuẩn hóa",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        209,
+        987,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu cho bộ so",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        210,
+        1208,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khóa hiển thị",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        247,
+        752,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không ghi đè",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        248,
+        952,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Quy tắc ngôn ngữ",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        246,
+        1217,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        615,
+        297,
+        1226,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ghi một phép kiểm tránh làm mất dấu.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        326,
+        1097,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thêm hai nhãn có chung chữ cơ sở và khác dấu",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        614,
+        374,
+        1210,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vào một danh sách kiểm. Đọc lại giá trị từng mục",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        615,
+        403,
+        1231,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sau khi sắp và dùng ID riêng cho mỗi mục. Nếu",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        432,
+        1205,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cần tìm gần đúng, tạo chỉ mục phụ cho tìm kiếm",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        616,
+        464,
+        1224,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và giữ nguyên chuỗi chính trong dữ liệu hiển thị.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        615,
+        492,
+        1224,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.48760959201388887,
+    "coverage_70_80": false,
+    "M_pixels": 38,
+    "R_pixels": 2050,
+    "visible_word_count": 214,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Nhập chuỗi",
+      "Chuẩn hóa",
+      "Xếp khóa"
+    ],
+    "table": {
+      "headers": [
+        "Mục",
+        "Trường lưu",
+        "Trường xếp"
+      ],
+      "rows": [
+        [
+          "Nhãn gốc",
+          "Chuỗi đã nhập",
+          "Chưa tính"
+        ],
+        [
+          "Nhãn NFC",
+          "Chuỗi chuẩn hóa",
+          "Dữ liệu cho bộ so"
+        ],
+        [
+          "Khóa hiển thị",
+          "Không ghi đè",
+          "Quy tắc ngôn ngữ"
+        ]
+      ]
+    },
+    "analysis": "Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác.",
+    "detail": "Thêm hai nhãn có chung chữ cơ sở và khác dấu vào một danh sách kiểm. Đọc lại giá trị từng mục sau khi sắp và dùng ID riêng cho mỗi mục. Nếu cần tìm gần đúng, tạo chỉ mục phụ cho tìm kiếm và giữ nguyên chuỗi chính trong dữ liệu hiển thị.",
+    "intro": "Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau.",
+    "figure": "mapping",
+    "concept": "Đưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và ghi một phép kiểm tránh làm mất dấu.",
+    "task": "Nhãn cần đưa vào danh sách là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "e15945e6fe1cfce40c293496bfe0b8fdf9dc237f32dc208aa5ec610d32164c7a",
+    "v1.png": "9a1e924446561ccbe33ab96f059db014001f1d100a688991a46dbeb039e175de",
+    "R.png": "71b8a2c6b3cfd6321b3c4c65d2b3afdfbb31ffe84fdb2f964cc02ee116946a7d",
+    "M.png": "0e7b06a4f202e4ab979b583f38c2f4a8334ab648c172cfcaee64027b613c9334",
+    "common_canvas.png": "f54cccdf42ac018a95f01cd8ced5defb800e50bf8aab3ef0e450832bc16dcdeb",
+    "target_alpha_v0.png": "aca04cac55e3d8afd7d1efa7deb38c61ea46edcc65c54badb31d95150ce97c7b",
+    "target_alpha_v1.png": "eaee0c91dbe86b5e7e040d7952dd84cae961d87c1ae2b3a08860a9d8a1a6aea6",
+    "transcript_v0.txt": "f7f0c501b2532d292733bef4221f8306a7d1123e0905daa057d08231009483cf",
+    "transcript_v1.txt": "31ee18409a8c96db0383d45ab51f207751c66f61cbe6938a98a1608aa637e5ef"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F135",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    269,
+    45,
+    653,
+    429
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

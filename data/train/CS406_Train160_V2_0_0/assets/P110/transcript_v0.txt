@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Phân loại danh xưng trong chỉ mục
+Một mã danh xưng có thể dùng với nhiều nghĩa. Bảng đánh giá tách việc đọc mã và suy luận nghĩa.
+from unicodedata import normalize
+def ocr_key(value):
+    return normalize('NFC', value)
+Ghi từ
+Viết ngữ cảnh
+So OCR
+Viết hai ngữ cảnh minh họa cho từ được giao
+và chứng minh chuỗi chỉ có một nhãn OCR.
+Giá trị ghi trong ô là “cô”.
+Một ô OCR lưu một chuỗi chuẩn ở mức từ. Hai
+câu minh họa có thể khác nhau để giải thích
+nghĩa hoặc cách xưng hô. Dữ liệu huấn luyện ở
+ví dụ này gắn với nội dung trong ô và ảnh
+nguồn.
+Trường
+Chức năng
+Ví dụ
+Ô OCR
+Chép nguyên
+Theo đề
+Câu ví dụ
+Diễn giải
+Hai câu
+Chỉ mục
+Truy xuất
+Khóa NFC
+Trình bày thứ tự kiểm: Ghi từ → Viết ngữ cảnh
+→ So OCR.
+Viết hai câu dùng từ được giao. Sau khi nhập,
+kiểm rằng cả hai ghi chú cùng trỏ đến chuỗi
+OCR đã chuẩn hóa. Nếu đổi một dấu trong chỉ
+mục, giữ ví dụ minh họa và ô hiển thị riêng để
+phát hiện sai khác ở đúng trường.

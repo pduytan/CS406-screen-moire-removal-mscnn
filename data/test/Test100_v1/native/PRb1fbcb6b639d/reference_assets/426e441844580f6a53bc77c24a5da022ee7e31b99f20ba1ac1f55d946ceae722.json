@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Chỉ mục tiếng rao theo đoạn ghi âm",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Mã tìm trong phiếu tiếng rao là “{target}”.",
+    "target_values": [
+      "rao",
+      "rào"
+    ],
+    "learning_goal": "So trường từ khóa với mốc giây. Nếu có hai đoạn dùng cùng từ, giữ hai mốc dẫn về đúng bản băng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 2,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "2610876efb627ad226d3b632d598b83f367e32c8b87ee5a5e6f587e5c06ae8df"
+    },
+    "content": {
+      "intro": "Ba đoạn băng có mốc bắt đầu và kết thúc. Từ khóa phục vụ tìm đoạn cần nghe, còn lời nghe rõ được lưu trong phần trích dẫn.",
+      "task": "Mã tìm trong phiếu tiếng rao là “{target}”.",
+      "analysis": "So trường từ khóa với mốc giây. Nếu có hai đoạn dùng cùng từ, giữ hai mốc dẫn về đúng bản băng.",
+      "data": [
+        [
+          "B1",
+          "Từ 12 đến 16 s",
+          "Ngõ nhỏ"
+        ],
+        [
+          "B2",
+          "Từ 20 đến 28 s",
+          "Góc chợ"
+        ],
+        [
+          "B3",
+          "Từ 42 đến 51 s",
+          "Cuối đường"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-018",
+    "reservation_id": "TEST-018",
+    "source_line": 18,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F018",
+    "source_content_id": "cs406-test100-v1:C018",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Mã tìm trong phiếu tiếng rao là “{target}”.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "prose_slide_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chỉ mục tiếng rao theo đoạn ghi âm",
+      "Ba đoạn băng có mốc bắt đầu và kết thúc. Từ khóa phục vụ tìm đoạn cần nghe, còn lời nghe rõ được lưu trong phần trích dẫn.",
+      "Mã tìm trong phiếu tiếng rao là “{target}”.",
+      "So trường từ khóa với mốc giây. Nếu có hai đoạn dùng cùng từ, giữ hai mốc dẫn về đúng bản băng.",
+      "B1, Từ 12 đến 16 s, Ngõ nhỏ",
+      "B2, Từ 20 đến 28 s, Góc chợ",
+      "B3, Từ 42 đến 51 s, Cuối đường"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chỉ mục tiếng rao theo đoạn ghi âm\nBa đoạn băng có mốc bắt đầu và kết thúc. Từ khóa phục vụ tìm đoạn cần nghe, còn lời nghe rõ được lưu trong phần trích dẫn.\nMã tìm trong phiếu tiếng rao là “rao”.\nSo trường từ khóa với mốc giây. Nếu có hai đoạn dùng cùng từ, giữ hai mốc dẫn về đúng bản băng.\nB1, Từ 12 đến 16 s, Ngõ nhỏ\nB2, Từ 20 đến 28 s, Góc chợ\nB3, Từ 42 đến 51 s, Cuối đường",
+      "v1": "Chỉ mục tiếng rao theo đoạn ghi âm\nBa đoạn băng có mốc bắt đầu và kết thúc. Từ khóa phục vụ tìm đoạn cần nghe, còn lời nghe rõ được lưu trong phần trích dẫn.\nMã tìm trong phiếu tiếng rao là “rào”.\nSo trường từ khóa với mốc giây. Nếu có hai đoạn dùng cùng từ, giữ hai mốc dẫn về đúng bản băng.\nB1, Từ 12 đến 16 s, Ngõ nhỏ\nB2, Từ 20 đến 28 s, Góc chợ\nB3, Từ 42 đến 51 s, Cuối đường"
+    },
+    "source_review": {
+      "pair_id": "TEST-018",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tra tiếng rao bằng mã tệp và mốc đoạn âm thanh. Đã đối chiếu với P055 (Ngân sách thời gian một tác vụ), VAL-006 (Lời chú thích dưới bản đồ truyện dân gian), TEST-019 (Ghi từ chỉ hoạt động trong mục lục phỏng vấn).",
+      "nearest": {
+        "train": {
+          "pair_id": "P055",
+          "score": 0.036891,
+          "title": "Ngân sách thời gian một tác vụ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ "
+        },
+        "val": {
+          "pair_id": "VAL-006",
+          "score": 0.035013,
+          "title": "Lời chú thích dưới bản đồ truyện dân gian",
+          "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+        },
+        "test": {
+          "pair_id": "TEST-019",
+          "score": 0.038558,
+          "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+          "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P055",
+            "score": 0.036891,
+            "title": "Ngân sách thời gian một tác vụ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ "
+          },
+          {
+            "pair_id": "P042",
+            "score": 0.029274,
+            "title": "Từ khóa ảnh siêu dữ liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Từ khóa ảnh siêu dữ liệu Từ khóa được lưu độc lập với tên file và có thể dùng để lọc ảnh trước khi mở ảnh. Đọc EXIF Lập chỉ mục Tra từ Bảng minh họa danh mục ảnh có từ khóa do người dùng gán. Tìm kiếm chính xác giữ từng dấu. Phép tìm bỏ dấu tạo khóa phụ, nên cần dùng khóa gốc khi hiện kết quả và ghi thao tác tra cứu. Thêm một ảnh có từ khóa được nhập bằng ký tự kết hợp. Chuẩn hóa về NFC"
+          },
+          {
+            "pair_id": "P041",
+            "score": 0.029195,
+            "title": "Bản ghi chú âm thanh phổ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bản ghi chú âm thanh phổ Nhãn ghi chú trên phổ là chú thích do người dùng tạo, không biểu diễn tần số hoặc cường độ. Nghe Đặt mốc Lưu nhãn Chỉ rõ trường nào thay đổi khi kéo mốc thời gian và trường nào vẫn giữ nguyên. Mỗi chú thích có mã riêng, một vị trí thời gian và nhãn do người nghe nhập. Khi kéo mốc, lưu vị trí mới và giữ khóa chú thích để có thể tìm lại lịch sử. Nếu vùng là một đo"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-006",
+            "score": 0.035013,
+            "title": "Lời chú thích dưới bản đồ truyện dân gian",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Lời chú thích dưới bản đồ truyện dân gian Kho truyện dùng trích dẫn ngắn cùng chú thích để tìm lại đoạn văn trong bản chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B B03 Bản chép xanh Trang 9 B12 Bản chép đỏ Trang 24 B16 Bản chép nâu Trang 31 Việc cần làm Đọc từ trong phiếu trước rồi so với danh mục theo thứ tự trang. Ghi câu đầy đủ vào phần giải nghĩa khi đủ ngữ cảnh. Dữ kiện của bài Từ cần tìm l"
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.032584,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.031316,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-019",
+            "score": 0.038558,
+            "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.036441,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          },
+          {
+            "pair_id": "TEST-026",
+            "score": 0.033691,
+            "title": "Chu vi mỗi vòng trong biểu đồ cọc đánh số",
+            "text_preview": "Chu vi mỗi vòng trong biểu đồ cọc đánh số Bảng ghi số vòng nguyên đã đi trong ba lượt. Điểm bắt đầu và kết thúc mỗi vòng trùng nhau. note = \"Mỗi vòng đi quanh cọc dài {target} m.\" Tính quãng đường cho từng lượt rồi tìm tổng. Phân biệt số vòng đếm và khoảng cách báo bằng mét. A, 3 vòng, Khởi hành sớm B, 7 vòng, Giữa buổi C, 4 vòng, Cuối buổi"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 2,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "2610876efb627ad226d3b632d598b83f367e32c8b87ee5a5e6f587e5c06ae8df"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      896,
+      220,
+      1280,
+      604
+    ],
+    "roi_bbox": [
+      1079,
+      392,
+      1139,
+      433
+    ],
+    "roi_xyxy_in_crop": [
+      183,
+      172,
+      243,
+      213
+    ],
+    "coverage": 0.39404079861111113,
+    "target_anchor": {
+      "x": 1087,
+      "baseline_y": 423,
+      "align": "left"
+    },
+    "inputs_sha256": "2610876efb627ad226d3b632d598b83f367e32c8b87ee5a5e6f587e5c06ae8df"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nChỉ mục tiếng rao theo đoạn ghi âm\nBa đoạn băng có mốc bắt đầu và kết thúc. Từ khóa phục vụ tìm đoạn cần nghe, còn lời nghe rõ\nđược lưu trong phần trích dẫn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nB1\nTừ 12 đến 16 s\nNgõ nhỏ\nB2\nTừ 20 đến 28 s\nGóc chợ\nB3\nTừ 42 đến 51 s\nCuối đường\nViệc cần làm\nSo trường từ khóa với mốc giây. Nếu có\nhai đoạn dùng cùng từ, giữ hai mốc dẫn\nvề đúng bản băng.\nDữ kiện của bài\nMã tìm trong phiếu tiếng rao là “{target}”.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      896,
+      220,
+      1280,
+      604
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chỉ mục tiếng rao theo đoạn ghi âm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        619,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ba đoạn băng có mốc bắt đầu và kết thúc. Từ khóa phục vụ tìm đoạn cần nghe, còn lời nghe rõ",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1194,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "được lưu trong phần trích dẫn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        407,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B1",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        52,
+        281,
+        76,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ 12 đến 16 s",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        279,
+        386,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngõ nhỏ",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        280,
+        525,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B2",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        76,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ 20 đến 28 s",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        317,
+        386,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Góc chợ",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        318,
+        523,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B3",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        77,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ 42 đến 51 s",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        355,
+        386,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối đường",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        355,
+        554,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So trường từ khóa với mốc giây. Nếu có",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        236,
+        1185,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hai đoạn dùng cùng từ, giữ hai mốc dẫn",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        270,
+        1190,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "về đúng bản băng.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        677,
+        306,
+        919,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        679,
+        369,
+        847,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã tìm trong phiếu tiếng rao là “",
+      "x": 677,
+      "baseline_y": 423,
+      "bbox": [
+        679,
+        403,
+        1085,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1130,
+      "baseline_y": 423,
+      "bbox": [
+        1132,
+        405,
+        1149,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

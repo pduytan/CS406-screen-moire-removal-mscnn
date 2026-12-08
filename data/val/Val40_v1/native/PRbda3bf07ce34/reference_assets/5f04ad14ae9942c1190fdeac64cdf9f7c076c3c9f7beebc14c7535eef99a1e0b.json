@@ -1,0 +1,423 @@
+{
+  "design": {
+    "pair_id": "VAL-010",
+    "reservation_id": "VAL-010",
+    "source_family_id": "cs406-val40-v1:F010",
+    "source_content_id": "cs406-val40-v1:C010",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết.",
+    "target_values": [
+      "ru",
+      "rủ"
+    ],
+    "target_slot": "node_label = \"{target}\"",
+    "presentation": "code",
+    "palette": "light_warm",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 10,
+    "content": {
+      "intro": "Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau.",
+      "task": "node_label = \"{target}\"",
+      "analysis": "Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết.",
+      "detail": "Rà cây nhánh từ tín hiệu nhập để phát hiện liên kết thiếu trước khi chỉnh giao diện.",
+      "data": [
+        [
+          "N1",
+          "Yêu cầu",
+          "N2"
+        ],
+        [
+          "N2",
+          "Trình bày",
+          "N3"
+        ],
+        [
+          "N3",
+          "Xác nhận",
+          "N4"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      651,
+      200,
+      1035,
+      584
+    ],
+    "roi_bbox": [
+      822,
+      373,
+      864,
+      411
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      173,
+      213,
+      211
+    ],
+    "coverage": 0.3945388454861111,
+    "target_anchor": {
+      "x": 831,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nGắn nhãn nhánh hội thoại trợ giúp\nKịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nN1\nYêu cầu\nN2\nN2\nTrình bày\nN3\nN3\nXác nhận\nN4\nViệc cần làm\nTừ ảnh minh họa, ghi tên nút rồi dò hai\nhàng chuyển tiếp. Một lần đổi nhãn vẫn\ngiữ nguyên mã nút và đích liên kết.\nĐoạn cấu hình\nnode_label = \"{target}\"\nĐối chiếu phép đo hoặc bản ghi\nRà cây nhánh từ tín hiệu nhập để phát hiện liên kết thiếu trước khi chỉnh giao diện.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      651,
+      200,
+      1035,
+      584
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gắn nhãn nhánh hội thoại trợ giúp",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        62,
+        593,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1138,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N1",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        77,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Yêu cầu",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        237,
+        247,
+        314,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N2",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        442,
+        249,
+        467,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N2",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        77,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        286,
+        332,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N3",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        287,
+        468,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N3",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        78,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xác nhận",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        324,
+        329,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N4",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        325,
+        468,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ ảnh minh họa, ghi tên nút rồi dò hai",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        676,
+        204,
+        1177,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hàng chuyển tiếp. Một lần đổi nhãn vẫn",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        679,
+        238,
+        1186,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giữ nguyên mã nút và đích liên kết.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        678,
+        274,
+        1130,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        834,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "node_label = \"",
+      "x": 677,
+      "baseline_y": 401,
+      "bbox": [
+        678,
+        387,
+        828,
+        404
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 855,
+      "baseline_y": 401,
+      "bbox": [
+        857,
+        388,
+        863,
+        393
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 446,
+      "bbox": [
+        45,
+        427,
+        392,
+        451
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Rà cây nhánh từ tín hiệu nhập để phát hiện liên kết thiếu trước khi chỉnh giao diện.",
+      "x": 45,
+      "baseline_y": 481,
+      "bbox": [
+        47,
+        460,
+        1086,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

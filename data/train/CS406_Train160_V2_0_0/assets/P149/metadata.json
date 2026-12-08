@@ -1,0 +1,710 @@
+{
+  "pair_id": "P149",
+  "target_values": [
+    "ngả",
+    "ngã"
+  ],
+  "target_anchor": {
+    "x": 1052,
+    "baseline_y": 317,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1053,
+      299,
+      1087,
+      322
+    ],
+    [
+      1053,
+      301,
+      1087,
+      322
+    ]
+  ],
+  "allowed_target_bbox": [
+    1053,
+    299,
+    1087,
+    322
+  ],
+  "roi_bbox": [
+    1043,
+    289,
+    1097,
+    332
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nMã phát âm trong bảng chú thích\nPhiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính.\nfrom unicodedata import normalize\ndef source_key(entry):\n    return normalize('NFC', entry['term'])\nChép mục\nGhi cách đọc\nLưu khóa\nThiết kế cặp trường chuỗi nhận được và gợi ý\nhiệu đính để phân biệt lỗi OCR với biên tập.\nKhi chưa ghi được cách đọc, để trường chú\nthích chờ rà thay vì suy ra bằng mã ký tự. Có\nthể lưu nhiều ghi chú đọc đi kèm một mục nếu\ncó nguồn cho từng ghi chú. Dùng mã dòng để\nphân biệt các phiếu có chung chữ đầu hoặc\nchung nhãn.\nTrường\nDữ liệu\nMục đích\nterm\nTừ thử\nKhóa nhập gốc\nreading\nChú thích\nCách đọc đang ghi\nsource\nMã dòng\nTruy lại phiếu\nTừ thử trong phiếu phát âm là “{target}”.\nPhiếu có trường từ viết, chú thích phát âm và\nvùng dùng lời đọc. Giữ nguyên chính tả của từ\nthử trong trường term. Đoạn mã lấy khóa NFC\ncủa trường này, còn hướng dẫn đọc nằm ở\ntrường khác.\nTrình bày thứ tự kiểm: Chép mục → Ghi cách\nđọc → Lưu khóa.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1142,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        490,
+        198
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        249,
+        615,
+        290
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        324,
+        597,
+        381
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        402,
+        615,
+        578
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        297,
+        1107,
+        322
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        344,
+        1238,
+        489
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        510,
+        1211,
+        566
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Mã phát âm trong bảng chú thích",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        41,
+        603,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1142,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "from unicodedata import normalize",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        393,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "def source_key(entry):",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        32,
+        155,
+        269,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return normalize('NFC', entry['term'])",
+      "x": 31,
+      "baseline_y": 194,
+      "bbox": [
+        76,
+        180,
+        490,
+        198
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Chép mục",
+      "x": 40,
+      "baseline_y": 286,
+      "bbox": [
+        41,
+        272,
+        130,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi cách đọc",
+      "x": 270,
+      "baseline_y": 286,
+      "bbox": [
+        271,
+        272,
+        385,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu khóa",
+      "x": 535,
+      "baseline_y": 286,
+      "bbox": [
+        536,
+        272,
+        615,
+        286
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thiết kế cặp trường chuỗi nhận được và gợi ý",
+      "x": 31,
+      "baseline_y": 346,
+      "bbox": [
+        30,
+        324,
+        597,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hiệu đính để phân biệt lỗi OCR với biên tập.",
+      "x": 31,
+      "baseline_y": 376,
+      "bbox": [
+        33,
+        354,
+        575,
+        381
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi chưa ghi được cách đọc, để trường chú",
+      "x": 31,
+      "baseline_y": 423,
+      "bbox": [
+        33,
+        402,
+        565,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thích chờ rà thay vì suy ra bằng mã ký tự. Có",
+      "x": 31,
+      "baseline_y": 453,
+      "bbox": [
+        31,
+        432,
+        595,
+        458
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thể lưu nhiều ghi chú đọc đi kèm một mục nếu",
+      "x": 31,
+      "baseline_y": 483,
+      "bbox": [
+        31,
+        462,
+        615,
+        488
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có nguồn cho từng ghi chú. Dùng mã dòng để",
+      "x": 31,
+      "baseline_y": 513,
+      "bbox": [
+        32,
+        492,
+        608,
+        518
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân biệt các phiếu có chung chữ đầu hoặc",
+      "x": 31,
+      "baseline_y": 543,
+      "bbox": [
+        33,
+        523,
+        578,
+        548
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chung nhãn.",
+      "x": 31,
+      "baseline_y": 573,
+      "bbox": [
+        32,
+        554,
+        186,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        134,
+        730,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        916,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục đích",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        134,
+        1139,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "term",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        174,
+        707,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ thử",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        846,
+        172,
+        913,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khóa nhập gốc",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        171,
+        1199,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "reading",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        736,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chú thích",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        210,
+        942,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cách đọc đang ghi",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1236,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "source",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        253,
+        727,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mã dòng",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        248,
+        931,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Truy lại phiếu",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1050,
+        247,
+        1187,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ thử trong phiếu phát âm là “",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        297,
+        1050,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1088,
+      "baseline_y": 317,
+      "bbox": [
+        1090,
+        299,
+        1107,
+        317
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phiếu có trường từ viết, chú thích phát âm và",
+      "x": 655,
+      "baseline_y": 364,
+      "bbox": [
+        657,
+        344,
+        1223,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vùng dùng lời đọc. Giữ nguyên chính tả của từ",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        655,
+        374,
+        1238,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thử trong trường term. Đoạn mã lấy khóa NFC",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        655,
+        404,
+        1229,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "của trường này, còn hướng dẫn đọc nằm ở",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        432,
+        1188,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trường khác.",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        655,
+        464,
+        811,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chép mục → Ghi cách",
+      "x": 655,
+      "baseline_y": 531,
+      "bbox": [
+        654,
+        510,
+        1211,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đọc → Lưu khóa.",
+      "x": 655,
+      "baseline_y": 561,
+      "bbox": [
+        656,
+        541,
+        857,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5595735677083333,
+    "coverage_70_80": false,
+    "M_pixels": 35,
+    "R_pixels": 2322,
+    "visible_word_count": 211,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      461,
+      449
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chép mục",
+      "Ghi cách đọc",
+      "Lưu khóa"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Dữ liệu",
+        "Mục đích"
+      ],
+      "rows": [
+        [
+          "term",
+          "Từ thử",
+          "Khóa nhập gốc"
+        ],
+        [
+          "reading",
+          "Chú thích",
+          "Cách đọc đang ghi"
+        ],
+        [
+          "source",
+          "Mã dòng",
+          "Truy lại phiếu"
+        ]
+      ]
+    },
+    "analysis": "Phiếu có trường từ viết, chú thích phát âm và vùng dùng lời đọc. Giữ nguyên chính tả của từ thử trong trường term. Đoạn mã lấy khóa NFC của trường này, còn hướng dẫn đọc nằm ở trường khác.",
+    "detail": "Khi chưa ghi được cách đọc, để trường chú thích chờ rà thay vì suy ra bằng mã ký tự. Có thể lưu nhiều ghi chú đọc đi kèm một mục nếu có nguồn cho từng ghi chú. Dùng mã dòng để phân biệt các phiếu có chung chữ đầu hoặc chung nhãn.",
+    "intro": "Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính.",
+    "figure": "sequence",
+    "concept": "Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập.",
+    "task": "Từ thử trong phiếu phát âm là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Chép mục → Ghi cách đọc → Lưu khóa.",
+    "code": "from unicodedata import normalize\ndef source_key(entry):\n    return normalize('NFC', entry['term'])\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "6c0c8b3144e8044f6d3f1a81f29c547e799bf6d2533ff9f880afde3edc55700d",
+    "v1.png": "cb9d86a415e8295ff90d771026861827a68694b0d3ffbd57bc1170565fab6e0a",
+    "R.png": "c11f5f99352db4bc81c389a99be172d8bb5557108b80aca9d82c08560f9d98f6",
+    "M.png": "a0cd3b94ecc7d6e2710dbe4fbcd87df755912921e39dd1dc27324a99dc28120f",
+    "common_canvas.png": "c561a9b5d05a6454a4023c552aec005d7cdd6add769c8ebc30b3d2c29231659d",
+    "target_alpha_v0.png": "864f60b1b7eacac500107abdac75063292f89f7a2364d1c35a9fe5dcf41db2ba",
+    "target_alpha_v1.png": "c13749fd6ab77aebdb8e531c63b60a9a6a894b00e7ee8099981ea0aabca9f2b3",
+    "transcript_v0.txt": "be4f3a1cdb4c4f3915be06cf99db44aaeac7bd241545fb3c7d10517d5e5357f8",
+    "transcript_v1.txt": "58813a8783fa4cb05f2766f77421e27b46a840f0a75c0bc36d2fcab87c29c14a"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F149",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    878,
+    118,
+    1262,
+    502
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

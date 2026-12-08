@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-033",
+    "reservation_id": "VAL-033",
+    "source_family_id": "cs406-val40-v1:F033",
+    "source_content_id": "cs406-val40-v1:C033",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Cân đối hai tải đặt trên cầu cân",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng nhau.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Đọc dòng W_L {target} W_R.",
+    "presentation": "math",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 33,
+    "content": {
+      "intro": "Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam.",
+      "task": "Đọc dòng W_L {target} W_R.",
+      "analysis": "Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng nhau.",
+      "detail": "Kiểm cân về 0 trước lần đo. Nếu đòn thay chiều dài, cần tính mômen của mỗi bên theo khoảng cách đến trục.",
+      "data": [
+        [
+          "A",
+          "4 kg",
+          "4 kg"
+        ],
+        [
+          "B",
+          "5 kg",
+          "6 kg"
+        ],
+        [
+          "C",
+          "6 kg",
+          "5 kg"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      52,
+      36,
+      436,
+      420
+    ],
+    "roi_bbox": [
+      223,
+      213,
+      266,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.5278754340277778,
+    "target_anchor": {
+      "x": 232,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nCân đối hai tải đặt trên cầu cân\nThử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n4 kg\n4 kg\nB\n5 kg\n6 kg\nC\n6 kg\n5 kg\nĐọc các mốc trong bảng\nA\nB\nC\nĐiều kiện hoặc biểu thức\nĐọc dòng W_L {target} W_R.\nViệc cần làm\nDiễn giải phép tính hoặc quan hệ theo ký\nhiệu. Xác định thêm trường hợp cân bằng\nkhi đòn có hai cánh tay đòn bằng nhau.\nĐối chiếu phép đo hoặc bản ghi\nKiểm cân về 0 trước lần đo. Nếu đòn thay chiều dài, cần tính mômen của mỗi bên theo\nkhoảng cách đến trục.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      52,
+      36,
+      436,
+      420
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cân đối hai tải đặt trên cầu cân",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        548,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1037,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        637,
+        249,
+        651,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 kg",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        823,
+        249,
+        865,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 kg",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1027,
+        249,
+        1069,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        650,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 kg",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        287,
+        865,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 kg",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        287,
+        1069,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        650,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 kg",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        325,
+        865,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 kg",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        325,
+        1069,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 631,
+      "baseline_y": 395,
+      "bbox": [
+        631,
+        376,
+        896,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 663,
+      "baseline_y": 433,
+      "bbox": [
+        663,
+        419,
+        676,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 903,
+      "baseline_y": 499,
+      "bbox": [
+        904,
+        485,
+        915,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 1143,
+      "baseline_y": 522,
+      "bbox": [
+        1144,
+        508,
+        1156,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        45,
+        178,
+        319,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc dòng W_L ",
+      "x": 45,
+      "baseline_y": 238,
+      "bbox": [
+        45,
+        218,
+        224,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " W_R.",
+      "x": 259,
+      "baseline_y": 238,
+      "bbox": [
+        267,
+        220,
+        328,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Diễn giải phép tính hoặc quan hệ theo ký",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        47,
+        308,
+        577,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiệu. Xác định thêm trường hợp cân bằng",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        47,
+        342,
+        580,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khi đòn có hai cánh tay đòn bằng nhau.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        47,
+        377,
+        553,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 569,
+      "bbox": [
+        45,
+        550,
+        392,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kiểm cân về 0 trước lần đo. Nếu đòn thay chiều dài, cần tính mômen của mỗi bên theo",
+      "x": 45,
+      "baseline_y": 604,
+      "bbox": [
+        47,
+        582,
+        1132,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khoảng cách đến trục.",
+      "x": 45,
+      "baseline_y": 638,
+      "bbox": [
+        47,
+        618,
+        323,
+        643
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

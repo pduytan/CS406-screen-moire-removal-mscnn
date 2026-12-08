@@ -1,0 +1,47 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Biến cố trên không gian rời rạc
+Một mô hình xác suất rời rạc gồm tập kết quả và xác suất gán cho từng kết quả. Ta xét một con xúc xắc cân
+đối lý tưởng để tách việc mô tả biến cố khỏi thao tác cộng xác suất. Hình và bảng chưa tô các phần tử của
+biến cố cần tìm.
+1
+2
+3
+4
+5
+6
+Đặt X là số chấm xuất hiện sau một lần gieo. Không gian
+mẫu có sáu kết quả và mỗi kết quả có xác suất bằng nhau
+trong mô hình lý tưởng. Một biến cố là một tập con của
+không gian mẫu. Chỉ sau khi xác định đúng tập ấy mới
+cộng xác suất của những kết quả thuộc tập; không suy
+xác suất từ độ đậm nhạt của hình minh họa.
+Đối với các kết quả đồng khả năng, tỉ số số phần tử thuận
+lợi trên tổng số phần tử cho xác suất biến cố. Công thức
+đếm này cần giả thiết đồng khả năng; khi mô hình gán các
+xác suất khác nhau thì phải cộng đúng các trọng số. Dấu ở
+điều kiện định nghĩa biến cố là một phần của dữ liệu toán
+học, không phải ký hiệu trang trí.
+P(A) = tổng P(X = k) với k thuộc A
+Kết quả X
+Xác suất
+Đã xét vào A?
+1, 2
+Mỗi kết quả 1/6
+Tự xác định
+3, 4
+Mỗi kết quả 1/6
+Tự xác định
+5, 6
+Mỗi kết quả 1/6
+Tự xác định
+Dữ kiện cần phân tích
+Biến cố A = {X ≤ 3}. Hãy liệt kê các kết quả thuộc A theo
+đúng ký hiệu được giao. Xem riêng kết quả nằm đúng ở
+giá trị biên trước khi tính xác suất. Không có nhãn chọn
+sẵn nào trong hình để thay cho bước đọc điều kiện.
+Bài tập: viết biến cố đối rồi kiểm rằng hai tập phủ không
+gian mẫu và không giao nhau. Sau đó thay mô hình bằng
+một bảng xác suất không đều do bạn tự chọn, có tổng
+bằng một. So sánh thao tác lập tập kết quả với thao tác
+tính tổng trọng số; ghi rõ giả thiết nào đã thay đổi và giữ
+lại danh sách kết quả để kiểm lại.

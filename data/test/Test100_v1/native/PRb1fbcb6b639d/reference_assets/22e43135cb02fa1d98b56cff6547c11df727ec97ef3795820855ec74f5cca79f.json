@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Đưa vé vào nhóm xét nếu điểm phạt f {target} 7.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Tính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 2,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "dc9306a6f496f30f1f5899d1336ec04d366f0d986b4e8c680e98546362a68593"
+    },
+    "content": {
+      "intro": "Một hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất.",
+      "task": "Đưa vé vào nhóm xét nếu điểm phạt f {target} 7.",
+      "analysis": "Tính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số.",
+      "data": [
+        [
+          "A",
+          "Điểm 5",
+          "1 vé"
+        ],
+        [
+          "B",
+          "Điểm 7",
+          "2 vé"
+        ],
+        [
+          "C",
+          "Điểm 9",
+          "2 vé"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-054",
+    "reservation_id": "TEST-054",
+    "source_line": 54,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F054",
+    "source_content_id": "cs406-test100-v1:C054",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Đưa vé vào nhóm xét nếu điểm phạt f {target} 7.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Xét mức phạt trong bài bốc thăm vé đổi màu",
+      "Một hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất.",
+      "Đưa vé vào nhóm xét nếu điểm phạt f {target} 7.",
+      "Tính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số.",
+      "A, Điểm 5, 1 vé",
+      "B, Điểm 7, 2 vé",
+      "C, Điểm 9, 2 vé"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Xét mức phạt trong bài bốc thăm vé đổi màu\nMột hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất.\nĐưa vé vào nhóm xét nếu điểm phạt f < 7.\nTính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số.\nA, Điểm 5, 1 vé\nB, Điểm 7, 2 vé\nC, Điểm 9, 2 vé",
+      "v1": "Xét mức phạt trong bài bốc thăm vé đổi màu\nMột hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác suất.\nĐưa vé vào nhóm xét nếu điểm phạt f ≤ 7.\nTính xác suất bốc được một vé thuộc nhóm xét. Đọc riêng hai vé đúng 7 điểm rồi nêu mẫu số.\nA, Điểm 5, 1 vé\nB, Điểm 7, 2 vé\nC, Điểm 9, 2 vé"
+    },
+    "source_review": {
+      "pair_id": "TEST-054",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để xử lý mức phạt trong bốc vé đổi màu theo ca tại ngưỡng. Đã đối chiếu với P131 (Xác định biến cố từ tổng hai thẻ), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-033 (Suất thưởng theo số mục duyệt trong bảng chấm).",
+      "nearest": {
+        "train": {
+          "pair_id": "P131",
+          "score": 0.033798,
+          "title": "Xác định biến cố từ tổng hai thẻ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Xác định biến cố từ tổng hai thẻ Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập. Rút một thẻ mỗi hộp Cộng điểm Đếm kết quả Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10. Dữ kiện cần phân tích Biến cố A xảy ra nếu tổng S {target} 10. Rút đều một thẻ từ mỗi hộp, với hai lượt rút độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp để c"
+        },
+        "val": {
+          "pair_id": "VAL-032",
+          "score": 0.036147,
+          "title": "Ô đối chiếu hai tổng số vé vào cửa",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+        },
+        "test": {
+          "pair_id": "TEST-033",
+          "score": 0.039982,
+          "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+          "text_preview": "Suất thưởng theo số mục duyệt trong bảng chấm Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản. Mỗi mục được tính {target} điểm. Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục. A, 4 mục, Kỳ 2 B, 9 mục, Kỳ 2 C, 12 mục, Kỳ 2"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P131",
+            "score": 0.033798,
+            "title": "Xác định biến cố từ tổng hai thẻ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Xác định biến cố từ tổng hai thẻ Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập. Rút một thẻ mỗi hộp Cộng điểm Đếm kết quả Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10. Dữ kiện cần phân tích Biến cố A xảy ra nếu tổng S {target} 10. Rút đều một thẻ từ mỗi hộp, với hai lượt rút độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp để c"
+          },
+          {
+            "pair_id": "P119",
+            "score": 0.030263,
+            "title": "Phân ngưỡng số lỗi sau nhập",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Phân ngưỡng số lỗi sau nhập Số lỗi được đếm theo hàng thất bại, không cộng nhiều lỗi trên cùng một hàng vào hai nhóm. Ghép lỗi theo hàng Đếm Gắn cờ Thử 2, 3, 4 hàng lỗi, tính cờ và vẽ bảng lô theo mã. Dữ kiện cần phân tích Gắn cờ lô nếu số lỗi nhập L {target} 3. Lập kết quả cờ theo điều kiện rồi liệt kê ID hàng lỗi của một lô. Thử thêm một lỗi khác vào hàng đã nằm trong danh sách và kiể"
+          },
+          {
+            "pair_id": "P099",
+            "score": 0.029696,
+            "title": "So hai mức khóa đệ quy",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai mức khóa đệ quy Mức khóa là số lần giữ chưa nhả trong trace của từng mutex, không phải thời gian khóa. Đọc trace Đếm mức Chọn thao tác Điền bảng với (1,1), (0,0), (2,1), rồi ghi riêng mutex nào cần thao tác nhả. Dữ kiện cần phân tích Xét mức khóa r {target} s = 0 của hai mutex cùng loại. Tính kết quả biểu thức cho từng hàng rồi ghi mức và luồng sở hữu trước khi đề xuất thao tác n"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "score": 0.036147,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-018",
+            "score": 0.028882,
+            "title": "Số điểm tích lũy trong khảo sát lối đi",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Số điểm tích lũy trong khảo sát lối đi Phiếu cho mỗi lựa chọn tuyến một trọng số dương. Người rà cộng trọng số nhân với số người chọn từng tuyến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 phiếu Theo đề B 20 phiếu 5 điểm/phiếu C 15 phiếu 10 điểm/phiếu Đọc các mốc trong bảng A B C Việc cần làm Tính điểm của tuyến A và so với tổng đã tính cho hai tuyến khác. Ghi số người chọn cạnh điểm "
+          },
+          {
+            "pair_id": "VAL-012",
+            "score": 0.026664,
+            "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Suất đặt cọc trong sổ mượn nhạc cụ Chi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một loại nhạc cụ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Đàn gỗ 2 tuần B Sáo 3 tuần C Trống 5 tuần Ô cần đọc {target} nghìn đồng/tuần Việc cần làm Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngà"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-033",
+            "score": 0.039982,
+            "title": "Suất thưởng theo số mục duyệt trong bảng chấm",
+            "text_preview": "Suất thưởng theo số mục duyệt trong bảng chấm Bảng đánh giá dự án biểu diễn một trọng số nhân với số mục đạt ghi riêng. Điểm có thể vượt 100 trong cách cơ bản. Mỗi mục được tính {target} điểm. Tính điểm của ba nhóm từ cùng trọng số. Xem nhóm nào đạt mức gấp đôi nếu thêm đúng bấy nhiêu mục. A, 4 mục, Kỳ 2 B, 9 mục, Kỳ 2 C, 12 mục, Kỳ 2"
+          },
+          {
+            "pair_id": "TEST-067",
+            "score": 0.036884,
+            "title": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ",
+            "text_preview": "Phân nhóm túi điểm sau khi trừ hạng mục bỏ Mỗi túi phiếu có tổng gốc và điểm cần bỏ vì lỗi khóa thứ tự. Tính phần còn lại rồi áp dụng thông báo. Đưa vào nhóm nếu điểm còn lại p {target} 24. Nêu bản đúng 24 điểm trong ba túi. Giữ lý do bỏ điểm cạnh kết quả để kiểm toán. A, 26 điểm, Bỏ 3 B, 28 điểm, Bỏ 4 C, 31 điểm, Bỏ 5"
+          },
+          {
+            "pair_id": "TEST-095",
+            "score": 0.031199,
+            "title": "Đối chiếu độ dài hai đường đi trong lược đồ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Đối chiếu độ dài hai đường đi trong lược đồ Đường đi được chia thành cạnh dọc và ngang, mỗi cạnh dài một đơn vị. Bảng ghi tổng cạnh của hai đường theo ba ca. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 13 ô 14 ô B 16 ô 16 ô C 21 ô 18 ô Việc cần làm Đọc quan hệ rồi tìm kết luận cho hàng có độ dài trùng; kiểm xem kết luận còn đúng nếu cộng một đường vòng. Đường đi gồm các bước rời rạc trên "
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 2,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "dc9306a6f496f30f1f5899d1336ec04d366f0d986b4e8c680e98546362a68593"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      896,
+      224,
+      1280,
+      608
+    ],
+    "roi_bbox": [
+      1152,
+      400,
+      1185,
+      432
+    ],
+    "roi_xyxy_in_crop": [
+      256,
+      176,
+      289,
+      208
+    ],
+    "coverage": 0.3903569878472222,
+    "target_anchor": {
+      "x": 1160,
+      "baseline_y": 422,
+      "align": "left"
+    },
+    "inputs_sha256": "dc9306a6f496f30f1f5899d1336ec04d366f0d986b4e8c680e98546362a68593"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nXét mức phạt trong bài bốc thăm vé đổi màu\nMột hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác\nsuất.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\nĐiểm 5\n1 vé\nB\nĐiểm 7\n2 vé\nC\nĐiểm 9\n2 vé\nViệc cần làm\nTính xác suất bốc được một vé thuộc\nnhóm xét. Đọc riêng hai vé đúng 7 điểm\nrồi nêu mẫu số.\nÔ cần đọc\nĐưa vé vào nhóm xét nếu điểm phạt f {target} 7.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      896,
+      224,
+      1280,
+      608
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xét mức phạt trong bài bốc thăm vé đổi màu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        764,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một hộp có năm vé. Khi phân theo điểm phạt, số vé ở mỗi điểm được giữ như trọng số tính xác",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1189,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "suất.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        101,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm 5",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        279,
+        307,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 vé",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        443,
+        280,
+        484,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm 7",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        237,
+        317,
+        308,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 vé",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        318,
+        484,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm 9",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        237,
+        355,
+        308,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 vé",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        356,
+        484,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính xác suất bốc được một vé thuộc",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        236,
+        1152,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhóm xét. Đọc riêng hai vé đúng 7 điểm",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        270,
+        1197,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "rồi nêu mẫu số.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        305,
+        876,
+        327
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        678,
+        366,
+        785,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đưa vé vào nhóm xét nếu điểm phạt f ",
+      "x": 677,
+      "baseline_y": 422,
+      "bbox": [
+        677,
+        401,
+        1153,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 7.",
+      "x": 1177,
+      "baseline_y": 422,
+      "bbox": [
+        1187,
+        404,
+        1207,
+        422
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

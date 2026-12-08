@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-015",
+    "reservation_id": "VAL-015",
+    "source_family_id": "cs406-val40-v1:F015",
+    "source_content_id": "cs406-val40-v1:C015",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Ước tính số giây cần cho một khối 590 kilobyte ở tốc độ đã ghi. Tính riêng thời gian đọc dữ liệu và thời gian đợi mở tệp.",
+    "target_values": [
+      "5.9",
+      "59"
+    ],
+    "target_slot": "rate_kb = {target}",
+    "presentation": "code",
+    "palette": "soft_blue",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 15,
+    "content": {
+      "intro": "Một tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi giây.",
+      "task": "rate_kb = {target}",
+      "analysis": "Ước tính số giây cần cho một khối 590 kilobyte ở tốc độ đã ghi. Tính riêng thời gian đọc dữ liệu và thời gian đợi mở tệp.",
+      "detail": "Bảng ghi ba lần thử có cùng hệ lưu nhưng khác khối dữ liệu. So sánh bằng đơn vị thống nhất trước khi đọc log.",
+      "data": [
+        [
+          "A",
+          "295 kB",
+          "Mở ngay"
+        ],
+        [
+          "B",
+          "590 kB",
+          "Mở ngay"
+        ],
+        [
+          "C",
+          "1180 kB",
+          "Có độ trễ"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      221,
+      384,
+      605
+    ],
+    "roi_bbox": [
+      146,
+      396,
+      200,
+      430
+    ],
+    "roi_xyxy_in_crop": [
+      146,
+      175,
+      200,
+      209
+    ],
+    "coverage": 0.48902452256944445,
+    "target_anchor": {
+      "x": 155,
+      "baseline_y": 420,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nThiết lập tốc độ đọc bộ dữ liệu âm\nMột tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi\ngiây.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n295 kB\nMở ngay\nB\n590 kB\nMở ngay\nC\n1180 kB\nCó độ trễ\nViệc cần làm\nƯớc tính số giây cần cho một khối 590\nkilobyte ở tốc độ đã ghi. Tính riêng thời gian\nđọc dữ liệu và thời gian đợi mở tệp.\nĐoạn cấu hình\nrate_kb = {target}\nĐối chiếu phép đo hoặc bản ghi\nBảng ghi ba lần thử có cùng hệ lưu nhưng khác khối dữ liệu. So sánh bằng đơn vị thống nhất\ntrước khi đọc log.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      221,
+      384,
+      605
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thiết lập tốc độ đọc bộ dữ liệu âm",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        590,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một tệp âm được phát qua chế độ dò nhanh. Tốc độ cấu hình được lưu dưới đơn vị kilobyte mỗi",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1188,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "giây.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        144,
+        100,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "295 kB",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        937,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mở ngay",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        280,
+        1136,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "590 kB",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        319,
+        937,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mở ngay",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1136,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1180 kB",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        869,
+        357,
+        950,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có độ trễ",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1142,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ước tính số giây cần cho một khối 590",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        47,
+        236,
+        541,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "kilobyte ở tốc độ đã ghi. Tính riêng thời gian",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        271,
+        616,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đọc dữ liệu và thời gian đợi mở tệp.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        306,
+        501,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        45,
+        368,
+        202,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rate_kb = ",
+      "x": 45,
+      "baseline_y": 420,
+      "bbox": [
+        46,
+        406,
+        143,
+        423
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 465,
+      "bbox": [
+        45,
+        446,
+        392,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bảng ghi ba lần thử có cùng hệ lưu nhưng khác khối dữ liệu. So sánh bằng đơn vị thống nhất",
+      "x": 45,
+      "baseline_y": 500,
+      "bbox": [
+        47,
+        479,
+        1209,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi đọc log.",
+      "x": 45,
+      "baseline_y": 534,
+      "bbox": [
+        45,
+        514,
+        260,
+        539
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

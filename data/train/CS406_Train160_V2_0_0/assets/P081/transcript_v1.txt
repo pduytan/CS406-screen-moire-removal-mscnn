@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tên phiên chỉnh cân bằng trắng
+Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế.
+Ghi mã
+Hiệu chỉnh RGB
+Lưu phiên
+Lập bảng liên kết mã phiên với ba hệ số
+kênh và kiểm mã không bị đổi dấu khi lưu.
+Dữ kiện cần phân tích
+Mã phiên chỉnh là “sữa”.
+Hệ số là dữ liệu riêng của từng kênh và lấy
+từ cùng một lần hiệu chỉnh. Mã phiên chỉ
+dùng để truy lại bảng. Khi xuất phiếu, cột
+mã lưu nguyên ký tự đã nhập, còn cột hệ số
+giữ kiểu số.
+Phiên
+Kênh
+Hệ số ví dụ
+A
+R
+1.12
+A
+G
+1.00
+A
+B
+0.94
+Trình bày thứ tự kiểm: Ghi mã → Hiệu chỉnh RGB
+→ Lưu phiên.
+Dựng một phiên B có hệ số xanh lam khác. Tra
+từng mã sau khi nhập lại dữ liệu và ghi xem lấy
+đúng bộ ba hay chưa. Nếu hai mã chỉ khác dấu
+tiếng Việt, dùng so khớp chính xác ở dạng NFC rồi
+đối chiếu ID phiên trước khi áp dụng hệ số.

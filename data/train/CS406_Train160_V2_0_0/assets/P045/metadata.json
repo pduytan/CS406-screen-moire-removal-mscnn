@@ -1,0 +1,687 @@
+{
+  "pair_id": "P045",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 906,
+    "baseline_y": 352,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      908,
+      337,
+      926,
+      351
+    ],
+    [
+      908,
+      337,
+      926,
+      352
+    ]
+  ],
+  "allowed_target_bbox": [
+    908,
+    337,
+    926,
+    352
+  ],
+  "roi_bbox": [
+    898,
+    327,
+    936,
+    362
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChọn đỉnh biên trên ảnh gradient\nBiên độ gradient G đo độ thay đổi cường độ cục bộ và khác với mức xám gốc của pixel.\nTính độ lớn\nĐối chiếu ngưỡng\nLập mask\nĐối chiếu ba pixel G bằng 127, 128, 129. Giải\nthích pixel bằng ngưỡng có được chọn không.\nTrình bày thứ tự kiểm: Tính độ lớn → Đối chiếu\nngưỡng → Lập mask.\nKhi dựng bản đồ giá trị G, mỗi hàng của bảng có\nthể được gắn tọa độ pixel để giữ vị trí trong ảnh.\nPhép gắn nhãn từ ngưỡng chỉ quyết định đưa\npixel vào tập ứng viên. Nếu sau đó cần làm mảnh\nđường biên, bước đó xét thêm các lân cận. Trong\nví dụ này, giữ riêng kết quả ngưỡng để kiểm đúng\npixel ở mốc.\nPixel\nG\nGắn nhãn?\np1\n127\nTự xét\np2\n128\nTự xét\np3\n129\nTự xét\nDữ kiện cần phân tích\nĐánh dấu nếu G {target} 128.\nBảng chỉ chứa kết quả tính độ lớn trước\nphân loại. Đặt đơn vị cho ngưỡng cùng\nthang với G và đánh dấu đúng vị trí p2. Nếu\nngưỡng lấy từ thang chuẩn hóa khác, đổi\nvề cùng miền số trước khi lập mask.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        985,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        192,
+        602,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        269,
+        608,
+        325
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        345,
+        656,
+        552
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        990,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        378,
+        1245,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chọn đỉnh biên trên ảnh gradient",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        41,
+        603,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Biên độ gradient G đo độ thay đổi cường độ cục bộ và khác với mức xám gốc của pixel.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        985,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính độ lớn",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        34,
+        135,
+        133,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu ngưỡng",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        259,
+        134,
+        414,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lập mask",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        135,
+        570,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu ba pixel G bằng 127, 128, 129. Giải",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        192,
+        599,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thích pixel bằng ngưỡng có được chọn không.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        31,
+        222,
+        602,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tính độ lớn → Đối chiếu",
+      "x": 31,
+      "baseline_y": 290,
+      "bbox": [
+        30,
+        269,
+        608,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngưỡng → Lập mask.",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        33,
+        300,
+        288,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi dựng bản đồ giá trị G, mỗi hàng của bảng có",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        33,
+        345,
+        637,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thể được gắn tọa độ pixel để giữ vị trí trong ảnh.",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        31,
+        376,
+        638,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phép gắn nhãn từ ngưỡng chỉ quyết định đưa",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        33,
+        406,
+        598,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "pixel vào tập ứng viên. Nếu sau đó cần làm mảnh",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        33,
+        437,
+        651,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đường biên, bước đó xét thêm các lân cận. Trong",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        32,
+        467,
+        645,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ví dụ này, giữ riêng kết quả ngưỡng để kiểm đúng",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        31,
+        496,
+        656,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "pixel ở mốc.",
+      "x": 31,
+      "baseline_y": 547,
+      "bbox": [
+        33,
+        527,
+        181,
+        552
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Pixel",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        747,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        135,
+        901,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gắn nhãn?",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        132,
+        1181,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "p1",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        725,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "127",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        925,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        172,
+        1136,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "p2",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        725,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "128",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        889,
+        211,
+        925,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1072,
+        210,
+        1136,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "p3",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        726,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "129",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        925,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự xét",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1072,
+        248,
+        1136,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đánh dấu nếu G ",
+      "x": 695,
+      "baseline_y": 352,
+      "bbox": [
+        695,
+        332,
+        897,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 128.",
+      "x": 928,
+      "baseline_y": 352,
+      "bbox": [
+        938,
+        334,
+        990,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bảng chỉ chứa kết quả tính độ lớn trước",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        697,
+        378,
+        1189,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân loại. Đặt đơn vị cho ngưỡng cùng",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        697,
+        408,
+        1179,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thang với G và đánh dấu đúng vị trí p2. Nếu",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        695,
+        438,
+        1245,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngưỡng lấy từ thang chuẩn hóa khác, đổi",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        697,
+        467,
+        1208,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "về cùng miền số trước khi lập mask.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        695,
+        498,
+        1145,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5326985677083333,
+    "coverage_70_80": false,
+    "M_pixels": 175,
+    "R_pixels": 1330,
+    "visible_word_count": 216,
+    "drawn_text_runs": 37,
+    "table_cells": 12,
+    "column_heights": [
+      435,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tính độ lớn",
+      "Đối chiếu ngưỡng",
+      "Lập mask"
+    ],
+    "table": {
+      "headers": [
+        "Pixel",
+        "G",
+        "Gắn nhãn?"
+      ],
+      "rows": [
+        [
+          "p1",
+          "127",
+          "Tự xét"
+        ],
+        [
+          "p2",
+          "128",
+          "Tự xét"
+        ],
+        [
+          "p3",
+          "129",
+          "Tự xét"
+        ]
+      ]
+    },
+    "analysis": "Bảng chỉ chứa kết quả tính độ lớn trước phân loại. Đặt đơn vị cho ngưỡng cùng thang với G và đánh dấu đúng vị trí p2. Nếu ngưỡng lấy từ thang chuẩn hóa khác, đổi về cùng miền số trước khi lập mask.",
+    "detail": "Khi dựng bản đồ giá trị G, mỗi hàng của bảng có thể được gắn tọa độ pixel để giữ vị trí trong ảnh. Phép gắn nhãn từ ngưỡng chỉ quyết định đưa pixel vào tập ứng viên. Nếu sau đó cần làm mảnh đường biên, bước đó xét thêm các lân cận. Trong ví dụ này, giữ riêng kết quả ngưỡng để kiểm đúng pixel ở mốc.",
+    "intro": "Biên độ gradient G đo độ thay đổi cường độ cục bộ và khác với mức xám gốc của pixel.",
+    "figure": "mapping",
+    "concept": "Đối chiếu ba pixel G bằng 127, 128, 129. Giải thích pixel bằng ngưỡng có được chọn không.",
+    "task": "Đánh dấu nếu G {target} 128.",
+    "practice": "Trình bày thứ tự kiểm: Tính độ lớn → Đối chiếu ngưỡng → Lập mask."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "2b2d5d42ec90d2a403c2ca76c413bf21d87c5b9ea0ab569700e133da950d4d65",
+    "v1.png": "7b6622ceb27adb7139c665dee006af1d91b3169aa3e0be62223bc559cf2776ff",
+    "R.png": "61970b8a69967528ac33bf0282e2b304a09031152923be6fea2c5947f24b4d4f",
+    "M.png": "ee5e97a48f198ee704f77a6e15d2d2ca7e249cbda058e8e06e259b543358f3a5",
+    "common_canvas.png": "e34b3e96829d9108881c5f30f0d94753fdaf22cb5988c6693c8ea0163acf9126",
+    "target_alpha_v0.png": "5232f20106403f5dc85ce9822b8b0bcbaf9f3c655a7e60ff3f353573fbea7d6f",
+    "target_alpha_v1.png": "63191c8db9a08a161c0589a48ce18fc28553cbb735908e088580f3ae4041b6d0",
+    "transcript_v0.txt": "b9cdcee13ca278cb79223fde4a63f0d116f8213b8121d5b209a1f70c2c9df2f7",
+    "transcript_v1.txt": "a0a93bedd575f98ff513e3db9f368b5db3306b25549380436802c8b488b9c319"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F045",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    725,
+    152,
+    1109,
+    536
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

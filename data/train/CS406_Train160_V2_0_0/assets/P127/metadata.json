@@ -1,0 +1,700 @@
+{
+  "pair_id": "P127",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 770,
+    "baseline_y": 428,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      770,
+      421,
+      777,
+      423
+    ],
+    [
+      772,
+      419,
+      785,
+      425
+    ]
+  ],
+  "allowed_target_bbox": [
+    770,
+    419,
+    785,
+    425
+  ],
+  "roi_bbox": [
+    760,
+    409,
+    795,
+    435
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐối chiếu hai giá trị sau khử nền\nHiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau.\nLấy B và F\nKiểm biểu thức\nGhi mask\nHai mức đều lấy tại cùng một tọa độ nên trường\nhợp ảnh lệch không thuộc giả định. Dùng bảng để\nphân loại từng mẫu theo biểu thức đã cho. Nếu\nlàm với ảnh thực, kiểm cưỡng bức kiểu số trước\nkhi trừ để tránh hiệu âm bị cuộn vòng.\nGiả sử giá trị B là ước lượng nền được lưu cho mỗi\nđiểm và F là giá trị quan sát cùng thang đo. Lập\nbảng ghi từng giá trị trước khi biến đổi để có thể\nkiểm ngược. Khi một pixel bị che bởi vật thể di\nchuyển, giá trị F có thể khác B. Nhận xét giới hạn\ncủa ví dụ ba mẫu nếu mức nền thay đổi dần theo\nthời gian.\nMẫu\nB\nF\nA\n4\n4\nB\n0\n0\nC\n4\n0\nThử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả\nđiều kiện diễn đạt bằng từ.\nDữ kiện cần phân tích\nXét B {target} F = 0 cho hai giá trị mức xám tại\ncùng tọa độ.\nTrình bày thứ tự kiểm: Lấy B và F → Kiểm\nbiểu thức → Ghi mask.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        862,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        193,
+        660,
+        338
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        358,
+        652,
+        565
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1227,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        374,
+        1204,
+        463
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        484,
+        1208,
+        535
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đối chiếu hai giá trị sau khử nền",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        584,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Hiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        862,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Lấy B và F",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        129,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm biểu thức",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        134,
+        393,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi mask",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        135,
+        568,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hai mức đều lấy tại cùng một tọa độ nên trường",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        632,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hợp ảnh lệch không thuộc giả định. Dùng bảng để",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        222,
+        660,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phân loại từng mẫu theo biểu thức đã cho. Nếu",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        251,
+        621,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "làm với ảnh thực, kiểm cưỡng bức kiểu số trước",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        33,
+        282,
+        624,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi trừ để tránh hiệu âm bị cuộn vòng.",
+      "x": 31,
+      "baseline_y": 333,
+      "bbox": [
+        33,
+        312,
+        511,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giả sử giá trị B là ước lượng nền được lưu cho mỗi",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        32,
+        358,
+        652,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm và F là giá trị quan sát cùng thang đo. Lập",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        32,
+        389,
+        631,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bảng ghi từng giá trị trước khi biến đổi để có thể",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        33,
+        419,
+        640,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm ngược. Khi một pixel bị che bởi vật thể di",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        33,
+        449,
+        612,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuyển, giá trị F có thể khác B. Nhận xét giới hạn",
+      "x": 31,
+      "baseline_y": 500,
+      "bbox": [
+        32,
+        479,
+        648,
+        505
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "của ví dụ ba mẫu nếu mức nền thay đổi dần theo",
+      "x": 31,
+      "baseline_y": 530,
+      "bbox": [
+        32,
+        508,
+        648,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thời gian.",
+      "x": 31,
+      "baseline_y": 560,
+      "bbox": [
+        31,
+        540,
+        147,
+        565
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mẫu",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        741,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        135,
+        900,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "F",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        135,
+        1084,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        887,
+        173,
+        899,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1073,
+        173,
+        1085,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        887,
+        249,
+        899,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1085,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1227,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện diễn đạt bằng từ.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        325,
+        1031,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 393,
+      "bbox": [
+        697,
+        374,
+        935,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét B ",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        695,
+        408,
+        761,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " F = 0 cho hai giá trị mức xám tại",
+      "x": 787,
+      "baseline_y": 428,
+      "bbox": [
+        797,
+        408,
+        1204,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng tọa độ.",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        696,
+        438,
+        850,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Lấy B và F → Kiểm",
+      "x": 695,
+      "baseline_y": 505,
+      "bbox": [
+        694,
+        484,
+        1208,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "biểu thức → Ghi mask.",
+      "x": 695,
+      "baseline_y": 535,
+      "bbox": [
+        697,
+        514,
+        972,
+        535
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5536371527777778,
+    "coverage_70_80": false,
+    "M_pixels": 66,
+    "R_pixels": 910,
+    "visible_word_count": 231,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      448,
+      423
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Lấy B và F",
+      "Kiểm biểu thức",
+      "Ghi mask"
+    ],
+    "table": {
+      "headers": [
+        "Mẫu",
+        "B",
+        "F"
+      ],
+      "rows": [
+        [
+          "A",
+          "4",
+          "4"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "4",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Hai mức đều lấy tại cùng một tọa độ nên trường hợp ảnh lệch không thuộc giả định. Dùng bảng để phân loại từng mẫu theo biểu thức đã cho. Nếu làm với ảnh thực, kiểm cưỡng bức kiểu số trước khi trừ để tránh hiệu âm bị cuộn vòng.",
+    "detail": "Giả sử giá trị B là ước lượng nền được lưu cho mỗi điểm và F là giá trị quan sát cùng thang đo. Lập bảng ghi từng giá trị trước khi biến đổi để có thể kiểm ngược. Khi một pixel bị che bởi vật thể di chuyển, giá trị F có thể khác B. Nhận xét giới hạn của ví dụ ba mẫu nếu mức nền thay đổi dần theo thời gian.",
+    "intro": "Hiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau.",
+    "figure": "mapping",
+    "concept": "Thử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả điều kiện diễn đạt bằng từ.",
+    "task": "Xét B {target} F = 0 cho hai giá trị mức xám tại cùng tọa độ.",
+    "practice": "Trình bày thứ tự kiểm: Lấy B và F → Kiểm biểu thức → Ghi mask."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "2abe9ebd5517f871b9e43a1d7287079baa5bc2b8b015b136605b7f7fb55f3a22",
+    "v1.png": "34a692daca6df088cbb877218beca014962fc5c6fa3a925b5b87bf90f9d16eff",
+    "R.png": "c1036e976feb191cd3256f3ac7568814c576b7e19f7f45fb92ea64a405cd191b",
+    "M.png": "ac561ba455750ac0352fb61f0be1c68df624cfc707730669498b6c001cc33875",
+    "common_canvas.png": "a1de8049c5356b8e3779b54d3865f90755fc4feecab72bbac5c31fdd9682efd3",
+    "target_alpha_v0.png": "e3da29d59dbe9a1fbc673aaf896772ecd3f8f61cdc093ed97026bfbf89393cb9",
+    "target_alpha_v1.png": "cad01ea1c81ef0be10d2e19e2c728f0d4250ce49241974bc550e5ae4d3cc6a64",
+    "transcript_v0.txt": "2ced231fe72f7482be63098b841af83fa02a725db170b3da45589e5d868c96fa",
+    "transcript_v1.txt": "6ff8cfc249cfd91ff6ddd0ce246a1561d8c62efb13b9667c6be21820019884eb"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F127",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    585,
+    230,
+    969,
+    614
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

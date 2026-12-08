@@ -1,0 +1,648 @@
+{
+  "pair_id": "P120",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 846,
+    "baseline_y": 352,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      847,
+      344,
+      855,
+      346
+    ],
+    [
+      848,
+      340,
+      866,
+      347
+    ]
+  ],
+  "allowed_target_bbox": [
+    847,
+    340,
+    866,
+    347
+  ],
+  "roi_bbox": [
+    837,
+    330,
+    876,
+    357
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSo hai số dư trước khóa sổ\nHai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng.\nChốt số dư\nSo hai ngăn\nGhi quyết định\nKiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số\ndư từng ngăn.\nTrình bày thứ tự kiểm: Chốt số dư → So hai ngăn\n→ Ghi quyết định.\nGhi kết quả biểu thức theo từng hàng và giữ\nnguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai\nsố dư bằng nhau ở mức khác 0, rồi giải thích vì\nsao so sánh chênh lệch và kiểm hết số dư phục vụ\nhai công việc khác nhau.\nCa\nSố dư A\nSố dư B\nA\n10\n10\nB\n0\n0\nC\n10\n0\nDữ kiện cần phân tích\nXét số dư A {target} B = 0 ở cùng đơn vị.\nHai số dư được ghi cùng đơn vị và thời điểm\nkhóa sổ. Nếu còn giao dịch đang chờ, tách\nchúng ở bảng khác để biết các giá trị đang\nso thuộc trạng thái nào.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        965,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        192,
+        645,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        269,
+        634,
+        325
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        346,
+        661,
+        492
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        1130,
+        357
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        377,
+        1246,
+        493
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "So hai số dư trước khóa sổ",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        39,
+        487,
+        69
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        965,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chốt số dư",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        134,
+        133,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So hai ngăn",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        135,
+        363,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi quyết định",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        134,
+        613,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        192,
+        645,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dư từng ngăn.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        223,
+        206,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn",
+      "x": 31,
+      "baseline_y": 290,
+      "bbox": [
+        30,
+        269,
+        634,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Ghi quyết định.",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        32,
+        300,
+        251,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ghi kết quả biểu thức theo từng hàng và giữ",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        32,
+        346,
+        588,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        33,
+        377,
+        626,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số dư bằng nhau ở mức khác 0, rồi giải thích vì",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        32,
+        406,
+        618,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sao so sánh chênh lệch và kiểm hết số dư phục vụ",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        32,
+        436,
+        661,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hai công việc khác nhau.",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        33,
+        467,
+        341,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ca",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        135,
+        726,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Số dư A",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        964,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Số dư B",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1149,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        912,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1075,
+        173,
+        1098,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        912,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1085,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét số dư A ",
+      "x": 695,
+      "baseline_y": 352,
+      "bbox": [
+        695,
+        332,
+        838,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " B = 0 ở cùng đơn vị.",
+      "x": 868,
+      "baseline_y": 352,
+      "bbox": [
+        878,
+        332,
+        1130,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai số dư được ghi cùng đơn vị và thời điểm",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        697,
+        377,
+        1246,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khóa sổ. Nếu còn giao dịch đang chờ, tách",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        697,
+        407,
+        1225,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chúng ở bảng khác để biết các giá trị đang",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        696,
+        437,
+        1230,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "so thuộc trạng thái nào.",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        696,
+        468,
+        993,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4873990885416667,
+    "coverage_70_80": false,
+    "M_pixels": 76,
+    "R_pixels": 1053,
+    "visible_word_count": 192,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      375,
+      376
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Chốt số dư",
+      "So hai ngăn",
+      "Ghi quyết định"
+    ],
+    "table": {
+      "headers": [
+        "Ca",
+        "Số dư A",
+        "Số dư B"
+      ],
+      "rows": [
+        [
+          "A",
+          "10",
+          "10"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "10",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Hai số dư được ghi cùng đơn vị và thời điểm khóa sổ. Nếu còn giao dịch đang chờ, tách chúng ở bảng khác để biết các giá trị đang so thuộc trạng thái nào.",
+    "detail": "Ghi kết quả biểu thức theo từng hàng và giữ nguyên cặp số dư bên cạnh. Tạo thêm ví dụ hai số dư bằng nhau ở mức khác 0, rồi giải thích vì sao so sánh chênh lệch và kiểm hết số dư phục vụ hai công việc khác nhau.",
+    "intro": "Hai số dư có thể bằng nhau và đều dương. Phép đối chiếu chưa nói hai ngăn đã rỗng.",
+    "figure": "mapping",
+    "concept": "Kiểm cặp (10,10), (0,0), (10,0); ghi kết quả và số dư từng ngăn.",
+    "task": "Xét số dư A {target} B = 0 ở cùng đơn vị.",
+    "practice": "Trình bày thứ tự kiểm: Chốt số dư → So hai ngăn → Ghi quyết định."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "ce2e80b126aca5cee32dd232d294932ad2179833aa131f65f928ae067491cec1",
+    "v1.png": "ec3115d1da04b77397ba255ff96c3608d939c767a76d92b7ecccf2c9e88f7a9e",
+    "R.png": "2231584ff9738a54bd5872540c3451497ac740b0f0c274ca508e5b04489d987c",
+    "M.png": "4756975457ffd1e40e3c4800dcca476e63ad5dbfe43ce8a03b5015bd2f85f526",
+    "common_canvas.png": "fd2f239999a0cb81255cd2d24d9828a408178d9331f736b73af2998067071cbe",
+    "target_alpha_v0.png": "c783b6e5492e2d299c33363ee5fb5184dcc09393d0474baa784d6d6bb4a84dd0",
+    "target_alpha_v1.png": "4f6211ff12648cd4fb5bb8581131553229ae52143c374df4c3a3ac6656e57ee9",
+    "transcript_v0.txt": "9fb44dde98dd9118a656b12a5bbdfe6d4f8a08fb784a581c4cff71c17bbe63f7",
+    "transcript_v1.txt": "85e2a3f997e2d8d8652e4bbad34354e1968913643777dff5b0435abfde445a1e"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F120",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    664,
+    151,
+    1048,
+    535
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

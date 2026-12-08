@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-029",
+    "reservation_id": "VAL-029",
+    "source_family_id": "cs406-val40-v1:F029",
+    "source_content_id": "cs406-val40-v1:C029",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm biến khi so các điều kiện vận hành.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "Bật hỗ trợ nếu nhiệt T {target} 38 °C.",
+    "presentation": "math",
+    "palette": "light_paper",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 29,
+    "content": {
+      "intro": "Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến.",
+      "task": "Bật hỗ trợ nếu nhiệt T {target} 38 °C.",
+      "analysis": "Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm biến khi so các điều kiện vận hành.",
+      "detail": "Nhiệt kế trễ nếu đặt sát bề mặt nóng. Lấy số đọc sau khi ổn định và ghi phương pháp kiểm trong sổ.",
+      "data": [
+        [
+          "Ca A",
+          "37 °C",
+          "Mẻ nhỏ"
+        ],
+        [
+          "Ca B",
+          "38 °C",
+          "Mẻ vừa"
+        ],
+        [
+          "Ca C",
+          "39 °C",
+          "Mẻ lớn"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      148,
+      36,
+      532,
+      420
+    ],
+    "roi_bbox": [
+      320,
+      209,
+      361,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.5467230902777778,
+    "target_anchor": {
+      "x": 327,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nGiờ quạt thông gió hỗ trợ sau khi sấy\nQuạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nCa A\n37 °C\nMẻ nhỏ\nCa B\n38 °C\nMẻ vừa\nCa C\n39 °C\nMẻ lớn\nĐọc các mốc trong bảng\nCa A\nCa B\nCa C\nĐiều kiện hoặc biểu thức\nBật hỗ trợ nếu nhiệt T {target} 38 °C.\nViệc cần làm\nGhi quyết định cả ba ca, kể cả đúng 38\nđộ. Giữ cùng vị trí cảm biến khi so các\nđiều kiện vận hành.\nĐối chiếu phép đo hoặc bản ghi\nNhiệt kế trễ nếu đặt sát bề mặt nóng. Lấy số đọc sau khi ổn định và ghi phương pháp kiểm\ntrong sổ.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      148,
+      36,
+      532,
+      420
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        63,
+        638,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1131,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 189,
+      "bbox": [
+        633,
+        171,
+        817,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 226,
+      "bbox": [
+        638,
+        209,
+        726,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 226,
+      "bbox": [
+        824,
+        210,
+        920,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 226,
+      "bbox": [
+        1028,
+        210,
+        1123,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca A",
+      "x": 637,
+      "baseline_y": 264,
+      "bbox": [
+        638,
+        249,
+        683,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "37 °C",
+      "x": 823,
+      "baseline_y": 264,
+      "bbox": [
+        824,
+        249,
+        878,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẻ nhỏ",
+      "x": 1027,
+      "baseline_y": 264,
+      "bbox": [
+        1028,
+        248,
+        1100,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca B",
+      "x": 637,
+      "baseline_y": 302,
+      "bbox": [
+        638,
+        287,
+        682,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "38 °C",
+      "x": 823,
+      "baseline_y": 302,
+      "bbox": [
+        824,
+        287,
+        878,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẻ vừa",
+      "x": 1027,
+      "baseline_y": 302,
+      "bbox": [
+        1028,
+        286,
+        1098,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ca C",
+      "x": 637,
+      "baseline_y": 340,
+      "bbox": [
+        638,
+        325,
+        682,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "39 °C",
+      "x": 823,
+      "baseline_y": 340,
+      "bbox": [
+        824,
+        325,
+        878,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẻ lớn",
+      "x": 1027,
+      "baseline_y": 340,
+      "bbox": [
+        1028,
+        324,
+        1091,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 631,
+      "baseline_y": 395,
+      "bbox": [
+        631,
+        376,
+        896,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ca A",
+      "x": 663,
+      "baseline_y": 433,
+      "bbox": [
+        664,
+        419,
+        707,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca B",
+      "x": 903,
+      "baseline_y": 499,
+      "bbox": [
+        904,
+        485,
+        946,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Ca C",
+      "x": 1143,
+      "baseline_y": 522,
+      "bbox": [
+        1144,
+        508,
+        1187,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 197,
+      "bbox": [
+        45,
+        178,
+        319,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bật hỗ trợ nếu nhiệt T ",
+      "x": 45,
+      "baseline_y": 238,
+      "bbox": [
+        47,
+        216,
+        320,
+        243
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 38 °C.",
+      "x": 354,
+      "baseline_y": 238,
+      "bbox": [
+        363,
+        220,
+        438,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 294,
+      "bbox": [
+        45,
+        275,
+        184,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi quyết định cả ba ca, kể cả đúng 38",
+      "x": 45,
+      "baseline_y": 330,
+      "bbox": [
+        46,
+        308,
+        550,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "độ. Giữ cùng vị trí cảm biến khi so các",
+      "x": 45,
+      "baseline_y": 365,
+      "bbox": [
+        46,
+        344,
+        536,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "điều kiện vận hành.",
+      "x": 45,
+      "baseline_y": 400,
+      "bbox": [
+        46,
+        379,
+        296,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 569,
+      "bbox": [
+        45,
+        550,
+        392,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhiệt kế trễ nếu đặt sát bề mặt nóng. Lấy số đọc sau khi ổn định và ghi phương pháp kiểm",
+      "x": 45,
+      "baseline_y": 604,
+      "bbox": [
+        47,
+        582,
+        1183,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong sổ.",
+      "x": 45,
+      "baseline_y": 638,
+      "bbox": [
+        45,
+        617,
+        154,
+        643
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

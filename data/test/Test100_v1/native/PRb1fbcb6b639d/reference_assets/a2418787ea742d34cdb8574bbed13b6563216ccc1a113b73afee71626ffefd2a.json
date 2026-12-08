@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Biểu thức so điểm từ hai phép quay lưới",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Đọc dòng s_phải {target} s_trái.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Ghi kết quả ba vòng theo đúng dạng. Khi hai vòng giống điểm, dùng mã ô chạm trước để rà thêm.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 5,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "b4e7ffc6d35fcf38f4e4ccfe714c277e66d78a509de6c832e27717c2555dc263"
+    },
+    "content": {
+      "intro": "Hai đường xoay trên giấy thưởng điểm khi chạm ô đánh dấu. Tính riêng từng chiều trước khi so.",
+      "task": "Đọc dòng s_phải {target} s_trái.",
+      "analysis": "Ghi kết quả ba vòng theo đúng dạng. Khi hai vòng giống điểm, dùng mã ô chạm trước để rà thêm.",
+      "data": [
+        [
+          "Vòng 3",
+          "21",
+          "23"
+        ],
+        [
+          "Vòng 5",
+          "18",
+          "18"
+        ],
+        [
+          "Vòng 8",
+          "17",
+          "13"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-096",
+    "reservation_id": "TEST-096",
+    "source_line": 96,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F096",
+    "source_content_id": "cs406-test100-v1:C096",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Đọc dòng s_phải {target} s_trái.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "math_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Biểu thức so điểm từ hai phép quay lưới",
+      "Hai đường xoay trên giấy thưởng điểm khi chạm ô đánh dấu. Tính riêng từng chiều trước khi so.",
+      "Đọc dòng s_phải {target} s_trái.",
+      "Ghi kết quả ba vòng theo đúng dạng. Khi hai vòng giống điểm, dùng mã ô chạm trước để rà thêm.",
+      "Vòng 3, 21, 23",
+      "Vòng 5, 18, 18",
+      "Vòng 8, 17, 13"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Biểu thức so điểm từ hai phép quay lưới\nHai đường xoay trên giấy thưởng điểm khi chạm ô đánh dấu. Tính riêng từng chiều trước khi so.\nĐọc dòng s_phải - s_trái.\nGhi kết quả ba vòng theo đúng dạng. Khi hai vòng giống điểm, dùng mã ô chạm trước để rà thêm.\nVòng 3, 21, 23\nVòng 5, 18, 18\nVòng 8, 17, 13",
+      "v1": "Biểu thức so điểm từ hai phép quay lưới\nHai đường xoay trên giấy thưởng điểm khi chạm ô đánh dấu. Tính riêng từng chiều trước khi so.\nĐọc dòng s_phải = s_trái.\nGhi kết quả ba vòng theo đúng dạng. Khi hai vòng giống điểm, dùng mã ô chạm trước để rà thêm.\nVòng 3, 21, 23\nVòng 5, 18, 18\nVòng 8, 17, 13"
+    },
+    "source_review": {
+      "pair_id": "TEST-096",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so điểm từ hai phép quay trên lưới. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-031 (Đối chiếu cao độ hai phao trong ống nước), TEST-065 (Quy tắc đánh dấu cột dữ liệu xóa trống).",
+      "nearest": {
+        "train": {
+          "pair_id": "P046",
+          "score": 0.034191,
+          "title": "Khớp hai hệ số phổ thực",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+        },
+        "val": {
+          "pair_id": "VAL-031",
+          "score": 0.030872,
+          "title": "Đối chiếu cao độ hai phao trong ống nước",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+        },
+        "test": {
+          "pair_id": "TEST-065",
+          "score": 0.02937,
+          "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+          "text_preview": "Quy tắc đánh dấu cột dữ liệu xóa trống Mỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức. rule = \"blank_cells {target} 7\" Đọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ. Cột A, 6 ô, Biểu đồ Cột B, 7 ô, Chú thích Cột C, 8 ô, Nhật ký"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "score": 0.034191,
+            "title": "Khớp hai hệ số phổ thực",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.030864,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P147",
+            "score": 0.030138,
+            "title": "Đối chiếu hai dòng điện nhánh",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai dòng điện nhánh Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước. e₁ e₂ x y Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng. Quy ước mũi tên trước khi đọc dòng. Số âm biểu diễn chiều ngược mũi tên. Hai dòng của mỗi ca đo tại cùng thời điểm. Thay giá trị vào biểu thức được giao rồi ghi"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-031",
+            "score": 0.030872,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.025146,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-025",
+            "score": 0.023342,
+            "title": "Bảng giữ ô nhiễu ngoài vùng chói",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Bảng giữ ô nhiễu ngoài vùng chói Số đọc cảm biến phân theo khoảng mức sáng của ô. Bảng ghi từng ô trước khi lọc. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 163 Hàng 8 B 164 Hàng 9 C 165 Hàng 10 Ô cần đọc Mức sáng b {target} 164 Việc cần làm Dùng ngưỡng trong hàng điều kiện để chọn ô. Nhìn giá trị đã lưu của ô B tại biên trước khi vẽ mặt nạ. Đối chiếu phép đo hoặc bản ghi Nếu áp chuẩn theo từ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-065",
+            "score": 0.02937,
+            "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+            "text_preview": "Quy tắc đánh dấu cột dữ liệu xóa trống Mỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức. rule = \"blank_cells {target} 7\" Đọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ. Cột A, 6 ô, Biểu đồ Cột B, 7 ô, Chú thích Cột C, 8 ô, Nhật ký"
+          },
+          {
+            "pair_id": "TEST-024",
+            "score": 0.029348,
+            "title": "Tìm từ ở ô lưới bài đố chữ",
+            "text_preview": "Tìm từ ở ô lưới bài đố chữ Ô đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí. Khóa điền vào ô đích là “{target}”. Ghi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận. Ô 7, Hàng 2, Giao hàng 3 Ô 8, Hàng 4, Giao hàng 5 Ô 9, Hàng 6, Giao hàng 8"
+          },
+          {
+            "pair_id": "TEST-100",
+            "score": 0.029031,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 5,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "b4e7ffc6d35fcf38f4e4ccfe714c277e66d78a509de6c832e27717c2555dc263"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      660,
+      32,
+      1044,
+      416
+    ],
+    "roi_bbox": [
+      837,
+      211,
+      867,
+      238
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.4281011284722222,
+    "target_anchor": {
+      "x": 846,
+      "baseline_y": 232,
+      "align": "left"
+    },
+    "inputs_sha256": "b4e7ffc6d35fcf38f4e4ccfe714c277e66d78a509de6c832e27717c2555dc263"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nBiểu thức so điểm từ hai phép quay lưới\nHai đường xoay trên giấy thưởng điểm khi chạm ô đánh dấu. Tính riêng từng chiều trước khi so.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nVòng 3\n21\n23\nVòng 5\n18\n18\nVòng 8\n17\n13\nĐọc các mốc trong bảng\nVòng 3\nVòng 5\nVòng 8\nĐiều kiện hoặc biểu thức\nĐọc dòng s_phải {target} s_trái.\nViệc cần làm\nGhi kết quả ba vòng theo đúng dạng. Khi hai\nvòng giống điểm, dùng mã ô chạm trước để\nrà thêm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      660,
+      32,
+      1044,
+      416
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Biểu thức so điểm từ hai phép quay lưới",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        678,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai đường xoay trên giấy thưởng điểm khi chạm ô đánh dấu. Tính riêng từng chiều trước khi so.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1199,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vòng 3",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        248,
+        121,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "21",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        249,
+        259,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "23",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        249,
+        444,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vòng 5",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        51,
+        286,
+        120,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        237,
+        287,
+        260,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        421,
+        287,
+        444,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vòng 8",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        51,
+        324,
+        121,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "17",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        325,
+        260,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        421,
+        325,
+        444,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Vòng 3",
+      "x": 511,
+      "baseline_y": 433,
+      "bbox": [
+        511,
+        418,
+        577,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Vòng 5",
+      "x": 185,
+      "baseline_y": 499,
+      "bbox": [
+        185,
+        484,
+        251,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Vòng 8",
+      "x": 77,
+      "baseline_y": 522,
+      "bbox": [
+        77,
+        507,
+        143,
+        526
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        631,
+        178,
+        905,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc dòng s_phải ",
+      "x": 631,
+      "baseline_y": 232,
+      "bbox": [
+        631,
+        212,
+        836,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " s_trái.",
+      "x": 858,
+      "baseline_y": 232,
+      "bbox": [
+        867,
+        212,
+        940,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi kết quả ba vòng theo đúng dạng. Khi hai",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        632,
+        309,
+        1208,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "vòng giống điểm, dùng mã ô chạm trước để",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        631,
+        343,
+        1199,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "rà thêm.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        633,
+        379,
+        739,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Truy cập phần tử vòng theo chỉ số
+Miền chỉ số bắt đầu từ 0. Vòng modulo và bộ lọc cận trên là các bước độc lập.
+Kiểm cận
+Tính modulo
+Truy cập
+Thử 7, 8, 9 và giải thích trường hợp i=8 trước khi
+quyết định có áp dụng phép modulo.
+Dữ kiện cần phân tích
+Chấp nhận chỉ số i nếu i < 8 ở bước lọc trên cận
+trên.
+Lập một cột kết quả lọc và một cột ô vật lý cho
+những giá trị được giữ. Kiểm riêng trường hợp
+đúng 8. Khi triển khai, kiểm cận dưới theo điều
+kiện đã thống nhất và ghi quy tắc modulo cho số
+âm nếu hệ thống cho phép.
+Ứng viên
+i
+Rà
+A
+7
+Dưới mốc
+B
+8
+Đúng mốc
+C
+9
+Trên mốc
+Mảng vòng có tám ô đánh số từ 0 đến 7.
+Chỉ số nguyên thô phải qua bộ lọc theo đề.
+Nếu được chấp nhận, ánh xạ về ô vật lý
+bằng phần dư modulo tám để không truy
+cập trực tiếp ngoài mảng.
+Trình bày thứ tự kiểm: Kiểm cận → Tính
+modulo → Truy cập.

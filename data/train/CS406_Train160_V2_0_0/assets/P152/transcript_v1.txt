@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Sửa chú thích ở mép bản scan
+Mép bản scan dễ bị thiếu dấu nếu crop chọn bằng chiều cao thân chữ. Nhãn giữ đủ dấu theo ảnh.
+def covers_span(left, right, x0, x1):
+    return left <= x0 and x1 <= right
+Đọc mép scan
+Kiểm hộp chữ
+Ghi chú
+Vẽ bbox cho thân chữ và dấu, so giao hai bbox
+với một khung crop dự kiến.
+Một khung crop biểu diễn bằng khoảng nửa
+mở. Kiểm đầu trái và đầu phải của cả hộp chữ
+trong ví dụ. Giữ thêm phần lề quanh chú thích
+khi còn vùng ảnh hợp lệ và kiểm tương tự theo
+chiều dọc.
+Tình huống
+Hộp chữ x
+Khung crop x
+A
+[118, 153)
+[90, 160)
+B
+[118, 165)
+[90, 160)
+C
+[90, 160)
+[90, 160)
+Giá trị chú thích cạnh mép là “bẽ”.
+Trình bày thứ tự kiểm: Đọc mép scan → Kiểm
+hộp chữ → Ghi chú.
+Dùng mã vùng và tọa độ ảnh gốc để tìm lại
+chú thích. Khi một nét chạm mép, mở ảnh
+scan gốc để xác định chữ đã bị cắt trước hay
+trong quá trình trích. Nếu nguồn bị mất nét,
+đánh dấu cần xác nhận trong phiếu sửa.

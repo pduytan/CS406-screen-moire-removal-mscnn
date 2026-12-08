@@ -1,0 +1,661 @@
+{
+  "pair_id": "P116",
+  "target_values": [
+    "6.7",
+    "67"
+  ],
+  "target_anchor": {
+    "x": 936,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      937,
+      336,
+      967,
+      351
+    ],
+    [
+      937,
+      336,
+      961,
+      351
+    ]
+  ],
+  "allowed_target_bbox": [
+    937,
+    336,
+    967,
+    351
+  ],
+  "roi_bbox": [
+    927,
+    326,
+    977,
+    361
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKhoảng cách cộng dồn của tuyến\nTuyến gồm nhiều đoạn liên tiếp. Tính tổng phụ thuộc việc chọn đúng những đoạn hợp lệ và cùng đơn vị.\nGhép đoạn\nCộng km\nĐổi sang m\nDùng đoạn đang xét cùng hai đoạn 0.1 km và 0.2\nkm. Đổi tổng sang mét và ghi phép kiểm đơn vị.\nTrình bày thứ tự kiểm: Ghép đoạn → Cộng km →\nĐổi sang m.\nVẽ thứ tự các đoạn trên tuyến mà không suy độ\ndài từ hình. Nếu bảng nguồn có hàng theo mét,\nđổi về kilômét trước khi nhập vào cột tổng. Kiểm\nlại bằng cách đổi từng đoạn sang mét rồi cộng để\nthu cùng kết quả.\nĐoạn\nĐộ dài\nĐơn vị\nA\nTheo đề\nkm\nB\n0.1\nkm\nC\n0.2\nkm\nDữ kiện cần phân tích\nĐộ dài đoạn vào là {target} km.\nĐoạn A là phần chính, B và C là hai đoạn\nnối tiếp. Trước khi cộng, xác nhận không có\nđoạn nào được đếm hai lần. Thực hiện cộng\ntheo kilômét rồi đổi tổng sang mét theo\ncùng một hệ số.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1178,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        654,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        234,
+        651,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        310,
+        628,
+        366
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        388,
+        654,
+        533
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        1020,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        378,
+        1241,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Khoảng cách cộng dồn của tuyến",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        603,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tuyến gồm nhiều đoạn liên tiếp. Tính tổng phụ thuộc việc chọn đúng những đoạn hợp lệ và cùng đơn vị.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1178,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghép đoạn",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        180,
+        136,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cộng km",
+      "x": 308,
+      "baseline_y": 194,
+      "bbox": [
+        309,
+        180,
+        386,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đổi sang m",
+      "x": 554,
+      "baseline_y": 194,
+      "bbox": [
+        554,
+        179,
+        654,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng đoạn đang xét cùng hai đoạn 0.1 km và 0.2",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        234,
+        651,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "km. Đổi tổng sang mét và ghi phép kiểm đơn vị.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        263,
+        631,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ghép đoạn → Cộng km →",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        310,
+        628,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đổi sang m.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        31,
+        340,
+        178,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Vẽ thứ tự các đoạn trên tuyến mà không suy độ",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        31,
+        388,
+        629,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dài từ hình. Nếu bảng nguồn có hàng theo mét,",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        32,
+        418,
+        625,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi về kilômét trước khi nhập vào cột tổng. Kiểm",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        32,
+        447,
+        638,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lại bằng cách đổi từng đoạn sang mét rồi cộng để",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        33,
+        477,
+        654,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thu cùng kết quả.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        31,
+        508,
+        251,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đoạn",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        701,
+        135,
+        752,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ dài",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        887,
+        134,
+        950,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1073,
+        135,
+        1136,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        886,
+        171,
+        967,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "km",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        173,
+        1103,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.1",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        917,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "km",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1103,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.2",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        249,
+        917,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "km",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1103,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Độ dài đoạn vào là ",
+      "x": 695,
+      "baseline_y": 351,
+      "bbox": [
+        695,
+        331,
+        927,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " km.",
+      "x": 968,
+      "baseline_y": 351,
+      "bbox": [
+        978,
+        332,
+        1020,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đoạn A là phần chính, B và C là hai đoạn",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        695,
+        378,
+        1203,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nối tiếp. Trước khi cộng, xác nhận không có",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        697,
+        408,
+        1241,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đoạn nào được đếm hai lần. Thực hiện cộng",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        696,
+        438,
+        1241,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "theo kilômét rồi đổi tổng sang mét theo",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        695,
+        467,
+        1190,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng một hệ số.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        696,
+        498,
+        895,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5184103732638888,
+    "coverage_70_80": false,
+    "M_pixels": 117,
+    "R_pixels": 1750,
+    "visible_word_count": 194,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ghép đoạn",
+      "Cộng km",
+      "Đổi sang m"
+    ],
+    "table": {
+      "headers": [
+        "Đoạn",
+        "Độ dài",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "A",
+          "Theo đề",
+          "km"
+        ],
+        [
+          "B",
+          "0.1",
+          "km"
+        ],
+        [
+          "C",
+          "0.2",
+          "km"
+        ]
+      ]
+    },
+    "analysis": "Đoạn A là phần chính, B và C là hai đoạn nối tiếp. Trước khi cộng, xác nhận không có đoạn nào được đếm hai lần. Thực hiện cộng theo kilômét rồi đổi tổng sang mét theo cùng một hệ số.",
+    "detail": "Vẽ thứ tự các đoạn trên tuyến mà không suy độ dài từ hình. Nếu bảng nguồn có hàng theo mét, đổi về kilômét trước khi nhập vào cột tổng. Kiểm lại bằng cách đổi từng đoạn sang mét rồi cộng để thu cùng kết quả.",
+    "intro": "Tuyến gồm nhiều đoạn liên tiếp. Tính tổng phụ thuộc việc chọn đúng những đoạn hợp lệ và cùng đơn vị.",
+    "figure": "sequence",
+    "concept": "Dùng đoạn đang xét cùng hai đoạn 0.1 km và 0.2 km. Đổi tổng sang mét và ghi phép kiểm đơn vị.",
+    "task": "Độ dài đoạn vào là {target} km.",
+    "practice": "Trình bày thứ tự kiểm: Ghép đoạn → Cộng km → Đổi sang m."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "db3f21b6912ae175c1fbe10cf998c97828d0fae296d42c4abc5cbb3afb37a122",
+    "v1.png": "717c7d5c5b5fe3174590338e7178515e07a90eddad8d7da1c79e45d7353491a6",
+    "R.png": "4b206a81b318847b8a3d26151c3c2abc13f925b526be43b0dbfa4016840f282b",
+    "M.png": "ef4cf621a2b7bdb9ead4e184b8d59740d9dc22ca31837436690193140f583139",
+    "common_canvas.png": "063970a9af8c311598d78157847bb5748ebcb2d331e9ceb6476fec3c5f905824",
+    "target_alpha_v0.png": "2d0fc3b31a84aef78128bff99ff7e1fbec3d767a9a2a2701481a1e1b256f4b12",
+    "target_alpha_v1.png": "d6347190c7f64f69d34e2615cf41fcac2440c61732ea5e0efb75c943976c8748",
+    "transcript_v0.txt": "b15a746e4b5bdb3a811baf46021c8c83d7081c891b351bf2e7254579fdc8fd42",
+    "transcript_v1.txt": "6c16b790438b0a2f92de410cf89318cc1b4b5b81ac19384c39e62e9df445219c"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F116",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    760,
+    151,
+    1144,
+    535
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

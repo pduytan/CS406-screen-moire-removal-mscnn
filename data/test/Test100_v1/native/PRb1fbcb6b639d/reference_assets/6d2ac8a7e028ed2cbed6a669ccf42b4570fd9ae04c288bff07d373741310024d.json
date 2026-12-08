@@ -1,0 +1,557 @@
+{
+  "design": {
+    "title": "So hai giá trị kết thúc của số bộ hẹn giờ",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "label = \"armed {target} expired\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Áp dụng quan hệ hiển thị. Khi tổng bằng nhau, kiểm danh sách timer qua cùng khóa trước khi kết luận mọi bộ đã hết hạn.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 18,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "0327e3e9f385811a406c80fcb45e6241f8a922f895d6c3e0423e4fbff6f6b338"
+    },
+    "content": {
+      "intro": "Panel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không gồm cửa trước đó.",
+      "task": "label = \"armed {target} expired\"",
+      "analysis": "Áp dụng quan hệ hiển thị. Khi tổng bằng nhau, kiểm danh sách timer qua cùng khóa trước khi kết luận mọi bộ đã hết hạn.",
+      "data": [
+        [
+          "Run 2",
+          "24",
+          "22"
+        ],
+        [
+          "Run 4",
+          "33",
+          "33"
+        ],
+        [
+          "Run 6",
+          "37",
+          "40"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-081",
+    "reservation_id": "TEST-081",
+    "source_line": 81,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F081",
+    "source_content_id": "cs406-test100-v1:C081",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "label = \"armed {target} expired\"",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "So hai giá trị kết thúc của số bộ hẹn giờ",
+      "Panel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không gồm cửa trước đó.",
+      "label = \"armed {target} expired\"",
+      "Áp dụng quan hệ hiển thị. Khi tổng bằng nhau, kiểm danh sách timer qua cùng khóa trước khi kết luận mọi bộ đã hết hạn.",
+      "Run 2, 24, 22",
+      "Run 4, 33, 33",
+      "Run 6, 37, 40"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "So hai giá trị kết thúc của số bộ hẹn giờ\nPanel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không gồm cửa trước đó.\nlabel = \"armed - expired\"\nÁp dụng quan hệ hiển thị. Khi tổng bằng nhau, kiểm danh sách timer qua cùng khóa trước khi kết luận mọi bộ đã hết hạn.\nRun 2, 24, 22\nRun 4, 33, 33\nRun 6, 37, 40",
+      "v1": "So hai giá trị kết thúc của số bộ hẹn giờ\nPanel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không gồm cửa trước đó.\nlabel = \"armed = expired\"\nÁp dụng quan hệ hiển thị. Khi tổng bằng nhau, kiểm danh sách timer qua cùng khóa trước khi kết luận mọi bộ đã hết hạn.\nRun 2, 24, 22\nRun 4, 33, 33\nRun 6, 37, 40"
+    },
+    "source_review": {
+      "pair_id": "TEST-081",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so hai giá trị cuối từ các bộ hẹn giờ trên cùng một ca. Đã đối chiếu với P114 (Nhãn chú giải bảng ghi hoạt động), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-092 (Dòng xuất giá trị hai số bản ghi cây nhật ký).",
+      "nearest": {
+        "train": {
+          "pair_id": "P114",
+          "score": 0.032561,
+          "title": "Nhãn chú giải bảng ghi hoạt động",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhãn chú giải bảng ghi hoạt động Nhãn dùng để mở chi tiết. Bộ đếm hoạt động dựa trên sự kiện và không nên suy theo cách đọc nhãn. Gom sự kiện Ghi nhãn Đối chiếu Lập hai hàng có lượng sự kiện khác nhau và kiểm cột số lượng không đổi khi đổi cách hiển thị nhãn. Dữ kiện cần phân tích Nhãn hàng trong báo cáo là “{target}”. ID ổn định trỏ về tập sự kiện. Nhãn dùng để người đọc nhận diện nhan"
+        },
+        "val": {
+          "pair_id": "VAL-032",
+          "score": 0.028307,
+          "title": "Ô đối chiếu hai tổng số vé vào cửa",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+        },
+        "test": {
+          "pair_id": "TEST-092",
+          "score": 0.032059,
+          "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+          "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P114",
+            "score": 0.032561,
+            "title": "Nhãn chú giải bảng ghi hoạt động",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Nhãn chú giải bảng ghi hoạt động Nhãn dùng để mở chi tiết. Bộ đếm hoạt động dựa trên sự kiện và không nên suy theo cách đọc nhãn. Gom sự kiện Ghi nhãn Đối chiếu Lập hai hàng có lượng sự kiện khác nhau và kiểm cột số lượng không đổi khi đổi cách hiển thị nhãn. Dữ kiện cần phân tích Nhãn hàng trong báo cáo là “{target}”. ID ổn định trỏ về tập sự kiện. Nhãn dùng để người đọc nhận diện nhan"
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.031715,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P092",
+            "score": 0.030871,
+            "title": "So hai độ lệch chuẩn mẫu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So hai độ lệch chuẩn mẫu Hai độ lệch chuẩn cùng dương vẫn có thể bằng nhau. Độ lệch chuẩn bằng không khi mẫu là hằng. Tính σ₁ Tính σ₂ Rà điều kiện Tạo ví dụ hai mẫu có độ lệch chuẩn dương bằng nhau và hai mẫu có độ lệch chuẩn bằng không. Dữ kiện cần phân tích Xét σ₁ {target} σ₂ = 0. Có thể lập hai mẫu bằng cách cộng hằng số vào toàn bộ phần tử của mẫu thứ nhất. Khi đó vị trí trung tâm đ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "score": 0.028307,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-035",
+            "score": 0.028021,
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Dòng hiển thị số tác vụ đã lưu và đã gửi Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B 09:00 12 10 09:05 16 16 09:10 16 18 Việc cần làm Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái. Đoạn cấu hình message = \"written {target} sent\" Đối chiếu phép đo ho"
+          },
+          {
+            "pair_id": "VAL-037",
+            "score": 0.02788,
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-092",
+            "score": 0.032059,
+            "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+            "text_preview": "Dòng xuất giá trị hai số bản ghi cây nhật ký Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị. entry = \"old_leaf {target} new_leaf\" Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp. A, 11, 15 B, 16, 16 C, 26, 25"
+          },
+          {
+            "pair_id": "TEST-083",
+            "score": 0.030109,
+            "title": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa",
+            "text_preview": "Thông báo đối chiếu hai số tệp đã đồng bộ hóa Công cụ so số tệp cục bộ và số tệp ở thư mục mô phỏng. Tệp đã bỏ qua có danh sách riêng. title = \"local {target} remote\" Tính hoặc kiểm quan hệ ở ba thư mục. Số bằng nhau cần được kiểm qua ID nếu muốn khẳng định cùng nội dung. Thư mục 7, 32, 35 Thư mục 8, 84, 84 Thư mục 9, 62, 50"
+          },
+          {
+            "pair_id": "TEST-041",
+            "score": 0.026842,
+            "title": "Hệ số co giá trị trong bộ dự đoán lỗi truyền",
+            "text_preview": "Hệ số co giá trị trong bộ dự đoán lỗi truyền Bộ phân tích số thử nhân mã đo với hệ số trước khi chuyển về cột xuất. Cột đầu vào ghi giá trị chuẩn hóa. gain = {target} Áp dụng hệ số lên từng giá trị. Kiểm số trước khi chuyển sang kiểu lưu có một chữ số thập phân. Một, 0,05, Chuẩn hóa Hai, 0,12, Chuẩn hóa Ba, 0,16, Chuẩn hóa"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 18,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "0327e3e9f385811a406c80fcb45e6241f8a922f895d6c3e0423e4fbff6f6b338"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      27,
+      71,
+      411,
+      455
+    ],
+    "roi_bbox": [
+      202,
+      249,
+      237,
+      278
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      178,
+      210,
+      207
+    ],
+    "coverage": 0.40386935763888887,
+    "target_anchor": {
+      "x": 210,
+      "baseline_y": 275,
+      "align": "left"
+    },
+    "inputs_sha256": "0327e3e9f385811a406c80fcb45e6241f8a922f895d6c3e0423e4fbff6f6b338"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nSo hai giá trị kết thúc của số bộ hẹn giờ\nPanel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không\ngồm cửa trước đó.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nRun 2\n24\n22\nRun 4\n33\n33\nRun 6\n37\n40\nĐoạn cấu hình\nlabel = \"armed {target} expired\"\nViệc cần làm\nÁp dụng quan hệ hiển thị. Khi tổng bằng\nnhau, kiểm danh sách timer qua cùng\nkhóa trước khi kết luận mọi bộ đã hết\nhạn.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      27,
+      71,
+      411,
+      455
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So hai giá trị kết thúc của số bộ hẹn giờ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        64,
+        683,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Panel đo tổng bộ hẹn đã kích hoạt và tổng đã hết hạn qua cùng cửa 60 giây. Số sự kiện không",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1183,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "gồm cửa trước đó.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        261,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Run 2",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        694,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        281,
+        848,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "22",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        281,
+        1051,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Run 4",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        695,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        319,
+        848,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        319,
+        1052,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Run 6",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        695,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "37",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        848,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1027,
+        357,
+        1052,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        202,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"armed ",
+      "x": 45,
+      "baseline_y": 275,
+      "bbox": [
+        46,
+        261,
+        198,
+        275
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " expired\"",
+      "x": 229,
+      "baseline_y": 275,
+      "bbox": [
+        241,
+        261,
+        325,
+        279
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 324,
+      "bbox": [
+        45,
+        305,
+        184,
+        329
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Áp dụng quan hệ hiển thị. Khi tổng bằng",
+      "x": 45,
+      "baseline_y": 360,
+      "bbox": [
+        45,
+        336,
+        566,
+        365
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhau, kiểm danh sách timer qua cùng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        47,
+        373,
+        532,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khóa trước khi kết luận mọi bộ đã hết",
+      "x": 45,
+      "baseline_y": 430,
+      "bbox": [
+        47,
+        409,
+        529,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hạn.",
+      "x": 45,
+      "baseline_y": 465,
+      "bbox": [
+        47,
+        445,
+        99,
+        470
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

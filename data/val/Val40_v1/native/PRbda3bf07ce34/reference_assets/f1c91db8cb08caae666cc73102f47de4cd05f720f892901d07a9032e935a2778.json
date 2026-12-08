@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-013",
+    "reservation_id": "VAL-013",
+    "source_family_id": "cs406-val40-v1:F013",
+    "source_content_id": "cs406-val40-v1:C013",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Lượng vật liệu phủ mái mô hình",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân.",
+    "target_values": [
+      "4.6",
+      "46"
+    ],
+    "target_slot": "{target} g/m²",
+    "presentation": "table",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 13,
+    "content": {
+      "intro": "Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện tích sử dụng.",
+      "task": "{target} g/m²",
+      "analysis": "Dùng suất phủ theo bảng tính khối lượng cho ba mái nhỏ. Quy đổi diện tích mặt nghiêng về mét vuông trước khi nhân.",
+      "detail": "Bảng chỉ tính lượng hạt nằm trên mái. Lượng dự phòng thi công có thể tính thành dòng riêng để so giữa hai loại mái.",
+      "data": [
+        [
+          "M1",
+          "0,5 m²",
+          "Một tấm"
+        ],
+        [
+          "M2",
+          "1 m²",
+          "Hai tấm"
+        ],
+        [
+          "M3",
+          "1,5 m²",
+          "Ba tấm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      0,
+      63,
+      384,
+      447
+    ],
+    "roi_bbox": [
+      36,
+      236,
+      95,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      36,
+      173,
+      95,
+      212
+    ],
+    "coverage": 0.4865993923611111,
+    "target_anchor": {
+      "x": 45,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nLượng vật liệu phủ mái mô hình\nTấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện\ntích sử dụng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nM1\n0,5 m²\nMột tấm\nM2\n1 m²\nHai tấm\nM3\n1,5 m²\nBa tấm\nÔ cần đọc\n{target} g/m²\nViệc cần làm\nDùng suất phủ theo bảng tính khối lượng\ncho ba mái nhỏ. Quy đổi diện tích mặt\nnghiêng về mét vuông trước khi nhân.\nĐối chiếu phép đo hoặc bản ghi\nBảng chỉ tính lượng hạt nằm trên mái. Lượng dự phòng thi công có thể tính thành dòng riêng\nđể so giữa hai loại mái.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      63,
+      384,
+      447
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lượng vật liệu phủ mái mô hình",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        65,
+        549,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tấm thử dùng hạt phủ khô được cân sau khi rải đều. Bảng vật liệu ghi suất phủ tăng theo diện",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        110,
+        1184,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "tích sử dụng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        143,
+        197,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "M1",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        665,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0,5 m²",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        281,
+        887,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Một tấm",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        279,
+        1108,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "M2",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        665,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 m²",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        825,
+        319,
+        868,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hai tấm",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        317,
+        1104,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "M3",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        666,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1,5 m²",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        825,
+        357,
+        887,
+        375
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ba tấm",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        355,
+        1097,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        46,
+        208,
+        153,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": " g/m²",
+      "x": 87,
+      "baseline_y": 265,
+      "bbox": [
+        96,
+        247,
+        152,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng suất phủ theo bảng tính khối lượng",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        47,
+        341,
+        572,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cho ba mái nhỏ. Quy đổi diện tích mặt",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        375,
+        537,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nghiêng về mét vuông trước khi nhân.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        47,
+        411,
+        535,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 484,
+      "bbox": [
+        45,
+        465,
+        392,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bảng chỉ tính lượng hạt nằm trên mái. Lượng dự phòng thi công có thể tính thành dòng riêng",
+      "x": 45,
+      "baseline_y": 519,
+      "bbox": [
+        47,
+        498,
+        1209,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "để so giữa hai loại mái.",
+      "x": 45,
+      "baseline_y": 553,
+      "bbox": [
+        46,
+        532,
+        332,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

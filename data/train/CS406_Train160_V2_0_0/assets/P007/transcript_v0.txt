@@ -1,0 +1,42 @@
+THUẬT TOÁN · TÌM NGHIỆM GẦN ĐÚNG
+Chia đôi và tiêu chuẩn dừng
+Phương pháp chia đôi thu hẹp một khoảng chứa nghiệm. Ta cần nêu giả thiết của hàm, quy tắc cập nhật
+khoảng và tiêu chuẩn dừng trước khi so sánh hai cách cài đặt.
+1. Tiêu chuẩn dừng đang khảo sát
+Cho ε > 0 và cùng một quy tắc cập nhật. Dừng khi b -
+a < ε. Khi so sánh hai chương trình, kiểm riêng
+trường hợp độ rộng đúng bằng ε. Không chỉ xem số
+chữ số mà chương trình in ra. Cần ghi rõ kết quả trả
+về là trung điểm, một đầu mút hay một giá trị khác
+trước khi diễn giải sai số. Điều kiện dừng theo độ rộng
+không đồng nghĩa với kiểm tra |f(m)|; hai đại lượng
+cần được phân biệt.
+2. Điều kiện và bước lặp
+Xét hàm liên tục trên đoạn [a,b], với hai giá trị đầu
+mút trái dấu. Đặt m = (a + b)/2 rồi xét dấu của f(m).
+Nếu f(m) bằng không thì đã tìm được nghiệm. Nếu
+chưa, giữ nửa khoảng còn bảo đảm đổi dấu. Sau mỗi
+bước hợp lệ, độ rộng khoảng giảm một nửa; cần đặt
+thêm giới hạn số vòng lặp để kiểm soát chương trình.
+Độ rộng sau n bước bằng độ rộng ban đầu chia cho
+2^n.
+3. Hình học của một bước
+a
+m
+b
+m = (a + b)/2
+độ rộng: b - a
+
+Đoạn thẳng minh họa vị trí a, m và b. Hình không tô nửa
+khoảng được chọn vì lựa chọn đó phụ thuộc dấu của hàm.
+Độ rộng khoảng là một đại lượng dễ theo dõi khi đánh giá
+thuật toán.
+4. Thiết kế phép thử
+Dùng cùng hàm, cùng khoảng ban đầu và cùng ε cho
+các lần đối chiếu. Ghi độ rộng sau mỗi bước, số lần
+tính hàm và điều kiện kết thúc. Bài tập: chọn một
+khoảng mà phép chia đôi có thể tạo ra độ rộng bằng
+ngưỡng. Phân tích tiêu chuẩn dừng ảnh hưởng thế
+nào đến số vòng lặp, chưa đưa một đáp án chung cho
+mọi quy tắc. Ghi riêng trường hợp đạt ngưỡng và
+trường hợp kết thúc do hết số vòng lặp được phép.

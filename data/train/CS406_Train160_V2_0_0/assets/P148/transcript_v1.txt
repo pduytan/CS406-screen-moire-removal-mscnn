@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Gõ nhãn có dấu sau khi quét
+Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ.
+Đọc bản quét
+Gõ nhãn
+Kiểm Unicode
+Tạo hai dạng biểu diễn tương đương của chuỗi
+được giao, chuẩn hóa và so với chữ thay dấu thật.
+Dữ kiện cần phân tích
+Chuỗi kiểm là “mỡ”.
+Phóng vùng chữ để định vị phần dấu trên và dấu
+dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồi
+chuẩn hóa NFC trước khi lưu khóa so sánh. Hãy
+giữ liên kết với ảnh quét để có căn cứ xem lại
+trường hợp khó đọc.
+Trường
+Dữ liệu
+Kiểm gì
+Ảnh gốc
+Vùng nhãn
+Vị trí dấu
+Raw
+Chuỗi nhận
+dạng
+So hình chữ
+NFC
+Chuỗi chuẩn
+hóa
+So mã khi lưu
+Trình bày thứ tự kiểm: Đọc bản quét → Gõ
+nhãn → Kiểm Unicode.
+Hai biểu diễn Unicode có thể cùng hình
+chữ. Bảng kiểm từng mã Unicode giúp xác
+nhận bước chuẩn hóa. Với cặp nhãn có dấu
+khác nhau, lưu riêng mỗi nhãn và ghi vùng
+ảnh cụ thể để người thứ hai kiểm độc lập.

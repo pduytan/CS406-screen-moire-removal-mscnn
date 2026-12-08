@@ -1,0 +1,648 @@
+{
+  "pair_id": "P042",
+  "target_values": [
+    "đâu",
+    "đậu"
+  ],
+  "target_anchor": {
+    "x": 928,
+    "baseline_y": 429,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      929,
+      408,
+      976,
+      429
+    ],
+    [
+      929,
+      408,
+      976,
+      434
+    ]
+  ],
+  "allowed_target_bbox": [
+    929,
+    408,
+    976,
+    434
+  ],
+  "roi_bbox": [
+    919,
+    398,
+    986,
+    444
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTừ khóa ảnh siêu dữ liệu\nTừ khóa được lưu độc lập với tên file và có thể dùng để lọc ảnh trước khi mở ảnh.\nĐọc EXIF\nLập chỉ mục\nTra từ\nBảng minh họa danh mục ảnh có từ khóa do\nngười dùng gán. Tìm kiếm chính xác giữ từng dấu.\nPhép tìm bỏ dấu tạo khóa phụ, nên cần dùng\nkhóa gốc khi hiện kết quả và ghi thao tác tra cứu.\nThêm một ảnh có từ khóa được nhập bằng ký tự\nkết hợp. Chuẩn hóa về NFC trước khi lập chỉ mục\nchính xác. Tách riêng bước bỏ dấu ở chỉ mục phụ.\nNếu nhiều ảnh có cùng khóa phụ, giữ toàn bộ kết\nquả cùng tên gốc để người dùng đối chiếu.\nẢnh\nTừ khóa\nChủ đề\nIMG01\nđầu\nMở đoạn\nIMG02\nđậu\nMón ăn\nIMG03\ndâu\nVườn quả\nSo sánh kết quả tìm chính xác và kết quả\ntìm bỏ dấu trên một danh sách nhãn tự tạo.\nDữ kiện cần phân tích\nTìm theo từ khóa “{target}”.\nTrình bày thứ tự kiểm: Đọc EXIF → Lập chỉ\nmục → Tra từ.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        920,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        193,
+        661,
+        308
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        329,
+        655,
+        475
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        297,
+        1242,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        374,
+        996,
+        434
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        454,
+        1218,
+        510
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Từ khóa ảnh siêu dữ liệu",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        41,
+        450,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Từ khóa được lưu độc lập với tên file và có thể dùng để lọc ảnh trước khi mở ảnh.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        920,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc EXIF",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        136,
+        114,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lập chỉ mục",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        135,
+        367,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tra từ",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        482,
+        135,
+        538,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng minh họa danh mục ảnh có từ khóa do",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        585,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "người dùng gán. Tìm kiếm chính xác giữ từng dấu.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        223,
+        661,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phép tìm bỏ dấu tạo khóa phụ, nên cần dùng",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        33,
+        253,
+        594,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khóa gốc khi hiện kết quả và ghi thao tác tra cứu.",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        33,
+        283,
+        652,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thêm một ảnh có từ khóa được nhập bằng ký tự",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        30,
+        329,
+        635,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết hợp. Chuẩn hóa về NFC trước khi lập chỉ mục",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        33,
+        359,
+        641,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chính xác. Tách riêng bước bỏ dấu ở chỉ mục phụ.",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        32,
+        390,
+        655,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu nhiều ảnh có cùng khóa phụ, giữ toàn bộ kết",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        33,
+        420,
+        650,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quả cùng tên gốc để người dùng đối chiếu.",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        32,
+        449,
+        567,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Ảnh",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        701,
+        130,
+        739,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ khóa",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        886,
+        134,
+        966,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chủ đề",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1144,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "IMG01",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        702,
+        173,
+        764,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đầu",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        171,
+        923,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mở đoạn",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1156,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "IMG02",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        764,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đậu",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        210,
+        923,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Món ăn",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1144,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "IMG03",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        765,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dâu",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        248,
+        923,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vườn quả",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1073,
+        248,
+        1168,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "So sánh kết quả tìm chính xác và kết quả",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        696,
+        297,
+        1213,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tìm bỏ dấu trên một danh sách nhãn tự tạo.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        695,
+        327,
+        1242,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 393,
+      "bbox": [
+        697,
+        374,
+        935,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tìm theo từ khóa “",
+      "x": 695,
+      "baseline_y": 429,
+      "bbox": [
+        694,
+        409,
+        926,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 977,
+      "baseline_y": 429,
+      "bbox": [
+        979,
+        411,
+        996,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc EXIF → Lập chỉ",
+      "x": 695,
+      "baseline_y": 475,
+      "bbox": [
+        694,
+        454,
+        1218,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mục → Tra từ.",
+      "x": 695,
+      "baseline_y": 505,
+      "bbox": [
+        697,
+        485,
+        866,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.473251953125,
+    "coverage_70_80": false,
+    "M_pixels": 16,
+    "R_pixels": 3082,
+    "visible_word_count": 199,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      358,
+      393
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc EXIF",
+      "Lập chỉ mục",
+      "Tra từ"
+    ],
+    "table": {
+      "headers": [
+        "Ảnh",
+        "Từ khóa",
+        "Chủ đề"
+      ],
+      "rows": [
+        [
+          "IMG01",
+          "đầu",
+          "Mở đoạn"
+        ],
+        [
+          "IMG02",
+          "đậu",
+          "Món ăn"
+        ],
+        [
+          "IMG03",
+          "dâu",
+          "Vườn quả"
+        ]
+      ]
+    },
+    "analysis": "Bảng minh họa danh mục ảnh có từ khóa do người dùng gán. Tìm kiếm chính xác giữ từng dấu. Phép tìm bỏ dấu tạo khóa phụ, nên cần dùng khóa gốc khi hiện kết quả và ghi thao tác tra cứu.",
+    "detail": "Thêm một ảnh có từ khóa được nhập bằng ký tự kết hợp. Chuẩn hóa về NFC trước khi lập chỉ mục chính xác. Tách riêng bước bỏ dấu ở chỉ mục phụ. Nếu nhiều ảnh có cùng khóa phụ, giữ toàn bộ kết quả cùng tên gốc để người dùng đối chiếu.",
+    "intro": "Từ khóa được lưu độc lập với tên file và có thể dùng để lọc ảnh trước khi mở ảnh.",
+    "figure": "mapping",
+    "concept": "So sánh kết quả tìm chính xác và kết quả tìm bỏ dấu trên một danh sách nhãn tự tạo.",
+    "task": "Tìm theo từ khóa “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đọc EXIF → Lập chỉ mục → Tra từ."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "b67c7e787f6e0f8bd6a39f695033a9f1c8a9a06b4fa414fe1107a1894ae0dcc2",
+    "v1.png": "b771a43e90ac99e5524527d484070966c333db052e85be26296dc3b50f070cc4",
+    "R.png": "5fb55f4a5c5039e270e4b2238ba4f6c57b49db4731ac26fae02e32b21e2d9b65",
+    "M.png": "365db9110b64df1ad21c2790a86dfa9ba8060a7a5903c688044db8fc526bef5b",
+    "common_canvas.png": "570f5042306e58c7083327e2bc8b20c9fefb4db8c32e0afa2c09d0d5b865c7cd",
+    "target_alpha_v0.png": "ed8ec756395b116d47b17d85f7c59d9b007ef768e504d72390987cc279c7185d",
+    "target_alpha_v1.png": "b47e596a90ea7b368489fde863df62c422eea647ce26317b5fce92a9a2800251",
+    "transcript_v0.txt": "b5c6c000c23f2af904ae12a48b41e19a186e2237b434381e61adb92227b8a1c2",
+    "transcript_v1.txt": "23cfed8b7e3f7caf4653fccdb4bb86454f653b08ae9253190e7ade528a48bd01"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F042",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    760,
+    229,
+    1144,
+    613
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

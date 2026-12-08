@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-003",
+    "reservation_id": "VAL-003",
+    "source_family_id": "cs406-val40-v1:F003",
+    "source_content_id": "cs406-val40-v1:C003",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất.",
+    "target_values": [
+      "chen",
+      "chèn"
+    ],
+    "target_slot": "Từ khóa trong phiếu là “{target}”.",
+    "presentation": "table",
+    "palette": "soft_mint",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 3,
+    "content": {
+      "intro": "Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.",
+      "task": "Từ khóa trong phiếu là “{target}”.",
+      "analysis": "Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất.",
+      "detail": "Số lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều phiên bản.",
+      "data": [
+        [
+          "E04",
+          "Sân ga",
+          "4 dòng"
+        ],
+        [
+          "E17",
+          "Bến đỗ",
+          "6 dòng"
+        ],
+        [
+          "E28",
+          "Cửa toa",
+          "5 dòng"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      194,
+      204,
+      578,
+      588
+    ],
+    "roi_bbox": [
+      339,
+      373,
+      434,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      145,
+      169,
+      240,
+      215
+    ],
+    "coverage": 0.43458550347222225,
+    "target_anchor": {
+      "x": 348,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nPhiếu mã hóa mẩu chuyện đi tàu\nBảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nE04\nSân ga\n4 dòng\nE17\nBến đỗ\n6 dòng\nE28\nCửa toa\n5 dòng\nViệc cần làm\nHai người mã hóa cùng đoạn và giữ riêng câu\ngốc. Khi họ chọn mã khác nhau, rà đoạn trích\ntrước khi hợp nhất.\nÔ cần đọc\nTừ khóa trong phiếu là “{target}”.\nĐối chiếu phép đo hoặc bản ghi\nSố lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều\nphiên bản.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      194,
+      204,
+      578,
+      588
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Phiếu mã hóa mẩu chuyện đi tàu",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        570,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        892,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "E04",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        249,
+        721,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sân ga",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        868,
+        248,
+        935,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 dòng",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1051,
+        248,
+        1119,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "E17",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        721,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bến đỗ",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        868,
+        285,
+        937,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 dòng",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1052,
+        286,
+        1119,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "E28",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        721,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cửa toa",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        868,
+        324,
+        943,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 dòng",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        324,
+        1119,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hai người mã hóa cùng đoạn và giữ riêng câu",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        47,
+        204,
+        632,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "gốc. Khi họ chọn mã khác nhau, rà đoạn trích",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        46,
+        239,
+        629,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trước khi hợp nhất.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        45,
+        274,
+        287,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        46,
+        347,
+        153,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Từ khóa trong phiếu là “",
+      "x": 45,
+      "baseline_y": 409,
+      "bbox": [
+        44,
+        389,
+        346,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 426,
+      "baseline_y": 409,
+      "bbox": [
+        428,
+        391,
+        445,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 459,
+      "bbox": [
+        45,
+        440,
+        392,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Số lượng mục theo tuyến được tính từ ID của đoạn, các ghi chú về phát âm có thể có nhiều",
+      "x": 45,
+      "baseline_y": 494,
+      "bbox": [
+        46,
+        473,
+        1186,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phiên bản.",
+      "x": 45,
+      "baseline_y": 528,
+      "bbox": [
+        47,
+        508,
+        176,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

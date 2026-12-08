@@ -1,0 +1,41 @@
+TIN HỌC · BIỂU DIỄN VĂN BẢN
+Unicode và lưu trữ nhãn tiếng Việt
+Một nhãn tiếng Việt cần giữ nguyên nội dung khi đi qua cơ sở dữ liệu, tệp văn bản và chương trình. Chuẩn hóa
+Unicode và mã hóa byte giải quyết hai vấn đề khác nhau.
+1. Chuỗi, ký tự và byte
+Chuỗi là dữ liệu văn bản của chương trình. UTF-8 biểu
+diễn chuỗi thành các byte để lưu hoặc truyền. Một ký
+tự nhìn thấy có thể tương ứng với nhiều byte. Không
+dùng số byte để suy ra ngay số chữ mà người đọc
+nhìn thấy. Khi đọc tệp, cần biết cách mã hóa đã dùng
+và xử lý lỗi giải mã một cách rõ ràng. Ví dụ, ký tự A có
+một byte trong UTF-8, còn á cần hai byte.
+2. Ví dụ lưu một nhãn
+import unicodedata
+label = "bán"
+value = unicodedata.normalize("NFC", label)
+with open("label.txt", "w", encoding="utf-8") as f:
+    f.write(value + "\n")
+NFC không có nghĩa là xóa dấu. Tên nhãn là dữ liệu đầu
+vào; chương trình không tự đoán một nhãn khác từ ngữ
+cảnh.
+3. Chuẩn hóa trước khi đối chiếu
+Một chữ có dấu có thể được biểu diễn bằng ký tự
+dựng sẵn hoặc bằng chữ cơ sở đi cùng dấu kết hợp.
+NFC đưa các biểu diễn tương đương về dạng chuẩn
+phù hợp. Sau chuẩn hóa, vẫn cần phân biệt các chuỗi
+thực sự khác nội dung. Đổi chữ hoa, bỏ dấu và chuẩn
+hóa Unicode là những phép xử lý riêng biệt. NFD là
+một dạng chuẩn hóa khác, dùng phân rã chính tắc. Có
+thể dùng repr và danh sách mã ký tự để kiểm biểu
+diễn khi gỡ lỗi.
+4. Đường đi của dữ liệu
+Chuỗi trong RAM
+Chuẩn hóa NFC
+Mã hóa UTF-8
+Lưu và đọc lại
+
+Bài tập: ghi tệp rồi đọc lại với cùng encoding. Kiểm tra giá
+trị nhận được có bằng chuỗi đã chuẩn hóa hay không. Thử
+thêm một ví dụ chứa dấu kết hợp, nhưng không thay nhãn
+trong đoạn mã bằng kết quả do suy đoán.

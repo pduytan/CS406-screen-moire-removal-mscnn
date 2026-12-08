@@ -1,0 +1,4288 @@
+{
+  "schema_version": "2.0",
+  "assignment_id": "CS406_Train160_train_v2_0",
+  "release_status": "released",
+  "role_policy": {
+    "train": "selected_final_TRN_only",
+    "camera": "evidence_only",
+    "derivatives": "inherit_source_family",
+    "historical_dev40": "CS406_Dev40_val_v1"
+  },
+  "target_counts": {
+    "train": 160,
+    "val": 40,
+    "test": 100,
+    "train_final_patches": 3200,
+    "val_camera_min": 80,
+    "test_camera_min": 200
+  },
+  "validation_test": {
+    "status": "planned_pending_sources",
+    "reservations": [
+      {
+        "reservation_id": "VAL-001",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-002",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-003",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-004",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-005",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-006",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-007",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-008",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-009",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-010",
+        "split": "val",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-011",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-012",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-013",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-014",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-015",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-016",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-017",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-018",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-019",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-020",
+        "split": "val",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-021",
+        "split": "val",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-022",
+        "split": "val",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-023",
+        "split": "val",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-024",
+        "split": "val",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-025",
+        "split": "val",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-026",
+        "split": "val",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-027",
+        "split": "val",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-028",
+        "split": "val",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-029",
+        "split": "val",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-030",
+        "split": "val",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-031",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-032",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-033",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-034",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-035",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-036",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-037",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-038",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-039",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "VAL-040",
+        "split": "val",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-001",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-002",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-003",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-004",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-005",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-006",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-007",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-008",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-009",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-010",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-011",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-012",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-013",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-014",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-015",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-016",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-017",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-018",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-019",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-020",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-021",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-022",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-023",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-024",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-025",
+        "split": "test",
+        "group": "vi_tone",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-026",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-027",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-028",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-029",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-030",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-031",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-032",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-033",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-034",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-035",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-036",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-037",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-038",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-039",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-040",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-041",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-042",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-043",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-044",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-045",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-046",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-047",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-048",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-049",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-050",
+        "split": "test",
+        "group": "decimal",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-051",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-052",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-053",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-054",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-055",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-056",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-057",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-058",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-059",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-060",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-061",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-062",
+        "split": "test",
+        "group": "compare",
+        "subtype": "lt_le",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-063",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-064",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-065",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-066",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-067",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-068",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-069",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-070",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-071",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-072",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-073",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-074",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-075",
+        "split": "test",
+        "group": "compare",
+        "subtype": "gt_ge",
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-076",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-077",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-078",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-079",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-080",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-081",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-082",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-083",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-084",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-085",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-086",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-087",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-088",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-089",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-090",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-091",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-092",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-093",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-094",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-095",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-096",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-097",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-098",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-099",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      },
+      {
+        "reservation_id": "TEST-100",
+        "split": "test",
+        "group": "operator",
+        "subtype": null,
+        "source_family_id": null,
+        "source_state": "planned_unassigned_source",
+        "expected_selected_camera": 2
+      }
+    ],
+    "known_native_groups": []
+  },
+  "source_manifest": {
+    "path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\Dev40_v1_final_20261117_183045\\DEV40_INDEX.json",
+    "sha256": "9bf3a10475ca4d8df3acd24e711e67447ecc630f4de23730ae19e22cb509105a"
+  },
+  "design_manifest": {
+    "path": "ROSTER_120.json",
+    "sha256": "c1a4989faa3ac4afa8931af55c1d128b6cc071c92068f7f774418aa962a74a19"
+  },
+  "preview_manifest": {
+    "path": "pairs.json",
+    "sha256": "fc5226ac8279c161838f8622fe29efa950299845628ecdf0f43ef1cfddb4cb61"
+  },
+  "families": [
+    {
+      "pair_id": "P001",
+      "source_family_id": "cs406-pilot40-contextual:F001",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C001",
+        "PRbc1cd135b0a8/Pab3232f220cf"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "e368d53e6b32802e103b0ed50e3a5534db1c249daf2f797469966643e6634861",
+        "64a0f3e571bb53cd3b2a6f4362f2f9338679bf1c564214880877dba6a12526a3",
+        "802313b29ce50ecffc9460639569b73717f7fbbac37f387269e696db748c4cca",
+        "4d8172137c95d1e0152539fefa6970920077f41c697c4a062e7eb76edb0d732a",
+        "dd44c4d4ae7f60e65998c119b5ffdead1de5990299f410c5cd4d2985c14b1746",
+        "66c5dd33ba576e0b7442fbb5dc56bd7f9c388e5f2e1d0f2928586d8ec4f9adad"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C001",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PRbc1cd135b0a8",
+        "pair_id": "Pab3232f220cf",
+        "render_id": "RVad01d4f9aaf4",
+        "session_id": "SSa40a1fbb6789",
+        "condition_id": "Sc67a8d0e3ad6",
+        "export_id": "DSbb9c0f671d05"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P002",
+      "source_family_id": "cs406-pilot40-contextual:F002",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C002",
+        "PRcc4f77361a08/P689d7991dee9"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "7450051095d3e0f3fd4a5772c4b64ec097bfa8588cc0b846dca188cb4aed7c3f",
+        "bcb7b8133b4ce205314d960336cab6d9fe23fe60c7bf88602148b562f670af25",
+        "486219f892803ca3557b6ebb91c5ea4c32f16fdf621d183a5a1faa7e181609eb",
+        "91c758a2bfa07a7b85a23e8f8816cfcd41e37b88c2377b1716e8f2793a2cfd6f",
+        "a7cb5cda68b24fd48e7763f897887fae63a9c364203756a3d767819d62237136",
+        "de65973acdf3bc19aedfd0ec0e659b2fd17802ca4ad1ca67a5dc722cf4d24b44"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C002",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PRcc4f77361a08",
+        "pair_id": "P689d7991dee9",
+        "render_id": "RVd6b964955b47",
+        "session_id": "SS3dfe2bc64cbc",
+        "condition_id": "S3c5ea5c5a498",
+        "export_id": "DS1a4530963909"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P003",
+      "source_family_id": "cs406-pilot40-contextual:F003",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C003",
+        "PRcc4f77361a08/P6907d88e5a5a"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "039b4e9034f6e908d95485c5c6d9b4752f3862a129aa708c3c1f1010ff1c215b",
+        "8814666e18ebda6f806a94da4e7a88baa3b2aeb2d504386ee9411f50b0f2f8d3",
+        "c01d0132af6aa89d8f3658474a0188064f92786cf00d768bb213e910cad82969",
+        "3d915591b04642117a9c76736603b458fdb989c378b8a378fc5f50aaf7d69cd3",
+        "e6a2d4be96a9fe3bfd9f887bf563b308bc333c6538471ae7c86ab0da944cb548",
+        "115268c111d597501e09de74738ccf66470f68d93b38af49736257e0c70069d7"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C003",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PRcc4f77361a08",
+        "pair_id": "P6907d88e5a5a",
+        "render_id": "RV37ecb2b0d7c9",
+        "session_id": "SS3dfe2bc64cbc",
+        "condition_id": "S3c5ea5c5a498",
+        "export_id": "DS1a4530963909"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P004",
+      "source_family_id": "cs406-pilot40-contextual:F004",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C004",
+        "PRcc4f77361a08/Pc97696abad91"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "34ede54ab38643ac7d1722f730d94b7d092529e2298585d617bf53f6f4facac5",
+        "011a73f97b9225aad033cdb401d16751d0db3626a280c071ad5e33a8150b22e6",
+        "a45d2fa1cabe252f9fc7355740fab870f98f402dbf0c93c17ad5d3c18a7830d0",
+        "7d61e9f6d046fdd1ea7da0faeb65a06fa943f93bb5e013c0040b3c7d78112ef9",
+        "d71dd4948bb13946cab05f8ca8a93a382c6a09fb59c43149f4943525c2ea8acc",
+        "be38d8862d51a865db7416d741e2b1585de966869816146cb45a10100f00041e"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C004",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PRcc4f77361a08",
+        "pair_id": "Pc97696abad91",
+        "render_id": "RVb4853506c895",
+        "session_id": "SS3dfe2bc64cbc",
+        "condition_id": "S3c5ea5c5a498",
+        "export_id": "DS1a4530963909"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P005",
+      "source_family_id": "cs406-pilot40-contextual:F005",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C005",
+        "PR81371f95ab39/Pffe99d147e36"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "d69e89b3aefe0201a2c15feb5f4050a4079d346f8eec18995afcf28931c00bf4",
+        "1d655fe9d07da540d7a99bf1a5667f91abb20e4f7945f114b7ed32261bab8132",
+        "f77adcea2f05c42b39c6bcec79d0075e53d33f57fefd20ae54d7fcd421bd5386",
+        "e7ab8348a3f72a086a039f8cff1c8aa5bbded2cc8b57842e213ca4fa73dea679",
+        "1fc9cb09aa81f3452eb45541249315bb1c1a42d171868799d9e982ffb7e86b3a",
+        "dad86d91e55b7e11b41e2a32d6c6166fb99ceb07c30da3b69063e511674c1c0f"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C005",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pffe99d147e36",
+        "render_id": "RV72668fc97630",
+        "source_id": "RS6513e3940259",
+        "group_id": "G3bfe89072693"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P006",
+      "source_family_id": "cs406-pilot40-contextual:F006",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C006",
+        "PR81371f95ab39/P84559ccfc2d1"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "630d0fe0b8702250a3c5c78e3e91f1158e37e88e35e8fbca17427963b6c11d7a",
+        "83e99856571f6ae685668e382a8112e344bbfca35602ad786a148235c687361a",
+        "45ffa242f506ce6b2091ddd6c4f44be8019ae28d346824af197ab9f6ab6f32b9",
+        "565e0a27413cb1d9330f8853eae345ca706476d22807f9e53567a902a9b31688",
+        "448017469475de35b0f61e93cff9de3af54ac3c314a9006eaef7a5fef7ce4ac4",
+        "1a243ade3476e26491b6e48bd6c74672053e6963cf0c2e566ea49ffa95bdfbbe"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C006",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P84559ccfc2d1",
+        "render_id": "RVc9e6e41a3931",
+        "source_id": "RS98b28668f2b3",
+        "group_id": "Gce4788d8797c"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P007",
+      "source_family_id": "cs406-pilot40-contextual:F007",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C007",
+        "PR81371f95ab39/P44375cf000ec"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "37ccb1255c0e8671346f56e56f23c7c54df0db8feba3c25b2ab2b1cfc779ce7d",
+        "7b31a8ab1b2a5e3a2c66b22148fb4a4ae1a9462eb1a8fbccfc56f2886ce5187a",
+        "358862beeeb4dc4c3e2ed3e7ad54ec4e5b6eee5060d4513561d76fa02b2c39bc",
+        "59b7d9596c6968a4aae7d050667e83923cad011e61999c64d752f89c0e2ab95d",
+        "577bb6c5eedd048725ce41bd7e67c9e1efbdd1a468655d306112f33cbc995dc5",
+        "37fc61b532c2264d011153cddafbce5da521942740e9aa5f6747c4b5aad7a72b"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C007",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P44375cf000ec",
+        "render_id": "RV4317adbdd98a",
+        "source_id": "RS36376f0cb515",
+        "group_id": "G86c7f917835d"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P008",
+      "source_family_id": "cs406-pilot40-contextual:F008",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C008",
+        "PR81371f95ab39/P96cfcd2b8db2"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "063b30d9b31771f3f221d150b613cf01cebf07f590552b4642c22c5ac2154f93",
+        "a520cfddc6c228d17b23317bbf8d90bfd7ebd4ff5d2bc8e076a029537e968564",
+        "672fe609fa8c6be0cce8070563ecb57d9c11faca64305a5da31b2c2fd013ccd8",
+        "876d3d60de64519c6d6ada88bfdc17dc453f848d9dd692b923dc68a53bbf05cf",
+        "a371bcb636680bd4386990d7160723df37fb99959499f91a14bbf308da1dfbfb",
+        "391bbaca507f3fc7eff8c30ebc0b19e0441e8b7dc4bf2a7449cd40f289b4381f"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C008",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P96cfcd2b8db2",
+        "render_id": "RV18db4df67088",
+        "source_id": "RS4ca363dd62f7",
+        "group_id": "G579eadf2f404"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P009",
+      "source_family_id": "cs406-pilot40-contextual:F009",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C009",
+        "PR81371f95ab39/P79b8b41aa821"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "6bb549505beacf4893ec9e356f8663f2dfcf4f059e73fdf4a786aa0bc6e7ebff",
+        "1c212804d3c1aca58f00534303ed0e04bdaf29b0e0d0012d507c2f6532f2f8a5",
+        "0ee9456c7f0a6e89cbaf3fb09cd2a9f8374b745b0569783dac5edc4fbab05541",
+        "85ab7e89854847f06fa2ee2641e15a12b5044ccfc3e5d8e009d1e8584c10d499",
+        "2dc6ad0172b3728c8fab93f7b699f29f6fc5db376e615d0d05041fec72be63ed",
+        "8567fe7036242bd579198412fa57c81cc69bcfc3f14b9250512246edf71fc87d"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C009",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P79b8b41aa821",
+        "render_id": "RV55aa8f6a14d7",
+        "source_id": "RS0604ae124d97",
+        "group_id": "Gab74e4e1a308"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P010",
+      "source_family_id": "cs406-pilot40-contextual:F010",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C010",
+        "PR81371f95ab39/Paeb5253c65f4"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "f5e605814845bd7c4669cd9d35ba2c5e684acc9e8d0f9c343facb550fa1afe0d",
+        "3187d6e89007ab5f0f21ee5aa047284b8d245494abf9d641462d59ec6ea4cb6b",
+        "00564edfbe971dc21fd8df46aa454a5665717a1c91f8307f34e729077d684335",
+        "9e55cd3d2b714ce1a6b38777da517e3ec2f4b8cbbc8359ee0c2f9bc002b2983c",
+        "7b28f4c8c50714686d3e6b70841fcc5683fabcb771bc3c3281ac37adc6563336",
+        "6475b674e440830f7c0efc38b4e33ab81dda96b25e78fd31820241c01d5fa178"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C010",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Paeb5253c65f4",
+        "render_id": "RV1b87c9ef04e9",
+        "source_id": "RSaf48a3e44d51",
+        "group_id": "G29095e2b07df"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P011",
+      "source_family_id": "cs406-pilot40-contextual:F011",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C011",
+        "PR81371f95ab39/P059024924476"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "aafb1cb80150f7f0ebda43b0c163757154020920b9bd0b49b3c6cbc8075379c0",
+        "c89e85cb59311e02974893b2512b01b08c940e02f0060a5cd1a572d818aac7c9",
+        "0992373f26b84e74789363c903fb81ed058bf800de352595be0dfb5090613f6f",
+        "27559cf859eda42ee2fc8f06b856962c21da7ab7f4b89b008830889751ef4f49",
+        "006633e91fb8e00e1ecb52c515b4f0f2276b1da115897f262b66d73c9ba576d0",
+        "f0945cc6ae6ec259bda930fc4043017408aa0796b2a97ef8a0ac64faad4200d4"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C011",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P059024924476",
+        "render_id": "RV826f4fb9e32f",
+        "source_id": "RSb1dbaba74139",
+        "group_id": "Gc2fbbc0a35f5"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P012",
+      "source_family_id": "cs406-pilot40-contextual:F012",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C012",
+        "PR81371f95ab39/P640bbdc15b66"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "cdaa432087b1297185a615f571940f35d33d3c0d4a275cd37ed45964f46ef0ae",
+        "85cc381bb1b40489f7b5d157d739f8a6860811058cceb5df963fa9c5b5742935",
+        "15f63172f1c7235fbb9d7d5f8c976c29510e7208c716e1667dd3c553833cc66f",
+        "6b465f45f0a246fbdadec4cd2e69719efa8c1cb8fd943ebc3aceef4798378627",
+        "f29623c6d0fe141426b21c329ed9840ea60d95b674b7c5e2b982d24e3f345053",
+        "4db8a41c48aa37ba681e62f32ca82b061911309e848c23a0acc460bef34194fc"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C012",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P640bbdc15b66",
+        "render_id": "RVa771f8719712",
+        "source_id": "RSead18e8d2365",
+        "group_id": "G27cafda1dbc7"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P013",
+      "source_family_id": "cs406-pilot40-contextual:F013",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C013",
+        "PR81371f95ab39/P1f54463ac39a"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "7866409a9b135df5fb72716a3b259b0e0d180b7b7fdac1d5d948a45efd419506",
+        "0d148abd901c088946403528d2cbc92cc8f2af4a7bc820e507c80eb280f39c4d",
+        "2ad1ce0b4e927c750ea08f3cc9a381a5a3147c8b5b451d5a89992ac22d741438",
+        "c1941a50756c591ca2524a9582e07fe55f86d8dd0b947bcb988ba24a3c7a9b96",
+        "bde9ce8e212d10c7111ed27be38053c31885eb1abe0aea0bc40978ac0b97a644",
+        "a01c7896eee5c4c023dfaf582d5926496db38bb459040f8895422216a64b997a"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C013",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P1f54463ac39a",
+        "render_id": "RV68ea1f6cf208",
+        "source_id": "RSe1f9586b9e02",
+        "group_id": "G21137ca105d9"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P014",
+      "source_family_id": "cs406-pilot40-contextual:F014",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C014",
+        "PR81371f95ab39/Pc452a841e2e0"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "45dfe1fd245e526a370641442c556a81385236aca3c330df2bc524a427676063",
+        "ce277af0fb0648a43c33d89610b823006687717aa2d29e780782e7946a6d3d60",
+        "190411b398e64fede62147873c52f46e407563073e0df61a08abcd45edd28c98",
+        "9c23e982606a8c4142071e7297ed3aac33a8d49b7cb12d60cec19e89196d78d0",
+        "8d7dca91591afc1248f403d5faebebbc46f3978798b40d40d5711dd251a6209d",
+        "fdec19e6c6dd1c0b1ea7a00724036540b20e293acf9ce41c103dfd13b048890d"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C014",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pc452a841e2e0",
+        "render_id": "RVe650531ba0ad",
+        "source_id": "RSb48fe3c102e1",
+        "group_id": "G74de04b91eee"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P015",
+      "source_family_id": "cs406-pilot40-contextual:F015",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C015",
+        "PR81371f95ab39/P842808e273e5"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "230d451c16cd554828dbb2b6b078a7dedefae39b5d684985e35a1b9f39871be9",
+        "0e1907bdf48aedf6a7f56c0d93d1af4a300325e66c8931c259ce62fba9693d2c",
+        "a8ff684c5723207f7ee7ec8d43ef138d4ab90008d25fbb49a82e2f89aacbbe28",
+        "06a2cbc87313634f606bae18ace50b29e4ae07038939dcf5e07bf98fad8b3879",
+        "f6b153e4a3e5f0071243fe575a1e60f24d2bf7a3e888da02d8c4f4b9a895f163",
+        "37263ad39fe3750c6c8d91983c0cebaf371368c3f80555bb85ca9c58a711533b"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C015",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P842808e273e5",
+        "render_id": "RV8fea96c841cd",
+        "source_id": "RS878833f818ff",
+        "group_id": "G7df3fb1b0c2f"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P016",
+      "source_family_id": "cs406-pilot40-contextual:F016",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C016",
+        "PR81371f95ab39/Pfc4387adfa19"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "2b1e3ee4f32266443d38d5b4947f3aa54d03a5fc2d09ad3231a83c628b7338e7",
+        "3609336af1a42ab0e3947bc7aea64cb8c56108bbb0c2cdd936b2bceee38c5053",
+        "9d5aa1f9fc10b183fce51beeb32444811e94b9a35dd4d777506d69733aee25b5",
+        "a4fb2628010e26e604688500d81532cbbf04dd1aa8d72d20c850f9ce65172bde",
+        "d5a589549a58f11dc212fa125e29d6df960296b77609bb586b0d42876d9b5a5a",
+        "02f9e8527384b055460e81d701fb002b6b54a5891a00c5a1eb0df72aab6398b3"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C016",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pfc4387adfa19",
+        "render_id": "RV68348b28a63f",
+        "source_id": "RSec50b3fb07c5",
+        "group_id": "Gc34372cadc17"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P017",
+      "source_family_id": "cs406-pilot40-contextual:F017",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C017",
+        "PR81371f95ab39/P8ff95be4cc55"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "a1d7640135ecd3b231784a4f13e3319cbf7a04131f547447f55398c93b307b35",
+        "284738cd883a80b7d817b6c918a0e71556a8577aba29b0d1f81833738c8207ff",
+        "50c569db97aab0a66d9f4f30cbe23c613b44b25bca9406bf34c8a80837e2a49d",
+        "f190c7734340715dabe34d56a9647caa751075301178bb236bd615944a0cb3bb",
+        "8e04b55bafb119fc3b0e9311bf6f916b6a94c950dd5fa251e1be962c05cb9a28",
+        "3d9a59a53d5e802c4fafbad7b044db6caf11962965e511e2e00aca5b7f0d1036"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C017",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P8ff95be4cc55",
+        "render_id": "RV0e3c71d94a76",
+        "source_id": "RS7fdf867d501f",
+        "group_id": "G89e8d7511742"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P018",
+      "source_family_id": "cs406-pilot40-contextual:F018",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C018",
+        "PR81371f95ab39/Pd453ee1ff950"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "71e030a825205c89c729eef902b786e0e7049dd5d7be6e445e4a17bf6a91fc18",
+        "dff2e309111341f44912a9a570d9c85c0fea8bba9dbe4a481129fa65740d3fa0",
+        "acf053c419110acc593e030fbfa81b6bce4138c49c8741c119b65b3d38e8ba50",
+        "510e9f3ec7361fbf536c141e781c78aa3c1cfe5be26a1aa55e2e62e3f10a7a5a",
+        "d51bc9ec37fb93d8584e23e9165548d4f1a88f1409e00861daefbb11719061f8",
+        "5e779d3215218c99562b03c08ca750a851d92ad5793c3c1df5ca8c67c53baa51"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C018",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pd453ee1ff950",
+        "render_id": "RV6521e761ffa0",
+        "source_id": "RS4aef4c842b2d",
+        "group_id": "Gaef1a64d1c0d"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P019",
+      "source_family_id": "cs406-pilot40-contextual:F019",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C019",
+        "PR81371f95ab39/P32f97ea68d17"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "d2bb66f5c72650ba9e46cad402f696584ae0a8ff5f8a23daaf9e2ad795fa61d8",
+        "d2157e8520a9865beffcddf1276a817c0fbd0834a25bb6bd25474ed77912f77a",
+        "56595b428c94543d355e55f798cd83928403ffce07375e7f05b645a22a87b97d",
+        "c28b0bade1140b06654b1552aca1e2857195cbaca0adf091d1f88662c2caf7da",
+        "210e3c4a2bbea082059f80f572fac93ce4cc8497d8c483c4a1d1f596b8a852da",
+        "5352bf7315687cf2ba39979b48e5ff45c196c84595bb8aee60b8012df0728392"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C019",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P32f97ea68d17",
+        "render_id": "RV0cc62cd9099c",
+        "source_id": "RS5834227fa1c2",
+        "group_id": "Gc19b7b6d1029"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P020",
+      "source_family_id": "cs406-pilot40-contextual:F020",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C020",
+        "PR81371f95ab39/P241e04472dfd"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "331a1b4636360d208b5caec78edd0e1a194b6c8b2c3088bbbbef71385fc0acb8",
+        "a77143cf31d21169eda3204780506fc06a15fd5a78a73d6ae69fcb24be31d296",
+        "135f98857109068d4e8d8903a16b2f3d2d8171f41983283ea76e64f63b51417c",
+        "9043f57fc85b77c3ab53f7265b735c6d9140b20cb530a4fa3ddf6de91e6c169d",
+        "b08f34541c242e0400de25969ef341072a942446103a46a96545ed36b7e59a9c",
+        "08949f4c8d8cda3ec45fe27ad425da07b526a2715e8e3a3735494704c67d755a"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C020",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P241e04472dfd",
+        "render_id": "RVb02e796c7024",
+        "source_id": "RS553469d1ebce",
+        "group_id": "G256b65a3bc18"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P021",
+      "source_family_id": "cs406-pilot40-contextual:F021",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C021",
+        "PR81371f95ab39/Pca19307e3888"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "4d38c29f09749166cfef52ddfe575c72050e69e7833a8dbc723ea05e9d92af79",
+        "1359d266bcc268ab5d26b5e519c4d4eaca25d6ce08ff33a8ffda408c701d59ad",
+        "f878b58c3e99876b8bab81832b4bcf412f57feb5f80a79ab27d5139599b0afb7",
+        "3c2333c1791a576d6d2bad1a32f3d69182d84d832eee6710c822ddb95e823e31",
+        "1a82a33e932a0cd10785da518fd9f455a73dba28f52dc22bee795fd36af34064",
+        "cda27e26fb2a7954de3ecfb520b67335949fedf4509c82bfa025e73f7ab40da5"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C021",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pca19307e3888",
+        "render_id": "RVf6e75fadfb58",
+        "source_id": "RSfcc510308a98",
+        "group_id": "Gcb379fc90a45"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P022",
+      "source_family_id": "cs406-pilot40-contextual:F022",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C022",
+        "PR81371f95ab39/P31df82bba1c3"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "8e093cdd094c6574627a8d23aaccebd49937d5c8e9ae673854a00eaf3aaa5001",
+        "6d0ececc0c12aba31820d61e29673e5e7c6e4c1268b3802786baafeb307619dc",
+        "805cdea515f7d60ec9131f988528cfc4c3f3cb45640ece92d9c50f0c17129331",
+        "f1af10f9b25745faff264d4f92dac7d886c4f4d1fb9f2b54722bfd5c971cb229",
+        "0313fa2dfd44d8355d266c39db0eae36eaf5cbddea4081a319d729e9acf659a6",
+        "254264c133f4db5dd30e8050cddb88b5f726d62ddf88e0b364e3276213ddbce6"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C022",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P31df82bba1c3",
+        "render_id": "RVb09079302087",
+        "source_id": "RS1d27a3fc9ac4",
+        "group_id": "Ga672e1332491"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P023",
+      "source_family_id": "cs406-pilot40-contextual:F023",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C023",
+        "PR81371f95ab39/P0b9fcd7eb744"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "ae025f7805c169b487ec8586f09cabe6eecc653525207ee669e2fbc47f263709",
+        "fe56957e7cc2c4480d41b52e4286560dfca242aacdda318be6f75975f8438ee1",
+        "c5fc6a56874fffe3dd313cee04036c87e08acd6893e4e42773fff2c5ec943ef6",
+        "a190a91e7245754e5b83ea8c1cefbcb485fa24c85f159bab9b1cc276e9000f7c",
+        "b5f82f415f8e8a3c621b9b5d47c2794535f8ec3276dd720741526145cd448716",
+        "e514c27204a14cc41ea1d0c6a3ec87af2fd4cb957d215db1edd0433ebd616a7a"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C023",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P0b9fcd7eb744",
+        "render_id": "RVbf6f7c1c7182",
+        "source_id": "RS993875728be1",
+        "group_id": "Ga6506adcb506"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P024",
+      "source_family_id": "cs406-pilot40-contextual:F024",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C024",
+        "PR81371f95ab39/P013bcab89e98"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "2cdf52610ce5759489f79058debe836ab49d61610ca0594e3b0735ff1302a749",
+        "eda795689efd0bc9b78f644c7a3088d27a46afbce51c837b3843dab12bcc2ed5",
+        "638ab2e0ebe35a19a497d3a9bc36945d90d05139679c4d4099234eec960d30d5",
+        "dd9c7e6eed2409ff69f2a8477be9c8e5f9a41d0ab1862563bea90beafc375591",
+        "87070f996b345fa51b7958b74b655340726641a9a1f8a7ab3b82acb96e39c0fc",
+        "11cd1c4dd1c135b51453e1cfe4f0be8d895e7566d6f73db091de8191e87c1084"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C024",
+      "pair_revision": 1,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P013bcab89e98",
+        "render_id": "RVe51923268178",
+        "source_id": "RS2817cde487e7",
+        "group_id": "Gd69364e956c9"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P025",
+      "source_family_id": "cs406-pilot40-contextual:F025",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C025",
+        "PR81371f95ab39/Pd0d2e6588f0f"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "254cc5501540aa4c439001bc2c9b6579447967227b9df063470f86c37fe18a6d",
+        "6052b2b6f761c18febba155d8737002af5d6cea059cfdeaad3bd7d69d47ca49a",
+        "a7291aa0677432ede4c8917f0176acebf5f9df87e9d62cd10305e7712ba7d722",
+        "aaf29812a988bebb23043e3404b8de496e5e8df93d5cc99e1ec8c744eec33b46",
+        "ca5813c1881c183fc1b41d5d2381d43095f9750027f185bf6b65abf48cab4b0d",
+        "e97309c601cac7323a24261c1f7275ccd9d4a9fe7287524181842526a2a3e4a4"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C025",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pd0d2e6588f0f",
+        "render_id": "RV305d7910dab5",
+        "source_id": "RSf30fca27ac1a",
+        "group_id": "G5eafa1f5fc79"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P026",
+      "source_family_id": "cs406-pilot40-contextual:F026",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C026",
+        "PR81371f95ab39/P8e5c49ddb91a"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "b44bb7628ee182d48bfa71128a9a47f8efff54cfc8796d69c3bd23d6f7ecca1a",
+        "2e92e37a39d56a909dd895f631d7f8a6262a15586d02bafdebab18d5ed3a96ef",
+        "a45afb8eb6a34218a7839e099d090c10711253fa1ee1a93693aefe8bbdda88be",
+        "35b3ab13cd72df988c993d07361a8754894e43246d6faf94994a8df7e9c92e85",
+        "f4dc3b4b0a8c48a8ee8b620d0f4df457f7f7e491ac86967b90182db52e44c0fe",
+        "215b07f72ef4c182f4f8fa4f722724dd003a571b6d16aadc4eab5324db6b5313"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C026",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P8e5c49ddb91a",
+        "render_id": "RV51ee97afa300",
+        "source_id": "RS16495dd67e6c",
+        "group_id": "Ge32642a778c3"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P027",
+      "source_family_id": "cs406-pilot40-contextual:F027",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C027",
+        "PR81371f95ab39/P39bea6dca088"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "ae3a3fd6bd19cfb410dcb72ce34259a96c51b1818d017bd5f386c48968c0c863",
+        "fdd01735c4655326c23495eb24a4a4a90eefd14b6cd630cedc9798057ed96212",
+        "08037d3e02922f465c0e36d99766352c942f21ed82657f565f0051e7a1bab89e",
+        "1f1b4d29ad52cc20529c3bb38ddfa64abd592f3a579ed799ab0caa9c3f8646ca",
+        "a97fa33a6ca683666f947681b05103b20eadae25a76563563cc9faf8e633edcc",
+        "f6a28c3dd9e75c66fa9f0c2bf54a46bc4f33699b31e28b51657f23dc8c386519"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C027",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P39bea6dca088",
+        "render_id": "RVf8236ebd9cf0",
+        "source_id": "RS6223e4f8ef7c",
+        "group_id": "G4dc10725b626"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P028",
+      "source_family_id": "cs406-pilot40-contextual:F028",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C028",
+        "PR81371f95ab39/Pe7d5ce58b5f5"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "f48a5e8f67b4377976bb35def4a886e34f15d8b67a00fb9ff3bc10d2ee7a129e",
+        "6a07e90b3c023308b9515ded7aad3c4ba155c50286a8f70ccfdeb4825dc87d5a",
+        "14f766ba67946457fd5123ba00f4eccdbd501665b8b433f3a52c3dfe2962b0c2",
+        "2e08ffbd3f0d7c7b4b1f10f181b0434cd1a978c5cc1ffcdc4d693f229a946162",
+        "9f339376d9cb479181c262522b492432c5e7ee6c8e7725a1c0e4cccb50ce7988",
+        "c30ba109573220de31824338e6b8c5e810356860d755158fb4987ae6325b68f4"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C028",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pe7d5ce58b5f5",
+        "render_id": "RV9e68497be616",
+        "source_id": "RSf668faa746ce",
+        "group_id": "G6ad4f146038d"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P029",
+      "source_family_id": "cs406-pilot40-contextual:F029",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C029",
+        "PR81371f95ab39/Pef211af58c81"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "1387f2215b50dc4de39ec4a42f58cb723710d0d51dbc3e2b7059e8d55422acaf",
+        "bab8aeaf3c8cc0bcdcedf2afa263acf51ff1525af52137b6081695e4636c7092",
+        "037a15feb9ad4b9bad1fd5f1863f61aa68b6f7849e1ad56311e8a2eb32225ccc",
+        "711e5a162a8e0ad05a97befbf91f934ef9cdb2bd9317dd9124594e8075955331",
+        "7f8aee216b7aaecc484df92f666de833a819bb913eaa413a6bd376256aa266e9",
+        "3b56a2adecfcd379cd040ff9d4ac80613620fbb062782ab7d94d0fb7865b7fe0"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C029",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pef211af58c81",
+        "render_id": "RV3330a41b4634",
+        "source_id": "RS8e594cac566c",
+        "group_id": "Gec086d01411a"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P030",
+      "source_family_id": "cs406-pilot40-contextual:F030",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C030",
+        "PR81371f95ab39/Pb691e5f48231"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "484d9e410a50c232fdf8ef58fe848a21d1bd57c69fa5f2b9757e7433cbddf74b",
+        "32baa8d755c199cf2419d424a73249f6a919daf3e23be9659d5fdf9ae56897d6",
+        "ba22182ef06e99e71471df4d1849fce3c80df51cd3136a625776c36127455f04",
+        "132b850edc345275b0e9f6abb35dbd76a1f0bc210efb10e0d3a61619c8bd369e",
+        "745e84b4bffab31a3216628bae11b30592dd1e0285b679e59d9c111d3c0cd489",
+        "5e2831744d3f9629ab50eced3a3f88896b26d7ad0fe6c29fae57ba67c8babe06"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C030",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pb691e5f48231",
+        "render_id": "RV39e894de8449",
+        "source_id": "RS2f34dee23b31",
+        "group_id": "Gb47731e79e38"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P031",
+      "source_family_id": "cs406-pilot40-contextual:F031",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C031",
+        "PR81371f95ab39/Pd8f5e6f80b76"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "9cadfa37acc550e4d1cd186e679b05eb575eb67f6448ce6780fa25c9efb621ca",
+        "b1b4f3f96ffb2f7c21e05d0ff77927c9be15853afd535203a963ca186b692438",
+        "cc5759219286270cb6831fefab264abfeccb1ce4b9afe3bc9c167b8a41571ea2",
+        "9dbc57ea91982eacd3719303045e9339930cd57bd86c639572dc02bb94fa3343",
+        "337a3488b8e4f8d944f09078b86c03fa0306c3c4fd26b67e34b508a2673883c1",
+        "6409ffb11f52b16e61d97355943433e5210dfe25980b644728409645763b3f55"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C031",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pd8f5e6f80b76",
+        "render_id": "RV27c88575a41b",
+        "source_id": "RSd3f875e61eb0",
+        "group_id": "Ga9d980b89f36"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P032",
+      "source_family_id": "cs406-pilot40-contextual:F032",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C032",
+        "PR81371f95ab39/P170595043a29"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "2cdbf99f2d60a8a4f4be42e4889b33c4243b4e0b68cd2183201e544a164e13e9",
+        "4f45f0b68970347a0fab94c06772c3e93c4ddf8d8d94ad996bcddf8e0bf1ee3b",
+        "c16de83256fd876b735edb7d69724dea1a15813e033295c23bc86756864618ea",
+        "70a5e65934925e222f1aea48154b22ad1bec64b12bb2a0bb98bfd674135ea00f",
+        "db393840349f64cf9f20768dfdbe28be62a77d8fef7e678cc0244c8fe0afeb59",
+        "f9e72ac55e92f571033e40cbe6737c980d6cf2bf83d535e6a900d519086ccaff"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C032",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P170595043a29",
+        "render_id": "RV881475b66b15",
+        "source_id": "RS4ba83f5be583",
+        "group_id": "Gf42bd93140d8"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P033",
+      "source_family_id": "cs406-pilot40-contextual:F033",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C033",
+        "PR81371f95ab39/P5b7c9c8ac648"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "75611113c9250cf1e815764ebaf70ae4e65eeea811fe871d316990b17273d616",
+        "028f1c98bd540167063d8efae930195fb4916477c3d018a9fbb0a8dc93d8f958",
+        "edf7e62552cbba166a10dcafff41ad6aff6a4ccae9cf23206e4391ec4d7091b5",
+        "520ade60ce57fe853fe0ab27edaf72e5c6b98fb261ef712077cf6a8ce32d8857",
+        "e476e8932b696a8edafbe6ba4a2477e31dc69ecf3829ab33afe5fd3d31167d1b",
+        "5dfc0d6d523bb7b070279b87dfe677196613952927f37bb0f9a3ec1845f19290"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C033",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P5b7c9c8ac648",
+        "render_id": "RVc1e8c10f97a1",
+        "source_id": "RS2e1eb1d889cf",
+        "group_id": "Gaf459d194246"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P034",
+      "source_family_id": "cs406-pilot40-contextual:F034",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C034",
+        "PR81371f95ab39/P2d49cdd68004"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "fa5b848ab4a6563fc2ec15349d3b4fc2d7af44dd0846cb6a38aed5cc7c4f4140",
+        "f28bb880d4368cb338356e1b551522198ccb5d6e2aa6c8eddd27e2c52f61d9f6",
+        "4d2208eee58e5faa79b4ef764a437d7a2b7860a51057d5b02a5a1f24d6545dba",
+        "ef7654e091615918e0d00ccb99efb5c95e9d1935e97377949df16e3d65e10c8c",
+        "93e4ae652f9c35eacf001375f048548d28e6b763cbca96a4d92bb3a97d464ac8",
+        "3efb77d1c301c323a1d0194ad25091afae6bd8ef097c481818d35e9a175d6c04"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C034",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P2d49cdd68004",
+        "render_id": "RV067ba7000f03",
+        "source_id": "RSfe073b8e977d",
+        "group_id": "G86f208c47848"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P035",
+      "source_family_id": "cs406-pilot40-contextual:F035",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C035",
+        "PR81371f95ab39/P37572f4f1afc"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "4ecd9dd1c591476a946596b73ab051c83bd56e72313cf2c59265044cc8ae8013",
+        "2dc7a148f373d784974697623f7df7b4c7d3f5180481d54c4a6f50e162a878c0",
+        "0e667ee16dbc65b9bad653a540bca72aa0d574eae369f13a88c3bfdd21680c41",
+        "09d06b1d15d5bbe25cfba279313c5a74f1a071161fcba640530174980fc4968c",
+        "12a74e1089f16cd7e039666d6bf186d5e7bd61866e8a2471372c8ec847f21ad9",
+        "438300d7b5562f6a0509a59f239309af0694b25376ba5639ee52d90f0dc48819"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C035",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P37572f4f1afc",
+        "render_id": "RVeee18b47328a",
+        "source_id": "RS23e5891c1220",
+        "group_id": "Gc75442d6e8ed"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P036",
+      "source_family_id": "cs406-pilot40-contextual:F036",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C036",
+        "PR81371f95ab39/Pde537f2cbd26"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "239158e675088530588b760fcbf8105865ec9ecd89f82e0b7dd4030e83738c1b",
+        "b47b5f7e47798d0110def05278a06e740b1fda009a1259ddd2aff161c58c1926",
+        "c2b2a0c7e14578017b89a2b073d6c4d757debdcb8b6614696663d89f1e461e94",
+        "dcd44667c107423ccc775e0672093d38e6f5b48b20427630a71438ee62576be5",
+        "f545fd58cf33e8d8d9af9db861bcb86326638cf56105524acfc30aa1264b53d2",
+        "2da21942a728e87a08543caad3ed632a799318bf4a0d928da1c182e5c7312eb7"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C036",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pde537f2cbd26",
+        "render_id": "RV8ab97c20b7e3",
+        "source_id": "RS7d766c3ccadf",
+        "group_id": "G0c3fbcd75c2b"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P037",
+      "source_family_id": "cs406-pilot40-contextual:F037",
+      "split": "train",
+      "group": "vi_tone",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C037",
+        "PR81371f95ab39/P51f8a80dfe71"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "317721abb2275dfb48751fca29e7c9566b68be2b01ff2ceb7cbce7de7af97a89",
+        "bd47d66353acff87d6855534df14d05ad4332fdfe9566df1f91700438c27d78f",
+        "52e7a9cff11ffe632ffb6641c04126afbc451c615bb4fc49f295fc9d54231199",
+        "c0371e7e68ecd232f1011ef04cb5682ac4a47bbffbdc0ab42a4492e97a7f02fc",
+        "b63fada41b425f3aabb98a96071ab52f43bbe8c200c13962c567f265e42ee633",
+        "d2ac6ff80b155e8cc5896df422a7be12e2c3fd22464da6ea5d0529a4a58983ab"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C037",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "P51f8a80dfe71",
+        "render_id": "RVb4572af3c1fa",
+        "source_id": "RSa640275a52d6",
+        "group_id": "Gbc1a82bcc6a0"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P038",
+      "source_family_id": "cs406-pilot40-contextual:F038",
+      "split": "train",
+      "group": "decimal",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C038",
+        "PR81371f95ab39/Pd9e4635e2e87"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "870b5511a1ac2c2a8dcaa0149ed6a2ee7696371c388795e43f71ef0f34ba9601",
+        "57528d3b902b1357cd17f1022ecccd94fe7d6e7e5c217e829d4b6ff2fb3f7980",
+        "7c0f0f3fdf47b28fa2bdbec2aea7043202e29f80df2fb624dd1646fdf016ac43",
+        "3cb83e749f0e4990601ee0e96f146aa2847bb515763fa7d68d6cd12372900fb2",
+        "16c8ffcfae33c326a9d1ea5e9ddbb6d80680afb37e9e8cad910949b0853905c0",
+        "6f957b2de454d9cf9cd712aa1db5ca16694a6f4bc0a7a69e7e9c019618a70f82"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C038",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pd9e4635e2e87",
+        "render_id": "RV8e0cf271ac2b",
+        "source_id": "RS8401c8feb7a2",
+        "group_id": "G80ae5d4f1bfe"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P039",
+      "source_family_id": "cs406-pilot40-contextual:F039",
+      "split": "train",
+      "group": "compare",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C039",
+        "PR81371f95ab39/Pedfa82c9dfc0"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "e129dc544673cb889120809be26edf1ea042746fe41f5b803e10db0232aec9a3",
+        "fcb17473dc3a878b5bc9e089657c06530dfb02a8d33f711100c9644e6f34bd00",
+        "853a5db11c22afe1de06d49d12961d82845f97a550d37d406a1112d25db1b97a",
+        "ffc5ce5013a3cb887e551a1e99b1660167bb2005bd97a5964f7eac4092e19af5",
+        "1306d4cc7396d96b8025982a19c7a3e7f9aa9a740d140179b9a72a29e1440c64",
+        "7e31be326ff6f981e9eb8ab264b3a2ed88f8ea7b4f91c4984332b088ffb27107"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C039",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pedfa82c9dfc0",
+        "render_id": "RV3c0c95ec5a53",
+        "source_id": "RS2ee9af447bfe",
+        "group_id": "G288f879f8e4d"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P040",
+      "source_family_id": "cs406-pilot40-contextual:F040",
+      "split": "train",
+      "group": "operator",
+      "source_state": "accepted_for_release",
+      "aliases": [
+        "cs406-pilot40-contextual:C040",
+        "PR81371f95ab39/Pc8b8b3806e3a"
+      ],
+      "related_family_ids": [],
+      "content_asset_sha256": [
+        "c11c7a8e956c5a136dc8d660779fe3023a46b80453131466fe98fc37243e694e",
+        "a0480e191d4b9d817ac69c8839f4373554ea738b86a9d029c9d994b264189798",
+        "26f6d5430311fba2fdb2bc933da15f934c9e3807251894703197fbd8e2580e2e",
+        "3f5e90b441ece402337ca81ef6d15dcd0b48adf475871c9cfff6adf51b9f21af",
+        "38de8fb740ff51d6eafc204b285d62b083e586f1989bb30c8d22de0bf5be6312",
+        "e21235fb3317f151ab5c20c3c001e8c181c2717de340988ddf04ca01e9833a93"
+      ],
+      "source_content_id": "cs406-pilot40-contextual:C040",
+      "pair_revision": 2,
+      "native": {
+        "project_id": "PR81371f95ab39",
+        "pair_id": "Pc8b8b3806e3a",
+        "render_id": "RVe496d8089d2b",
+        "source_id": "RS49725fc98cdf",
+        "group_id": "G5c01e9850706"
+      },
+      "capture_origin_split": "pilot",
+      "history": {
+        "assignment_id": "CS406_Dev40_val_v1",
+        "role": "val",
+        "phase": "pilot"
+      },
+      "camera_role": "camera_evidence",
+      "historical_synthetic_role": "stage3_candidate",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P041",
+      "source_family_id": "cs406-train160-v2:F041",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P042",
+      "source_family_id": "cs406-train160-v2:F042",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P043",
+      "source_family_id": "cs406-train160-v2:F043",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P044",
+      "source_family_id": "cs406-train160-v2:F044",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P045",
+      "source_family_id": "cs406-train160-v2:F045",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "2b2d5d42ec90d2a403c2ca76c413bf21d87c5b9ea0ab569700e133da950d4d65",
+        "7b6622ceb27adb7139c665dee006af1d91b3169aa3e0be62223bc559cf2776ff",
+        "7572896bde9414ad31c63541d48020fea72ed005e800f8afbc95f4035a77976d",
+        "2dc188f69eb5817d9d9a5444ed70765b905bedeae15fb44aa388e0d5a5de75c6",
+        "b9cdcee13ca278cb79223fde4a63f0d116f8213b8121d5b209a1f70c2c9df2f7",
+        "a0a93bedd575f98ff513e3db9f368b5db3306b25549380436802c8b488b9c319"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P046",
+      "source_family_id": "cs406-train160-v2:F046",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P047",
+      "source_family_id": "cs406-train160-v2:F047",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P048",
+      "source_family_id": "cs406-train160-v2:F048",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P049",
+      "source_family_id": "cs406-train160-v2:F049",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P050",
+      "source_family_id": "cs406-train160-v2:F050",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P051",
+      "source_family_id": "cs406-train160-v2:F051",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P052",
+      "source_family_id": "cs406-train160-v2:F052",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P053",
+      "source_family_id": "cs406-train160-v2:F053",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P054",
+      "source_family_id": "cs406-train160-v2:F054",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P055",
+      "source_family_id": "cs406-train160-v2:F055",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P056",
+      "source_family_id": "cs406-train160-v2:F056",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P057",
+      "source_family_id": "cs406-train160-v2:F057",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "02ee46fa3188f903c7b14f02cb785f3d95571e9ef9f1b0bd66ee19a21349e370",
+        "a3f28051e5a65c2312675833ce9bab707a93db499d19b97b568aebcbe5251f8e",
+        "b6af219205b866ba8140a0c157b9bd02df60cd2fc39ae93a7c6d76841ee58bd3",
+        "3059502fb5efdd8ec7ee795b04a8dffd8cea8206b8c5b8bb3a8b105e4dfab8a3",
+        "983d21e0f3bfd0d43650cc57e38d44f797e6329854b4add8f9bf5b1e21ac724a",
+        "09f47d4b0f652b31627ee0ee3553dde8d156f1cf46d95cab489468e3f137dbaa"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P058",
+      "source_family_id": "cs406-train160-v2:F058",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P059",
+      "source_family_id": "cs406-train160-v2:F059",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P060",
+      "source_family_id": "cs406-train160-v2:F060",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P061",
+      "source_family_id": "cs406-train160-v2:F061",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P062",
+      "source_family_id": "cs406-train160-v2:F062",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P063",
+      "source_family_id": "cs406-train160-v2:F063",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P064",
+      "source_family_id": "cs406-train160-v2:F064",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P065",
+      "source_family_id": "cs406-train160-v2:F065",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P066",
+      "source_family_id": "cs406-train160-v2:F066",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "cd7c4a95af97e519323b18f62f39294443a2fbc713b71a95aa574af28ce22e77",
+        "bb61ca8de855ef1fe935abb6604dd3448302d56073e51bb600bf39ea1a25d034",
+        "df166bd1cec419105856e286af72f463cd03c0da789f63bb5001f168d16c85c0",
+        "da2f08bce9581db30fe0da58d7197d79afa8ca220321ae6b175cd950c180a5bc",
+        "c6c34ecdb71e68979c74855f7399f9ff8abf030981212e6d146b74d49de1dd22",
+        "c340aea0fbc76bb853cadcc701344ccf755c5229c34e3a6ece3e14bc01d9cae3"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P067",
+      "source_family_id": "cs406-train160-v2:F067",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P068",
+      "source_family_id": "cs406-train160-v2:F068",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P069",
+      "source_family_id": "cs406-train160-v2:F069",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P070",
+      "source_family_id": "cs406-train160-v2:F070",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P071",
+      "source_family_id": "cs406-train160-v2:F071",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P072",
+      "source_family_id": "cs406-train160-v2:F072",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P073",
+      "source_family_id": "cs406-train160-v2:F073",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P074",
+      "source_family_id": "cs406-train160-v2:F074",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P075",
+      "source_family_id": "cs406-train160-v2:F075",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P076",
+      "source_family_id": "cs406-train160-v2:F076",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P077",
+      "source_family_id": "cs406-train160-v2:F077",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5A",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "94003f81d4aa2c90e950543c093607a84aeb436543ecbcc737f8c84a10b27e91",
+        "9b82644987a572ad0f7d0f69159f672b38b44a473da43f901686a4fcb73d62be",
+        "b0ae35f0446bb76827b8aad6115370e5e07ba3403cef6053edc7e737cd13fced",
+        "37ff027854f350f42c57a200edc5462a957f15b606e42a741484255f7b34324f",
+        "908bd423288a3ff5e1726801098955f52538bb411434af48805c9b0fd1154f41",
+        "8871c8c791703a09ff7507fdd8dc86428bee453a79d669444bbbefc289ee5c4a"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P078",
+      "source_family_id": "cs406-train160-v2:F078",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P079",
+      "source_family_id": "cs406-train160-v2:F079",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P080",
+      "source_family_id": "cs406-train160-v2:F080",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5A",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "4ba9915b7855494642c3dafdd658edbba8294bc6d2309ba4567d7b0ced35bdca",
+        "ffeaeb2e075d0c9ca6b1d4bbcc4ad5faeb0bcfdb6135e685d86886233ef055f2",
+        "40ad04bcaf960159d75f1b64542a5ecd0cd84bc40f5b2f26852753872ffb8e21",
+        "3d7ffc2043e122d7a2cb60e4453323d1eae1237787fdb75b4a1ca6ff28a895fa",
+        "cd868aa6187620f8910fa4ede7bca58aaa773265123d85c7a3855d65900eee2b",
+        "be7af2bbe0e06c108b79eab5fc7f99c89738630dca7f415d84976744c56586fa"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P081",
+      "source_family_id": "cs406-train160-v2:F081",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P082",
+      "source_family_id": "cs406-train160-v2:F082",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P083",
+      "source_family_id": "cs406-train160-v2:F083",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P084",
+      "source_family_id": "cs406-train160-v2:F084",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "298d53501ad55224e56c0a4f087219fd8bb7c542dbcf4be7a523d8fae80d72d7",
+        "7df66aa05771d4bb645ef6d4d49778180ff16f4f6c8daa6916fb3063659d8080",
+        "cc0b72bf317b59ac2d99309858c1adc32a453785075e54612c363c5fc002b8f2",
+        "69d97e8712943c072782d53a213bdfe92550d5bcafcdd4408cab5a5dea8d6fb1",
+        "cbb37f66285a91e155796c949245646de24757d42057e80feb4d93fc800287fd",
+        "3ce2948b3ab09392bdcc1c13db389e04fe520c7b43de53123aed35cbb90f87a1"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P085",
+      "source_family_id": "cs406-train160-v2:F085",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P086",
+      "source_family_id": "cs406-train160-v2:F086",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P087",
+      "source_family_id": "cs406-train160-v2:F087",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P088",
+      "source_family_id": "cs406-train160-v2:F088",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P089",
+      "source_family_id": "cs406-train160-v2:F089",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "29e7eedb609a326e6b9ccb02413b30b56666ded0db51356eaba60f934774a0bc",
+        "24ce75cb95e5244c57c2e441e991fede1af863a0aa753f00ff4015911a0ff6d5",
+        "c7fbd983a83a427b9fcfb5ad33348c460f67ed34756b505c9f6c1092127ab53c",
+        "464dfea417205afb7d14b11059bf31bb128396b82d844cb342c2cb1a4e56eed7",
+        "cf1286040dfee422df1a06a504b30a600bb2f75f2733974c7574a9db92a370ad",
+        "0276c352eb549ccdebb2c7cb958e52cf2484d1023f54634cf8c25d1c660614a5"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P090",
+      "source_family_id": "cs406-train160-v2:F090",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P091",
+      "source_family_id": "cs406-train160-v2:F091",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P092",
+      "source_family_id": "cs406-train160-v2:F092",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "0f114ff6e585b8e9834952c007d95d4184dee070ed8d12f70789ab290b444392",
+        "e8a12842741414a9ab4365978c179ce2d85d4f2d8a1c8eeb5c5fe71e69144a9f",
+        "b0cd2b80e6974a5c3cc37d7510ad46b0b5af8b22d98ac93621ae2bd9751e213f",
+        "8529ab4b50f272b6d4536f1125f069a9208074868cf6349b7eeb2da87e904a5e",
+        "b3306756487e81a9c2d8878b35e2b6a5c36de639a3b2fe4f05c7c3b1c82abee8",
+        "91a6c4f01054eb2ac3772d6be01db9bee3add9da7a43e21e4ca9bb8124bb0676"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P093",
+      "source_family_id": "cs406-train160-v2:F093",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P094",
+      "source_family_id": "cs406-train160-v2:F094",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "0865adf3f1519609abfc3b5cfaae6f49c75e47758cd027373775fce073685bb3",
+        "746a7f95c5a1c04f0e160f5134aecf2364bd5d896ebb8be091816f2002557df1",
+        "68aa06f1f05fe44897d2586e007dafdc3aaffe3fd59c8c0b1015304228d25a1a",
+        "c0d8686eeeea28d5388daa39955070283a69e06db0af044e938080aeaf8ed587",
+        "b9d931079916cd0e924a1a929b0056090073b488b7a32e25777b51e638998845",
+        "9f684795ea60f93299555928ec41e591474139c1c5fbc34b2ff3600d2136fe59"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P095",
+      "source_family_id": "cs406-train160-v2:F095",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P096",
+      "source_family_id": "cs406-train160-v2:F096",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P097",
+      "source_family_id": "cs406-train160-v2:F097",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P098",
+      "source_family_id": "cs406-train160-v2:F098",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P099",
+      "source_family_id": "cs406-train160-v2:F099",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P100",
+      "source_family_id": "cs406-train160-v2:F100",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P101",
+      "source_family_id": "cs406-train160-v2:F101",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P102",
+      "source_family_id": "cs406-train160-v2:F102",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P103",
+      "source_family_id": "cs406-train160-v2:F103",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P104",
+      "source_family_id": "cs406-train160-v2:F104",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5B",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "d25df1d49b6f8c98374ebf7a8f56f2fc1def9682aa3b91ba53308e898cc733b0",
+        "a091a26d4ae1a809b9e739cb3cb7771b56ff467d998e24b807b92ca9e1274368",
+        "fb841df832f82dc606e49d0ff7ed857484860ac065294d80854ccee701d06387",
+        "3fbcb6a6f443a950209d4ae430f90ddba5cd3987da9b7f06da339f477f6d582c",
+        "433fefe5e071f95890f5b04450f2a280858576a5004fc0fc9a907e422878bd1d",
+        "8a87adaabf1f09b03564a7b91ade4b239b7e72566cc6071938b0063ba745c8ec"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P105",
+      "source_family_id": "cs406-train160-v2:F105",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P106",
+      "source_family_id": "cs406-train160-v2:F106",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P107",
+      "source_family_id": "cs406-train160-v2:F107",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P108",
+      "source_family_id": "cs406-train160-v2:F108",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P109",
+      "source_family_id": "cs406-train160-v2:F109",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P110",
+      "source_family_id": "cs406-train160-v2:F110",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P111",
+      "source_family_id": "cs406-train160-v2:F111",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P112",
+      "source_family_id": "cs406-train160-v2:F112",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P113",
+      "source_family_id": "cs406-train160-v2:F113",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P114",
+      "source_family_id": "cs406-train160-v2:F114",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P115",
+      "source_family_id": "cs406-train160-v2:F115",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P116",
+      "source_family_id": "cs406-train160-v2:F116",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P117",
+      "source_family_id": "cs406-train160-v2:F117",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P118",
+      "source_family_id": "cs406-train160-v2:F118",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P119",
+      "source_family_id": "cs406-train160-v2:F119",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P120",
+      "source_family_id": "cs406-train160-v2:F120",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5B",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P121",
+      "source_family_id": "cs406-train160-v2:F121",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "a89f6f84aa68fd36063a6242efb6bbc697e1a86fc99298602767b5dc6d69977b",
+        "044ad19113aa27968a2143d5194c70b1c3b1075311d3a9da7ff08276e383797b",
+        "e9a1e06aceb544ebec0a3d398766c43894e191e98923087016d9d0463a2a0476",
+        "54a52b62549b351c32e05afe707447356505cf3ac43bb6dff11b79afe5f31aed",
+        "ed21576a102dc1fdee02ed826415c4ab91eaecc84ca3fb1644ca667e178633f7",
+        "aecad8bd59559ab8b916f2635ffd93e5d06ca0e0f8c1104c109afda4a37e62d2"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P122",
+      "source_family_id": "cs406-train160-v2:F122",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P123",
+      "source_family_id": "cs406-train160-v2:F123",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "11659afd09d940347bfb110e8cc4691922069ba269d30d7d66a947ea849f530c",
+        "cfd578b895bd6c34ed304b69c5d384d234968d5ad68d8aba3fc922a607e6d392",
+        "4bf201da9d6f6bfe5725a462fe20337eb64d40ee104db98080271f48868acf03",
+        "4bc370b65c5908972fd6f2f87d4f6cf0ff044a56a7b86986448538451c8fd0b5",
+        "9a3ca98928b5f63e9fd3c26f785d09c3adc198091ba085067b47fd9e2c42bb8d",
+        "dd8f55befd6e6c3c2a1e31eec4990f420790663c3a0164bd98d40259a1750c36"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P124",
+      "source_family_id": "cs406-train160-v2:F124",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P125",
+      "source_family_id": "cs406-train160-v2:F125",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P126",
+      "source_family_id": "cs406-train160-v2:F126",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P127",
+      "source_family_id": "cs406-train160-v2:F127",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "2abe9ebd5517f871b9e43a1d7287079baa5bc2b8b015b136605b7f7fb55f3a22",
+        "34a692daca6df088cbb877218beca014962fc5c6fa3a925b5b87bf90f9d16eff",
+        "fef9081bb0596f9ece015bd06f4cef23c75c2111160eeb27f82fd99f81342dd1",
+        "9d811c4c76dfa5d4d3cf1b07bb2ee8ab7a5e6559dc5444f35d6d4e8bf333a0f0",
+        "2ced231fe72f7482be63098b841af83fa02a725db170b3da45589e5d868c96fa",
+        "6ff8cfc249cfd91ff6ddd0ce246a1561d8c62efb13b9667c6be21820019884eb"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P128",
+      "source_family_id": "cs406-train160-v2:F128",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "4d79a750f01222d5199b7a1ee3179d106a4d6848dbbdbfbe376c50243279186e",
+        "7c9f518f0f88b1e4ed7d5af1fe4e428e4855a2079e50c9a8d11a78f888b7927d",
+        "09ee8f6ec93cefe5206cd12930a2654b57e35c69372ef5b113e8f63a9207c10f",
+        "48c95dd658625825e12a00f5396027789b3a8742c5068229bacb91e817f6de4e",
+        "a62f222a83da1718b2370150c936976459750bcc33d894628c49fa15807eece0",
+        "de31fa72a86f72ef743289684030cc5a1ff025cb9cc8a135db38aa09f81c3254"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P129",
+      "source_family_id": "cs406-train160-v2:F129",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5C",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "bc7ba2bfc986940d98659dad1005f849f3332b0ea09353602c4bb999393d4118",
+        "ec074b313c6efe00175801aafb45f7422e50c9017a6cf0439d9878c4a3dd1e52",
+        "a8982f9643e0bf02110f21c6feb45312aa7cb9c3133751ee1700bfaba2e0546b",
+        "5959d26ba9b8027a2de6a8e069a9734b52753ed29d62f0aadecf7c50a9262c23",
+        "28ccec171bda8580e3667a0b57ae7a16f80961d1dc58367b0caf37540f42fbe7",
+        "a94ccae838a3ce71152c84ca6aeed09f1c4d2730ed299a146c76c267c0144185"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P130",
+      "source_family_id": "cs406-train160-v2:F130",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P131",
+      "source_family_id": "cs406-train160-v2:F131",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P132",
+      "source_family_id": "cs406-train160-v2:F132",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P133",
+      "source_family_id": "cs406-train160-v2:F133",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P134",
+      "source_family_id": "cs406-train160-v2:F134",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P135",
+      "source_family_id": "cs406-train160-v2:F135",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P136",
+      "source_family_id": "cs406-train160-v2:F136",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P137",
+      "source_family_id": "cs406-train160-v2:F137",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P138",
+      "source_family_id": "cs406-train160-v2:F138",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P139",
+      "source_family_id": "cs406-train160-v2:F139",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P140",
+      "source_family_id": "cs406-train160-v2:F140",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P141",
+      "source_family_id": "cs406-train160-v2:F141",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P142",
+      "source_family_id": "cs406-train160-v2:F142",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P143",
+      "source_family_id": "cs406-train160-v2:F143",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P144",
+      "source_family_id": "cs406-train160-v2:F144",
+      "split": "train",
+      "group": "compare",
+      "subtype": "lt_le",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P145",
+      "source_family_id": "cs406-train160-v2:F145",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P146",
+      "source_family_id": "cs406-train160-v2:F146",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P147",
+      "source_family_id": "cs406-train160-v2:F147",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P148",
+      "source_family_id": "cs406-train160-v2:F148",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P149",
+      "source_family_id": "cs406-train160-v2:F149",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P150",
+      "source_family_id": "cs406-train160-v2:F150",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P151",
+      "source_family_id": "cs406-train160-v2:F151",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true,
+      "preview_content_asset_sha256": [
+        "ac332a670204ae87be47b95b87cd0db2116791df3968c7f9214e281779790785",
+        "20a985ed175208dcd931ea15895dbd9d5abc1f55e6d08ffc5b207b5fbe2edfca",
+        "4db539b202705907be34843d77a727f470ccc4efb43c2893bdf963bba26e1136",
+        "bbb90633fa32d81fde88eff6ada702bad87a1a1e4d56075e317abfaab0b948ac",
+        "ff4f8d28e9ab69c4fc1ae812fcb12a011983d9d4778a892a06513db86998d7d2",
+        "6ef58b2562f5c14215cb059b50f15362817dc5a23812a02ed1ffd87f1d8a839d"
+      ],
+      "preview_role": "design_review"
+    },
+    {
+      "pair_id": "P152",
+      "source_family_id": "cs406-train160-v2:F152",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P153",
+      "source_family_id": "cs406-train160-v2:F153",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P154",
+      "source_family_id": "cs406-train160-v2:F154",
+      "split": "train",
+      "group": "operator",
+      "subtype": "op",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P155",
+      "source_family_id": "cs406-train160-v2:F155",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P156",
+      "source_family_id": "cs406-train160-v2:F156",
+      "split": "train",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P157",
+      "source_family_id": "cs406-train160-v2:F157",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft2",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P158",
+      "source_family_id": "cs406-train160-v2:F158",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P159",
+      "source_family_id": "cs406-train160-v2:F159",
+      "split": "train",
+      "group": "decimal",
+      "subtype": "dec",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    },
+    {
+      "pair_id": "P160",
+      "source_family_id": "cs406-train160-v2:F160",
+      "split": "train",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "source_state": "accepted_for_release",
+      "design_revision": "2.0-draft1",
+      "batch": "5C",
+      "derivatives_inherit_family": true
+    }
+  ],
+  "parent_split_sha256": "6296a1040ff9ef390ed2b9532a371b229035d1a0b73a4699fd71a3c12448980c"
+}

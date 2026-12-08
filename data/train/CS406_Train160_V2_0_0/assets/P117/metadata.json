@@ -1,0 +1,661 @@
+{
+  "pair_id": "P117",
+  "target_values": [
+    "1.45",
+    "145"
+  ],
+  "target_anchor": {
+    "x": 377,
+    "baseline_y": 325,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      379,
+      306,
+      434,
+      325
+    ],
+    [
+      379,
+      306,
+      426,
+      325
+    ]
+  ],
+  "allowed_target_bbox": [
+    379,
+    306,
+    434,
+    325
+  ],
+  "roi_bbox": [
+    369,
+    296,
+    444,
+    335
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nThời gian sử dụng khoang đệm\nGiá trị thập phân phút có phần lẻ tính theo 60 giây. Đọc nó thành giờ:phút thay đổi ý nghĩa.\nĐọc phút\nĐổi sang giây\nTách hiển thị\nĐổi sang giây rồi trình bày lại dưới dạng phút và\ngiây. Ghi rõ cột đầu vào đã dùng đơn vị nào.\nDữ kiện cần phân tích\nThời gian ghi trong bảng là {target} phút.\nNhân toàn bộ số phút thập phân với 60 để lấy số\ngiây. Khi cần trình bày lại, chia tổng giây cho 60\nvà tách phần nguyên phút với số giây còn lại.\nPhần sau dấu chấm của nguồn là tỷ phần của\nphút.\nTrường\nĐơn vị nhập\nDùng để\nThời gian\nphút thập phân\nTính\nThời lượng\ngiây\nKiểm tổng\nHiển thị\nphút và giây\nTrình bày\nTrình bày thứ tự kiểm: Đọc phút → Đổi sang\ngiây → Tách hiển thị.\nLàm thử phép chuyển đổi trên một khoảng\ndưới hai phút và một khoảng dài hơn một\ngiờ. Ghi quy tắc làm tròn chỉ khi giá trị tính\nra có phần lẻ giây. Dùng tên cột rõ để tránh\ncách đọc dạng giờ và phút.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1039,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        192,
+        635,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        270,
+        508,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        350,
+        643,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        296,
+        1239,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        373,
+        1243,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Thời gian sử dụng khoang đệm",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        41,
+        563,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Giá trị thập phân phút có phần lẻ tính theo 60 giây. Đọc nó thành giờ:phút thay đổi ý nghĩa.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        1039,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc phút",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        135,
+        116,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đổi sang giây",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        259,
+        134,
+        381,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tách hiển thị",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        482,
+        134,
+        598,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đổi sang giây rồi trình bày lại dưới dạng phút và",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        192,
+        635,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giây. Ghi rõ cột đầu vào đã dùng đơn vị nào.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        223,
+        586,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thời gian ghi trong bảng là ",
+      "x": 31,
+      "baseline_y": 325,
+      "bbox": [
+        30,
+        305,
+        368,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " phút.",
+      "x": 436,
+      "baseline_y": 325,
+      "bbox": [
+        446,
+        305,
+        508,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nhân toàn bộ số phút thập phân với 60 để lấy số",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        350,
+        643,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giây. Khi cần trình bày lại, chia tổng giây cho 60",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        32,
+        380,
+        636,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và tách phần nguyên phút với số giây còn lại.",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        31,
+        411,
+        601,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phần sau dấu chấm của nguồn là tỷ phần của",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        33,
+        441,
+        603,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phút.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        33,
+        471,
+        95,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trường",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        700,
+        134,
+        770,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị nhập",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        887,
+        134,
+        1008,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dùng để",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1159,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời gian",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        700,
+        172,
+        792,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phút thập phân",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        172,
+        1041,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tính",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        172,
+        1115,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời lượng",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        700,
+        210,
+        805,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giây",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        210,
+        930,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kiểm tổng",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        209,
+        1173,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hiển thị",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        247,
+        778,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phút và giây",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        248,
+        1013,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1072,
+        248,
+        1168,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc phút → Đổi sang",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        296,
+        1239,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giây → Tách hiển thị.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        696,
+        326,
+        954,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Làm thử phép chuyển đổi trên một khoảng",
+      "x": 695,
+      "baseline_y": 394,
+      "bbox": [
+        697,
+        373,
+        1229,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dưới hai phút và một khoảng dài hơn một",
+      "x": 695,
+      "baseline_y": 424,
+      "bbox": [
+        696,
+        404,
+        1214,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giờ. Ghi quy tắc làm tròn chỉ khi giá trị tính",
+      "x": 695,
+      "baseline_y": 454,
+      "bbox": [
+        696,
+        433,
+        1232,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ra có phần lẻ giây. Dùng tên cột rõ để tránh",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        697,
+        463,
+        1243,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cách đọc dạng giờ và phút.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        696,
+        494,
+        1034,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5088009982638889,
+    "coverage_70_80": false,
+    "M_pixels": 452,
+    "R_pixels": 2925,
+    "visible_word_count": 207,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc phút",
+      "Đổi sang giây",
+      "Tách hiển thị"
+    ],
+    "table": {
+      "headers": [
+        "Trường",
+        "Đơn vị nhập",
+        "Dùng để"
+      ],
+      "rows": [
+        [
+          "Thời gian",
+          "phút thập phân",
+          "Tính"
+        ],
+        [
+          "Thời lượng",
+          "giây",
+          "Kiểm tổng"
+        ],
+        [
+          "Hiển thị",
+          "phút và giây",
+          "Trình bày"
+        ]
+      ]
+    },
+    "analysis": "Nhân toàn bộ số phút thập phân với 60 để lấy số giây. Khi cần trình bày lại, chia tổng giây cho 60 và tách phần nguyên phút với số giây còn lại. Phần sau dấu chấm của nguồn là tỷ phần của phút.",
+    "detail": "Làm thử phép chuyển đổi trên một khoảng dưới hai phút và một khoảng dài hơn một giờ. Ghi quy tắc làm tròn chỉ khi giá trị tính ra có phần lẻ giây. Dùng tên cột rõ để tránh cách đọc dạng giờ và phút.",
+    "intro": "Giá trị thập phân phút có phần lẻ tính theo 60 giây. Đọc nó thành giờ:phút thay đổi ý nghĩa.",
+    "figure": "mapping",
+    "concept": "Đổi sang giây rồi trình bày lại dưới dạng phút và giây. Ghi rõ cột đầu vào đã dùng đơn vị nào.",
+    "task": "Thời gian ghi trong bảng là {target} phút.",
+    "practice": "Trình bày thứ tự kiểm: Đọc phút → Đổi sang giây → Tách hiển thị."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "925196069a4248259203dfafba644694e349b63765e3f981f168d00a2706ed38",
+    "v1.png": "6dd0861d0ed056614fed396493036ed119eb5a6c9c422250aef85f6dc822a862",
+    "R.png": "6a15a567e76a94f265e4e4f67b61cedddcacae6c7a6104ec89c628c0db006995",
+    "M.png": "0d9d5889d93939fcd3740846ba20ec12afff70143850503910dbbca990ad280a",
+    "common_canvas.png": "7c8fdf98e728a24a8c9ee99e47f76715cd4160d319d8ed90bea5e9b6450e2201",
+    "target_alpha_v0.png": "abae6bd1f8db3bb6425742a994822894c77851efd73607c6519ec63ab1e90d67",
+    "target_alpha_v1.png": "07cc5525e451bbb1721193b0c6858ce2d8adc5c6158c3418b702e013e2188631",
+    "transcript_v0.txt": "ff3fa62c5a82e67a230f054856af4bdc6832acd04e85a3f9725a9e22246f22d4",
+    "transcript_v1.txt": "14e992c74fc5157bcde1b34154b9da9d83f7271b77d6ed3870c055725c873ef5"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F117",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    214,
+    123,
+    598,
+    507
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

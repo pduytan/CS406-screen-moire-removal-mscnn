@@ -1,0 +1,674 @@
+{
+  "pair_id": "P158",
+  "target_values": [
+    "9.5",
+    "95"
+  ],
+  "target_anchor": {
+    "x": 956,
+    "baseline_y": 352,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      957,
+      333,
+      996,
+      352
+    ],
+    [
+      957,
+      333,
+      988,
+      352
+    ]
+  ],
+  "allowed_target_bbox": [
+    957,
+    333,
+    996,
+    352
+  ],
+  "roi_bbox": [
+    947,
+    323,
+    1006,
+    362
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nChỉ số sử dụng tài nguyên\nMức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do.\nĐọc tỷ lệ\nNhân thời lượng\nTính mức chung\nGộp một hàng 1 giờ có tỷ lệ này và một hàng 2\ngiờ có 40%. So trung bình thường và có trọng số.\nTrình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời\nlượng → Tính mức chung.\nHai phiên có thời lượng khác nhau nên phiên dài\nhơn có trọng số lớn hơn. Khi so giữa ngày có ít\nphiên và ngày có nhiều phiên, ghi rõ thời gian tài\nnguyên sẵn sàng để biết mẫu số. Với tài nguyên\ndùng song song, thống nhất cách đo công suất\ntrước khi tổng hợp.\nPhiên\nThời lượng\nTỷ lệ\nA\n1 giờ\nTheo đề\nB\n2 giờ\n40%\nGộp\n3 giờ\nCần tính\nDữ kiện cần phân tích\nCột tỉ lệ sử dụng ghi {target}%.\nTỷ lệ sử dụng của hai phiên cùng áp dụng\ncho một tài nguyên. Tính lượng giờ sử dụng\ntương ứng của từng phiên, rồi chia tổng số\ngiờ dùng cho 3 giờ. Kiểm phần trăm được\nđổi sang hệ số trước khi nhân.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1075,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        41,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        234,
+        645,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        310,
+        585,
+        366
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        388,
+        646,
+        563
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        297,
+        1028,
+        357
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        378,
+        1240,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Chỉ số sử dụng tài nguyên",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        477,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1075,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc tỷ lệ",
+      "x": 41,
+      "baseline_y": 194,
+      "bbox": [
+        41,
+        180,
+        122,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nhân thời lượng",
+      "x": 278,
+      "baseline_y": 194,
+      "bbox": [
+        279,
+        180,
+        418,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính mức chung",
+      "x": 513,
+      "baseline_y": 194,
+      "bbox": [
+        512,
+        180,
+        655,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        32,
+        234,
+        621,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giờ có 40%. So trung bình thường và có trọng số.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        264,
+        645,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        310,
+        585,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lượng → Tính mức chung.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        33,
+        341,
+        346,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hai phiên có thời lượng khác nhau nên phiên dài",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        33,
+        388,
+        636,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hơn có trọng số lớn hơn. Khi so giữa ngày có ít",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        33,
+        418,
+        612,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phiên và ngày có nhiều phiên, ghi rõ thời gian tài",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        33,
+        448,
+        646,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nguyên sẵn sàng để biết mẫu số. Với tài nguyên",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        33,
+        475,
+        634,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng song song, thống nhất cách đo công suất",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        32,
+        508,
+        622,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi tổng hợp.",
+      "x": 31,
+      "baseline_y": 558,
+      "bbox": [
+        31,
+        537,
+        267,
+        563
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phiên",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        755,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời lượng",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        886,
+        134,
+        991,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tỷ lệ",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1072,
+        134,
+        1121,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1 giờ",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        172,
+        938,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Theo đề",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1072,
+        171,
+        1153,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 giờ",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        210,
+        938,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "40%",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1073,
+        211,
+        1117,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Gộp",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        248,
+        741,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 giờ",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        888,
+        248,
+        938,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        247,
+        1156,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Cột tỉ lệ sử dụng ghi ",
+      "x": 695,
+      "baseline_y": 352,
+      "bbox": [
+        696,
+        332,
+        946,
+        357
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "%.",
+      "x": 998,
+      "baseline_y": 352,
+      "bbox": [
+        999,
+        334,
+        1028,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tỷ lệ sử dụng của hai phiên cùng áp dụng",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        694,
+        378,
+        1220,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cho một tài nguyên. Tính lượng giờ sử dụng",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        696,
+        408,
+        1240,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tương ứng của từng phiên, rồi chia tổng số",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        695,
+        437,
+        1230,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giờ dùng cho 3 giờ. Kiểm phần trăm được",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        696,
+        467,
+        1212,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đổi sang hệ số trước khi nhân.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        696,
+        497,
+        1071,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5240614149305556,
+    "coverage_70_80": false,
+    "M_pixels": 235,
+    "R_pixels": 2301,
+    "visible_word_count": 217,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      446,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc tỷ lệ",
+      "Nhân thời lượng",
+      "Tính mức chung"
+    ],
+    "table": {
+      "headers": [
+        "Phiên",
+        "Thời lượng",
+        "Tỷ lệ"
+      ],
+      "rows": [
+        [
+          "A",
+          "1 giờ",
+          "Theo đề"
+        ],
+        [
+          "B",
+          "2 giờ",
+          "40%"
+        ],
+        [
+          "Gộp",
+          "3 giờ",
+          "Cần tính"
+        ]
+      ]
+    },
+    "analysis": "Tỷ lệ sử dụng của hai phiên cùng áp dụng cho một tài nguyên. Tính lượng giờ sử dụng tương ứng của từng phiên, rồi chia tổng số giờ dùng cho 3 giờ. Kiểm phần trăm được đổi sang hệ số trước khi nhân.",
+    "detail": "Hai phiên có thời lượng khác nhau nên phiên dài hơn có trọng số lớn hơn. Khi so giữa ngày có ít phiên và ngày có nhiều phiên, ghi rõ thời gian tài nguyên sẵn sàng để biết mẫu số. Với tài nguyên dùng song song, thống nhất cách đo công suất trước khi tổng hợp.",
+    "intro": "Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do.",
+    "figure": "sequence",
+    "concept": "Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số.",
+    "task": "Cột tỉ lệ sử dụng ghi {target}%.",
+    "practice": "Trình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời lượng → Tính mức chung."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "6f7c82e99d51e0a449c2a191d1994e3651c64dcb7df49d31404b36da29b4b62a",
+    "v1.png": "3dfc0e59c19b5ee46de175fdce5a4bc672c27b326e4e78aa35ecc4a7a2fb8b0a",
+    "R.png": "16f2b1d4bdd0b269f63a14c770a4a9546530aa9e9c6aecf020f2f9cc7340c9aa",
+    "M.png": "d98abe8700513e8bdbacecd503ad3eba2a541539cd1d599b4e97069d35ff9d2c",
+    "common_canvas.png": "7b019cdc469df93eac97e0f9ef648dd6ad8045610eb8618ab64d631de64143a7",
+    "target_alpha_v0.png": "1f0280100acfccafff08fd3de5ad0b1cae8a093c594f4c595405d20ff87c0e10",
+    "target_alpha_v1.png": "225c6c48459233ca9c8bc05a43b333a619ca0162ae4b20967379524c798f5f16",
+    "transcript_v0.txt": "ee0d55acb1737eed626114fc065a150eda6fcc0b3cf1ae4ced05bc9574af3417",
+    "transcript_v1.txt": "48ae045eb9ac7ac61225ddb1acc92cd7b855595136db08ca7e2f92a23448fafc"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F158",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    784,
+    150,
+    1168,
+    534
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

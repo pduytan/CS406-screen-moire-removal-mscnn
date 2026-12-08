@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đồng bộ nhãn hai bảng theo dõi
+Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join.
+Đọc hai bảng
+Nối khóa
+Đếm hàng
+Dùng hai bảng có trùng khóa khác dấu. Liệt kê số
+hàng khớp và không khớp trước khi nối thêm cột.
+Dữ kiện cần phân tích
+Khóa đối chiếu là “vẻ”.
+Thử một lần giữ dấu và một lần dùng trường khóa
+phụ bỏ dấu. Ghi số hàng khớp trong từng phép
+nối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao
+dòng được nối. Bổ sung một dòng B khác khóa để
+kiểm trường hợp thiếu.
+Nguồn
+Khóa minh họa
+Dữ liệu
+A
+vẻ
+Có hàng
+A
+vẽ
+Có hàng
+B
+vẽ
+Có hàng
+Trong ví dụ, hai bảng có khóa văn bản.
+Thực hiện phép nối đúng chuỗi sau NFC.
+Khi một nhãn xuất hiện nhiều lần, cần chỉ
+rõ bội số bản ghi để giải thích số dòng kết
+quả.
+Trình bày thứ tự kiểm: Đọc hai bảng → Nối
+khóa → Đếm hàng.

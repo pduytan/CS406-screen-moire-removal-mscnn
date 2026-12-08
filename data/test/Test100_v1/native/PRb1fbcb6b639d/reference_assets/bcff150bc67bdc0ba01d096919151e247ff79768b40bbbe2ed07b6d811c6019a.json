@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Khóa bản ghi trong bài tập khóa ngoại",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "lookup = \"{target}\"",
+    "target_values": [
+      "tra",
+      "trả"
+    ],
+    "learning_goal": "Xem danh sách cột, chép giá trị truy vấn rồi tra mã phiếu trước khi ghép. Dòng có khóa phiếu trống cần báo riêng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 14,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "82fc28745359d13cf5c73ab269ca4c395086ce5670007e26ec50f0f3cebce7a7"
+    },
+    "content": {
+      "intro": "Bảng yêu cầu nhập kho có khóa dòng và khóa phiếu tách nhau. Dữ kiện phải nối qua khóa phiếu để tra thời điểm hoàn tất.",
+      "task": "lookup = \"{target}\"",
+      "analysis": "Xem danh sách cột, chép giá trị truy vấn rồi tra mã phiếu trước khi ghép. Dòng có khóa phiếu trống cần báo riêng.",
+      "data": [
+        [
+          "A18",
+          "Phiếu P7",
+          "Đã duyệt"
+        ],
+        [
+          "A23",
+          "Phiếu P9",
+          "Đang rà"
+        ],
+        [
+          "A32",
+          "Thiếu khóa",
+          "Tách riêng"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-025",
+    "reservation_id": "TEST-025",
+    "source_line": 25,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F025",
+    "source_content_id": "cs406-test100-v1:C025",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "lookup = \"{target}\"",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Khóa bản ghi trong bài tập khóa ngoại",
+      "Bảng yêu cầu nhập kho có khóa dòng và khóa phiếu tách nhau. Dữ kiện phải nối qua khóa phiếu để tra thời điểm hoàn tất.",
+      "lookup = \"{target}\"",
+      "Xem danh sách cột, chép giá trị truy vấn rồi tra mã phiếu trước khi ghép. Dòng có khóa phiếu trống cần báo riêng.",
+      "A18, Phiếu P7, Đã duyệt",
+      "A23, Phiếu P9, Đang rà",
+      "A32, Thiếu khóa, Tách riêng"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Khóa bản ghi trong bài tập khóa ngoại\nBảng yêu cầu nhập kho có khóa dòng và khóa phiếu tách nhau. Dữ kiện phải nối qua khóa phiếu để tra thời điểm hoàn tất.\nlookup = \"tra\"\nXem danh sách cột, chép giá trị truy vấn rồi tra mã phiếu trước khi ghép. Dòng có khóa phiếu trống cần báo riêng.\nA18, Phiếu P7, Đã duyệt\nA23, Phiếu P9, Đang rà\nA32, Thiếu khóa, Tách riêng",
+      "v1": "Khóa bản ghi trong bài tập khóa ngoại\nBảng yêu cầu nhập kho có khóa dòng và khóa phiếu tách nhau. Dữ kiện phải nối qua khóa phiếu để tra thời điểm hoàn tất.\nlookup = \"trả\"\nXem danh sách cột, chép giá trị truy vấn rồi tra mã phiếu trước khi ghép. Dòng có khóa phiếu trống cần báo riêng.\nA18, Phiếu P7, Đã duyệt\nA23, Phiếu P9, Đang rà\nA32, Thiếu khóa, Tách riêng"
+    },
+    "source_review": {
+      "pair_id": "TEST-025",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để truy bản ghi tham chiếu dựa vào khóa ngoại. Đã đối chiếu với P080 (Đối chiếu số phiếu treo hai ca), VAL-022 (Bảng tuổi của các thư được xử lý trong ngày), TEST-006 (Chép dòng địa danh trên bản khắc gỗ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P080",
+          "score": 0.029659,
+          "title": "Đối chiếu số phiếu treo hai ca",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển "
+        },
+        "val": {
+          "pair_id": "VAL-022",
+          "score": 0.033898,
+          "title": "Bảng tuổi của các thư được xử lý trong ngày",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng tuổi của các thư được xử lý trong ngày Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H01 7 giờ Thư tay H06 8 giờ Bản sao H09 9 giờ Phiếu kèm Việc cần làm Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu. Ô cần đọc Tuổi thư a"
+        },
+        "test": {
+          "pair_id": "TEST-006",
+          "score": 0.035204,
+          "title": "Chép dòng địa danh trên bản khắc gỗ",
+          "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P080",
+            "score": 0.029659,
+            "title": "Đối chiếu số phiếu treo hai ca",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số phiếu treo hai ca Phiếu treo được đếm riêng theo ca với cùng mốc chốt. Tổng toàn ngày khác hiệu giữa hai ca. Chốt ca 1 Chốt ca 2 Đối chiếu Bảng minh họa ghi đúng một giá trị mỗi ca tại cùng quy định chốt. Khi bàn giao ca sau, vẫn cần danh sách phiếu theo ID để tránh thiếu hoặc đếm lại. Viết hai trường kết quả riêng cho dòng điều kiện và số phiếu cần xử lý. Một phiếu chuyển "
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.028778,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          },
+          {
+            "pair_id": "P090",
+            "score": 0.028517,
+            "title": "Điều kiện điểm hòa vốn mô hình",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Điều kiện điểm hòa vốn mô hình Doanh thu tăng theo số đơn vị đã bán trong mô hình. Chi phí và lợi nhuận là hai đại lượng riêng. Đọc doanh thu So mốc Xem chi phí Dùng các mức 49, 50, 51 và chỉ ra giá trị nào khớp quy tắc, không dự đoán từ đường vẽ. Dữ kiện cần phân tích Xét thời điểm n khi doanh thu D(n) {target} 50 triệu đồng. Theo dõi doanh thu D theo kỳ trước khi ghép bảng chi phí. Dò"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-022",
+            "score": 0.033898,
+            "title": "Bảng tuổi của các thư được xử lý trong ngày",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng tuổi của các thư được xử lý trong ngày Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H01 7 giờ Thư tay H06 8 giờ Bản sao H09 9 giờ Phiếu kèm Việc cần làm Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu. Ô cần đọc Tuổi thư a"
+          },
+          {
+            "pair_id": "VAL-010",
+            "score": 0.031938,
+            "title": "Gắn nhãn nhánh hội thoại trợ giúp",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Gắn nhãn nhánh hội thoại trợ giúp Kịch bản hội thoại lưu tên nút dưới dạng chuỗi. Mỗi nút có khóa riêng và liên kết bước sau. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B N1 Yêu cầu N2 N2 Trình bày N3 N3 Xác nhận N4 Việc cần làm Từ ảnh minh họa, ghi tên nút rồi dò hai hàng chuyển tiếp. Một lần đổi nhãn vẫn giữ nguyên mã nút và đích liên kết. Đoạn cấu hình node_label = \"{target}\" Đối chiếu phép đo hoặc bả"
+          },
+          {
+            "pair_id": "VAL-002",
+            "score": 0.030694,
+            "title": "Nhãn mẫu ống mao dẫn",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Nhãn mẫu ống mao dẫn Hai ống thủy tinh được dán nhãn bằng tiếng Việt để phân biệt giữa các ảnh thử. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A1 Ống hẹp 18 mm B1 Ống rộng 11 mm R1 Ống rỗng Mốc đáy Việc cần làm Đối chiếu nhãn với cột mã ống trước khi so độ cao cột nước. Số đo được ghi ngay sau khi mực ổn định. Dữ kiện của bài Tem hiện tại ghi “{target}”. Đối chiếu phép đo hoặc bản ghi Nếu một "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-006",
+            "score": 0.035204,
+            "title": "Chép dòng địa danh trên bản khắc gỗ",
+            "text_preview": "Chép dòng địa danh trên bản khắc gỗ Bản thử là phiếu mô tả hiện vật. Mã gỗ được giữ riêng với chuỗi cán bộ chép từ cạnh dấu khắc. Từ trên nhãn bản khắc là “{target}”. Chép nhãn rồi ghi cạnh nào có dấu khắc. Dùng mã hiện vật và cạnh gỗ để tra phiếu trước khi hiệu đính từ. G18, Cạnh dài, Bản dập 2 G22, Mặt sau, Bản dập 1 G29, Đầu gỗ, Bản dập 3"
+          },
+          {
+            "pair_id": "TEST-001",
+            "score": 0.026804,
+            "title": "Nhãn mốc trong bản phiên âm đồng dao",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Nhãn mốc trong bản phiên âm đồng dao Phiếu đồng dao có nhịp và chỗ dừng được ghi bằng vạch, kèm từ mở đầu từng vế. Mã giọng giữ riêng với tên bài. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B G1 Bốn nhịp Vế đầu G2 Sáu nhịp Vế hai G3 Bốn nhịp Vế cuối Đọc các mốc trong bảng G1 G2 G3 Điều kiện hoặc biểu thức Từ đang đọc trên phiếu là “{target}”. Việc cần làm Đọc cả vế trước khi chép từ mở đầu. Khi "
+          },
+          {
+            "pair_id": "TEST-013",
+            "score": 0.026782,
+            "title": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard",
+            "text_preview": "Từ khóa tìm lại mẩu trong bộ nhớ clipboard Mỗi sự kiện sao chép có số thứ tự và loại nội dung. Bộ lọc văn bản đối chiếu nhãn rồi trả về danh sách khóa. query = \"{target}\" Ghi chuỗi truy vấn và lưu cả số thứ tự khi hai mẫu cùng chính tả. Trường ảnh cần được ra khỏi phép so chuỗi. CB21, Text, Phiên X CB22, Ảnh, Phiên X CB25, Text, Phiên Y"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 14,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "82fc28745359d13cf5c73ab269ca4c395086ce5670007e26ec50f0f3cebce7a7"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      0,
+      61,
+      384,
+      445
+    ],
+    "roi_bbox": [
+      146,
+      234,
+      200,
+      272
+    ],
+    "roi_xyxy_in_crop": [
+      146,
+      173,
+      200,
+      211
+    ],
+    "coverage": 0.3712608506944444,
+    "target_anchor": {
+      "x": 155,
+      "baseline_y": 262,
+      "align": "left"
+    },
+    "inputs_sha256": "82fc28745359d13cf5c73ab269ca4c395086ce5670007e26ec50f0f3cebce7a7"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nKhóa bản ghi trong bài tập khóa ngoại\nBảng yêu cầu nhập kho có khóa dòng và khóa phiếu tách nhau. Dữ kiện phải nối qua khóa phiếu\nđể tra thời điểm hoàn tất.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA18\nPhiếu P7\nĐã duyệt\nA23\nPhiếu P9\nĐang rà\nA32\nThiếu khóa\nTách riêng\nĐoạn cấu hình\nlookup = \"{target}\"\nViệc cần làm\nXem danh sách cột, chép giá trị truy vấn\nrồi tra mã phiếu trước khi ghép. Dòng có\nkhóa phiếu trống cần báo riêng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      61,
+      384,
+      445
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Khóa bản ghi trong bài tập khóa ngoại",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        65,
+        656,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bảng yêu cầu nhập kho có khóa dòng và khóa phiếu tách nhau. Dữ kiện phải nối qua khóa phiếu",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1212,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "để tra thời điểm hoàn tất.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        141,
+        352,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A18",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        676,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phiếu P7",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        279,
+        909,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đã duyệt",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        280,
+        1119,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A23",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        637,
+        319,
+        676,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phiếu P9",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        317,
+        909,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đang rà",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1027,
+        318,
+        1106,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A32",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        637,
+        357,
+        675,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thiếu khóa",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        822,
+        355,
+        933,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tách riêng",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1026,
+        356,
+        1131,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        202,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "lookup = \"",
+      "x": 45,
+      "baseline_y": 262,
+      "bbox": [
+        46,
+        248,
+        152,
+        266
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 191,
+      "baseline_y": 262,
+      "bbox": [
+        193,
+        249,
+        199,
+        254
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 313,
+      "bbox": [
+        45,
+        294,
+        184,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xem danh sách cột, chép giá trị truy vấn",
+      "x": 45,
+      "baseline_y": 349,
+      "bbox": [
+        45,
+        328,
+        570,
+        354
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "rồi tra mã phiếu trước khi ghép. Dòng có",
+      "x": 45,
+      "baseline_y": 384,
+      "bbox": [
+        47,
+        363,
+        570,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khóa phiếu trống cần báo riêng.",
+      "x": 45,
+      "baseline_y": 419,
+      "bbox": [
+        47,
+        398,
+        458,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

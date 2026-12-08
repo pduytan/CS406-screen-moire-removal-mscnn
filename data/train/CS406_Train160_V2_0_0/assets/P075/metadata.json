@@ -1,0 +1,661 @@
+{
+  "pair_id": "P075",
+  "target_values": [
+    "vẻ",
+    "vẽ"
+  ],
+  "target_anchor": {
+    "x": 266,
+    "baseline_y": 324,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      266,
+      308,
+      290,
+      324
+    ],
+    [
+      266,
+      308,
+      290,
+      324
+    ]
+  ],
+  "allowed_target_bbox": [
+    266,
+    308,
+    290,
+    324
+  ],
+  "roi_bbox": [
+    256,
+    298,
+    300,
+    334
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nĐồng bộ nhãn hai bảng theo dõi\nJoin trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join.\nĐọc hai bảng\nNối khóa\nĐếm hàng\nDùng hai bảng có trùng khóa khác dấu. Liệt kê số\nhàng khớp và không khớp trước khi nối thêm cột.\nDữ kiện cần phân tích\nKhóa đối chiếu là “{target}”.\nThử một lần giữ dấu và một lần dùng trường khóa\nphụ bỏ dấu. Ghi số hàng khớp trong từng phép\nnối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao\ndòng được nối. Bổ sung một dòng B khác khóa để\nkiểm trường hợp thiếu.\nNguồn\nKhóa minh họa\nDữ liệu\nA\nvẻ\nCó hàng\nA\nvẽ\nCó hàng\nB\nvẽ\nCó hàng\nTrong ví dụ, hai bảng có khóa văn bản.\nThực hiện phép nối đúng chuỗi sau NFC.\nKhi một nhãn xuất hiện nhiều lần, cần chỉ\nrõ bội số bản ghi để giải thích số dòng kết\nquả.\nTrình bày thứ tự kiểm: Đọc hai bảng → Nối\nkhóa → Đếm hàng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        29,
+        11,
+        1029,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        193,
+        653,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        270,
+        309,
+        324
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        351,
+        658,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        297,
+        1221,
+        442
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        463,
+        1222,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Đồng bộ nhãn hai bảng theo dõi",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        31,
+        40,
+        584,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        29,
+        83,
+        1029,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc hai bảng",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        135,
+        152,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Nối khóa",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        260,
+        134,
+        336,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm hàng",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        483,
+        134,
+        575,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng hai bảng có trùng khóa khác dấu. Liệt kê số",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        653,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hàng khớp và không khớp trước khi nối thêm cột.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        223,
+        645,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khóa đối chiếu là “",
+      "x": 31,
+      "baseline_y": 324,
+      "bbox": [
+        33,
+        304,
+        264,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 290,
+      "baseline_y": 324,
+      "bbox": [
+        292,
+        306,
+        309,
+        324
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thử một lần giữ dấu và một lần dùng trường khóa",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        30,
+        351,
+        654,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phụ bỏ dấu. Ghi số hàng khớp trong từng phép",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        33,
+        381,
+        618,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        33,
+        410,
+        658,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dòng được nối. Bổ sung một dòng B khác khóa để",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        32,
+        440,
+        654,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm trường hợp thiếu.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        33,
+        470,
+        315,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nguồn",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        133,
+        765,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khóa minh họa",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        134,
+        1036,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ liệu",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1142,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vẻ",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        887,
+        172,
+        911,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có hàng",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1154,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        701,
+        211,
+        715,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vẽ",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        887,
+        210,
+        911,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có hàng",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        210,
+        1154,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vẽ",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        887,
+        248,
+        911,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có hàng",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        248,
+        1154,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trong ví dụ, hai bảng có khóa văn bản.",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        694,
+        297,
+        1182,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thực hiện phép nối đúng chuỗi sau NFC.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        694,
+        325,
+        1199,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi một nhãn xuất hiện nhiều lần, cần chỉ",
+      "x": 695,
+      "baseline_y": 377,
+      "bbox": [
+        697,
+        357,
+        1218,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "rõ bội số bản ghi để giải thích số dòng kết",
+      "x": 695,
+      "baseline_y": 407,
+      "bbox": [
+        697,
+        386,
+        1221,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quả.",
+      "x": 695,
+      "baseline_y": 437,
+      "bbox": [
+        696,
+        417,
+        748,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc hai bảng → Nối",
+      "x": 695,
+      "baseline_y": 484,
+      "bbox": [
+        694,
+        463,
+        1222,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khóa → Đếm hàng.",
+      "x": 695,
+      "baseline_y": 514,
+      "bbox": [
+        697,
+        494,
+        927,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4902853732638889,
+    "coverage_70_80": false,
+    "M_pixels": 24,
+    "R_pixels": 1584,
+    "visible_word_count": 193,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc hai bảng",
+      "Nối khóa",
+      "Đếm hàng"
+    ],
+    "table": {
+      "headers": [
+        "Nguồn",
+        "Khóa minh họa",
+        "Dữ liệu"
+      ],
+      "rows": [
+        [
+          "A",
+          "vẻ",
+          "Có hàng"
+        ],
+        [
+          "A",
+          "vẽ",
+          "Có hàng"
+        ],
+        [
+          "B",
+          "vẽ",
+          "Có hàng"
+        ]
+      ]
+    },
+    "analysis": "Trong ví dụ, hai bảng có khóa văn bản. Thực hiện phép nối đúng chuỗi sau NFC. Khi một nhãn xuất hiện nhiều lần, cần chỉ rõ bội số bản ghi để giải thích số dòng kết quả.",
+    "detail": "Thử một lần giữ dấu và một lần dùng trường khóa phụ bỏ dấu. Ghi số hàng khớp trong từng phép nối. Giữ cột nhãn gốc ở cả hai bảng để thấy vì sao dòng được nối. Bổ sung một dòng B khác khóa để kiểm trường hợp thiếu.",
+    "intro": "Join trên khóa văn bản cần quy tắc Unicode rõ và phải phát hiện khóa không khớp sau join.",
+    "figure": "mapping",
+    "concept": "Dùng hai bảng có trùng khóa khác dấu. Liệt kê số hàng khớp và không khớp trước khi nối thêm cột.",
+    "task": "Khóa đối chiếu là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đọc hai bảng → Nối khóa → Đếm hàng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "4bf01646fbdc1489990b016381adf87c1b5bc1c6c548838fa069f54be460f5d8",
+    "v1.png": "666433b577e99ade78a7f5159b6df69eed33ac855ab7665bf37194273b50f511",
+    "R.png": "e405addb1c0776ff9994ac28d84f8346621bcd78c166d9c455b31a4a5eb12e16",
+    "M.png": "1d7512a21021ff5b71f8dd18488dbacadf5ede4c91e98dac6a51c962fbd5d098",
+    "common_canvas.png": "dd0230902dc46091a4ab730dc9a8f8054f9e1f20ac03bacbe7c20679f6527e4b",
+    "target_alpha_v0.png": "d68a7e068d72b5995c533b76101dd88271425b4f4c2c9e7db6e52087ab2700bc",
+    "target_alpha_v1.png": "fefdd4649861337ac26f732469ba3ee309b4c0dee177df8e40344799dc0490d9",
+    "transcript_v0.txt": "ff325d5f7a472f9ae45272b14f156dcbeed53061091cc81655614a96a42562b1",
+    "transcript_v1.txt": "3182f7631bd0a18d1a6157fd9e4a50ea103624b209e39a29c574d0c0ef79d6b3"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F075",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    86,
+    124,
+    470,
+    508
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

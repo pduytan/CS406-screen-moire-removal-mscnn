@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Tìm từ ở ô lưới bài đố chữ",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Khóa điền vào ô đích là “{target}”.",
+    "target_values": [
+      "bung",
+      "bùng"
+    ],
+    "learning_goal": "Ghi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 11,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+      "line_sha256": "be4a4c6b71a9a084b50a14fbe246ffa69a5ed1727ce584b47223f3889da83ee6"
+    },
+    "content": {
+      "intro": "Ô đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí.",
+      "task": "Khóa điền vào ô đích là “{target}”.",
+      "analysis": "Ghi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận.",
+      "data": [
+        [
+          "Ô 7",
+          "Hàng 2",
+          "Giao hàng 3"
+        ],
+        [
+          "Ô 8",
+          "Hàng 4",
+          "Giao hàng 5"
+        ],
+        [
+          "Ô 9",
+          "Hàng 6",
+          "Giao hàng 8"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-024",
+    "reservation_id": "TEST-024",
+    "source_line": 24,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F024",
+    "source_content_id": "cs406-test100-v1:C024",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Khóa điền vào ô đích là “{target}”.",
+    "background": "light",
+    "palette": "light_warm",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Tìm từ ở ô lưới bài đố chữ",
+      "Ô đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí.",
+      "Khóa điền vào ô đích là “{target}”.",
+      "Ghi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận.",
+      "Ô 7, Hàng 2, Giao hàng 3",
+      "Ô 8, Hàng 4, Giao hàng 5",
+      "Ô 9, Hàng 6, Giao hàng 8"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Tìm từ ở ô lưới bài đố chữ\nÔ đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí.\nKhóa điền vào ô đích là “bung”.\nGhi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận.\nÔ 7, Hàng 2, Giao hàng 3\nÔ 8, Hàng 4, Giao hàng 5\nÔ 9, Hàng 6, Giao hàng 8",
+      "v1": "Tìm từ ở ô lưới bài đố chữ\nÔ đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí.\nKhóa điền vào ô đích là “bùng”.\nGhi từ đang in rồi so chiều dài từ với số ô của dòng. Khi đổi chữ, kiểm giao điểm với hai dòng lân cận.\nÔ 7, Hàng 2, Giao hàng 3\nÔ 8, Hàng 4, Giao hàng 5\nÔ 9, Hàng 6, Giao hàng 8"
+    },
+    "source_review": {
+      "pair_id": "TEST-024",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tìm từ trên đường đi trong lưới đố chữ. Đã đối chiếu với P149 (Mã phát âm trong bảng chú thích), VAL-037 (So lần đọc khe siết của dụng cụ kẹp), TEST-011 (Khóa chữ của vùng phiếu đồng thiết kế).",
+      "nearest": {
+        "train": {
+          "pair_id": "P149",
+          "score": 0.028514,
+          "title": "Mã phát âm trong bảng chú thích",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã phát âm trong bảng chú thích Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính. from unicodedata import normalize def source_key(entry): return normalize('NFC', entry['term']) Chép mục Ghi cách đọc Lưu khóa Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập. Khi chưa ghi được cách đọc, để trường chú "
+        },
+        "val": {
+          "pair_id": "VAL-037",
+          "score": 0.02528,
+          "title": "So lần đọc khe siết của dụng cụ kẹp",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+        },
+        "test": {
+          "pair_id": "TEST-011",
+          "score": 0.03125,
+          "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+          "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P149",
+            "score": 0.028514,
+            "title": "Mã phát âm trong bảng chú thích",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mã phát âm trong bảng chú thích Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính. from unicodedata import normalize def source_key(entry): return normalize('NFC', entry['term']) Chép mục Ghi cách đọc Lưu khóa Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập. Khi chưa ghi được cách đọc, để trường chú "
+          },
+          {
+            "pair_id": "P089",
+            "score": 0.027713,
+            "title": "Cận chiều dài cạnh tam giác",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Cận chiều dài cạnh tam giác Kiểm cận số trong bài được làm trước bước kiểm bất đẳng thức tam giác. Lọc số Kiểm tam giác Ghi kết quả Dữ kiện cần phân tích Chấp nhận độ dài x khi x {target} 9 cm. Trình bày thứ tự kiểm: Lọc số → Kiểm tam giác → Ghi kết quả. Một tiêu chí lọc có thể do bài toán đặt thêm ngoài các ràng buộc hình học. Ở đây, sau bước lọc theo số, một ứng viên chỉ dùng được để "
+          },
+          {
+            "pair_id": "P115",
+            "score": 0.026509,
+            "title": "Từ khóa lọc phản hồi kho tư liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Từ khóa lọc phản hồi kho tư liệu Bộ lọc chính xác kiểm từ khóa nhập, cần ghi thao tác chuẩn hóa riêng để truy vết. Lưu truy vấn Lọc phản hồi Đếm hàng Đối chiếu hai truy vấn khác dấu trên tập phản hồi tự tạo rồi ghi số hàng và truy vấn gốc. Dữ kiện cần phân tích Từ khóa lưu ở bộ lọc là “{target}”. Bộ lọc tìm nguyên dạng trên trường nhãn của phiếu. Chuẩn hóa dạng Unicode trước phép so để "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-037",
+            "score": 0.02528,
+            "title": "So lần đọc khe siết của dụng cụ kẹp",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG So lần đọc khe siết của dụng cụ kẹp Hai kỹ thuật viên đọc cùng thước dưới kính. Đơn vị được chọn là milimét với cùng độ phân giải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B K1 8 mm 7 mm K2 6 mm 6 mm K3 3 mm 4 mm Dữ kiện của bài Xét số đọc k_1 {target} k_2. Việc cần làm Chú ý dấu của hiệu khi đổi thứ tự người đo. Nếu ký hiệu là đẳng thức, xét hai giá trị theo đúng phân giải được ghi. Đối chiếu"
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.02439,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-036",
+            "score": 0.023544,
+            "title": "So số trang của hai bản tài liệu sau ghép",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ So số trang của hai bản tài liệu sau ghép Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B T01 34 trang 34 trang T02 31 trang 33 trang T03 45 trang 42 trang Dữ kiện của bài Hãy diễn giải N_A {target} N_B. Việc cần làm Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-011",
+            "score": 0.03125,
+            "title": "Khóa chữ của vùng phiếu đồng thiết kế",
+            "text_preview": "Khóa chữ của vùng phiếu đồng thiết kế Phiếu khoanh một phương án với mã nhóm và số lần thử. Một từ mô tả có thể được dùng ở nhiều hàng để nối bản góp ý. Từ khóa vùng là “{target}”. Đọc từ khóa cùng ID vùng và ghi riêng các lựa chọn. Khi gộp số liệu, chỉ gộp theo mã vùng đã thống nhất. X04, Nhóm 1, Lần 1 X12, Nhóm 1, Lần 2 X16, Nhóm 2, Lần 3"
+          },
+          {
+            "pair_id": "TEST-002",
+            "score": 0.031198,
+            "title": "Tên biến thể trong kho hoa văn",
+            "text_preview": "Tên biến thể trong kho hoa văn Kho ghi riêng hình vuông lặp của mẫu và nhãn chữ đọc từ tấm thẻ. Một ảnh có thể chứa nhiều ô của cùng mẫu dệt. Nhãn hoa văn kỳ này là “{target}”. Khoanh ô lặp, ghi hướng sợi rồi sao chép nhãn. Khi ghép hai mẩu cùng hoa văn, giữ mã thẻ của từng ảnh. H11, Sợi dọc, Ô 4 H17, Sợi ngang, Ô 2 H19, Sợi xiên, Ô 7"
+          },
+          {
+            "pair_id": "TEST-003",
+            "score": 0.031098,
+            "title": "Chú giải màu trên bản đồ đường ẩm",
+            "text_preview": "Chú giải màu trên bản đồ đường ẩm Bản đồ có ba mức màu cho độ đậm trên mẫu giấy. Tên chú giải lưu riêng với chỉ số màu để tái sử dụng một bảng màu. Tên mục chú giải là “{target}”. Ghi từ đọc được và đối chiếu ba dải màu theo chỉ số. Khi xem in xám, dùng chỉ số để tránh nhầm tên màu. D01, Xanh nhạt, Mức 1 D08, Xanh vừa, Mức 2 D11, Xanh đậm, Mức 3"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "vi.txt",
+        "line": 11,
+        "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672",
+        "line_sha256": "be4a4c6b71a9a084b50a14fbe246ffa69a5ed1727ce584b47223f3889da83ee6"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      784,
+      33,
+      1168,
+      417
+    ],
+    "roi_bbox": [
+      935,
+      202,
+      1017,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      151,
+      169,
+      233,
+      215
+    ],
+    "coverage": 0.33458767361111114,
+    "target_anchor": {
+      "x": 943,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "inputs_sha256": "be4a4c6b71a9a084b50a14fbe246ffa69a5ed1727ce584b47223f3889da83ee6"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nTìm từ ở ô lưới bài đố chữ\nÔ đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nÔ 7\nHàng 2\nGiao hàng 3\nÔ 8\nHàng 4\nGiao hàng 5\nÔ 9\nHàng 6\nGiao hàng 8\nDữ kiện của bài\nKhóa điền vào ô đích là “{target}”.\nViệc cần làm\nGhi từ đang in rồi so chiều dài từ với số ô của\ndòng. Khi đổi chữ, kiểm giao điểm với hai\ndòng lân cận.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      784,
+      33,
+      1168,
+      417
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tìm từ ở ô lưới bài đố chữ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        64,
+        453,
+        91
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ô đố có ba cột gợi ý. Thẻ đáp án ghi từ riêng và mã dòng để người soạn rà lỗi bố trí.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        109,
+        1063,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô 7",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        245,
+        85,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hàng 2",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        248,
+        305,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giao hàng 3",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        248,
+        540,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô 8",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        283,
+        85,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hàng 4",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        286,
+        306,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giao hàng 5",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        539,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô 9",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        321,
+        85,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hàng 6",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        324,
+        306,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giao hàng 8",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        324,
+        540,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        633,
+        179,
+        801,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khóa điền vào ô đích là “",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        633,
+        213,
+        941,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1009,
+      "baseline_y": 233,
+      "bbox": [
+        1011,
+        215,
+        1028,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi từ đang in rồi so chiều dài từ với số ô của",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        632,
+        309,
+        1212,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dòng. Khi đổi chữ, kiểm giao điểm với hai",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        632,
+        343,
+        1162,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dòng lân cận.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        379,
+        804,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

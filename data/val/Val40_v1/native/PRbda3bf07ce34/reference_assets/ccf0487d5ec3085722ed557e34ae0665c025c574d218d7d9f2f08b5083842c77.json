@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-023",
+    "reservation_id": "VAL-023",
+    "source_family_id": "cs406-val40-v1:F023",
+    "source_content_id": "cs406-val40-v1:C023",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Mực nước an toàn cho khay giâm cành",
+    "topic": "Kỹ thuật và môi trường",
+    "learning_goal": "Xét ba mực trong bảng rồi nêu phương án ở đúng 14 mm. Đọc thước tại mặt thoáng ngang để tránh nhầm mực ướt cũ.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Chuyển khay khi h {target} 14 mm.",
+    "presentation": "math",
+    "palette": "dark_plum",
+    "font_id": "sans",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 23,
+    "content": {
+      "intro": "Khay giâm có thước bên thành. Vạch đánh dấu biểu diễn mực nước cần xét trước khi chuyển cây.",
+      "task": "Chuyển khay khi h {target} 14 mm.",
+      "analysis": "Xét ba mực trong bảng rồi nêu phương án ở đúng 14 mm. Đọc thước tại mặt thoáng ngang để tránh nhầm mực ướt cũ.",
+      "detail": "Mỗi lần kiểm ghi cả nhiệt độ và thời điểm. Mực thay đổi khi khay nghiêng, vì vậy đặt khay phẳng khi đọc.",
+      "data": [
+        [
+          "K1",
+          "13 mm",
+          "Sáng"
+        ],
+        [
+          "K2",
+          "14 mm",
+          "Trưa"
+        ],
+        [
+          "K3",
+          "15 mm",
+          "Chiều"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      101,
+      205,
+      485,
+      589
+    ],
+    "roi_bbox": [
+      277,
+      381,
+      310,
+      413
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      176,
+      209,
+      208
+    ],
+    "coverage": 0.5428114149305555,
+    "target_anchor": {
+      "x": 285,
+      "baseline_y": 403,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối tím",
+      "category": "Tối",
+      "bg": "#282336",
+      "fg": "#f5f1fa",
+      "accent": "#d9b8f2",
+      "muted": "#d9cfe5",
+      "panel": "#3a324c"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "KỸ THUẬT VÀ MÔI TRƯỜNG\nMực nước an toàn cho khay giâm cành\nKhay giâm có thước bên thành. Vạch đánh dấu biểu diễn mực nước cần xét trước khi chuyển cây.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK1\n13 mm\nSáng\nK2\n14 mm\nTrưa\nK3\n15 mm\nChiều\nĐọc các mốc trong bảng\nK1\nK2\nK3\nViệc cần làm\nXét ba mực trong bảng rồi nêu phương án ở\nđúng 14 mm. Đọc thước tại mặt thoáng\nngang để tránh nhầm mực ướt cũ.\nĐiều kiện hoặc biểu thức\nChuyển khay khi h {target} 14 mm.\nĐối chiếu phép đo hoặc bản ghi\nMỗi lần kiểm ghi cả nhiệt độ và thời điểm. Mực thay đổi khi khay nghiêng, vì vậy đặt khay\nphẳng khi đọc.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      101,
+      205,
+      485,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "KỸ THUẬT VÀ MÔI TRƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        31,
+        291,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mực nước an toàn cho khay giâm cành",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        65,
+        662,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Khay giâm có thước bên thành. Vạch đánh dấu biểu diễn mực nước cần xét trước khi chuyển cây.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1215,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K1",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        249,
+        707,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13 mm",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        869,
+        249,
+        936,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sáng",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1100,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K2",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        707,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "14 mm",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        869,
+        287,
+        936,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trưa",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1050,
+        287,
+        1095,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K3",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        708,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15 mm",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        869,
+        325,
+        936,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chiều",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1052,
+        323,
+        1107,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 677,
+      "baseline_y": 395,
+      "bbox": [
+        677,
+        376,
+        942,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "K1",
+      "x": 709,
+      "baseline_y": 433,
+      "bbox": [
+        710,
+        419,
+        732,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "K2",
+      "x": 926,
+      "baseline_y": 499,
+      "bbox": [
+        927,
+        485,
+        949,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "K3",
+      "x": 1143,
+      "baseline_y": 522,
+      "bbox": [
+        1144,
+        508,
+        1166,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét ba mực trong bảng rồi nêu phương án ở",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        45,
+        204,
+        613,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "đúng 14 mm. Đọc thước tại mặt thoáng",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        46,
+        239,
+        554,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ngang để tránh nhầm mực ướt cũ.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        273,
+        483,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        319,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chuyển khay khi h ",
+      "x": 45,
+      "baseline_y": 403,
+      "bbox": [
+        46,
+        382,
+        275,
+        408
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 14 mm.",
+      "x": 302,
+      "baseline_y": 403,
+      "bbox": [
+        312,
+        385,
+        404,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 569,
+      "bbox": [
+        45,
+        550,
+        392,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mỗi lần kiểm ghi cả nhiệt độ và thời điểm. Mực thay đổi khi khay nghiêng, vì vậy đặt khay",
+      "x": 45,
+      "baseline_y": 604,
+      "bbox": [
+        47,
+        582,
+        1170,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phẳng khi đọc.",
+      "x": 45,
+      "baseline_y": 638,
+      "bbox": [
+        47,
+        616,
+        228,
+        643
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

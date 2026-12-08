@@ -1,0 +1,661 @@
+{
+  "pair_id": "P097",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 615,
+    "baseline_y": 381,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      617,
+      369,
+      630,
+      380
+    ],
+    [
+      617,
+      369,
+      630,
+      381
+    ]
+  ],
+  "allowed_target_bbox": [
+    617,
+    369,
+    630,
+    381
+  ],
+  "roi_bbox": [
+    607,
+    359,
+    640,
+    391
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNgưỡng dùng tìm kiếm chỉ mục\nƯớc lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn.\nƯớc lượng\nChọn nhánh\nĐo thời gian\nLập bảng lựa chọn với n bằng 499, 500,\n501 và gợi ý cách đo chi phí hai nhánh.\nTrình bày thứ tự kiểm: Ước lượng → Chọn\nnhánh → Đo thời gian.\nThử lặp lại phép đo trên cùng dữ liệu và\ntách trường hợp cache nóng, cache lạnh.\nVới đúng 500 hàng ước lượng, đọc ký hiệu\nđề trước khi chọn nhánh. Đổi ngưỡng và\nxem ảnh hưởng lên thời gian trung vị thay\nvì rút kết luận từ một truy vấn.\nTruy vấn\nn ước lượng\nKết quả\nQ1\n499\nTự chọn\nQ2\n500\nĐúng mốc\nQ3\n501\nTự chọn\nDữ kiện cần phân tích\nDùng nhánh chỉ mục nếu ước lượng số bản ghi n\n{target} 500.\nQuy tắc này là giả định của bài để so hai nhánh.\nThực thi chỉ mục hay quét đều cần trả cùng tập\nkết quả nếu triển khai đúng. Sau khi chọn, ghi cả\nsố hàng ước lượng lẫn số hàng thực tế.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1116,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        192,
+        528,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        269,
+        544,
+        325
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        347,
+        560,
+        522
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        617,
+        297,
+        1222,
+        381
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        407,
+        1230,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Ngưỡng dùng tìm kiếm chỉ mục",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        568,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Ước lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        83,
+        1116,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ước lượng",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        125,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn nhánh",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        135,
+        338,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đo thời gian",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        429,
+        135,
+        537,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lập bảng lựa chọn với n bằng 499, 500,",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        192,
+        528,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "501 và gợi ý cách đo chi phí hai nhánh.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        223,
+        523,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ước lượng → Chọn",
+      "x": 31,
+      "baseline_y": 290,
+      "bbox": [
+        30,
+        269,
+        544,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhánh → Đo thời gian.",
+      "x": 31,
+      "baseline_y": 320,
+      "bbox": [
+        33,
+        300,
+        305,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thử lặp lại phép đo trên cùng dữ liệu và",
+      "x": 31,
+      "baseline_y": 367,
+      "bbox": [
+        30,
+        347,
+        530,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tách trường hợp cache nóng, cache lạnh.",
+      "x": 31,
+      "baseline_y": 397,
+      "bbox": [
+        31,
+        377,
+        543,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với đúng 500 hàng ước lượng, đọc ký hiệu",
+      "x": 31,
+      "baseline_y": 427,
+      "bbox": [
+        31,
+        407,
+        558,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đề trước khi chọn nhánh. Đổi ngưỡng và",
+      "x": 31,
+      "baseline_y": 457,
+      "bbox": [
+        32,
+        436,
+        533,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "xem ảnh hưởng lên thời gian trung vị thay",
+      "x": 31,
+      "baseline_y": 487,
+      "bbox": [
+        31,
+        467,
+        560,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vì rút kết luận từ một truy vấn.",
+      "x": 31,
+      "baseline_y": 517,
+      "bbox": [
+        31,
+        497,
+        416,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Truy vấn",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        620,
+        133,
+        707,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "n ước lượng",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        935,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kết quả",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        133,
+        1112,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Q1",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        622,
+        173,
+        648,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "499",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        819,
+        173,
+        857,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự chọn",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1035,
+        173,
+        1114,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Q2",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        648,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "500",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        857,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1036,
+        209,
+        1138,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Q3",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        649,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "501",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        856,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tự chọn",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1035,
+        249,
+        1114,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 615,
+      "baseline_y": 316,
+      "bbox": [
+        617,
+        297,
+        855,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng nhánh chỉ mục nếu ước lượng số bản ghi n",
+      "x": 615,
+      "baseline_y": 351,
+      "bbox": [
+        617,
+        331,
+        1222,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 500.",
+      "x": 632,
+      "baseline_y": 381,
+      "bbox": [
+        641,
+        363,
+        694,
+        381
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Quy tắc này là giả định của bài để so hai nhánh.",
+      "x": 615,
+      "baseline_y": 428,
+      "bbox": [
+        616,
+        407,
+        1219,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thực thi chỉ mục hay quét đều cần trả cùng tập",
+      "x": 615,
+      "baseline_y": 458,
+      "bbox": [
+        614,
+        438,
+        1212,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kết quả nếu triển khai đúng. Sau khi chọn, ghi cả",
+      "x": 615,
+      "baseline_y": 488,
+      "bbox": [
+        617,
+        467,
+        1230,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "số hàng ước lượng lẫn số hàng thực tế.",
+      "x": 615,
+      "baseline_y": 518,
+      "bbox": [
+        616,
+        496,
+        1101,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5367805989583333,
+    "coverage_70_80": false,
+    "M_pixels": 111,
+    "R_pixels": 1056,
+    "visible_word_count": 209,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      405,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ước lượng",
+      "Chọn nhánh",
+      "Đo thời gian"
+    ],
+    "table": {
+      "headers": [
+        "Truy vấn",
+        "n ước lượng",
+        "Kết quả"
+      ],
+      "rows": [
+        [
+          "Q1",
+          "499",
+          "Tự chọn"
+        ],
+        [
+          "Q2",
+          "500",
+          "Đúng mốc"
+        ],
+        [
+          "Q3",
+          "501",
+          "Tự chọn"
+        ]
+      ]
+    },
+    "analysis": "Quy tắc này là giả định của bài để so hai nhánh. Thực thi chỉ mục hay quét đều cần trả cùng tập kết quả nếu triển khai đúng. Sau khi chọn, ghi cả số hàng ước lượng lẫn số hàng thực tế.",
+    "detail": "Thử lặp lại phép đo trên cùng dữ liệu và tách trường hợp cache nóng, cache lạnh. Với đúng 500 hàng ước lượng, đọc ký hiệu đề trước khi chọn nhánh. Đổi ngưỡng và xem ảnh hưởng lên thời gian trung vị thay vì rút kết luận từ một truy vấn.",
+    "intro": "Ước lượng có thể khác số kết quả thực. Quy tắc đang xét dùng giá trị ước lượng trước khi truy vấn.",
+    "figure": "mapping",
+    "concept": "Lập bảng lựa chọn với n bằng 499, 500, 501 và gợi ý cách đo chi phí hai nhánh.",
+    "task": "Dùng nhánh chỉ mục nếu ước lượng số bản ghi n {target} 500.",
+    "practice": "Trình bày thứ tự kiểm: Ước lượng → Chọn nhánh → Đo thời gian."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "9a7a5879bf381fda467e528a6341bee608c70d23a4f91b43a4e858c4aed30249",
+    "v1.png": "4c86f16aee9178c7f6fa48b446592f25241c871a504ab2781f55bffba0b9563a",
+    "R.png": "f3d11037f941fa99cb4ffee97fcef529af5e36ab821e571d2398c3a638526bc8",
+    "M.png": "f65fbcc8e76b50955f5ce57ca4e582b3dd9ff06763ca50f304327d9865aba1ca",
+    "common_canvas.png": "e5944504df93fc913e5e9429187ee031294e26f2cabe18fec5282e27b02d68a0",
+    "target_alpha_v0.png": "40d30d7d0fb4b58dff12800435503e91522de301f245a16bfc6b733d3fe319bb",
+    "target_alpha_v1.png": "68687419dc2dc9a81b13459405f32a0213a8224e773a77dbfcacef26e12e201b",
+    "transcript_v0.txt": "23108ed1315cba65c330a05fa9565152d8f4eb804c58767cf9005d8f6a4a346d",
+    "transcript_v1.txt": "4ada86f3b3064de269590888bf7259bbbde1f0a41e6215b7e6cd0464b71d3d48"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F097",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    431,
+    183,
+    815,
+    567
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

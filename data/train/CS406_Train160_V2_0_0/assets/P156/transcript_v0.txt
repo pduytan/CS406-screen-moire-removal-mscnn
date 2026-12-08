@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Mã ca phản hồi trong cột TSV
+TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ.
+Chuẩn bị cột
+Ghi bằng tab
+Đọc thử
+Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã
+bằng so sánh chuỗi chính xác.
+Trình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng
+tab → Đọc thử.
+Nếu trường tự do có tab hoặc xuống dòng, chọn
+và ghi rõ một quy ước ghi và đọc tương ứng trước
+khi xuất. Dùng UTF-8 nhất quán ở cả hai đầu.
+Trong bài tập, lưu ví dụ nhỏ rồi đối chiếu lại ID,
+mã ca và phiên để phát hiện lệch cột.
+Cột
+Giá trị
+Kiểm lại
+id
+142
+Một dòng dữ liệu
+ma_ca
+Theo đề
+Chuỗi UTF-8
+phien
+S1
+Giữ số cột
+Dữ kiện cần phân tích
+Mã ca cần xuất là “bảo”.
+Tệp TSV phân cách các trường bằng tab.
+Ghi một hàng rồi đọc lại bằng bộ tách dùng
+đúng ký tự TAB. So mã ca đọc ra với nhãn
+trong phiếu, giữ nguyên dấu. Kiểm số
+trường của hàng cùng với tiêu đề.

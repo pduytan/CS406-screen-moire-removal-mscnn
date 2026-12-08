@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Vectơ và điều kiện với vectơ không
+Vectơ trong không gian thực có thể được mô tả bằng các thành phần theo một cơ sở. Hiệu vectơ và quan hệ
+bằng nhau có ý nghĩa xác định theo từng thành phần. Hình minh họa hai hướng e₁, e₂ của một mặt phẳng tọa
+độ; không gán độ dài hoặc hướng cho các vectơ u, v đang xét.
+e₁
+e₂
+x
+y
+Cho u và v thuộc R³. Vectơ không có ba thành phần
+đều bằng không trong mọi cơ sở. Phép cộng và trừ
+được thực hiện theo từng thành phần khi hai vectơ
+biểu diễn trong cùng một cơ sở. Nếu đổi cơ sở, cần đổi
+tọa độ theo quy tắc tương ứng; không lấy hai bộ tọa
+độ thuộc hai cơ sở khác nhau rồi so trực tiếp như cùng
+một hệ.
+Dữ kiện cần phân tích
+Điều kiện: u = v = 0. Số 0 ở đây là vectơ không trong
+R³. Hãy viết lại thành các quan hệ thành phần rồi mô
+tả những cặp vectơ thỏa điều kiện. Không có một bộ
+tọa độ số nào được gán sẵn cho u hoặc v trong hình.
+Thành phần
+Vectơ u
+Vectơ v
+Theo e₁
+u₁
+v₁
+Theo e₂
+u₂
+v₂
+Theo e₃
+u₃
+v₃
+Độ dài là một số vô hướng, còn vectơ chứa cả thông tin theo
+các hướng cơ sở. Hai vectơ cùng độ dài chưa nhất thiết bằng
+nhau. Bảng ký hiệu giúp giữ việc kiểm cả ba thành phần. Khi
+dùng thư viện tính toán, cần phân biệt mảng một chiều, vectơ
+cột và hình dạng của ma trận biến đổi để không để một phép
+broadcast làm thay đổi bài toán.
+Bài tập: chọn một cơ sở rồi tự đặt hai bộ tọa độ để kiểm dòng
+điều kiện. Nêu một cách kiểm đại số và một cách giải thích
+hình học. Thử thêm trường hợp có một thành phần không
+bằng không để tránh chỉ dùng ví dụ vectơ không. Khi trình
+bày, ghi rõ hệ tọa độ và ý nghĩa của phép bằng nhau, không
+chỉ so các mũi tên vẽ có độ phân giải hữu hạn.

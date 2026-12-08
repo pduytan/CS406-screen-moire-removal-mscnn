@@ -1,0 +1,517 @@
+{
+  "design": {
+    "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "vi",
+    "group": "vi_tone",
+    "subtype": null,
+    "authored_slot": "Từ cần kiểm trong phiếu là “{target}”.",
+    "target_values": [
+      "kho",
+      "khó"
+    ],
+    "learning_goal": "Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải nghĩa.",
+    "source": {
+      "kind": "original_authored",
+      "file": "vi.txt",
+      "line": 5,
+      "file_sha256": "eac0cdf350fda8348409c61976c465d7aeb0adf167029baa28a71871ab179672"
+    },
+    "content": {
+      "intro": "Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn.",
+      "task": "label = \"{target}\"",
+      "analysis": "Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải nghĩa. Nhóm phiên âm giữ một bản chép nguyên và một bản có chú giải. Cả hai trỏ về cùng mã đoạn và phút xuất hiện để người duyệt có thể nghe lại.",
+      "data": [
+        [
+          "A11",
+          "Phút 4",
+          "Phần mở"
+        ],
+        [
+          "A15",
+          "Phút 13",
+          "Đoạn giữa"
+        ],
+        [
+          "A22",
+          "Phút 26",
+          "Phần kết"
+        ]
+      ],
+      "detail": "Nếu cùng từ xuất hiện trong phần mở và kết, ghi hai mốc thời gian. Mỗi dòng chương trình dùng khóa đoạn để đưa kết quả trở về bản ghi."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-019",
+    "reservation_id": "TEST-019",
+    "source_line": 19,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F019",
+    "source_content_id": "cs406-test100-v1:C019",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "label = \"{target}\"",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "code_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+      "Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn.",
+      "label = \"{target}\"",
+      "Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải nghĩa. Nhóm phiên âm giữ một bản chép nguyên và một bản có chú giải. Cả hai trỏ về cùng mã đoạn và phút xuất hiện để người duyệt có thể nghe lại.",
+      "Nếu cùng từ xuất hiện trong phần mở và kết, ghi hai mốc thời gian. Mỗi dòng chương trình dùng khóa đoạn để đưa kết quả trở về bản ghi.",
+      "A11, Phút 4, Phần mở",
+      "A15, Phút 13, Đoạn giữa",
+      "A22, Phút 26, Phần kết"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      0,
+      333,
+      384,
+      717
+    ],
+    "roi_bbox": [
+      137,
+      502,
+      210,
+      548
+    ],
+    "roi_xyxy_in_crop": [
+      137,
+      169,
+      210,
+      215
+    ],
+    "coverage": 0.5590071614583333,
+    "target_anchor": {
+      "x": 144,
+      "baseline_y": 538,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nGhi từ chỉ hoạt động trong mục lục phỏng vấn\nChỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong\ndanh mục có thể đi với nhiều đoạn.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA11\nPhút 4\nPhần mở\nA15\nPhút 13\nĐoạn giữa\nA22\nPhút 26\nPhần kết\nViệc cần làm\nDùng mã đoạn để truy câu dẫn, sao chép\nchuỗi quan sát được và ghi trạng thái khi ngữ\ncảnh chưa đủ để giải nghĩa. Nhóm phiên âm\ngiữ một bản chép nguyên và một bản có chú\ngiải. Cả hai trỏ về cùng mã đoạn và phút xuất\nhiện để người duyệt có thể nghe lại.\nĐoạn cấu hình\nlabel = \"{target}\"\nĐối chiếu phép đo hoặc bản ghi\nNếu cùng từ xuất hiện trong phần mở và kết, ghi hai mốc thời gian. Mỗi dòng chương trình\ndùng khóa đoạn để đưa kết quả trở về bản ghi.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      0,
+      333,
+      384,
+      717
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        64,
+        779,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        110,
+        1190,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "danh mục có thể đi với nhiều đoạn.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        141,
+        468,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A11",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        721,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phút 4",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        280,
+        931,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phần mở",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        279,
+        1139,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A15",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        683,
+        319,
+        721,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phút 13",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        318,
+        944,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn giữa",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1051,
+        318,
+        1153,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A22",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        683,
+        357,
+        721,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phút 26",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        356,
+        944,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phần kết",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        355,
+        1139,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dùng mã đoạn để truy câu dẫn, sao chép",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        47,
+        235,
+        580,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chuỗi quan sát được và ghi trạng thái khi ngữ",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        46,
+        270,
+        633,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cảnh chưa đủ để giải nghĩa. Nhóm phiên âm",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        305,
+        614,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giữ một bản chép nguyên và một bản có chú",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        46,
+        341,
+        622,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giải. Cả hai trỏ về cùng mã đoạn và phút xuất",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        376,
+        637,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiện để người duyệt có thể nghe lại.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        47,
+        410,
+        508,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 492,
+      "bbox": [
+        45,
+        473,
+        202,
+        497
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"",
+      "x": 45,
+      "baseline_y": 538,
+      "bbox": [
+        46,
+        524,
+        141,
+        538
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "\"",
+      "x": 201,
+      "baseline_y": 538,
+      "bbox": [
+        203,
+        525,
+        209,
+        530
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 581,
+      "bbox": [
+        45,
+        562,
+        392,
+        586
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu cùng từ xuất hiện trong phần mở và kết, ghi hai mốc thời gian. Mỗi dòng chương trình",
+      "x": 45,
+      "baseline_y": 616,
+      "bbox": [
+        47,
+        594,
+        1180,
+        621
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng khóa đoạn để đưa kết quả trở về bản ghi.",
+      "x": 45,
+      "baseline_y": 650,
+      "bbox": [
+        46,
+        629,
+        632,
+        655
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đổi nhãn đỉnh của đồ thị vô hướng
+Đổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác.
+A
+B
+C
+D
+Đường đi A – B – C – D · đổi nhãn đỉnh B
+Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và
+kiểm bậc, cạnh, thành phần khi tra nhãn chính
+xác.
+Một phép đổi tên hợp lệ cập nhật cả khóa
+trong danh sách đỉnh và từng đầu mút tương
+ứng trong bảng cạnh. Nếu cập nhật một phần,
+việc tìm láng giềng có thể trả về đỉnh thiếu.
+Liệt kê khóa trước và sau khi đổi rồi đối chiếu
+số cạnh và số đầu mút. Sơ đồ biểu diễn thứ tự
+các bước kiểm.
+Cạnh
+Đầu 1
+Đầu 2
+e1
+A
+B
+e2
+B
+C
+e3
+C
+D
+Dữ kiện cần phân tích
+Đặt nhãn đỉnh đánh dấu là “cổ”.
+Trong ví dụ A–B–C–D, hai đỉnh trong có hai
+láng giềng và hai đầu có một láng giềng. Sau
+đổi tên B, vết đường đi từ A tới D phải có cùng
+số bước. Giữ cạnh vô hướng khi lập lại danh
+sách kề.
+Trình bày thứ tự kiểm: Đỉnh → Cạnh → Ánh xạ
+tên.

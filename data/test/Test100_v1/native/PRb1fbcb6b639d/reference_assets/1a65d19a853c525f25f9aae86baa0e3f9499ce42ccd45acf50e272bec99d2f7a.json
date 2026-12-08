@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "Độ rộng lề trong bài đóng khung tessellation",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Dải viền tấm khảm rộng {target} cm.",
+    "target_values": [
+      "1.35",
+      "135"
+    ],
+    "learning_goal": "Tính cạnh phần trong rồi diện tích viền. Kiểm tổng hai diện tích bằng diện tích của tấm đầy.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 3,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "0a9cb8f99e6e53445892ee7f62a70f0bed9d613d13c90f28bb089400c1f2cd1c"
+    },
+    "content": {
+      "intro": "Khung tấm khảm giả định có cạnh 300 cm. Viền đồng đều bốn mép và không chia hai lần ở góc.",
+      "task": "Dải viền tấm khảm rộng {target} cm.",
+      "analysis": "Tính cạnh phần trong rồi diện tích viền. Kiểm tổng hai diện tích bằng diện tích của tấm đầy.",
+      "data": [
+        [
+          "Ngoài",
+          "300 cm",
+          "Vuông"
+        ],
+        [
+          "Trong",
+          "Cần tính",
+          "Vuông"
+        ],
+        [
+          "Viền",
+          "Cần tính",
+          "Bốn cạnh"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-050",
+    "reservation_id": "TEST-050",
+    "source_line": 50,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F050",
+    "source_content_id": "cs406-test100-v1:C050",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Dải viền tấm khảm rộng {target} cm.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải dưới",
+    "layout": "math_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Độ rộng lề trong bài đóng khung tessellation",
+      "Khung tấm khảm giả định có cạnh 300 cm. Viền đồng đều bốn mép và không chia hai lần ở góc.",
+      "Dải viền tấm khảm rộng {target} cm.",
+      "Tính cạnh phần trong rồi diện tích viền. Kiểm tổng hai diện tích bằng diện tích của tấm đầy.",
+      "Ngoài, 300 cm, Vuông",
+      "Trong, Cần tính, Vuông",
+      "Viền, Cần tính, Bốn cạnh"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Độ rộng lề trong bài đóng khung tessellation\nKhung tấm khảm giả định có cạnh 300 cm. Viền đồng đều bốn mép và không chia hai lần ở góc.\nDải viền tấm khảm rộng 1.35 cm.\nTính cạnh phần trong rồi diện tích viền. Kiểm tổng hai diện tích bằng diện tích của tấm đầy.\nNgoài, 300 cm, Vuông\nTrong, Cần tính, Vuông\nViền, Cần tính, Bốn cạnh",
+      "v1": "Độ rộng lề trong bài đóng khung tessellation\nKhung tấm khảm giả định có cạnh 300 cm. Viền đồng đều bốn mép và không chia hai lần ở góc.\nDải viền tấm khảm rộng 135 cm.\nTính cạnh phần trong rồi diện tích viền. Kiểm tổng hai diện tích bằng diện tích của tấm đầy.\nNgoài, 300 cm, Vuông\nTrong, Cần tính, Vuông\nViền, Cần tính, Bốn cạnh"
+    },
+    "source_review": {
+      "pair_id": "TEST-050",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính kích thước vùng lát mẫu sau khi trừ lề. Đã đối chiếu với P130 (Độ dài bước trong tích phân số), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-097 (Biểu thức cho hai diện tích miền tô trên lưới).",
+      "nearest": {
+        "train": {
+          "pair_id": "P130",
+          "score": 0.026652,
+          "title": "Độ dài bước trong tích phân số",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài bước trong tích phân số Quy tắc hình thang xấp xỉ diện tích bằng hai giá trị tại đầu mỗi khoảng. Chia đoạn Đo độ cao Cộng diện tích Trên đoạn 60 cm, tính số khoảng, sau đó viết quy tắc khi các cao độ đo bằng cm. Trình bày thứ tự kiểm: Chia đoạn → Đo độ cao → Cộng diện tích. Nếu độ cao ghi theo cm, kết quả cộng diện tích có đơn vị cm². Kiểm tổng chiều dài của mọi khoảng trước khi "
+        },
+        "val": {
+          "pair_id": "VAL-017",
+          "score": 0.020229,
+          "title": "Chu kỳ bánh quay chụp stroboscope",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+        },
+        "test": {
+          "pair_id": "TEST-097",
+          "score": 0.028583,
+          "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+          "text_preview": "Biểu thức cho hai diện tích miền tô trên lưới Hai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích. Kiểm diện tích S_A {target} S_B. Diễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác. A, 32 ô, 30 ô B, 28 ô, 28 ô C, 40 ô, 43 ô"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P130",
+            "score": 0.026652,
+            "title": "Độ dài bước trong tích phân số",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Độ dài bước trong tích phân số Quy tắc hình thang xấp xỉ diện tích bằng hai giá trị tại đầu mỗi khoảng. Chia đoạn Đo độ cao Cộng diện tích Trên đoạn 60 cm, tính số khoảng, sau đó viết quy tắc khi các cao độ đo bằng cm. Trình bày thứ tự kiểm: Chia đoạn → Đo độ cao → Cộng diện tích. Nếu độ cao ghi theo cm, kết quả cộng diện tích có đơn vị cm². Kiểm tổng chiều dài của mọi khoảng trước khi "
+          },
+          {
+            "pair_id": "P049",
+            "score": 0.024752,
+            "title": "Kỳ vọng chi phí thử nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kỳ vọng chi phí thử nghiệm Nếu chi phí mỗi lần thử cố định thì tổng chi phí là tích của chi phí đơn vị và số lượt. Lượt 1 Lượt 2 Tổng chi phí Mỗi lần thử dùng cùng lượng tài nguyên với giá c. Hai hàng trong bảng mô tả hai khả năng loại trừ nhau của số lượt cuối cùng. Chi phí c có thể đến từ thuê thiết bị, đặt mẫu hoặc vật tư tùy bài. Nhân chi phí của từng kết cục với xác suất rồi cộng. "
+          },
+          {
+            "pair_id": "P142",
+            "score": 0.02414,
+            "title": "Lưu lượng qua ống đo",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Lưu lượng qua ống đo Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống. e₁ e₂ x y Dữ kiện cần phân tích Lưu lượng đo được là {target} L/min. Kết quả biểu diễn vận tốc trung bình theo mặt cắt. Tại từng điểm, vận tốc cục bộ có thể khác do hình dạng phân bố dòng. Khi so hai lần đo cần giữ cùng tiết diện và ghi vị trí đồng hồ để tránh trộn số liệu từ các đoạn ố"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "score": 0.020229,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.017506,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-014",
+            "score": 0.017411,
+            "title": "Căn lề cho thẻ mục lục cỡ lớn",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Căn lề cho thẻ mục lục cỡ lớn Bản in khổ A4 có lề trái dành để đóng tập. Dòng đầu của một thẻ tra cứu thụt thêm từ lề chuẩn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 210 mm Bề ngang Gáy 22 mm Lề trái Khung 155 mm Bề ngang Đọc các mốc trong bảng Trang Gáy Khung Việc cần làm Tính tọa độ dòng từ mép tờ giấy. So với vị trí bắt đầu của dòng sau và mép khung minh họa. Điều kiện hoặc biểu thức x ="
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-097",
+            "score": 0.028583,
+            "title": "Biểu thức cho hai diện tích miền tô trên lưới",
+            "text_preview": "Biểu thức cho hai diện tích miền tô trên lưới Hai miền lát bằng các ô vuông đơn vị. Với ô bị chia đôi chỉ ghi một nửa diện tích. Kiểm diện tích S_A {target} S_B. Diễn giải dấu trong công thức rồi tính theo ô. Chứng minh bằng số ô rằng cùng diện tích có thể có chu vi khác. A, 32 ô, 30 ô B, 28 ô, 28 ô C, 40 ô, 43 ô"
+          },
+          {
+            "pair_id": "TEST-036",
+            "score": 0.023214,
+            "title": "Độ xê dịch cột số bài trong sổ kho tư liệu",
+            "text_preview": "Độ xê dịch cột số bài trong sổ kho tư liệu Bản thử có cột mã đặt tại x bằng 620 px. Sau chỉnh cần kiểm còn cách mép an toàn của phần đóng gáy. Cột số bài dịch sang trái {target} px. Tính vị trí x mới và khoảng cách tới x bằng 200 px. Dùng hệ tọa độ theo chiều tăng sang phải. Gốc, 0 px, Mép trái Gáy, 200 px, Biên an toàn Cột, 620 px, Trước chỉnh"
+          },
+          {
+            "pair_id": "TEST-061",
+            "score": 0.021076,
+            "title": "Điều kiện chèn lại khung tiêu bản rung sáng",
+            "text_preview": "Điều kiện chèn lại khung tiêu bản rung sáng Kỹ thuật viên ước lượng độ lóa bằng tỷ số diện tích vùng no sáng ở cửa nhỏ. Vùng cửa có cùng số pixel trong ba khung. Giữ khung nếu tỷ số lóa L {target} 0,18. Từ bảng tỷ số xác định khung được giữ và giải thích ca biên. Kiểm lại nếu cửa đo thay kích thước. A, 0,14, Khung 17 B, 0,18, Khung 21 C, 0,21, Khung 25"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 3,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "0a9cb8f99e6e53445892ee7f62a70f0bed9d613d13c90f28bb089400c1f2cd1c"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      829,
+      205,
+      1213,
+      589
+    ],
+    "roi_bbox": [
+      979,
+      376,
+      1064,
+      419
+    ],
+    "roi_xyxy_in_crop": [
+      150,
+      171,
+      235,
+      214
+    ],
+    "coverage": 0.45113389756944444,
+    "target_anchor": {
+      "x": 986,
+      "baseline_y": 409,
+      "align": "left"
+    },
+    "inputs_sha256": "0a9cb8f99e6e53445892ee7f62a70f0bed9d613d13c90f28bb089400c1f2cd1c"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nĐộ rộng lề trong bài đóng khung tessellation\nKhung tấm khảm giả định có cạnh 300 cm. Viền đồng đều bốn mép và không chia hai lần ở góc.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nNgoài\n300 cm\nVuông\nTrong\nCần tính\nVuông\nViền\nCần tính\nBốn cạnh\nĐọc các mốc trong bảng\nNgoài\nTrong\nViền\nViệc cần làm\nTính cạnh phần trong rồi diện tích viền.\nKiểm tổng hai diện tích bằng diện tích của\ntấm đầy.\nĐiều kiện hoặc biểu thức\nDải viền tấm khảm rộng {target} cm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      829,
+      205,
+      1213,
+      589
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Độ rộng lề trong bài đóng khung tessellation",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        64,
+        759,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Khung tấm khảm giả định có cạnh 300 cm. Viền đồng đều bốn mép và không chia hai lần ở góc.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1204,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ngoài",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        248,
+        107,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "300 cm",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        249,
+        311,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vuông",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        441,
+        248,
+        504,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trong",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        50,
+        287,
+        107,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        285,
+        320,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vuông",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        441,
+        286,
+        504,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Viền",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        51,
+        323,
+        94,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cần tính",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        238,
+        323,
+        320,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bốn cạnh",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        323,
+        533,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ngoài",
+      "x": 77,
+      "baseline_y": 433,
+      "bbox": [
+        78,
+        418,
+        131,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Trong",
+      "x": 317,
+      "baseline_y": 499,
+      "bbox": [
+        316,
+        485,
+        372,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Viền",
+      "x": 557,
+      "baseline_y": 522,
+      "bbox": [
+        557,
+        506,
+        598,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính cạnh phần trong rồi diện tích viền.",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        676,
+        204,
+        1182,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Kiểm tổng hai diện tích bằng diện tích của",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        679,
+        237,
+        1220,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tấm đầy.",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        677,
+        274,
+        790,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 368,
+      "bbox": [
+        677,
+        349,
+        951,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Dải viền tấm khảm rộng ",
+      "x": 677,
+      "baseline_y": 409,
+      "bbox": [
+        679,
+        389,
+        976,
+        414
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " cm.",
+      "x": 1056,
+      "baseline_y": 409,
+      "bbox": [
+        1065,
+        395,
+        1108,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

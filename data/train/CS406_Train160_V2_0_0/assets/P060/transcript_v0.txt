@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu số byte còn thừa
+Số byte dư không âm và nhỏ hơn kích thước khối nếu dùng phép chia nguyên chuẩn.
+Chia khối
+Lấy phần dư
+Đối chiếu
+Dùng phần dư (7,7), (0,0), (7,0). Xác định
+sự khác nhau giữa chia hết và cùng phần
+dư.
+Mỗi phần dư là số byte còn lại sau khi chia
+kích thước một tệp cho độ dài khối. Dùng
+cùng độ dài khối lớn hơn 7 byte. So sánh
+hai phần dư và kiểm từng tệp có chia hết
+theo quy ước đó.
+Trình bày thứ tự kiểm: Chia khối → Lấy
+phần dư → Đối chiếu.
+Kịch bản
+Dư tệp 1
+Dư tệp 2
+A
+7
+7
+B
+0
+0
+C
+7
+0
+Dữ kiện cần phân tích
+Điều kiện là dư₁ - dư₂ = 0 sau khi phân khối.
+Chọn kích thước khối 16 byte và tìm một cặp kích
+thước cụ thể cho mỗi hàng. Thử tăng một tệp
+thêm 16 byte rồi ghi các cột thay đổi. Kết quả
+phân khối và điều kiện so dư cần ghi thành hai
+mục để có thể rà độc lập.

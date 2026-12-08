@@ -1,0 +1,449 @@
+{
+  "design": {
+    "pair_id": "VAL-022",
+    "reservation_id": "VAL-022",
+    "source_family_id": "cs406-val40-v1:F022",
+    "source_content_id": "cs406-val40-v1:C022",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Bảng tuổi của các thư được xử lý trong ngày",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Tuổi thư a {target} 8 giờ",
+    "presentation": "table",
+    "palette": "light_warm",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 22,
+    "content": {
+      "intro": "Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên.",
+      "task": "Tuổi thư a {target} 8 giờ",
+      "analysis": "Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu.",
+      "detail": "Thư đến sát giờ khóa sổ phải được đối chiếu nguồn giờ ở cả hai hệ thống. Giữ giá trị phút trong sổ thô.",
+      "data": [
+        [
+          "H01",
+          "7 giờ",
+          "Thư tay"
+        ],
+        [
+          "H06",
+          "8 giờ",
+          "Bản sao"
+        ],
+        [
+          "H09",
+          "9 giờ",
+          "Phiếu kèm"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      632,
+      229,
+      1016,
+      613
+    ],
+    "roi_bbox": [
+      804,
+      402,
+      845,
+      441
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.46875325520833333,
+    "target_anchor": {
+      "x": 811,
+      "baseline_y": 431,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Sáng kem",
+      "category": "Sáng",
+      "bg": "#fffaf1",
+      "fg": "#3b342b",
+      "accent": "#8a4a23",
+      "muted": "#625447",
+      "panel": "#f3eadd"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nBảng tuổi của các thư được xử lý trong ngày\nSổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nH01\n7 giờ\nThư tay\nH06\n8 giờ\nBản sao\nH09\n9 giờ\nPhiếu kèm\nViệc cần làm\nChọn những hàng thỏa điều kiện đã giao\nvà ghi rõ thư đúng 8 giờ. Dùng thời điểm\ntrong ngày đã chuẩn hóa trước khi tính\nhiệu.\nÔ cần đọc\nTuổi thư a {target} 8 giờ\nĐối chiếu phép đo hoặc bản ghi\nThư đến sát giờ khóa sổ phải được đối chiếu nguồn giờ ở cả hai hệ thống. Giữ giá trị phút\ntrong sổ thô.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      632,
+      229,
+      1016,
+      613
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảng tuổi của các thư được xử lý trong ngày",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        753,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        109,
+        1139,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 226,
+      "bbox": [
+        238,
+        210,
+        334,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 226,
+      "bbox": [
+        442,
+        210,
+        537,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H01",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        52,
+        249,
+        90,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7 giờ",
+      "x": 237,
+      "baseline_y": 264,
+      "bbox": [
+        238,
+        248,
+        288,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thư tay",
+      "x": 441,
+      "baseline_y": 264,
+      "bbox": [
+        440,
+        249,
+        517,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H06",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        91,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 giờ",
+      "x": 237,
+      "baseline_y": 302,
+      "bbox": [
+        238,
+        286,
+        288,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản sao",
+      "x": 441,
+      "baseline_y": 302,
+      "bbox": [
+        442,
+        286,
+        520,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "H09",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        91,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 giờ",
+      "x": 237,
+      "baseline_y": 340,
+      "bbox": [
+        238,
+        324,
+        288,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phiếu kèm",
+      "x": 441,
+      "baseline_y": 340,
+      "bbox": [
+        442,
+        323,
+        545,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        677,
+        170,
+        816,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn những hàng thỏa điều kiện đã giao",
+      "x": 677,
+      "baseline_y": 225,
+      "bbox": [
+        678,
+        204,
+        1201,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "và ghi rõ thư đúng 8 giờ. Dùng thời điểm",
+      "x": 677,
+      "baseline_y": 260,
+      "bbox": [
+        677,
+        238,
+        1202,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trong ngày đã chuẩn hóa trước khi tính",
+      "x": 677,
+      "baseline_y": 295,
+      "bbox": [
+        677,
+        273,
+        1179,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiệu.",
+      "x": 677,
+      "baseline_y": 330,
+      "bbox": [
+        679,
+        309,
+        738,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 390,
+      "bbox": [
+        678,
+        369,
+        785,
+        395
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tuổi thư a ",
+      "x": 677,
+      "baseline_y": 431,
+      "bbox": [
+        676,
+        410,
+        802,
+        431
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 8 giờ",
+      "x": 838,
+      "baseline_y": 431,
+      "bbox": [
+        847,
+        411,
+        909,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 481,
+      "bbox": [
+        45,
+        462,
+        392,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thư đến sát giờ khóa sổ phải được đối chiếu nguồn giờ ở cả hai hệ thống. Giữ giá trị phút",
+      "x": 45,
+      "baseline_y": 516,
+      "bbox": [
+        44,
+        495,
+        1160,
+        521
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong sổ thô.",
+      "x": 45,
+      "baseline_y": 550,
+      "bbox": [
+        45,
+        529,
+        203,
+        555
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

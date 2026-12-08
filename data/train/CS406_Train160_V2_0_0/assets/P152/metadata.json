@@ -1,0 +1,684 @@
+{
+  "pair_id": "P152",
+  "target_values": [
+    "bẻ",
+    "bẽ"
+  ],
+  "target_anchor": {
+    "x": 1039,
+    "baseline_y": 317,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1040,
+      299,
+      1062,
+      317
+    ],
+    [
+      1040,
+      301,
+      1062,
+      317
+    ]
+  ],
+  "allowed_target_bbox": [
+    1040,
+    299,
+    1062,
+    317
+  ],
+  "roi_bbox": [
+    1030,
+    289,
+    1072,
+    327
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nSửa chú thích ở mép bản scan\nMép bản scan dễ bị thiếu dấu nếu crop chọn bằng chiều cao thân chữ. Nhãn giữ đủ dấu theo ảnh.\ndef covers_span(left, right, x0, x1):\n    return left <= x0 and x1 <= right\nĐọc mép scan\nKiểm hộp chữ\nGhi chú\nVẽ bbox cho thân chữ và dấu, so giao hai bbox\nvới một khung crop dự kiến.\nMột khung crop biểu diễn bằng khoảng nửa\nmở. Kiểm đầu trái và đầu phải của cả hộp chữ\ntrong ví dụ. Giữ thêm phần lề quanh chú thích\nkhi còn vùng ảnh hợp lệ và kiểm tương tự theo\nchiều dọc.\nTình huống\nHộp chữ x\nKhung crop x\nA\n[118, 153)\n[90, 160)\nB\n[118, 165)\n[90, 160)\nC\n[90, 160)\n[90, 160)\nGiá trị chú thích cạnh mép là “{target}”.\nTrình bày thứ tự kiểm: Đọc mép scan → Kiểm\nhộp chữ → Ghi chú.\nDùng mã vùng và tọa độ ảnh gốc để tìm lại\nchú thích. Khi một nét chạm mép, mở ảnh\nscan gốc để xác định chữ đã bị cắt trước hay\ntrong quá trình trích. Nếu nguồn bị mất nét,\nđánh dấu cần xác nhận trong phiếu sửa.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1104,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        437,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        224,
+        608,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        301,
+        618,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        376,
+        616,
+        523
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        297,
+        1082,
+        322
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        343,
+        1216,
+        399
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        420,
+        1217,
+        566
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Sửa chú thích ở mép bản scan",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        33,
+        41,
+        549,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mép bản scan dễ bị thiếu dấu nếu crop chọn bằng chiều cao thân chữ. Nhãn giữ đủ dấu theo ảnh.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        83,
+        1104,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def covers_span(left, right, x0, x1):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        434,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return left <= x0 and x1 <= right",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        437,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc mép scan",
+      "x": 40,
+      "baseline_y": 261,
+      "bbox": [
+        40,
+        247,
+        167,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm hộp chữ",
+      "x": 267,
+      "baseline_y": 261,
+      "bbox": [
+        268,
+        246,
+        392,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi chú",
+      "x": 541,
+      "baseline_y": 261,
+      "bbox": [
+        542,
+        247,
+        608,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Vẽ bbox cho thân chữ và dấu, so giao hai bbox",
+      "x": 31,
+      "baseline_y": 321,
+      "bbox": [
+        31,
+        301,
+        618,
+        326
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "với một khung crop dự kiến.",
+      "x": 31,
+      "baseline_y": 351,
+      "bbox": [
+        31,
+        331,
+        380,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Một khung crop biểu diễn bằng khoảng nửa",
+      "x": 31,
+      "baseline_y": 398,
+      "bbox": [
+        33,
+        376,
+        576,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mở. Kiểm đầu trái và đầu phải của cả hộp chữ",
+      "x": 31,
+      "baseline_y": 428,
+      "bbox": [
+        33,
+        407,
+        608,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong ví dụ. Giữ thêm phần lề quanh chú thích",
+      "x": 31,
+      "baseline_y": 458,
+      "bbox": [
+        31,
+        438,
+        610,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khi còn vùng ảnh hợp lệ và kiểm tương tự theo",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        33,
+        467,
+        616,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chiều dọc.",
+      "x": 31,
+      "baseline_y": 518,
+      "bbox": [
+        32,
+        498,
+        158,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tình huống",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        133,
+        773,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hộp chữ x",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        948,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khung crop x",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1052,
+        135,
+        1184,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "[118, 153)",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        952,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "[90, 160)",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        173,
+        1143,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "[118, 165)",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        952,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "[90, 160)",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1143,
+        229
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "[90, 160)",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        939,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "[90, 160)",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1143,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giá trị chú thích cạnh mép là “",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        656,
+        297,
+        1037,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 1063,
+      "baseline_y": 317,
+      "bbox": [
+        1065,
+        299,
+        1082,
+        317
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc mép scan → Kiểm",
+      "x": 655,
+      "baseline_y": 364,
+      "bbox": [
+        654,
+        343,
+        1216,
+        369
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hộp chữ → Ghi chú.",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        657,
+        374,
+        895,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng mã vùng và tọa độ ảnh gốc để tìm lại",
+      "x": 655,
+      "baseline_y": 441,
+      "bbox": [
+        657,
+        420,
+        1196,
+        446
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chú thích. Khi một nét chạm mép, mở ảnh",
+      "x": 655,
+      "baseline_y": 471,
+      "bbox": [
+        656,
+        451,
+        1181,
+        476
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "scan gốc để xác định chữ đã bị cắt trước hay",
+      "x": 655,
+      "baseline_y": 501,
+      "bbox": [
+        656,
+        480,
+        1217,
+        506
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong quá trình trích. Nếu nguồn bị mất nét,",
+      "x": 655,
+      "baseline_y": 531,
+      "bbox": [
+        655,
+        511,
+        1205,
+        536
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đánh dấu cần xác nhận trong phiếu sửa.",
+      "x": 655,
+      "baseline_y": 561,
+      "bbox": [
+        656,
+        541,
+        1160,
+        566
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.519033203125,
+    "coverage_70_80": false,
+    "M_pixels": 36,
+    "R_pixels": 1596,
+    "visible_word_count": 212,
+    "drawn_text_runs": 36,
+    "table_cells": 12,
+    "column_heights": [
+      406,
+      449
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc mép scan",
+      "Kiểm hộp chữ",
+      "Ghi chú"
+    ],
+    "table": {
+      "headers": [
+        "Tình huống",
+        "Hộp chữ x",
+        "Khung crop x"
+      ],
+      "rows": [
+        [
+          "A",
+          "[118, 153)",
+          "[90, 160)"
+        ],
+        [
+          "B",
+          "[118, 165)",
+          "[90, 160)"
+        ],
+        [
+          "C",
+          "[90, 160)",
+          "[90, 160)"
+        ]
+      ]
+    },
+    "analysis": "Một khung crop biểu diễn bằng khoảng nửa mở. Kiểm đầu trái và đầu phải của cả hộp chữ trong ví dụ. Giữ thêm phần lề quanh chú thích khi còn vùng ảnh hợp lệ và kiểm tương tự theo chiều dọc.",
+    "detail": "Dùng mã vùng và tọa độ ảnh gốc để tìm lại chú thích. Khi một nét chạm mép, mở ảnh scan gốc để xác định chữ đã bị cắt trước hay trong quá trình trích. Nếu nguồn bị mất nét, đánh dấu cần xác nhận trong phiếu sửa.",
+    "intro": "Mép bản scan dễ bị thiếu dấu nếu crop chọn bằng chiều cao thân chữ. Nhãn giữ đủ dấu theo ảnh.",
+    "figure": "sequence",
+    "concept": "Vẽ bbox cho thân chữ và dấu, so giao hai bbox với một khung crop dự kiến.",
+    "task": "Giá trị chú thích cạnh mép là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Đọc mép scan → Kiểm hộp chữ → Ghi chú.",
+    "code": "def covers_span(left, right, x0, x1):\n    return left <= x0 and x1 <= right\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "66a57b0e05b05e7309aec77ecec606306fda256328f087a846524cc57ebedb4e",
+    "v1.png": "830b3c68ac81a9edbb8fc4f0d5847ef79e4b3656375b1b6145edcad704e7d519",
+    "R.png": "bd0ecd016cc4739ffb943d8fb1db54c0f9b32339643c76cd10e565b6dfe81cce",
+    "M.png": "7004839a12e3a81f5c5d775e556457e2f0ceabb16add1b910bfbd48f12b3cafb",
+    "common_canvas.png": "4153adb3ba7c797bc55776b495760423c1203b048ca468ac8f26702a2f2c1d6d",
+    "target_alpha_v0.png": "cd41be2eece3dcae587b3d7951b0d6ddbe42d5a459eb3eb386de609124ce1ac0",
+    "target_alpha_v1.png": "ec030579db27b015ccda18b11ee5226a32c3195aa43d4afe53a0c18f0eed947d",
+    "transcript_v0.txt": "cacae91af85420c55c9d2e02be26bf55f565d6ea9d09cb38f4e0afaac15b235b",
+    "transcript_v1.txt": "1d4682e8419d27b2696872eb68f32a7f870c7f45698642f854c23797b033afd8"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F152",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    859,
+    116,
+    1243,
+    500
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

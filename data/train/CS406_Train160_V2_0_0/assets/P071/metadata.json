@@ -1,0 +1,671 @@
+{
+  "pair_id": "P071",
+  "target_values": [
+    "8.25",
+    "825"
+  ],
+  "target_anchor": {
+    "x": 303,
+    "baseline_y": 358,
+    "font_px": 26,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      304,
+      340,
+      365,
+      358
+    ],
+    [
+      304,
+      340,
+      349,
+      358
+    ]
+  ],
+  "allowed_target_bbox": [
+    304,
+    340,
+    365,
+    358
+  ],
+  "roi_bbox": [
+    294,
+    330,
+    375,
+    368
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTỷ lệ lỗi từ trong tập OCR\nWER tính từ tổng chèn, xóa và thay thế trên độ dài tham chiếu, có thể vượt 100% khi nhiều từ chèn.\ndef word_error_rate(s, d, i, n):\n    return 100 * (s + d + i) / n\nCăn từ\nĐếm lỗi\nTính WER\nDùng văn bản tham chiếu 400 từ, tính tổng lỗi\ntương ứng và dựng trường hợp nhiều lần chèn.\nBản ghi thô báo WER {target}%.\nWER tính số phép thay, xóa và chèn cần thiết\nsau căn chỉnh ở cấp từ. Khi hệ thống lặp nhiều\ncâu, số từ chèn có thể vượt số từ chuẩn. Vì vậy\nWER thô có thể lớn hơn 100%.\nThành phần\nKý hiệu\nVai trò\nThay, xóa, chèn\nS, D, I\nTử số\nTừ tham chiếu\nN = 400\nMẫu số\nWER\n100(S+D+I)/N\n%\nTrình bày thứ tự kiểm: Căn từ → Đếm lỗi → Tính\nWER.\nDùng chính sách tách từ giống nhau cho dữ\nliệu đo và tham chiếu. Từ tổng lỗi đã tính,\ndựng một ví dụ thiên về lỗi chèn mà không\nthay đổi N. Ghi rõ cách phát hiện đoạn bị lặp\ntrước khi giải thích báo cáo.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1138,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        382,
+        172
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        191,
+        626,
+        228
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        258,
+        615,
+        315
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        338,
+        397,
+        363
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        384,
+        620,
+        494
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        295,
+        1244,
+        347
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        374,
+        1215,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tỷ lệ lỗi từ trong tập OCR",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        39,
+        464,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "WER tính từ tổng chèn, xóa và thay thế trên độ dài tham chiếu, có thể vượt 100% khi nhiều từ chèn.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        1138,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def word_error_rate(s, d, i, n):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        379,
+        147
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return 100 * (s + d + i) / n",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        382,
+        172
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Căn từ",
+      "x": 35,
+      "baseline_y": 216,
+      "bbox": [
+        36,
+        202,
+        96,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đếm lỗi",
+      "x": 245,
+      "baseline_y": 216,
+      "bbox": [
+        245,
+        200,
+        314,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính WER",
+      "x": 455,
+      "baseline_y": 216,
+      "bbox": [
+        454,
+        202,
+        540,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dùng văn bản tham chiếu 400 từ, tính tổng lỗi",
+      "x": 31,
+      "baseline_y": 280,
+      "bbox": [
+        33,
+        258,
+        611,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tương ứng và dựng trường hợp nhiều lần chèn.",
+      "x": 31,
+      "baseline_y": 310,
+      "bbox": [
+        31,
+        290,
+        615,
+        315
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Bản ghi thô báo WER ",
+      "x": 31,
+      "baseline_y": 358,
+      "bbox": [
+        33,
+        338,
+        295,
+        363
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "%.",
+      "x": 367,
+      "baseline_y": 358,
+      "bbox": [
+        368,
+        340,
+        397,
+        358
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "WER tính số phép thay, xóa và chèn cần thiết",
+      "x": 31,
+      "baseline_y": 404,
+      "bbox": [
+        31,
+        384,
+        604,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sau căn chỉnh ở cấp từ. Khi hệ thống lặp nhiều",
+      "x": 31,
+      "baseline_y": 434,
+      "bbox": [
+        32,
+        414,
+        612,
+        439
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "câu, số từ chèn có thể vượt số từ chuẩn. Vì vậy",
+      "x": 31,
+      "baseline_y": 464,
+      "bbox": [
+        32,
+        443,
+        620,
+        469
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "WER thô có thể lớn hơn 100%.",
+      "x": 31,
+      "baseline_y": 494,
+      "bbox": [
+        31,
+        473,
+        411,
+        494
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Thành phần",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        133,
+        779,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        920,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vai trò",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        134,
+        1117,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thay, xóa, chèn",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        660,
+        172,
+        817,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "S, D, I",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        848,
+        173,
+        903,
+        191
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tử số",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1050,
+        171,
+        1104,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Từ tham chiếu",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        660,
+        209,
+        803,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "N = 400",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        929,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu số",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        209,
+        1121,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "WER",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        249,
+        708,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "100(S+D+I)/N",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        849,
+        249,
+        990,
+        267
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "%",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        249,
+        1069,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Căn từ → Đếm lỗi → Tính",
+      "x": 655,
+      "baseline_y": 317,
+      "bbox": [
+        654,
+        295,
+        1244,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "WER.",
+      "x": 655,
+      "baseline_y": 347,
+      "bbox": [
+        655,
+        329,
+        719,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng chính sách tách từ giống nhau cho dữ",
+      "x": 655,
+      "baseline_y": 394,
+      "bbox": [
+        657,
+        374,
+        1205,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "liệu đo và tham chiếu. Từ tổng lỗi đã tính,",
+      "x": 655,
+      "baseline_y": 424,
+      "bbox": [
+        657,
+        402,
+        1177,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dựng một ví dụ thiên về lỗi chèn mà không",
+      "x": 655,
+      "baseline_y": 454,
+      "bbox": [
+        656,
+        432,
+        1192,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thay đổi N. Ghi rõ cách phát hiện đoạn bị lặp",
+      "x": 655,
+      "baseline_y": 484,
+      "bbox": [
+        655,
+        463,
+        1215,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trước khi giải thích báo cáo.",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        655,
+        494,
+        1001,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.49322916666666666,
+    "coverage_70_80": false,
+    "M_pixels": 406,
+    "R_pixels": 3078,
+    "visible_word_count": 209,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      382,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Căn từ",
+      "Đếm lỗi",
+      "Tính WER"
+    ],
+    "table": {
+      "headers": [
+        "Thành phần",
+        "Ký hiệu",
+        "Vai trò"
+      ],
+      "rows": [
+        [
+          "Thay, xóa, chèn",
+          "S, D, I",
+          "Tử số"
+        ],
+        [
+          "Từ tham chiếu",
+          "N = 400",
+          "Mẫu số"
+        ],
+        [
+          "WER",
+          "100(S+D+I)/N",
+          "%"
+        ]
+      ]
+    },
+    "analysis": "WER tính số phép thay, xóa và chèn cần thiết sau căn chỉnh ở cấp từ. Khi hệ thống lặp nhiều câu, số từ chèn có thể vượt số từ chuẩn. Vì vậy WER thô có thể lớn hơn 100%.",
+    "detail": "Dùng chính sách tách từ giống nhau cho dữ liệu đo và tham chiếu. Từ tổng lỗi đã tính, dựng một ví dụ thiên về lỗi chèn mà không thay đổi N. Ghi rõ cách phát hiện đoạn bị lặp trước khi giải thích báo cáo.",
+    "intro": "WER tính từ tổng chèn, xóa và thay thế trên độ dài tham chiếu, có thể vượt 100% khi nhiều từ chèn.",
+    "figure": "mapping",
+    "concept": "Dùng văn bản tham chiếu 400 từ, tính tổng lỗi tương ứng và dựng trường hợp nhiều lần chèn.",
+    "task": "Bản ghi thô báo WER {target}%.",
+    "practice": "Trình bày thứ tự kiểm: Căn từ → Đếm lỗi → Tính WER.",
+    "code": "def word_error_rate(s, d, i, n):\n    return 100 * (s + d + i) / n\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "cad9b23570ed7ca3d489b23ec1322d730091c68fb7125f5e36c266af6cada4a3",
+    "v1.png": "5d14a322b7a95510978b2549c584c18c9ae635a1441d8205df74ecb4aecea102",
+    "R.png": "3ff76946b6f8ce0d366ce87c6ba4b18331cef479d0c8eec23ee0e2a64ead17a1",
+    "M.png": "ffdcee73a1eeadada22104372a3d61fa5e6043ceeea70a8080fa394ea0d608a0",
+    "common_canvas.png": "3bd4dc203b252feae40c3669e979455a295c75ea8ca97ba2bed311a6ec55f179",
+    "target_alpha_v0.png": "5e01a6bdf3c58b1d4e2c43740e0e048f7a8c3e1ddfd207e6ef0b06183dec0848",
+    "target_alpha_v1.png": "df2fa8ab9d2cace354ed77b51b31d32bc980486d025d58af77eb210cd1b3f6eb",
+    "transcript_v0.txt": "6e0d063be87a87dd09d910ff15716a87681eb9d547a200dba01d013307855bb1",
+    "transcript_v1.txt": "599926a7cdba5bbbc2c182552bdd4517fe88f17270f9cd90d5a2574bedfbf06d"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F071",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    142,
+    157,
+    526,
+    541
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

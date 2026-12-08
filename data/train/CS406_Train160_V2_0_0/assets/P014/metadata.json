@@ -1,0 +1,717 @@
+{
+  "pair_id": "P014",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F014",
+  "source_content_id": "cs406-pilot40-contextual:C014",
+  "title": "Thấu kính mỏng và đơn vị độ dài",
+  "topic": "Đọc 1/f = 1/d_o + 1/d_i; thống nhất đơn vị trước khi thay số.",
+  "context_type": "prose_slide",
+  "edit_type": "decimal",
+  "target_ref": "dec_48",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "light_warm",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 20
+  },
+  "target_anchor": {
+    "x": 237,
+    "baseline_y": 556,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nThấu kính mỏng và đơn vị độ dài\nMô hình thấu kính mỏng liên hệ tiêu cự, khoảng vật và khoảng ảnh dưới các giả thiết quang hình học. Tọa độ\ncó dấu và hệ đơn vị phải được chọn nhất quán. Hình chỉ là sơ đồ trục quang học, không dựng ảnh theo tỉ lệ\ncủa dữ kiện.\nTrục quang học\nVới quy ước dấu thông dụng cho thấu kính mỏng, hệ thức\n1/f = 1/d_o + 1/d_i được dùng sau khi xác định loại thấu\nkính và phía vật, ảnh. Các khoảng cách là đại lượng có đơn\nvị; không cộng nghịch đảo của số theo centimet với số\ntheo millimet. Mô hình xấp xỉ này không thay phép truy\nvết tia đầy đủ của một hệ quang phức tạp.\nDữ kiện cần phân tích\nTiêu cự khảo sát f = {target} mm. Hãy chọn một khoảng vật\nphù hợp cho bài tập rồi lập hệ thức theo quy ước dấu đã\nnêu. Chưa công bố khoảng ảnh hoặc độ phóng đại của dữ\nkiện này. Hình không cho sẵn vị trí ảnh để đọc đáp số từ\nchiều dài trên trang.\nKý hiệu\nĐại lượng\nĐơn vị thống nhất\nf\nTiêu cự có dấu\nmm\nd_o\nKhoảng vật có\ndấu\nmm\nd_i\nKhoảng ảnh có\ndấu\nmm\nBảng tóm tắt ký hiệu giúp kiểm thứ nguyên trước khi giải.\nSau khi tìm khoảng ảnh, diễn giải dấu theo quy ước trước\nkhi mô tả ảnh thật hay ảnh ảo. Với độ phóng đại ngang,\ngiữ dấu của tỉ số khoảng cách. Hình định tính giải thích\nmô hình, không đo được một khoảng cách chưa xác định.\nBài tập: đổi toàn bộ dữ kiện sang cùng một đơn vị rồi giải\nmột trường hợp tự chọn. Thay kết quả vào hệ thức ban\nđầu và kiểm các giả thiết. Nếu khoảng vật làm mẫu số\ntrong biểu thức biến đổi bằng không, hãy thảo luận ý\nnghĩa giới hạn thay vì chia máy móc. Lưu rõ đơn vị và quy\nước dấu cùng kết quả để người khác có thể đối chiếu.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P014/v0.png",
+      "transcript_path": "pairs/P014/transcript_v0.txt",
+      "target_text": "4.8",
+      "target_ink_bbox": [
+        238,
+        542,
+        272,
+        556
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P014/v1.png",
+      "transcript_path": "pairs/P014/transcript_v1.txt",
+      "target_text": "48",
+      "target_ink_bbox": [
+        238,
+        542,
+        260,
+        556
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    238,
+    542,
+    272,
+    556
+  ],
+  "roi_bbox": [
+    228,
+    532,
+    282,
+    566
+  ],
+  "roi_path": "pairs/P014/R.png",
+  "delta_mask_path": "pairs/P014/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Thấu kính mỏng và đơn vị độ dài",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        593,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mô hình thấu kính mỏng liên hệ tiêu cự, khoảng vật và khoảng ảnh dưới các giả thiết quang hình học. Tọa độ",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        1230,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "có dấu và hệ đơn vị phải được chọn nhất quán. Hình chỉ là sơ đồ trục quang học, không dựng ảnh theo tỉ lệ",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1205,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "của dữ kiện.",
+      "x": 31,
+      "baseline_y": 157,
+      "bbox": [
+        32,
+        139,
+        164,
+        162
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Trục quang học",
+      "x": 48,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        278,
+        185,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Với quy ước dấu thông dụng cho thấu kính mỏng, hệ thức",
+      "x": 31,
+      "baseline_y": 363,
+      "bbox": [
+        31,
+        346,
+        610,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1/f = 1/d_o + 1/d_i được dùng sau khi xác định loại thấu",
+      "x": 31,
+      "baseline_y": 388,
+      "bbox": [
+        33,
+        371,
+        595,
+        393
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kính và phía vật, ảnh. Các khoảng cách là đại lượng có đơn",
+      "x": 31,
+      "baseline_y": 413,
+      "bbox": [
+        32,
+        397,
+        621,
+        417
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vị; không cộng nghịch đảo của số theo centimet với số",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        31,
+        421,
+        578,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "theo millimet. Mô hình xấp xỉ này không thay phép truy",
+      "x": 31,
+      "baseline_y": 463,
+      "bbox": [
+        31,
+        446,
+        590,
+        467
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vết tia đầy đủ của một hệ quang phức tạp.",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        31,
+        471,
+        458,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 526,
+      "bbox": [
+        33,
+        507,
+        271,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "nêu. Chưa công bố khoảng ảnh hoặc độ phóng đại của dữ",
+      "x": 31,
+      "baseline_y": 606,
+      "bbox": [
+        32,
+        589,
+        611,
+        610
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "kiện này. Hình không cho sẵn vị trí ảnh để đọc đáp số từ",
+      "x": 31,
+      "baseline_y": 631,
+      "bbox": [
+        32,
+        614,
+        597,
+        635
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chiều dài trên trang.",
+      "x": 31,
+      "baseline_y": 656,
+      "bbox": [
+        32,
+        639,
+        235,
+        660
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 661,
+      "baseline_y": 204,
+      "bbox": [
+        662,
+        188,
+        734,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại lượng",
+      "x": 847,
+      "baseline_y": 204,
+      "bbox": [
+        847,
+        189,
+        942,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị thống nhất",
+      "x": 1051,
+      "baseline_y": 204,
+      "bbox": [
+        1051,
+        187,
+        1233,
+        208
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "f",
+      "x": 661,
+      "baseline_y": 242,
+      "bbox": [
+        661,
+        227,
+        669,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tiêu cự có dấu",
+      "x": 847,
+      "baseline_y": 242,
+      "bbox": [
+        846,
+        225,
+        991,
+        246
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1051,
+      "baseline_y": 242,
+      "bbox": [
+        1052,
+        231,
+        1088,
+        242
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "d_o",
+      "x": 661,
+      "baseline_y": 280,
+      "bbox": [
+        662,
+        265,
+        696,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khoảng vật có",
+      "x": 847,
+      "baseline_y": 280,
+      "bbox": [
+        848,
+        264,
+        990,
+        284
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dấu",
+      "x": 847,
+      "baseline_y": 305,
+      "bbox": [
+        848,
+        288,
+        883,
+        305
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1051,
+      "baseline_y": 280,
+      "bbox": [
+        1052,
+        269,
+        1088,
+        280
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "d_i",
+      "x": 661,
+      "baseline_y": 342,
+      "bbox": [
+        662,
+        327,
+        688,
+        347
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khoảng ảnh có",
+      "x": 847,
+      "baseline_y": 342,
+      "bbox": [
+        848,
+        326,
+        996,
+        346
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "dấu",
+      "x": 847,
+      "baseline_y": 367,
+      "bbox": [
+        848,
+        350,
+        883,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mm",
+      "x": 1051,
+      "baseline_y": 342,
+      "bbox": [
+        1052,
+        331,
+        1088,
+        342
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bảng tóm tắt ký hiệu giúp kiểm thứ nguyên trước khi giải.",
+      "x": 655,
+      "baseline_y": 406,
+      "bbox": [
+        656,
+        388,
+        1237,
+        410
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau khi tìm khoảng ảnh, diễn giải dấu theo quy ước trước",
+      "x": 655,
+      "baseline_y": 431,
+      "bbox": [
+        656,
+        414,
+        1231,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "khi mô tả ảnh thật hay ảnh ảo. Với độ phóng đại ngang,",
+      "x": 655,
+      "baseline_y": 456,
+      "bbox": [
+        656,
+        440,
+        1214,
+        460
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "giữ dấu của tỉ số khoảng cách. Hình định tính giải thích",
+      "x": 655,
+      "baseline_y": 481,
+      "bbox": [
+        656,
+        464,
+        1209,
+        485
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "mô hình, không đo được một khoảng cách chưa xác định.",
+      "x": 655,
+      "baseline_y": 506,
+      "bbox": [
+        656,
+        490,
+        1229,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: đổi toàn bộ dữ kiện sang cùng một đơn vị rồi giải",
+      "x": 655,
+      "baseline_y": 540,
+      "bbox": [
+        656,
+        523,
+        1229,
+        544
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "một trường hợp tự chọn. Thay kết quả vào hệ thức ban",
+      "x": 655,
+      "baseline_y": 565,
+      "bbox": [
+        656,
+        548,
+        1202,
+        569
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đầu và kiểm các giả thiết. Nếu khoảng vật làm mẫu số",
+      "x": 655,
+      "baseline_y": 590,
+      "bbox": [
+        656,
+        573,
+        1200,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trong biểu thức biến đổi bằng không, hãy thảo luận ý",
+      "x": 655,
+      "baseline_y": 615,
+      "bbox": [
+        655,
+        597,
+        1191,
+        619
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "nghĩa giới hạn thay vì chia máy móc. Lưu rõ đơn vị và quy",
+      "x": 655,
+      "baseline_y": 640,
+      "bbox": [
+        656,
+        624,
+        1236,
+        644
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ước dấu cùng kết quả để người khác có thể đối chiếu.",
+      "x": 655,
+      "baseline_y": 665,
+      "bbox": [
+        656,
+        648,
+        1192,
+        669
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1230,
+        162
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        42,
+        188,
+        612,
+        321
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        346,
+        621,
+        492
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        507,
+        611,
+        660
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        178,
+        1252,
+        378
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        388,
+        1237,
+        510
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        523,
+        1236,
+        669
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P014/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P014/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P014/target_alpha_v0.png",
+        "sources/P014/target_alpha_v1.png"
+      ],
+      "target_color": "#3b342b"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.767958984375,
+        "coverage_70_80": true,
+        "M_pixels": 210,
+        "R_pixels": 1836,
+        "visible_word_count": 365,
+        "drawn_text_runs": 44,
+        "table_cells": 12,
+        "column_heights": [
+          490,
+          499
+        ],
+        "body_start": 178
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Thấu kính mỏng và đơn vị độ dài",
+      "actual_layout_template": "formula_diagram"
+    }
+  }
+}

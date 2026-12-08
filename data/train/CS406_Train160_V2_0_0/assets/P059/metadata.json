@@ -1,0 +1,648 @@
+{
+  "pair_id": "P059",
+  "target_values": [
+    "-",
+    "="
+  ],
+  "target_anchor": {
+    "x": 938,
+    "baseline_y": 429,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      939,
+      421,
+      947,
+      423
+    ],
+    [
+      940,
+      417,
+      958,
+      424
+    ]
+  ],
+  "allowed_target_bbox": [
+    939,
+    417,
+    958,
+    424
+  ],
+  "roi_bbox": [
+    929,
+    407,
+    968,
+    434
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nKiểm phần dư quota theo luồng\nQuota còn lại là dung lượng chưa cấp sau khi trừ lượng đã dùng từ hạn mức từng luồng.\nĐọc hạn mức\nTính phần dư\nSo luồng\nQuota còn lại bằng hạn mức trừ số đã dùng trong\ncùng cửa sổ. Hai luồng dùng cùng đơn vị và thời\nđiểm. Khi phần dư bằng 0, luồng đó đã dùng hết\nhạn mức trong mô hình bài.\nVới mỗi hàng, để riêng kết quả biểu thức và trạng\nthái của từng luồng. Thêm ví dụ với hai hạn mức\nban đầu khác nhau để thấy cùng phần dư không\nphản ánh cùng mức sử dụng. Ghi tên cửa sổ theo\ndõi trong bảng.\nKịch bản\nLuồng A\nLuồng B\nA\n10\n10\nB\n0\n0\nC\n10\n0\nVới a,b bằng 10,10 và 0,0, quyết định điều\nkiện nào gắn với việc cả hai đã hết quota.\nDữ kiện cần phân tích\nXét quota còn lại a {target} b = 0.\nTrình bày thứ tự kiểm: Đọc hạn mức → Tính\nphần dư → So luồng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        990,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        668,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        192,
+        649,
+        308
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        328,
+        653,
+        475
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        296,
+        1229,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        374,
+        1043,
+        434
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        694,
+        454,
+        1235,
+        510
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Kiểm phần dư quota theo luồng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        571,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Quota còn lại là dung lượng chưa cấp sau khi trừ lượng đã dùng từ hạn mức từng luồng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        84,
+        990,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc hạn mức",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        135,
+        153,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính phần dư",
+      "x": 259,
+      "baseline_y": 149,
+      "bbox": [
+        258,
+        134,
+        377,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So luồng",
+      "x": 483,
+      "baseline_y": 149,
+      "bbox": [
+        484,
+        134,
+        559,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Quota còn lại bằng hạn mức trừ số đã dùng trong",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        32,
+        192,
+        649,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng cửa sổ. Hai luồng dùng cùng đơn vị và thời",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        32,
+        222,
+        636,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điểm. Khi phần dư bằng 0, luồng đó đã dùng hết",
+      "x": 31,
+      "baseline_y": 273,
+      "bbox": [
+        32,
+        252,
+        639,
+        278
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hạn mức trong mô hình bài.",
+      "x": 31,
+      "baseline_y": 303,
+      "bbox": [
+        33,
+        283,
+        377,
+        308
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với mỗi hàng, để riêng kết quả biểu thức và trạng",
+      "x": 31,
+      "baseline_y": 350,
+      "bbox": [
+        31,
+        328,
+        653,
+        355
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thái của từng luồng. Thêm ví dụ với hai hạn mức",
+      "x": 31,
+      "baseline_y": 380,
+      "bbox": [
+        31,
+        360,
+        639,
+        385
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ban đầu khác nhau để thấy cùng phần dư không",
+      "x": 31,
+      "baseline_y": 410,
+      "bbox": [
+        33,
+        389,
+        638,
+        415
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phản ánh cùng mức sử dụng. Ghi tên cửa sổ theo",
+      "x": 31,
+      "baseline_y": 440,
+      "bbox": [
+        33,
+        419,
+        649,
+        445
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dõi trong bảng.",
+      "x": 31,
+      "baseline_y": 470,
+      "bbox": [
+        32,
+        450,
+        221,
+        475
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Kịch bản",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        134,
+        786,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Luồng A",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        888,
+        133,
+        969,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Luồng B",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        133,
+        1154,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        889,
+        173,
+        912,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1075,
+        173,
+        1098,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        899,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1074,
+        211,
+        1085,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        889,
+        249,
+        912,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1074,
+        249,
+        1085,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Với a,b bằng 10,10 và 0,0, quyết định điều",
+      "x": 695,
+      "baseline_y": 317,
+      "bbox": [
+        695,
+        296,
+        1229,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiện nào gắn với việc cả hai đã hết quota.",
+      "x": 695,
+      "baseline_y": 347,
+      "bbox": [
+        697,
+        326,
+        1217,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 393,
+      "bbox": [
+        697,
+        374,
+        935,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét quota còn lại a ",
+      "x": 695,
+      "baseline_y": 429,
+      "bbox": [
+        695,
+        409,
+        929,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " b = 0.",
+      "x": 960,
+      "baseline_y": 429,
+      "bbox": [
+        970,
+        410,
+        1043,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc hạn mức → Tính",
+      "x": 695,
+      "baseline_y": 475,
+      "bbox": [
+        694,
+        454,
+        1235,
+        480
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "phần dư → So luồng.",
+      "x": 695,
+      "baseline_y": 505,
+      "bbox": [
+        697,
+        485,
+        950,
+        510
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.4837369791666667,
+    "coverage_70_80": false,
+    "M_pixels": 76,
+    "R_pixels": 1053,
+    "visible_word_count": 191,
+    "drawn_text_runs": 34,
+    "table_cells": 12,
+    "column_heights": [
+      358,
+      393
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc hạn mức",
+      "Tính phần dư",
+      "So luồng"
+    ],
+    "table": {
+      "headers": [
+        "Kịch bản",
+        "Luồng A",
+        "Luồng B"
+      ],
+      "rows": [
+        [
+          "A",
+          "10",
+          "10"
+        ],
+        [
+          "B",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "10",
+          "0"
+        ]
+      ]
+    },
+    "analysis": "Quota còn lại bằng hạn mức trừ số đã dùng trong cùng cửa sổ. Hai luồng dùng cùng đơn vị và thời điểm. Khi phần dư bằng 0, luồng đó đã dùng hết hạn mức trong mô hình bài.",
+    "detail": "Với mỗi hàng, để riêng kết quả biểu thức và trạng thái của từng luồng. Thêm ví dụ với hai hạn mức ban đầu khác nhau để thấy cùng phần dư không phản ánh cùng mức sử dụng. Ghi tên cửa sổ theo dõi trong bảng.",
+    "intro": "Quota còn lại là dung lượng chưa cấp sau khi trừ lượng đã dùng từ hạn mức từng luồng.",
+    "figure": "mapping",
+    "concept": "Với a,b bằng 10,10 và 0,0, quyết định điều kiện nào gắn với việc cả hai đã hết quota.",
+    "task": "Xét quota còn lại a {target} b = 0.",
+    "practice": "Trình bày thứ tự kiểm: Đọc hạn mức → Tính phần dư → So luồng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d15d9adedf71c05f13a2a880aa3ce8466d1cde989e0ee2e19d824f0f7841fa35",
+    "v1.png": "ae028d074d3bb019b50a196a140125285122c4d067879aa59588e40cd815740d",
+    "R.png": "af36156030c8de5d1cf847fb8553c8cc4ac9251524bfc41facdbfb1d775d9d57",
+    "M.png": "8a5265687ea29b5c7ac028138bb56f9be94a11ad624007503646c135d11a5563",
+    "common_canvas.png": "b6c7af3f9ca6e78c68f932cfa1a35cd63de4cb795885dd89f40b19a27e0249f8",
+    "target_alpha_v0.png": "6aa884e7812542399fceec9ff0bc3f49d812cc1b3cf1f52454cb9a14303b7961",
+    "target_alpha_v1.png": "cc8195c045b373b0eceda3df92c8876761b62cc5f950cb0941423b34e836819e",
+    "transcript_v0.txt": "8138697cad88f4bb304d1b5de9c20625d2d9a748c4bb4bd15ccbe9f0934c50c9",
+    "transcript_v1.txt": "8ca6e8cc1b7a67dea7add22751fed19f519e8a078a801a530b70b89fe0f6fae7"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F059",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    756,
+    228,
+    1140,
+    612
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

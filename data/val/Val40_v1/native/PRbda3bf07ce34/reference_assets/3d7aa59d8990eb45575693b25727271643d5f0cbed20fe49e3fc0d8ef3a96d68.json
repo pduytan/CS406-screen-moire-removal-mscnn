@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-021",
+    "reservation_id": "VAL-021",
+    "source_family_id": "cs406-val40-v1:F021",
+    "source_content_id": "cs406-val40-v1:C021",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "lt_le",
+    "title": "Chọn vệt mực khi đo rung con lắc",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "learning_goal": "Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi tổng hợp nhóm.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "target_slot": "Giữ dấu nếu độ lệch d {target} 18 mm.",
+    "presentation": "prose_slide",
+    "palette": "soft_mint",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 21,
+    "content": {
+      "intro": "Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng.",
+      "task": "Giữ dấu nếu độ lệch d {target} 18 mm.",
+      "analysis": "Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi tổng hợp nhóm.",
+      "detail": "Nếu giấy dịch dọc, dịch tọa độ của toàn vệt theo cùng mốc. Giữ ảnh dải giấy cùng bảng đếm.",
+      "data": [
+        [
+          "D1",
+          "17 mm",
+          "Đầu dải"
+        ],
+        [
+          "D2",
+          "18 mm",
+          "Giữa dải"
+        ],
+        [
+          "D3",
+          "19 mm",
+          "Cuối dải"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      147,
+      65,
+      531,
+      449
+    ],
+    "roi_bbox": [
+      320,
+      240,
+      358,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      175,
+      211,
+      210
+    ],
+    "coverage": 0.4604047309027778,
+    "target_anchor": {
+      "x": 328,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nChọn vệt mực khi đo rung con lắc\nMáy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc\nđối chứng.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nD1\n17 mm\nĐầu dải\nD2\n18 mm\nGiữa dải\nD3\n19 mm\nCuối dải\nDữ kiện của bài\nGiữ dấu nếu độ lệch d {target} 18 mm.\nViệc cần làm\nĐặt vạch 0 ở tâm cơ khí, đọc độ lệch\ndương sang phải. Xét riêng điểm có độ\nlệch 18 mm trước khi tổng hợp nhóm.\nĐối chiếu phép đo hoặc bản ghi\nNếu giấy dịch dọc, dịch tọa độ của toàn vệt theo cùng mốc. Giữ ảnh dải giấy cùng bảng đếm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      147,
+      65,
+      531,
+      449
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn vệt mực khi đo rung con lắc",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        62,
+        580,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1191,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "đối chứng.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        142,
+        167,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D1",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        663,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "17 mm",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        825,
+        281,
+        892,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu dải",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1027,
+        279,
+        1103,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D2",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        663,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18 mm",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        825,
+        319,
+        892,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữa dải",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1109,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "D3",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        664,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 mm",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        825,
+        357,
+        892,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối dải",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        355,
+        1107,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        47,
+        211,
+        215,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Giữ dấu nếu độ lệch d ",
+      "x": 45,
+      "baseline_y": 265,
+      "bbox": [
+        46,
+        245,
+        318,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 18 mm.",
+      "x": 350,
+      "baseline_y": 265,
+      "bbox": [
+        360,
+        247,
+        452,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đặt vạch 0 ở tâm cơ khí, đọc độ lệch",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        45,
+        341,
+        516,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dương sang phải. Xét riêng điểm có độ",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        375,
+        548,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lệch 18 mm trước khi tổng hợp nhóm.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        47,
+        410,
+        530,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 484,
+      "bbox": [
+        45,
+        465,
+        392,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu giấy dịch dọc, dịch tọa độ của toàn vệt theo cùng mốc. Giữ ảnh dải giấy cùng bảng đếm.",
+      "x": 45,
+      "baseline_y": 519,
+      "bbox": [
+        47,
+        499,
+        1216,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-008",
+    "reservation_id": "VAL-008",
+    "source_family_id": "cs406-val40-v1:F008",
+    "source_content_id": "cs406-val40-v1:C008",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "vi_tone",
+    "subtype": null,
+    "title": "Mã trích lục in trên thẻ xe buýt",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Gom theo mã chuyến rồi tính trung vị thời lượng từ các chuyến đã kết thúc. Kiểm riêng các chuyến đổi lộ trình.",
+    "target_values": [
+      "lai",
+      "lại"
+    ],
+    "target_slot": "Ký hiệu thẻ đọc được là “{target}”.",
+    "presentation": "math",
+    "palette": "dark_navy",
+    "font_id": "mono",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 8,
+    "content": {
+      "intro": "Mỗi thẻ hành trình có nhãn ngắn phục vụ kiểm đối chiếu, còn thời lượng lấy từ sổ chuyến.",
+      "task": "Ký hiệu thẻ đọc được là “{target}”.",
+      "analysis": "Gom theo mã chuyến rồi tính trung vị thời lượng từ các chuyến đã kết thúc. Kiểm riêng các chuyến đổi lộ trình.",
+      "detail": "Nhãn giúp truy về ảnh gốc khi có tranh luận về cách mã hóa. Thời gian tuy cùng tuyến có thể khác vào hai ca.",
+      "data": [
+        [
+          "T08",
+          "Sáng",
+          "19 phút"
+        ],
+        [
+          "T20",
+          "Trưa",
+          "23 phút"
+        ],
+        [
+          "T32",
+          "Chiều",
+          "31 phút"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      778,
+      34,
+      1162,
+      418
+    ],
+    "roi_bbox": [
+      938,
+      204,
+      1003,
+      248
+    ],
+    "roi_xyxy_in_crop": [
+      160,
+      170,
+      225,
+      214
+    ],
+    "coverage": 0.5357638888888889,
+    "target_anchor": {
+      "x": 946,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nMã trích lục in trên thẻ xe buýt\nMỗi thẻ hành trình có nhãn ngắn phục vụ kiểm đối chiếu, còn thời lượng lấy từ sổ chuyến.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nT08\nSáng\n19 phút\nT20\nTrưa\n23 phút\nT32\nChiều\n31 phút\nĐọc các mốc trong bảng\nT08\nT20\nT32\nĐiều kiện hoặc biểu thức\nKý hiệu thẻ đọc được là “{target}”.\nViệc cần làm\nGom theo mã chuyến rồi tính trung vị thời\nlượng từ các chuyến đã kết thúc. Kiểm riêng\ncác chuyến đổi lộ trình.\nĐối chiếu phép đo hoặc bản ghi\nNhãn giúp truy về ảnh gốc khi có tranh luận về cách mã hóa. Thời gian tuy cùng tuyến có thể\nkhác vào hai ca.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      778,
+      34,
+      1162,
+      418
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mã trích lục in trên thẻ xe buýt",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        65,
+        539,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mỗi thẻ hành trình có nhãn ngắn phục vụ kiểm đối chiếu, còn thời lượng lấy từ sổ chuyến.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1126,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T08",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        50,
+        249,
+        88,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sáng",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        248,
+        284,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 phút",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        421,
+        248,
+        498,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T20",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        50,
+        287,
+        88,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trưa",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        234,
+        287,
+        279,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "23 phút",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        286,
+        498,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T32",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        50,
+        325,
+        87,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chiều",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        323,
+        291,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31 phút",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        324,
+        498,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "T08",
+      "x": 77,
+      "baseline_y": 433,
+      "bbox": [
+        76,
+        419,
+        112,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "T20",
+      "x": 294,
+      "baseline_y": 499,
+      "bbox": [
+        293,
+        485,
+        329,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "T32",
+      "x": 511,
+      "baseline_y": 522,
+      "bbox": [
+        510,
+        508,
+        546,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        631,
+        178,
+        905,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ký hiệu thẻ đọc được là “",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        633,
+        213,
+        944,
+        238
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 994,
+      "baseline_y": 233,
+      "bbox": [
+        996,
+        215,
+        1013,
+        233
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gom theo mã chuyến rồi tính trung vị thời",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        632,
+        309,
+        1170,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lượng từ các chuyến đã kết thúc. Kiểm riêng",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        633,
+        343,
+        1198,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "các chuyến đổi lộ trình.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        632,
+        378,
+        929,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 569,
+      "bbox": [
+        45,
+        550,
+        392,
+        574
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nhãn giúp truy về ảnh gốc khi có tranh luận về cách mã hóa. Thời gian tuy cùng tuyến có thể",
+      "x": 45,
+      "baseline_y": 604,
+      "bbox": [
+        47,
+        583,
+        1221,
+        609
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khác vào hai ca.",
+      "x": 45,
+      "baseline_y": 638,
+      "bbox": [
+        47,
+        618,
+        246,
+        638
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "entry = \"old_leaf {target} new_leaf\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 15,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "764cd2f02407ab324da25a9fcef055c995ba319b7d06092e275a2ae486eec3ea"
+    },
+    "content": {
+      "intro": "Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị.",
+      "task": "entry = \"old_leaf {target} new_leaf\"",
+      "analysis": "Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp.",
+      "data": [
+        [
+          "A",
+          "11",
+          "15"
+        ],
+        [
+          "B",
+          "16",
+          "16"
+        ],
+        [
+          "C",
+          "26",
+          "25"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-092",
+    "reservation_id": "TEST-092",
+    "source_line": 92,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F092",
+    "source_content_id": "cs406-test100-v1:C092",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "entry = \"old_leaf {target} new_leaf\"",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "phải trên",
+    "layout": "code_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+      "Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị.",
+      "entry = \"old_leaf {target} new_leaf\"",
+      "Áp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp.",
+      "A, 11, 15",
+      "B, 16, 16",
+      "C, 26, 25"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Dòng xuất giá trị hai số bản ghi cây nhật ký\nBộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị.\nentry = \"old_leaf - new_leaf\"\nÁp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp.\nA, 11, 15\nB, 16, 16\nC, 26, 25",
+      "v1": "Dòng xuất giá trị hai số bản ghi cây nhật ký\nBộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi hiển thị.\nentry = \"old_leaf = new_leaf\"\nÁp dụng dấu với ba ca và báo mốc thời gian. Kiểm ID cây trước khi dùng hai tổng ở cùng một lần gộp.\nA, 11, 15\nB, 16, 16\nC, 26, 25"
+    },
+    "source_review": {
+      "pair_id": "TEST-092",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đọc biểu thức từ số bản ghi ở hai nhánh nhật ký. Đã đối chiếu với P081 (Tên phiên chỉnh cân bằng trắng), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-082 (Hai thể tích bơm thử qua nhịp trễ).",
+      "nearest": {
+        "train": {
+          "pair_id": "P081",
+          "score": 0.044976,
+          "title": "Tên phiên chỉnh cân bằng trắng",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tên phiên chỉnh cân bằng trắng Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế. Ghi mã Hiệu chỉnh RGB Lưu phiên Lập bảng liên kết mã phiên với ba hệ số kênh và kiểm mã không bị đổi dấu khi lưu. Dữ kiện cần phân tích Mã phiên chỉnh là “{target}”. Hệ số là dữ liệu riêng của từng kênh và lấy từ cùng một lần hiệu chỉnh. Mã phiên chỉ dùng để truy lại bảng"
+        },
+        "val": {
+          "pair_id": "VAL-040",
+          "score": 0.057913,
+          "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+        },
+        "test": {
+          "pair_id": "TEST-082",
+          "score": 0.041214,
+          "title": "Hai thể tích bơm thử qua nhịp trễ",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hai thể tích bơm thử qua nhịp trễ Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Lần 2 33 mL 30 mL Lần 8 41 mL 41 mL Lần 9 38 mL 42 mL Việc cần làm Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P081",
+            "score": 0.044976,
+            "title": "Tên phiên chỉnh cân bằng trắng",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tên phiên chỉnh cân bằng trắng Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế. Ghi mã Hiệu chỉnh RGB Lưu phiên Lập bảng liên kết mã phiên với ba hệ số kênh và kiểm mã không bị đổi dấu khi lưu. Dữ kiện cần phân tích Mã phiên chỉnh là “{target}”. Hệ số là dữ liệu riêng của từng kênh và lấy từ cùng một lần hiệu chỉnh. Mã phiên chỉ dùng để truy lại bảng"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.042467,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P160",
+            "score": 0.040501,
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kích hoạt kiểm kê tồn kho Số đếm đã bỏ các đơn bị giữ cho lượt khác. Bảng so theo quy tắc này luôn dùng tồn khả dụng. Lấy số đếm So ngưỡng Lập danh sách Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo biểu thức và nêu cách xử lý bản ghi trùng. Dữ kiện cần phân tích Đưa vật tư vào danh sách rà nếu số đếm tồn T {target} 50 đơn vị. Số đếm T lấy từ một bản chụp tồn kho tại cùng thời điểm. Á"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-040",
+            "score": 0.057913,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          },
+          {
+            "pair_id": "VAL-035",
+            "score": 0.047343,
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Dòng hiển thị số tác vụ đã lưu và đã gửi Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B 09:00 12 10 09:05 16 16 09:10 16 18 Việc cần làm Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái. Đoạn cấu hình message = \"written {target} sent\" Đối chiếu phép đo ho"
+          },
+          {
+            "pair_id": "VAL-020",
+            "score": 0.034153,
+            "title": "Cấu hình phí dung lượng lưu nhật ký",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Cấu hình phí dung lượng lưu nhật ký Nhật ký của ba bộ phân tích được gom vào một thư mục. Công cụ ghi giá nội bộ trên một gigabyte giả lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B L1 2 GB Nhật ký đọc L2 3 GB Nhật ký ghi L3 3 GB Nhật ký dò Đoạn cấu hình unit_cost = {target} Việc cần làm Tính chi phí cho thư mục 8 GB và nêu cách xử lý phần lẻ khi cần làm tròn đến nghìn đồng. Đối chiếu phép đo hoặc bản"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-082",
+            "score": 0.041214,
+            "title": "Hai thể tích bơm thử qua nhịp trễ",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Hai thể tích bơm thử qua nhịp trễ Ống góp đưa nước qua hai đầu hút trong cùng khoảng quan sát. Bảng lưu thể tích từ vạch trên hai ống. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Lần 2 33 mL 30 mL Lần 8 41 mL 41 mL Lần 9 38 mL 42 mL Việc cần làm Diễn giải dòng được giao với đơn vị mL. Ghi ca có hiện tượng hút lệch và các giá trị bằng nhau. Hai ống chia vạch 1 mL. Đọc mặt khum ở cùng tầm mắt để "
+          },
+          {
+            "pair_id": "TEST-020",
+            "score": 0.041073,
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "text_preview": "Tên trường tùy chọn xuất phụ đề Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8. option = \"{target}\" Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất. D15, 00:04, 00:06 D21, 00:10, 00:12 D34, 00:21, Thiếu mốc"
+          },
+          {
+            "pair_id": "TEST-070",
+            "score": 0.039126,
+            "title": "Điều kiện dùng dạng đóng khung cho thông báo",
+            "text_preview": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG Điều kiện dùng dạng đóng khung cho thông báo Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo biểu thức trong cấu hình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 7 dòng Mẫu dọc B 8 dòng Mẫu dọc C 9 dòng Mẫu dọc Việc cần làm Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản có thể cho số dòng khác nh"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 15,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "764cd2f02407ab324da25a9fcef055c995ba319b7d06092e275a2ae486eec3ea"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      643,
+      62,
+      1027,
+      446
+    ],
+    "roi_bbox": [
+      820,
+      241,
+      850,
+      268
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.3872797309027778,
+    "target_anchor": {
+      "x": 829,
+      "baseline_y": 262,
+      "align": "left"
+    },
+    "inputs_sha256": "764cd2f02407ab324da25a9fcef055c995ba319b7d06092e275a2ae486eec3ea"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nDòng xuất giá trị hai số bản ghi cây nhật ký\nBộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi\nhiển thị.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n11\n15\nB\n16\n16\nC\n26\n25\nĐoạn cấu hình\nentry = \"old_leaf {target} new_leaf\"\nViệc cần làm\nÁp dụng dấu với ba ca và báo mốc thời gian.\nKiểm ID cây trước khi dùng hai tổng ở cùng\nmột lần gộp.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      643,
+      62,
+      1027,
+      446
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dòng xuất giá trị hai số bản ghi cây nhật ký",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        746,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ ghi lưu số bản ghi ở lá trước khi gộp cây và sau khi tách. Giữ thứ tự trước rồi sau khi đọc chuỗi",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1223,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "hiển thị.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        141,
+        140,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        237,
+        281,
+        259,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        421,
+        281,
+        443,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        237,
+        319,
+        260,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        421,
+        319,
+        444,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "26",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        236,
+        357,
+        260,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "25",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        357,
+        443,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        631,
+        210,
+        788,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "entry = \"old_leaf ",
+      "x": 631,
+      "baseline_y": 262,
+      "bbox": [
+        632,
+        248,
+        818,
+        266
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " new_leaf\"",
+      "x": 841,
+      "baseline_y": 262,
+      "bbox": [
+        853,
+        248,
+        948,
+        265
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 313,
+      "bbox": [
+        631,
+        294,
+        770,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Áp dụng dấu với ba ca và báo mốc thời gian.",
+      "x": 631,
+      "baseline_y": 349,
+      "bbox": [
+        631,
+        325,
+        1208,
+        354
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Kiểm ID cây trước khi dùng hai tổng ở cùng",
+      "x": 631,
+      "baseline_y": 384,
+      "bbox": [
+        633,
+        362,
+        1187,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "một lần gộp.",
+      "x": 631,
+      "baseline_y": 419,
+      "bbox": [
+        633,
+        398,
+        793,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

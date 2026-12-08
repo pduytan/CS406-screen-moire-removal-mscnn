@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "gt",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "authored_slot": "Gửi mục đi rà nếu số dạng n {target} 4.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "learning_goal": "So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên.",
+    "source": {
+      "kind": "original_authored",
+      "file": "gt.txt",
+      "line": 13,
+      "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+      "line_sha256": "e6ccf63a951bd9f4d7ca1de862ed1aa73770c523de58078a9d1c954e2245b167"
+    },
+    "content": {
+      "intro": "Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường.",
+      "task": "Gửi mục đi rà nếu số dạng n {target} 4.",
+      "analysis": "So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên.",
+      "data": [
+        [
+          "A",
+          "3 dạng",
+          "Tiêu đề"
+        ],
+        [
+          "B",
+          "4 dạng",
+          "Đầu mục"
+        ],
+        [
+          "C",
+          "5 dạng",
+          "Chú giải"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-075",
+    "reservation_id": "TEST-075",
+    "source_line": 75,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F075",
+    "source_content_id": "cs406-test100-v1:C075",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Gửi mục đi rà nếu số dạng n {target} 4.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái dưới",
+    "layout": "prose_slide_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+      "Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường.",
+      "Gửi mục đi rà nếu số dạng n {target} 4.",
+      "So chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên.",
+      "A, 3 dạng, Tiêu đề",
+      "B, 4 dạng, Đầu mục",
+      "C, 5 dạng, Chú giải"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng\nBản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường.\nGửi mục đi rà nếu số dạng n > 4.\nSo chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên.\nA, 3 dạng, Tiêu đề\nB, 4 dạng, Đầu mục\nC, 5 dạng, Chú giải",
+      "v1": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng\nBản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác nhau theo trường.\nGửi mục đi rà nếu số dạng n ≥ 4.\nSo chính xác trường đúng bốn dạng. Giữ mã trường và bảng các dạng để người duyệt truy nguyên.\nA, 3 dạng, Tiêu đề\nB, 4 dạng, Đầu mục\nC, 5 dạng, Chú giải"
+    },
+    "source_review": {
+      "pair_id": "TEST-075",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn mục cần rà theo các cách đặt khoảng trắng. Đã đối chiếu với P108 (Bộ lọc từ khóa kho thơ), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-019 (Ghi từ chỉ hoạt động trong mục lục phỏng vấn).",
+      "nearest": {
+        "train": {
+          "pair_id": "P108",
+          "score": 0.034565,
+          "title": "Bộ lọc từ khóa kho thơ",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bộ lọc từ khóa kho thơ Tìm nguyên dạng khác tìm một phần từ. Căn cứ theo ranh giới từ ví dụ thay vì thay dấu đoán nghĩa. Lập chỉ mục Nhập truy vấn Xem dòng Kho thơ giữ nguyên dòng trong văn bản gốc. Bộ lọc chính xác so token sau khi chuẩn hóa NFC. Cách lọc substring dò chuỗi con trong dòng đã chọn và có thể trả thêm trường hợp với cửa sổ dài hơn. Dựng thao tác gõ có trích dẫn và thao tá"
+        },
+        "val": {
+          "pair_id": "VAL-028",
+          "score": 0.039137,
+          "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-019",
+          "score": 0.039851,
+          "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+          "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P108",
+            "score": 0.034565,
+            "title": "Bộ lọc từ khóa kho thơ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Bộ lọc từ khóa kho thơ Tìm nguyên dạng khác tìm một phần từ. Căn cứ theo ranh giới từ ví dụ thay vì thay dấu đoán nghĩa. Lập chỉ mục Nhập truy vấn Xem dòng Kho thơ giữ nguyên dòng trong văn bản gốc. Bộ lọc chính xác so token sau khi chuẩn hóa NFC. Cách lọc substring dò chuỗi con trong dòng đã chọn và có thể trả thêm trường hợp với cửa sổ dài hơn. Dựng thao tác gõ có trích dẫn và thao tá"
+          },
+          {
+            "pair_id": "P073",
+            "score": 0.031757,
+            "title": "So độ lệch hai mốc baseline",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN So độ lệch hai mốc baseline Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu. Chọn baseline Đo lệch So hai mốc Xét hai độ lệch bằng nhau 2 px và hai độ lệch 0 px. Ghi cách phân biệt bằng tọa độ mốc. Dữ kiện cần phân tích Điều kiện là y₁ {target} y₂ = 0 với độ lệch so mốc chung. Hai độ lệch được đo từ cùng baseline. Ghi chiều dương của tr"
+          },
+          {
+            "pair_id": "P095",
+            "score": 0.030399,
+            "title": "Tên trạng thái trong máy hữu hạn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tên trạng thái trong máy hữu hạn Tên là mã do thiết kế chọn, còn chuyển trạng thái phụ thuộc sự kiện và bảng chuyển. def next_state(table, state, event): return table.get((state, event)) Nhận sự kiện Tra chuyển Ghi trạng thái Dùng tên trạng thái “{target}”. Bảng chuyển lưu cặp trạng thái hiện tại và sự kiện. Tên hiển thị dùng để đối chiếu, còn ID nội bộ dùng làm khóa truy vết. Khi đổi c"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "score": 0.039137,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-003",
+            "score": 0.035505,
+            "title": "Phiếu mã hóa mẩu chuyện đi tàu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Phiếu mã hóa mẩu chuyện đi tàu Bảng mã hóa dùng một từ khóa để liên kết đoạn kể với trạm ghi chép. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B E04 Sân ga 4 dòng E17 Bến đỗ 6 dòng E28 Cửa toa 5 dòng Việc cần làm Hai người mã hóa cùng đoạn và giữ riêng câu gốc. Khi họ chọn mã khác nhau, rà đoạn trích trước khi hợp nhất. Ô cần đọc Từ khóa trong phiếu là “{target}”. Đối chiếu phép đo hoặc bản g"
+          },
+          {
+            "pair_id": "VAL-026",
+            "score": 0.033384,
+            "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Rà khoảng trống giữa tiêu đề và chú thích Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 25 px Bản tin B 26 px Mục lục C 27 px Ghi chú Đọc các mốc trong bảng A B C Việc cần làm So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font. Điều kiện hoặc biểu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-019",
+            "score": 0.039851,
+            "title": "Ghi từ chỉ hoạt động trong mục lục phỏng vấn",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Ghi từ chỉ hoạt động trong mục lục phỏng vấn Chỉ mục phỏng vấn giữ mã chủ đề và đoạn đầu nơi người nói nhắc đến hoạt động. Mỗi từ trong danh mục có thể đi với nhiều đoạn. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A11 Phút 4 Phần mở A15 Phút 13 Đoạn giữa A22 Phút 26 Phần kết Việc cần làm Dùng mã đoạn để truy câu dẫn, sao chép chuỗi quan sát được và ghi trạng thái khi ngữ cảnh chưa đủ để giải n"
+          },
+          {
+            "pair_id": "TEST-056",
+            "score": 0.036735,
+            "title": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu",
+            "text_preview": "Chọn đoạn phỏng vấn cho bài gán vai phát biểu Hồ sơ âm thanh có vòng trao đổi giữa nhiều người. Một người nói nhiều lần vẫn chỉ tính một vai; lời của điều phối viên cũng tính nếu có trong đoạn. Chọn đoạn khi số người nói n {target} 3. Lập danh sách vai trước khi đếm và rà riêng đoạn có đúng ba vai. So với kết quả đếm số lượt lên tiếng để giải thích khác biệt. A, 2 vai, 5 lượt nói B, 3 vai, 6 lượt nói C, 4 vai, 7 lượt nói"
+          },
+          {
+            "pair_id": "TEST-053",
+            "score": 0.035056,
+            "title": "Giới hạn đường gấp đoạn đi qua ô vuông",
+            "text_preview": "Giới hạn đường gấp đoạn đi qua ô vuông Lưới dành cho robot đồ chơi có các bước thẳng và bước rẽ. Lần quay đầu được đếm là một đổi hướng. Chấp nhận đường nếu số lần đổi hướng k {target} 4. Đếm trên ba dãy hướng rồi kết luận cho đường có đúng bốn lần đổi hướng. Giữ số đoạn riêng với số lượt rẽ. A, Đông Bắc Tây Nam, 3 lần rẽ B, Đông Bắc Tây Nam Đông, 4 lần rẽ C, Đông Bắc Tây Nam Đông Bắc, 5 lần rẽ"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "gt.txt",
+        "line": 13,
+        "file_sha256": "531b67aebf833726be69f16399b108b9b4972a18afadfc97bb08fa799b2a22f4",
+        "line_sha256": "e6ccf63a951bd9f4d7ca1de862ed1aa73770c523de58078a9d1c954e2245b167"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      228,
+      226,
+      612,
+      610
+    ],
+    "roi_bbox": [
+      400,
+      399,
+      441,
+      438
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.39437391493055557,
+    "target_anchor": {
+      "x": 407,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "inputs_sha256": "e6ccf63a951bd9f4d7ca1de862ed1aa73770c523de58078a9d1c954e2245b167"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nChọn mục gửi rà khi nhiều cách đặt khoảng trắng\nBản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác\nnhau theo trường.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n3 dạng\nTiêu đề\nB\n4 dạng\nĐầu mục\nC\n5 dạng\nChú giải\nViệc cần làm\nSo chính xác trường đúng bốn dạng. Giữ mã\ntrường và bảng các dạng để người duyệt truy\nnguyên.\nDữ kiện của bài\nGửi mục đi rà nếu số dạng n {target} 4.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      228,
+      226,
+      612,
+      610
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Chọn mục gửi rà khi nhiều cách đặt khoảng trắng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        44,
+        62,
+        835,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản trích có các cách đặt dấu cách khác nhau giữa thân bài và chỉ mục. Bảng giữ số dạng khác",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1193,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "nhau theo trường.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        144,
+        258,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        683,
+        281,
+        697,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 dạng",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        281,
+        935,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tiêu đề",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1050,
+        279,
+        1125,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        696,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 dạng",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        867,
+        319,
+        935,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu mục",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1051,
+        317,
+        1140,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        696,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 dạng",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        868,
+        357,
+        935,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chú giải",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1132,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So chính xác trường đúng bốn dạng. Giữ mã",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        46,
+        236,
+        613,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trường và bảng các dạng để người duyệt truy",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        45,
+        270,
+        633,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nguyên.",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        47,
+        306,
+        147,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 45,
+      "baseline_y": 387,
+      "bbox": [
+        47,
+        369,
+        215,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Gửi mục đi rà nếu số dạng n ",
+      "x": 45,
+      "baseline_y": 428,
+      "bbox": [
+        46,
+        408,
+        397,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 4.",
+      "x": 434,
+      "baseline_y": 428,
+      "bbox": [
+        443,
+        410,
+        464,
+        428
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

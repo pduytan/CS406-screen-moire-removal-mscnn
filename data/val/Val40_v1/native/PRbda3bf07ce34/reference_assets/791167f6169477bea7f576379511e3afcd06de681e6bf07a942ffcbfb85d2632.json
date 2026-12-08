@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-035",
+    "reservation_id": "VAL-035",
+    "source_family_id": "cs406-val40-v1:F035",
+    "source_content_id": "cs406-val40-v1:C035",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "operator",
+    "subtype": null,
+    "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+    "topic": "Lập trình và hệ thống",
+    "learning_goal": "Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "message = \"written {target} sent\"",
+    "presentation": "code",
+    "palette": "dark_navy",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 35,
+    "content": {
+      "intro": "Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật.",
+      "task": "message = \"written {target} sent\"",
+      "analysis": "Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái.",
+      "detail": "Nếu việc gửi lại tạo nhiều sự kiện, sổ ghi bộ đếm theo ID tác vụ. Có thể rà ID cụ thể sau bước so sánh tổng.",
+      "data": [
+        [
+          "09:00",
+          "12",
+          "10"
+        ],
+        [
+          "09:05",
+          "16",
+          "16"
+        ],
+        [
+          "09:10",
+          "16",
+          "18"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      68,
+      201,
+      452,
+      585
+    ],
+    "roi_bbox": [
+      245,
+      380,
+      275,
+      407
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.45234375,
+    "target_anchor": {
+      "x": 254,
+      "baseline_y": 401,
+      "align": "left"
+    },
+    "position": "trái dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "LẬP TRÌNH VÀ HỆ THỐNG\nDòng hiển thị số tác vụ đã lưu và đã gửi\nMột panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\n09:00\n12\n10\n09:05\n16\n16\n09:10\n16\n18\nViệc cần làm\nChọn cách diễn giải trên dòng và áp vào ba\nthời điểm. Khi tính hiệu, hai bộ đếm lấy cùng\nmột ảnh chụp trạng thái.\nĐoạn cấu hình\nmessage = \"written {target} sent\"\nĐối chiếu phép đo hoặc bản ghi\nNếu việc gửi lại tạo nhiều sự kiện, sổ ghi bộ đếm theo ID tác vụ. Có thể rà ID cụ thể sau bước\nso sánh tổng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      68,
+      201,
+      452,
+      585
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        270,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        680,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1144,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 189,
+      "bbox": [
+        679,
+        171,
+        863,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 226,
+      "bbox": [
+        684,
+        209,
+        772,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 226,
+      "bbox": [
+        868,
+        210,
+        964,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1147,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "09:00",
+      "x": 683,
+      "baseline_y": 264,
+      "bbox": [
+        684,
+        249,
+        741,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12",
+      "x": 867,
+      "baseline_y": 264,
+      "bbox": [
+        869,
+        249,
+        891,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1053,
+        249,
+        1076,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "09:05",
+      "x": 683,
+      "baseline_y": 302,
+      "bbox": [
+        684,
+        287,
+        740,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16",
+      "x": 867,
+      "baseline_y": 302,
+      "bbox": [
+        869,
+        287,
+        892,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16",
+      "x": 1051,
+      "baseline_y": 302,
+      "bbox": [
+        1053,
+        287,
+        1076,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "09:10",
+      "x": 683,
+      "baseline_y": 340,
+      "bbox": [
+        684,
+        325,
+        741,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "16",
+      "x": 867,
+      "baseline_y": 340,
+      "bbox": [
+        869,
+        325,
+        892,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18",
+      "x": 1051,
+      "baseline_y": 340,
+      "bbox": [
+        1053,
+        325,
+        1076,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        45,
+        170,
+        184,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chọn cách diễn giải trên dòng và áp vào ba",
+      "x": 45,
+      "baseline_y": 225,
+      "bbox": [
+        46,
+        203,
+        607,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng",
+      "x": 45,
+      "baseline_y": 260,
+      "bbox": [
+        45,
+        238,
+        620,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "một ảnh chụp trạng thái.",
+      "x": 45,
+      "baseline_y": 295,
+      "bbox": [
+        47,
+        274,
+        364,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 368,
+      "bbox": [
+        45,
+        349,
+        202,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "message = \"written ",
+      "x": 45,
+      "baseline_y": 401,
+      "bbox": [
+        45,
+        387,
+        242,
+        405
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " sent\"",
+      "x": 266,
+      "baseline_y": 401,
+      "bbox": [
+        278,
+        388,
+        329,
+        401
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 446,
+      "bbox": [
+        45,
+        427,
+        392,
+        451
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu việc gửi lại tạo nhiều sự kiện, sổ ghi bộ đếm theo ID tác vụ. Có thể rà ID cụ thể sau bước",
+      "x": 45,
+      "baseline_y": 481,
+      "bbox": [
+        47,
+        460,
+        1209,
+        486
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "so sánh tổng.",
+      "x": 45,
+      "baseline_y": 515,
+      "bbox": [
+        46,
+        494,
+        212,
+        520
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

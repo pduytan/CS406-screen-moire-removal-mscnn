@@ -1,0 +1,270 @@
+{
+  "dataset_id": "CS406_Test100_V1_0_0",
+  "state": "TEST100_COMPLETE",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "purpose": "real_test",
+  "split": "test",
+  "native_split": "pilot",
+  "native_export": "pilot_paired_DSaf688fccd39d.zip",
+  "native_sha256": "8481935323373ab745254ed631f7c47fda4206c4c91237db82dfa6067ded354d",
+  "native_sample_set_hash": "f6f4658414b4ecfd70fe71eb0c6a09aaf1521928e42ffab2a5893a76ba654184",
+  "counts": {
+    "pairs": 100,
+    "selected_images": 200,
+    "reading_images": 200,
+    "pixel_images": 200,
+    "reading_pairs": 100,
+    "pixel_pairs": 100,
+    "markers": {
+      "3": 50,
+      "4": 150
+    },
+    "raw": 200,
+    "clean_full": 200,
+    "clean_crop": 200,
+    "transcripts": 200,
+    "R_full": 100,
+    "M_full": 100,
+    "R_crop": 100,
+    "M_crop": 100,
+    "V_links": 200,
+    "unique_V_files": 1,
+    "oriented": 200,
+    "aligned": 200,
+    "retake_needed": 0,
+    "extra_raw_candidates": 0
+  },
+  "batches": {
+    "B01": {
+      "state": "B01_ACCEPTED",
+      "condition": "S40731c57afac",
+      "session": "SS8de3a3c709b0",
+      "groups": {
+        "vi_tone": 7,
+        "decimal": 6,
+        "compare": 6,
+        "operator": 6
+      },
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "4": 50
+      }
+    },
+    "B02": {
+      "state": "B02_ACCEPTED",
+      "condition": "S76c1761c3ab3",
+      "session": "SSa6da4b180768",
+      "groups": {
+        "vi_tone": 6,
+        "decimal": 7,
+        "compare": 6,
+        "operator": 6
+      },
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "4": 50
+      }
+    },
+    "B03": {
+      "state": "B03_ACCEPTED",
+      "condition": "S35d6d57eea80",
+      "session": "SS08e93df47dcf",
+      "groups": {
+        "vi_tone": 6,
+        "decimal": 6,
+        "compare": 7,
+        "operator": 6
+      },
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "4": 50
+      }
+    },
+    "B04": {
+      "state": "B04_ACCEPTED",
+      "condition": "S940ca5cff02a",
+      "session": "SS0a91f02edb84",
+      "groups": {
+        "vi_tone": 6,
+        "decimal": 6,
+        "compare": 6,
+        "operator": 7
+      },
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "3": 50
+      }
+    }
+  },
+  "groups": {
+    "vi_tone": {
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "3": 12,
+        "4": 38
+      }
+    },
+    "decimal": {
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "3": 12,
+        "4": 38
+      }
+    },
+    "compare": {
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "3": 12,
+        "4": 38
+      }
+    },
+    "operator": {
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "3": 14,
+        "4": 36
+      }
+    }
+  },
+  "conditions": {
+    "S40731c57afac": {
+      "batch": "B01",
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "4": 50
+      }
+    },
+    "S76c1761c3ab3": {
+      "batch": "B02",
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "4": 50
+      }
+    },
+    "S35d6d57eea80": {
+      "batch": "B03",
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "4": 50
+      }
+    },
+    "S940ca5cff02a": {
+      "batch": "B04",
+      "pairs": 25,
+      "selected_images": 50,
+      "reading_images": 50,
+      "pixel_images": 50,
+      "reading_pairs": 25,
+      "pixel_pairs": 25,
+      "markers": {
+        "3": 50
+      }
+    }
+  },
+  "comparison_counts": {
+    "lt_le": 12,
+    "gt_ge": 13
+  },
+  "source_releases": {
+    "train": {
+      "root": "D:\\Documents\\Codex\\CS406\\moire_pilot\\Train160_stage1_2_v2_0\\stage6_v2_0\\ban_giai_nen_nghiem_thu",
+      "zip_sha256": "cda97ff09a34d275d55eccc52172a219782117d7d8130bc1a541fc2b1c92a7cf",
+      "split_sha256": "7ee6c293d4f221eca866477947918ddd05e8318723d82e3543f66906e6ff9cc1",
+      "roster_sha256": "342a00bfc11289cf316b0fd5cbbb5965a40fbf72fb1a4bfa54b523108e3491a9",
+      "manifest_sha256": "ffd0bbc70595a4df9e4351e2e265e49c6294070a28e6df71ffa1b025851bedf1",
+      "inventory_sha256": "cdcaef13b9fe886f13641e1006f8c7b9b41cc31889a26602f9b704daba4f5ee7",
+      "files_checked": 1123
+    },
+    "val": {
+      "root": "D:\\Documents\\Codex\\CS406\\data\\val\\Val40_v1",
+      "zip_sha256": "1753aa755df791bd2cdb55ed8ccc736b367e799874c18cd10e1b872080d76494",
+      "registry_sha256": "cdf71974b8ceb757a7a6042be1e170aa42e8f79c3f621d9ee49ea7079627a53d",
+      "manifest_sha256": "bb96c81a82e8fd1c4b3095206acce3245850282ab3228233f6a155c55783aeaf",
+      "inventory_sha256": "cfeab79ba4cbb2053780ac94c44ef6ed2bfaefd72998c13a89cecda24d28b86f",
+      "files_checked": 287
+    }
+  },
+  "qc_counts": {
+    "readability": {
+      "clear": 200
+    },
+    "moire": {
+      "high": 200
+    },
+    "target_affected": {
+      "yes": 200
+    },
+    "blur": {
+      "slight": 200
+    },
+    "alignment_method": {
+      "aruco_ransac": 200
+    }
+  },
+  "panel_ids": [
+    "TEST-001",
+    "TEST-010",
+    "TEST-014",
+    "TEST-021",
+    "TEST-058",
+    "TEST-070",
+    "TEST-074",
+    "TEST-094"
+  ]
+}

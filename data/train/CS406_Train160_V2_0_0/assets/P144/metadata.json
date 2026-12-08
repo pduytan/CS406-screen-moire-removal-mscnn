@@ -1,0 +1,661 @@
+{
+  "pair_id": "P144",
+  "target_values": [
+    "<",
+    "≤"
+  ],
+  "target_anchor": {
+    "x": 1015,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1016,
+      338,
+      1026,
+      349
+    ],
+    [
+      1016,
+      339,
+      1026,
+      352
+    ]
+  ],
+  "allowed_target_bbox": [
+    1016,
+    338,
+    1026,
+    352
+  ],
+  "roi_bbox": [
+    1006,
+    328,
+    1036,
+    362
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nDung sai sai số đồng hồ áp\nĐộ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp.\nĐọc chuẩn\nTính độ lệch\nSo dung sai\nKiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và\ncách báo làm tròn nếu số đọc còn chữ số.\nTrình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch\n→ So dung sai.\nNếu thiết bị hiển thị số đã làm tròn, lấy số thô khi\ncó để quyết định ở sát biên. Ghi độ phân giải và\nmức không đảm bảo của phép đo. Trình bày quy\ntắc áp dụng biên cùng kết quả để lần kiểm sau có\nthể so sánh trên cùng tiêu chuẩn.\nMốc\nĐộ lệch e\nGhi chú\nA\n2 kPa\nDưới biên\nB\n3 kPa\nTại biên\nC\n4 kPa\nTrên biên\nDữ kiện cần phân tích\nChấp nhận nếu độ lệch e {target} 3 kPa.\nĐộ lệch là trị tuyệt đối của hiệu giữa chỉ thị\nvà áp suất tham chiếu. Kiểm ba mốc theo\nđiều kiện được giao, ghi riêng mốc B. Dùng\ncùng đơn vị kPa cho cả sai số đo và giới\nhạn.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        11,
+        803,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        40,
+        157,
+        655,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        233,
+        631,
+        289
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        310,
+        638,
+        366
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        387,
+        656,
+        533
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        692,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        696,
+        297,
+        1109,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        695,
+        378,
+        1235,
+        523
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Dung sai sai số đồng hồ áp",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        495,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        31,
+        84,
+        803,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc chuẩn",
+      "x": 40,
+      "baseline_y": 194,
+      "bbox": [
+        40,
+        179,
+        134,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính độ lệch",
+      "x": 294,
+      "baseline_y": 194,
+      "bbox": [
+        293,
+        180,
+        402,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So dung sai",
+      "x": 553,
+      "baseline_y": 194,
+      "bbox": [
+        554,
+        180,
+        655,
+        198
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và",
+      "x": 31,
+      "baseline_y": 254,
+      "bbox": [
+        33,
+        233,
+        631,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cách báo làm tròn nếu số đọc còn chữ số.",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        32,
+        264,
+        550,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch",
+      "x": 31,
+      "baseline_y": 331,
+      "bbox": [
+        30,
+        310,
+        638,
+        336
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ So dung sai.",
+      "x": 31,
+      "baseline_y": 361,
+      "bbox": [
+        32,
+        342,
+        212,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi",
+      "x": 31,
+      "baseline_y": 408,
+      "bbox": [
+        33,
+        387,
+        650,
+        413
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "có để quyết định ở sát biên. Ghi độ phân giải và",
+      "x": 31,
+      "baseline_y": 438,
+      "bbox": [
+        32,
+        417,
+        631,
+        443
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mức không đảm bảo của phép đo. Trình bày quy",
+      "x": 31,
+      "baseline_y": 468,
+      "bbox": [
+        33,
+        448,
+        638,
+        473
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tắc áp dụng biên cùng kết quả để lần kiểm sau có",
+      "x": 31,
+      "baseline_y": 498,
+      "bbox": [
+        31,
+        477,
+        656,
+        503
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thể so sánh trên cùng tiêu chuẩn.",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        31,
+        507,
+        452,
+        533
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mốc",
+      "x": 701,
+      "baseline_y": 150,
+      "bbox": [
+        702,
+        133,
+        740,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ lệch e",
+      "x": 887,
+      "baseline_y": 150,
+      "bbox": [
+        887,
+        134,
+        981,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1073,
+      "baseline_y": 150,
+      "bbox": [
+        1074,
+        134,
+        1149,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 701,
+      "baseline_y": 188,
+      "bbox": [
+        701,
+        173,
+        715,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 kPa",
+      "x": 887,
+      "baseline_y": 188,
+      "bbox": [
+        888,
+        173,
+        941,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dưới biên",
+      "x": 1073,
+      "baseline_y": 188,
+      "bbox": [
+        1074,
+        172,
+        1167,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 701,
+      "baseline_y": 226,
+      "bbox": [
+        702,
+        211,
+        714,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 kPa",
+      "x": 887,
+      "baseline_y": 226,
+      "bbox": [
+        888,
+        211,
+        941,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tại biên",
+      "x": 1073,
+      "baseline_y": 226,
+      "bbox": [
+        1072,
+        210,
+        1151,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 701,
+      "baseline_y": 264,
+      "bbox": [
+        702,
+        249,
+        714,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4 kPa",
+      "x": 887,
+      "baseline_y": 264,
+      "bbox": [
+        887,
+        249,
+        941,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trên biên",
+      "x": 1073,
+      "baseline_y": 264,
+      "bbox": [
+        1072,
+        248,
+        1166,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 695,
+      "baseline_y": 316,
+      "bbox": [
+        697,
+        297,
+        935,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Chấp nhận nếu độ lệch e ",
+      "x": 695,
+      "baseline_y": 351,
+      "bbox": [
+        696,
+        331,
+        1007,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 3 kPa.",
+      "x": 1027,
+      "baseline_y": 351,
+      "bbox": [
+        1036,
+        332,
+        1109,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Độ lệch là trị tuyệt đối của hiệu giữa chỉ thị",
+      "x": 695,
+      "baseline_y": 398,
+      "bbox": [
+        695,
+        378,
+        1235,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và áp suất tham chiếu. Kiểm ba mốc theo",
+      "x": 695,
+      "baseline_y": 428,
+      "bbox": [
+        695,
+        407,
+        1216,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "điều kiện được giao, ghi riêng mốc B. Dùng",
+      "x": 695,
+      "baseline_y": 458,
+      "bbox": [
+        696,
+        438,
+        1233,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cùng đơn vị kPa cho cả sai số đo và giới",
+      "x": 695,
+      "baseline_y": 488,
+      "bbox": [
+        696,
+        468,
+        1191,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "hạn.",
+      "x": 695,
+      "baseline_y": 518,
+      "bbox": [
+        697,
+        499,
+        748,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.48473090277777775,
+    "coverage_70_80": false,
+    "M_pixels": 81,
+    "R_pixels": 1020,
+    "visible_word_count": 209,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      416,
+      406
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đọc chuẩn",
+      "Tính độ lệch",
+      "So dung sai"
+    ],
+    "table": {
+      "headers": [
+        "Mốc",
+        "Độ lệch e",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "A",
+          "2 kPa",
+          "Dưới biên"
+        ],
+        [
+          "B",
+          "3 kPa",
+          "Tại biên"
+        ],
+        [
+          "C",
+          "4 kPa",
+          "Trên biên"
+        ]
+      ]
+    },
+    "analysis": "Độ lệch là trị tuyệt đối của hiệu giữa chỉ thị và áp suất tham chiếu. Kiểm ba mốc theo điều kiện được giao, ghi riêng mốc B. Dùng cùng đơn vị kPa cho cả sai số đo và giới hạn.",
+    "detail": "Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn.",
+    "intro": "Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp.",
+    "figure": "sequence",
+    "concept": "Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số.",
+    "task": "Chấp nhận nếu độ lệch e {target} 3 kPa.",
+    "practice": "Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d2ed2725f4a4cfa408f05084000f12ec78817d2f7040f25cbaf8ca7b8036c47f",
+    "v1.png": "6a0a551da509fd99baf8d4088b398671fbca4bcc91532919c4ec876fa63b86fc",
+    "R.png": "ff5fc3a8fd6e224ee77ddfff1e4e073aae3ee63ad61bea452424a2638705d474",
+    "M.png": "fb5f4ff8472a3542d7cdeac77c4b6685c4b3c9d3be23ed44be237b93615f2203",
+    "common_canvas.png": "8dd06bdf2d64d4f1806b82b960a78e5b9803ebca3f92b41662957b24f1690427",
+    "target_alpha_v0.png": "90915fb4b89d48963deaceaef39a014a7e9dd426caf254e43631613e90874135",
+    "target_alpha_v1.png": "ed22ec583d75d1363d89f7d1bc2e8f96f91c8f3acb769850b86daae07f3baa81",
+    "transcript_v0.txt": "c5e16c96924169479b4ca85b39ac8904345aa6ff0c2b70c767dad92ae3a2f7de",
+    "transcript_v1.txt": "967f19a0feff386f66db1024da34d386018bd95744eab64baab4cf2658bb141e"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F144",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    829,
+    153,
+    1213,
+    537
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

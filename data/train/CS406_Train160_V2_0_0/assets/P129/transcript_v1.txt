@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tính diện tích cột histogram
+Histogram mật độ được đọc bằng diện tích cột, nên hai cột có cùng chiều cao có thể mang khối lượng khác.
+A
+B
+Sơ đồ quy ước hai cột có cùng diện tích
+Dữ kiện cần phân tích
+Độ rộng lớp đang xét là 35 đơn vị.
+Khi ghép hai lớp kề nhau, diện tích mới phải
+bằng tổng diện tích hai lớp. Nếu chọn mật độ
+chung cho lớp hợp nhất, tính từ độ rộng mới và
+tổng khối lượng. Dùng phép kiểm này để nhận
+ra việc cộng trực tiếp các chiều cao cột.
+Trình bày thứ tự kiểm: Đọc cận → Tính bề rộng
+→ Tính diện tích.
+Cột
+Dữ kiện biết
+Dữ kiện cần
+A
+Mật độ 0.01
+Khối lượng
+B
+Độ rộng 2
+Mật độ cùng khối
+lượng
+Cho mật độ 0.01 trên lớp này. Tính diện tích
+rồi lập một cột có độ rộng 2 và cùng khối
+lượng.
+Giả sử cột A bắt đầu tại giá trị 0 và kéo dài
+đúng bằng bề rộng theo đề. Chuyển chiều cao
+mật độ thành khối lượng bằng diện tích hình
+chữ nhật. Số trên trục đứng là mật độ trên một
+đơn vị trục ngang. Khi đổi bề rộng, kiểm lại cả
+đơn vị và tổng diện tích trên toàn biểu đồ.

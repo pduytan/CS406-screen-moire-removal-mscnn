@@ -1,0 +1,583 @@
+{
+  "design": {
+    "title": "So số nút trắng trong mẫu chấm đối xứng",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Ghi biểu thức w_L {target} w_R.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Xét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 20,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "d2a38c1adef0f3503bb7db86eee6ff53afc02668f4a77f52303446d068ce6763"
+    },
+    "content": {
+      "intro": "Hình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên.",
+      "task": "Ghi biểu thức w_L {target} w_R.",
+      "analysis": "Xét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng.",
+      "data": [
+        [
+          "A",
+          "15",
+          "18"
+        ],
+        [
+          "B",
+          "24",
+          "24"
+        ],
+        [
+          "C",
+          "31",
+          "26"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-088",
+    "reservation_id": "TEST-088",
+    "source_line": 88,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F088",
+    "source_content_id": "cs406-test100-v1:C088",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "math",
+    "target_slot": "Ghi biểu thức w_L {target} w_R.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "math_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "So số nút trắng trong mẫu chấm đối xứng",
+      "Hình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên.",
+      "Ghi biểu thức w_L {target} w_R.",
+      "Xét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng.",
+      "A, 15, 18",
+      "B, 24, 24",
+      "C, 31, 26"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "So số nút trắng trong mẫu chấm đối xứng\nHình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên.\nGhi biểu thức w_L - w_R.\nXét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng.\nA, 15, 18\nB, 24, 24\nC, 31, 26",
+      "v1": "So số nút trắng trong mẫu chấm đối xứng\nHình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên.\nGhi biểu thức w_L = w_R.\nXét theo ký hiệu của đề. Nếu hai số bằng nhau, so tiếp tọa độ phản chiếu để kiểm đối xứng.\nA, 15, 18\nB, 24, 24\nC, 31, 26"
+    },
+    "source_review": {
+      "pair_id": "TEST-088",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để đối chiếu số nút trắng của hai phần mẫu chấm đối xứng. Đã đối chiếu với P113 (Đối chiếu số dấu mất và dấu thêm), VAL-033 (Cân đối hai tải đặt trên cầu cân), TEST-100 (Đối chiếu số đoạn có chuyển giọng trong bản đọc).",
+      "nearest": {
+        "train": {
+          "pair_id": "P113",
+          "score": 0.044346,
+          "title": "Đối chiếu số dấu mất và dấu thêm",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số dấu mất và dấu thêm Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn. Căn văn bản Đếm dấu So loại lỗi Tạo ví dụ một dấu bị mất và một dấu bị thêm. Lập bảng cho cùng số lỗi và không có lỗi. Trình bày thứ tự kiểm: Căn văn bản → Đếm dấu → So loại lỗi. Với mỗi hàng, lưu cả hai đếm và kết quả biểu thức. Thử một ví dụ xóa dấu sắc ở một từ rồi thêm vào "
+        },
+        "val": {
+          "pair_id": "VAL-033",
+          "score": 0.052042,
+          "title": "Cân đối hai tải đặt trên cầu cân",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+        },
+        "test": {
+          "pair_id": "TEST-100",
+          "score": 0.044701,
+          "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+          "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P113",
+            "score": 0.044346,
+            "title": "Đối chiếu số dấu mất và dấu thêm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu số dấu mất và dấu thêm Các loại lỗi được đếm riêng. Hai số bằng nhau không xác nhận chuỗi khớp nhãn. Căn văn bản Đếm dấu So loại lỗi Tạo ví dụ một dấu bị mất và một dấu bị thêm. Lập bảng cho cùng số lỗi và không có lỗi. Trình bày thứ tự kiểm: Căn văn bản → Đếm dấu → So loại lỗi. Với mỗi hàng, lưu cả hai đếm và kết quả biểu thức. Thử một ví dụ xóa dấu sắc ở một từ rồi thêm vào "
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.040752,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.037847,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-033",
+            "score": 0.052042,
+            "title": "Cân đối hai tải đặt trên cầu cân",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Cân đối hai tải đặt trên cầu cân Thử đặt hai bó vật tư lên hai vị trí bằng nhau từ trục cân. Số đọc ghi theo kilôgam. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 4 kg 4 kg B 5 kg 6 kg C 6 kg 5 kg Đọc các mốc trong bảng A B C Điều kiện hoặc biểu thức Đọc dòng W_L {target} W_R. Việc cần làm Diễn giải phép tính hoặc quan hệ theo ký hiệu. Xác định thêm trường hợp cân bằng khi đòn có hai cánh tay đòn bằng"
+          },
+          {
+            "pair_id": "VAL-031",
+            "score": 0.033203,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-034",
+            "score": 0.031624,
+            "title": "Mẫu xuất dòng so hai độ dài bản in",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Mẫu xuất dòng so hai độ dài bản in Công cụ dàn trang in hai số đo chiều ngang vào phiếu đo. Nhân viên giải thích dòng công thức theo ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 67 mm 63 mm B 72 mm 72 mm C 65 mm 69 mm Việc cần làm Dùng bảng số đo cùng đơn vị để tính hiệu hoặc xét bằng nhau. Chuỗi display giữ nguyên ký hiệu đọc được trên phiếu. Đoạn cấu hình display = \"left {target} right\" Đối "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-100",
+            "score": 0.044701,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.044187,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          },
+          {
+            "pair_id": "TEST-090",
+            "score": 0.044142,
+            "title": "Biểu thức so hai tổng đầu mục trong mục lục",
+            "text_preview": "Biểu thức so hai tổng đầu mục trong mục lục Một mục lục liệt kê đầu mục thực và đầu mục trong bản trích. Phụ lục được lưu thành danh mục khác. Xét số đầu mục n_sách {target} n_tờ. Tính hoặc đối chiếu theo ký hiệu, rồi tra ID những đầu mục xuất hiện trong đúng một bản. A, 73 mục, 72 mục B, 79 mục, 79 mục C, 61 mục, 64 mục"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 20,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "d2a38c1adef0f3503bb7db86eee6ff53afc02668f4a77f52303446d068ce6763"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "table_and_generated_diagram",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      682,
+      36,
+      1066,
+      420
+    ],
+    "roi_bbox": [
+      853,
+      213,
+      896,
+      243
+    ],
+    "roi_xyxy_in_crop": [
+      171,
+      177,
+      214,
+      207
+    ],
+    "coverage": 0.42911241319444443,
+    "target_anchor": {
+      "x": 862,
+      "baseline_y": 238,
+      "align": "left"
+    },
+    "inputs_sha256": "d2a38c1adef0f3503bb7db86eee6ff53afc02668f4a77f52303446d068ce6763"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nSo số nút trắng trong mẫu chấm đối xứng\nHình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n15\n18\nB\n24\n24\nC\n31\n26\nĐọc các mốc trong bảng\nA\nB\nC\nĐiều kiện hoặc biểu thức\nGhi biểu thức w_L {target} w_R.\nViệc cần làm\nXét theo ký hiệu của đề. Nếu hai số bằng\nnhau, so tiếp tọa độ phản chiếu để kiểm đối\nxứng.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      682,
+      36,
+      1066,
+      420
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So số nút trắng trong mẫu chấm đối xứng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        62,
+        711,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hình mẫu có hai nửa gương và chấm đã được đánh ID. Số chấm trắng được đếm riêng từng bên.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1202,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        249,
+        65,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "15",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        237,
+        249,
+        259,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "18",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        421,
+        249,
+        444,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        287,
+        64,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        260,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "24",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        287,
+        444,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        325,
+        64,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        236,
+        325,
+        259,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "26",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        325,
+        444,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 395,
+      "bbox": [
+        45,
+        376,
+        310,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 77,
+      "baseline_y": 433,
+      "bbox": [
+        77,
+        419,
+        90,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 321,
+      "baseline_y": 499,
+      "bbox": [
+        322,
+        485,
+        333,
+        499
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 511,
+      "baseline_y": 522,
+      "bbox": [
+        512,
+        508,
+        524,
+        522
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        631,
+        178,
+        905,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi biểu thức w_L ",
+      "x": 631,
+      "baseline_y": 238,
+      "bbox": [
+        632,
+        217,
+        854,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " w_R.",
+      "x": 889,
+      "baseline_y": 238,
+      "bbox": [
+        898,
+        220,
+        953,
+        244
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét theo ký hiệu của đề. Nếu hai số bằng",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        631,
+        307,
+        1161,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhau, so tiếp tọa độ phản chiếu để kiểm đối",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        633,
+        343,
+        1198,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "xứng.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        631,
+        379,
+        701,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

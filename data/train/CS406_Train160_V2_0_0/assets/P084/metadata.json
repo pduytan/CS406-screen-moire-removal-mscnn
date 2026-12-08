@@ -1,0 +1,700 @@
+{
+  "pair_id": "P084",
+  "target_values": [
+    "10.5",
+    "105"
+  ],
+  "target_anchor": {
+    "x": 938,
+    "baseline_y": 351,
+    "font_px": 20,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      940,
+      336,
+      981,
+      351
+    ],
+    [
+      940,
+      336,
+      975,
+      351
+    ]
+  ],
+  "allowed_target_bbox": [
+    940,
+    336,
+    981,
+    351
+  ],
+  "roi_bbox": [
+    930,
+    326,
+    991,
+    361
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nPhơi sáng cảm biến ảnh\nThời gian tích lũy ảnh hưởng cả mức sáng và độ nhòe đối với vật chuyển động.\nThời gian tăng\nMốc mở\nTích lũy\nGiữ ISO và khẩu cố định, tính độ dịch của vật\nđi 100 px/s trong khoảng phơi đã cho.\nKhi giữ nguyên tốc độ dịch trên ảnh, kéo dài\nkhoảng tích lũy làm tăng quãng đường. Chỉ so\nđộ nhòe giữa các ảnh có cùng kích thước hiển\nthị. Dùng tốc độ trên ảnh chứ không đưa trực\ntiếp vận tốc vật theo mét mỗi giây vào phép\ntính.\nTrình bày thứ tự kiểm: Mốc mở → Tích lũy →\nMốc đóng.\nĐại lượng\nKý hiệu\nĐơn vị\nThời gian phơi\nT\nms\nVận tốc trên ảnh\nv\npx/s\nĐộ dịch\nd\npx\nDữ kiện cần phân tích\nThời gian phơi sáng là {target} ms.\nGiả sử một cạnh thẳng chuyển động ngang\nđều với tốc độ 100 px trong một giây. Để ước\nlượng độ dài vệt nhòe, đổi thời gian từ mili\ngiây sang giây và nhân với vận tốc trên ảnh.\nVệt nhòe quan sát có thể còn chịu ảnh hưởng\ntừ lấy nét và rung máy. Ghi riêng các yếu tố\ngiữ cố định khi so sánh hai lần đo.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        893,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        52,
+        134,
+        626,
+        220
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        264,
+        597,
+        320
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        342,
+        608,
+        512
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        538,
+        578,
+        594
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        297,
+        1034,
+        356
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        376,
+        1224,
+        583
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Phơi sáng cảm biến ảnh",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        40,
+        440,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Thời gian tích lũy ảnh hưởng cả mức sáng và độ nhòe đối với vật chuyển động.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        893,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thời gian tăng",
+      "x": 263,
+      "baseline_y": 148,
+      "bbox": [
+        262,
+        134,
+        390,
+        152
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Mốc mở",
+      "x": 56,
+      "baseline_y": 216,
+      "bbox": [
+        57,
+        201,
+        128,
+        216
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tích lũy",
+      "x": 556,
+      "baseline_y": 216,
+      "bbox": [
+        555,
+        202,
+        626,
+        220
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Giữ ISO và khẩu cố định, tính độ dịch của vật",
+      "x": 31,
+      "baseline_y": 285,
+      "bbox": [
+        32,
+        264,
+        597,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đi 100 px/s trong khoảng phơi đã cho.",
+      "x": 31,
+      "baseline_y": 315,
+      "bbox": [
+        32,
+        295,
+        505,
+        320
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi giữ nguyên tốc độ dịch trên ảnh, kéo dài",
+      "x": 31,
+      "baseline_y": 362,
+      "bbox": [
+        33,
+        342,
+        584,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "khoảng tích lũy làm tăng quãng đường. Chỉ so",
+      "x": 31,
+      "baseline_y": 392,
+      "bbox": [
+        33,
+        372,
+        608,
+        397
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "độ nhòe giữa các ảnh có cùng kích thước hiển",
+      "x": 31,
+      "baseline_y": 422,
+      "bbox": [
+        32,
+        401,
+        605,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thị. Dùng tốc độ trên ảnh chứ không đưa trực",
+      "x": 31,
+      "baseline_y": 452,
+      "bbox": [
+        31,
+        432,
+        598,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tiếp vận tốc vật theo mét mỗi giây vào phép",
+      "x": 31,
+      "baseline_y": 482,
+      "bbox": [
+        31,
+        460,
+        587,
+        487
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tính.",
+      "x": 31,
+      "baseline_y": 512,
+      "bbox": [
+        31,
+        492,
+        86,
+        512
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Mốc mở → Tích lũy →",
+      "x": 31,
+      "baseline_y": 559,
+      "bbox": [
+        30,
+        538,
+        578,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mốc đóng.",
+      "x": 31,
+      "baseline_y": 589,
+      "bbox": [
+        33,
+        569,
+        159,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đại lượng",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        661,
+        135,
+        756,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ký hiệu",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        920,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        135,
+        1114,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời gian phơi",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        660,
+        172,
+        802,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        846,
+        173,
+        860,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ms",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        177,
+        1080,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vận tốc trên ảnh",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        661,
+        209,
+        826,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "v",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        847,
+        215,
+        859,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "px/s",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        211,
+        1093,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ dịch",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        661,
+        248,
+        736,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "d",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        858,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "px",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        253,
+        1076,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 655,
+      "baseline_y": 316,
+      "bbox": [
+        657,
+        297,
+        895,
+        321
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thời gian phơi sáng là ",
+      "x": 655,
+      "baseline_y": 351,
+      "bbox": [
+        654,
+        331,
+        929,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " ms.",
+      "x": 983,
+      "baseline_y": 351,
+      "bbox": [
+        993,
+        337,
+        1034,
+        351
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giả sử một cạnh thẳng chuyển động ngang",
+      "x": 655,
+      "baseline_y": 398,
+      "bbox": [
+        656,
+        376,
+        1196,
+        403
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đều với tốc độ 100 px trong một giây. Để ước",
+      "x": 655,
+      "baseline_y": 428,
+      "bbox": [
+        656,
+        407,
+        1223,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lượng độ dài vệt nhòe, đổi thời gian từ mili",
+      "x": 655,
+      "baseline_y": 458,
+      "bbox": [
+        657,
+        437,
+        1185,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giây sang giây và nhân với vận tốc trên ảnh.",
+      "x": 655,
+      "baseline_y": 488,
+      "bbox": [
+        656,
+        468,
+        1212,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Vệt nhòe quan sát có thể còn chịu ảnh hưởng",
+      "x": 655,
+      "baseline_y": 518,
+      "bbox": [
+        655,
+        497,
+        1224,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "từ lấy nét và rung máy. Ghi riêng các yếu tố",
+      "x": 655,
+      "baseline_y": 548,
+      "bbox": [
+        655,
+        528,
+        1209,
+        553
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữ cố định khi so sánh hai lần đo.",
+      "x": 655,
+      "baseline_y": 578,
+      "bbox": [
+        656,
+        558,
+        1080,
+        583
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5695486111111111,
+    "coverage_70_80": false,
+    "M_pixels": 151,
+    "R_pixels": 2135,
+    "visible_word_count": 223,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      477,
+      466
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Mốc mở",
+      "Tích lũy",
+      "Mốc đóng"
+    ],
+    "table": {
+      "headers": [
+        "Đại lượng",
+        "Ký hiệu",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Thời gian phơi",
+          "T",
+          "ms"
+        ],
+        [
+          "Vận tốc trên ảnh",
+          "v",
+          "px/s"
+        ],
+        [
+          "Độ dịch",
+          "d",
+          "px"
+        ]
+      ]
+    },
+    "analysis": "Khi giữ nguyên tốc độ dịch trên ảnh, kéo dài khoảng tích lũy làm tăng quãng đường. Chỉ so độ nhòe giữa các ảnh có cùng kích thước hiển thị. Dùng tốc độ trên ảnh chứ không đưa trực tiếp vận tốc vật theo mét mỗi giây vào phép tính.",
+    "detail": "Giả sử một cạnh thẳng chuyển động ngang đều với tốc độ 100 px trong một giây. Để ước lượng độ dài vệt nhòe, đổi thời gian từ mili giây sang giây và nhân với vận tốc trên ảnh. Vệt nhòe quan sát có thể còn chịu ảnh hưởng từ lấy nét và rung máy. Ghi riêng các yếu tố giữ cố định khi so sánh hai lần đo.",
+    "intro": "Thời gian tích lũy ảnh hưởng cả mức sáng và độ nhòe đối với vật chuyển động.",
+    "figure": "timeline",
+    "concept": "Giữ ISO và khẩu cố định, tính độ dịch của vật đi 100 px/s trong khoảng phơi đã cho.",
+    "task": "Thời gian phơi sáng là {target} ms.",
+    "practice": "Trình bày thứ tự kiểm: Mốc mở → Tích lũy → Mốc đóng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "298d53501ad55224e56c0a4f087219fd8bb7c542dbcf4be7a523d8fae80d72d7",
+    "v1.png": "7df66aa05771d4bb645ef6d4d49778180ff16f4f6c8daa6916fb3063659d8080",
+    "R.png": "528d141bc5c5d5938692eecbe9fafd3b668ea8854444c8aab185ff6487d21abe",
+    "M.png": "7ac86743fee83d9cd5901e694d7321ab90598c78fc22cfb35dfbdc27e86a7a4d",
+    "common_canvas.png": "3552dd838970322d6725e98b6510d99c0585891548336640e45320e83bb10630",
+    "target_alpha_v0.png": "b09111c79e0b51d5fe8bc43285e4289eb8956c19e4b37bd2b62564a7435852a4",
+    "target_alpha_v1.png": "298cba94395c815a24d4d0b2b4d8aa18286eabdd4a22d8c46e6b61467cfb2387",
+    "transcript_v0.txt": "cbb37f66285a91e155796c949245646de24757d42057e80feb4d93fc800287fd",
+    "transcript_v1.txt": "3ce2948b3ab09392bdcc1c13db389e04fe520c7b43de53123aed35cbb90f87a1"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F084",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    768,
+    151,
+    1152,
+    535
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

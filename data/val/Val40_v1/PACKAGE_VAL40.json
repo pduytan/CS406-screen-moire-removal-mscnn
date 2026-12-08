@@ -1,0 +1,37 @@
+{
+  "dataset_id": "CS406_Val40_V1_0_0",
+  "version": "1.0.0",
+  "purpose": "real_validation",
+  "split": "val",
+  "families": 40,
+  "pairs": 40,
+  "clean_full": 80,
+  "clean_crop": 80,
+  "transcripts": 80,
+  "native_export": "pilot_paired_DS2fe22c4ed150.zip",
+  "native_sha256": "eb1b51de4b30029e95a14e529aaf8be2c1c9f431eff3233f97952132c243bdbf",
+  "native_sample_set_hash": "990285384ec4c2c48dce54f44f822adb298eeb7cc0a2fffdea0d853d5ddfa1f5",
+  "group_counts": {
+    "vi_tone": 10,
+    "decimal": 10,
+    "compare": 10,
+    "operator": 10
+  },
+  "camera_counts": {
+    "raw": 80,
+    "originals": 80,
+    "oriented": 80,
+    "aligned": 80,
+    "unique_V_files": 1,
+    "selected": 80,
+    "readable": 80,
+    "pixel_eligible": 80,
+    "extra_takes": 0
+  },
+  "batches": {
+    "B01": 20,
+    "B02": 20
+  },
+  "parent_train_split_sha256": "7ee6c293d4f221eca866477947918ddd05e8318723d82e3543f66906e6ff9cc1",
+  "test_families_registered": 0
+}

@@ -1,0 +1,661 @@
+{
+  "pair_id": "P081",
+  "target_values": [
+    "sửa",
+    "sữa"
+  ],
+  "target_anchor": {
+    "x": 274,
+    "baseline_y": 325,
+    "font_px": 26,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      275,
+      304,
+      318,
+      325
+    ],
+    [
+      275,
+      305,
+      318,
+      325
+    ]
+  ],
+  "allowed_target_bbox": [
+    275,
+    304,
+    318,
+    325
+  ],
+  "roi_bbox": [
+    265,
+    294,
+    328,
+    335
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nTên phiên chỉnh cân bằng trắng\nCân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế.\nGhi mã\nHiệu chỉnh RGB\nLưu phiên\nLập bảng liên kết mã phiên với ba hệ số\nkênh và kiểm mã không bị đổi dấu khi lưu.\nDữ kiện cần phân tích\nMã phiên chỉnh là “{target}”.\nHệ số là dữ liệu riêng của từng kênh và lấy\ntừ cùng một lần hiệu chỉnh. Mã phiên chỉ\ndùng để truy lại bảng. Khi xuất phiếu, cột\nmã lưu nguyên ký tự đã nhập, còn cột hệ số\ngiữ kiểu số.\nPhiên\nKênh\nHệ số ví dụ\nA\nR\n1.12\nA\nG\n1.00\nA\nB\n0.94\nTrình bày thứ tự kiểm: Ghi mã → Hiệu chỉnh RGB\n→ Lưu phiên.\nDựng một phiên B có hệ số xanh lam khác. Tra\ntừng mã sau khi nhập lại dữ liệu và ghi xem lấy\nđúng bộ ba hay chưa. Nếu hai mã chỉ khác dấu\ntiếng Việt, dùng so khớp chính xác ở dạng NFC rồi\nđối chiếu ID phiên trước khi áp dụng hệ số.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        978,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        193,
+        560,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        270,
+        339,
+        330
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        351,
+        583,
+        496
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        296,
+        1221,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        374,
+        1240,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Tên phiên chỉnh cân bằng trắng",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        30,
+        40,
+        578,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        83,
+        978,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ghi mã",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        36,
+        135,
+        99,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hiệu chỉnh RGB",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        135,
+        372,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lưu phiên",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        430,
+        135,
+        515,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Lập bảng liên kết mã phiên với ba hệ số",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        33,
+        193,
+        531,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kênh và kiểm mã không bị đổi dấu khi lưu.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        222,
+        560,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã phiên chỉnh là “",
+      "x": 31,
+      "baseline_y": 325,
+      "bbox": [
+        33,
+        305,
+        272,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "”.",
+      "x": 320,
+      "baseline_y": 325,
+      "bbox": [
+        322,
+        307,
+        339,
+        325
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Hệ số là dữ liệu riêng của từng kênh và lấy",
+      "x": 31,
+      "baseline_y": 371,
+      "bbox": [
+        33,
+        351,
+        566,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "từ cùng một lần hiệu chỉnh. Mã phiên chỉ",
+      "x": 31,
+      "baseline_y": 401,
+      "bbox": [
+        31,
+        381,
+        545,
+        406
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "dùng để truy lại bảng. Khi xuất phiếu, cột",
+      "x": 31,
+      "baseline_y": 431,
+      "bbox": [
+        32,
+        410,
+        553,
+        436
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mã lưu nguyên ký tự đã nhập, còn cột hệ số",
+      "x": 31,
+      "baseline_y": 461,
+      "bbox": [
+        33,
+        441,
+        583,
+        466
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữ kiểu số.",
+      "x": 31,
+      "baseline_y": 491,
+      "bbox": [
+        32,
+        470,
+        172,
+        496
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Phiên",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        622,
+        134,
+        675,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Kênh",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        868,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Hệ số ví dụ",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        133,
+        1145,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "R",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        820,
+        173,
+        833,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1.12",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1038,
+        173,
+        1079,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        621,
+        211,
+        635,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "G",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        833,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1.00",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1038,
+        211,
+        1080,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        621,
+        249,
+        635,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        832,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0.94",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        249,
+        1080,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Ghi mã → Hiệu chỉnh RGB",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        614,
+        296,
+        1221,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "→ Lưu phiên.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        616,
+        327,
+        774,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dựng một phiên B có hệ số xanh lam khác. Tra",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        617,
+        374,
+        1200,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "từng mã sau khi nhập lại dữ liệu và ghi xem lấy",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        615,
+        404,
+        1209,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đúng bộ ba hay chưa. Nếu hai mã chỉ khác dấu",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        434,
+        1204,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tiếng Việt, dùng so khớp chính xác ở dạng NFC rồi",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        615,
+        464,
+        1240,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đối chiếu ID phiên trước khi áp dụng hệ số.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        616,
+        494,
+        1151,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5012163628472223,
+    "coverage_70_80": false,
+    "M_pixels": 40,
+    "R_pixels": 2583,
+    "visible_word_count": 200,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      379,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Ghi mã",
+      "Hiệu chỉnh RGB",
+      "Lưu phiên"
+    ],
+    "table": {
+      "headers": [
+        "Phiên",
+        "Kênh",
+        "Hệ số ví dụ"
+      ],
+      "rows": [
+        [
+          "A",
+          "R",
+          "1.12"
+        ],
+        [
+          "A",
+          "G",
+          "1.00"
+        ],
+        [
+          "A",
+          "B",
+          "0.94"
+        ]
+      ]
+    },
+    "analysis": "Hệ số là dữ liệu riêng của từng kênh và lấy từ cùng một lần hiệu chỉnh. Mã phiên chỉ dùng để truy lại bảng. Khi xuất phiếu, cột mã lưu nguyên ký tự đã nhập, còn cột hệ số giữ kiểu số.",
+    "detail": "Dựng một phiên B có hệ số xanh lam khác. Tra từng mã sau khi nhập lại dữ liệu và ghi xem lấy đúng bộ ba hay chưa. Nếu hai mã chỉ khác dấu tiếng Việt, dùng so khớp chính xác ở dạng NFC rồi đối chiếu ID phiên trước khi áp dụng hệ số.",
+    "intro": "Cân bằng trắng thay đổi tỷ lệ kênh màu, còn mã phiên giúp tra lại bộ tham số thực tế.",
+    "figure": "mapping",
+    "concept": "Lập bảng liên kết mã phiên với ba hệ số kênh và kiểm mã không bị đổi dấu khi lưu.",
+    "task": "Mã phiên chỉnh là “{target}”.",
+    "practice": "Trình bày thứ tự kiểm: Ghi mã → Hiệu chỉnh RGB → Lưu phiên."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "2cbafaf159884d642612bf50a3c86e0d9d49b8f806ceb563c461c98dd8b215e5",
+    "v1.png": "41e00f870b2a6136fe40595bc64489c8bc66fb534200183ad14762c1b76b4b28",
+    "R.png": "40e4d658e72ae620d1d74388d68c0ee9b3638c30d0ecf30b39917247149f7f49",
+    "M.png": "fc5e5714e9cbbc31a37c52b93870d320490fdbcc6eeeef5c49e7d8cf378d0b37",
+    "common_canvas.png": "7f6d9809e80a9de97ee3ef6285f112d47535d1dc4ad9e72e74ff3f9fe00c650d",
+    "target_alpha_v0.png": "9546248ce4eafe24f28ce5aada4db86b93e476fda981017fce6803b75c00628a",
+    "target_alpha_v1.png": "143549d8c4cdff96b832783632d68538468ac624d3da61bffab63f1ebc68d29b",
+    "transcript_v0.txt": "7288513ae924ab449bdb9900cfcbb58d3a7ed3665da9ea2e7f29ffa9eda626a2",
+    "transcript_v1.txt": "6f7a73f679219afeaf5ae7f92f10698310ed19b4298c070dea86f8e65b439b11"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F081",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    104,
+    122,
+    488,
+    506
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

@@ -1,0 +1,22 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Giá trị in trên tag tài liệu phân trang
+Bộ tạo thẻ in một giá trị từ, một số trang và mã mục. Hệ tham chiếu trang bắt đầu ở 1 cho cả tập.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+T1
+Trang 3
+Mục đầu
+T2
+Trang 5
+Mục giữa
+T3
+Trang 8
+Mục cuối
+Đoạn cấu hình
+tag = "xi"
+Việc cần làm
+Đối chiếu nội dung tag với dòng trang đang
+xem. Nếu một mục trải hai trang, lưu cả
+khoảng trang trong chỉ mục.

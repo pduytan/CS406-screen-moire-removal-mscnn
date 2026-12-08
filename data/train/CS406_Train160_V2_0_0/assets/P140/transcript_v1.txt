@@ -1,0 +1,33 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Đối chiếu vị trí hai con trỏ
+Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu.
+Đọc hai vị trí
+So quan hệ
+Kiểm cờ đệm
+Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường
+hợp vị trí khác nhau.
+Trình bày thứ tự kiểm: Đọc hai vị trí → So
+quan hệ → Kiểm cờ đệm.
+Với bộ đệm vòng, riêng việc hai vị trí trùng
+nhau có thể gặp ở cả trạng thái đầy và
+rỗng. Dùng bộ đếm phần tử hoặc cờ trạng
+thái để phân biệt. Ghi rõ độ dài bộ đệm
+trước khi tính một khoảng theo vòng.
+Ca
+Vị trí i
+Vị trí j
+A
+4
+4
+B
+0
+0
+C
+2
+5
+Dữ kiện cần phân tích
+Xét vị trí i = j = 0 trong bộ đệm.
+Chỉ số bắt đầu từ 0. So hai vị trí đã lưu ở cùng một
+lát thời gian bằng biểu thức của đề. Khi diễn giải
+chuỗi đẳng thức, đánh giá riêng giá trị i và j cùng
+liên hệ với gốc 0.

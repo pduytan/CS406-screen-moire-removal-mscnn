@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "label = \"skipped_fast {target} skipped_slow\"",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Thay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 16,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "23b7e055ad25f9e7b61e63da900d5d373ee99fedff5c4e88580cd21a052fdc75"
+    },
+    "content": {
+      "intro": "Ứng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10 giây kể từ lần bắt đầu.",
+      "task": "label = \"skipped_fast {target} skipped_slow\"",
+      "analysis": "Thay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác.",
+      "data": [
+        [
+          "K1",
+          "32",
+          "30"
+        ],
+        [
+          "K2",
+          "46",
+          "46"
+        ],
+        [
+          "K3",
+          "35",
+          "38"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-085",
+    "reservation_id": "TEST-085",
+    "source_line": 85,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F085",
+    "source_content_id": "cs406-test100-v1:C085",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "label = \"skipped_fast {target} skipped_slow\"",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 20,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+      "Ứng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10 giây kể từ lần bắt đầu.",
+      "label = \"skipped_fast {target} skipped_slow\"",
+      "Thay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác.",
+      "K1, 32, 30",
+      "K2, 46, 46",
+      "K3, 35, 38"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "So số frame hoạt ảnh bị loại giữa hai tốc độ\nỨng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10 giây kể từ lần bắt đầu.\nlabel = \"skipped_fast - skipped_slow\"\nThay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác.\nK1, 32, 30\nK2, 46, 46\nK3, 35, 38",
+      "v1": "So số frame hoạt ảnh bị loại giữa hai tốc độ\nỨng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10 giây kể từ lần bắt đầu.\nlabel = \"skipped_fast = skipped_slow\"\nThay số và giải thích kết quả bằng ký hiệu. Giữ tốc độ và tổng frame gốc khi so lại lần thử khác.\nK1, 32, 30\nK2, 46, 46\nK3, 35, 38"
+    },
+    "source_review": {
+      "pair_id": "TEST-085",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so số frame bị loại giữa hai tốc độ hoạt ảnh. Đã đối chiếu với P048 (Chuyển điểm thành điểm chuẩn), VAL-028 (Bảng chọn nhóm quan sát có đủ mẫu), TEST-071 (Giới hạn độ sâu cảm biến đo bước cánh).",
+      "nearest": {
+        "train": {
+          "pair_id": "P048",
+          "score": 0.033816,
+          "title": "Chuyển điểm thành điểm chuẩn",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chuyển điểm thành điểm chuẩn Điểm chuẩn đo khoảng cách đến trung bình theo đơn vị độ lệch chuẩn. Đọc x Trừ tâm Chia độ lệch Giá trị x trong bài là số điểm tích lũy trên thang mở. Nhóm tham chiếu dùng cùng cách tích điểm. Chuẩn hóa bằng z = (x − μ)/σ với σ dương. Kết quả là số độ lệch chuẩn tính từ tâm. Kiểm dấu của z bằng cách đặt x bên trái hay bên phải μ. Nếu đổi điểm sang một đơn vị "
+        },
+        "val": {
+          "pair_id": "VAL-028",
+          "score": 0.02771,
+          "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+        },
+        "test": {
+          "pair_id": "TEST-071",
+          "score": 0.030641,
+          "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+          "text_preview": "Giới hạn độ sâu cảm biến đo bước cánh Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp. Chọn mức nếu chiều sâu d {target} 17 cm. Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá. A, 16 cm, Mốc trái B, 17 cm, Mốc giữa C, 18 cm, Mốc phải"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P048",
+            "score": 0.033816,
+            "title": "Chuyển điểm thành điểm chuẩn",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chuyển điểm thành điểm chuẩn Điểm chuẩn đo khoảng cách đến trung bình theo đơn vị độ lệch chuẩn. Đọc x Trừ tâm Chia độ lệch Giá trị x trong bài là số điểm tích lũy trên thang mở. Nhóm tham chiếu dùng cùng cách tích điểm. Chuẩn hóa bằng z = (x − μ)/σ với σ dương. Kết quả là số độ lệch chuẩn tính từ tâm. Kiểm dấu của z bằng cách đặt x bên trái hay bên phải μ. Nếu đổi điểm sang một đơn vị "
+          },
+          {
+            "pair_id": "P055",
+            "score": 0.032849,
+            "title": "Ngân sách thời gian một tác vụ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Ngân sách thời gian một tác vụ Thời gian chạy được đo trên đồng hồ đơn điệu. Ngân sách không bao gồm thời gian nằm trong hàng đợi. def running_ms(start, stop): return stop - start Vào hàng Bắt đầu Kết thúc Từ các mốc vào hàng, bắt đầu và hết, tính thời gian chạy riêng rồi so với ngân sách. Nếu cùng một yêu cầu bị thử lại, lưu mã của lần chạy để ghép đúng ba mốc. Lấy giờ từ cùng đồng hồ "
+          },
+          {
+            "pair_id": "P124",
+            "score": 0.029398,
+            "title": "Chọn ô phổ có tín hiệu nổi",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Chọn ô phổ có tín hiệu nổi Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau. Đọc phổ So ngưỡng Ghi ô chọn Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn. Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơ"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-028",
+            "score": 0.02771,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          },
+          {
+            "pair_id": "VAL-031",
+            "score": 0.023971,
+            "title": "Đối chiếu cao độ hai phao trong ống nước",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Đối chiếu cao độ hai phao trong ống nước Hai phao được đọc trên cùng mốc bình. Khi đổi thang cần áp dụng cùng hệ số cho hai độ cao. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 18 mm 18 mm B 19 mm 14 mm C 14 mm 19 mm Việc cần làm Nếu là hiệu, tính giá trị bằng milimét. Nếu là quan hệ, ghi kết quả đúng hay sai dựa trên hai số đã ghi. Dữ kiện của bài Xét dòng h_A {target} h_B. Đối chiếu phép đo "
+          },
+          {
+            "pair_id": "VAL-032",
+            "score": 0.023812,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-071",
+            "score": 0.030641,
+            "title": "Giới hạn độ sâu cảm biến đo bước cánh",
+            "text_preview": "Giới hạn độ sâu cảm biến đo bước cánh Thanh gá có ba vị trí cắm cùng trục. Độ sâu ghi so với mặt định vị, chọn vị trí để làm phép thử lặp. Chọn mức nếu chiều sâu d {target} 17 cm. Kiểm cả ba mốc và giải thích chọn hay loại tại 17 cm. So lại quy ước mặt gốc khi đổi chiều gá. A, 16 cm, Mốc trái B, 17 cm, Mốc giữa C, 18 cm, Mốc phải"
+          },
+          {
+            "pair_id": "TEST-098",
+            "score": 0.029938,
+            "title": "Dòng so số khe PCI còn và cần trong máy giả lập",
+            "text_preview": "Dòng so số khe PCI còn và cần trong máy giả lập Cấu hình liệt kê số khe còn và số khe tác vụ mới yêu cầu. Mọi con số đọc từ cùng máy mô phỏng. msg = \"free {target} requested\" Thay số vào biểu thức hiển thị, ghi ca cân bằng và giải thích tác vụ có thể chiếm hết khe dự phòng. H1, 5, 6 H2, 7, 7 H3, 10, 4"
+          },
+          {
+            "pair_id": "TEST-072",
+            "score": 0.029399,
+            "title": "Điều kiện nâng mức bảo hành theo số lần dùng",
+            "text_preview": "Điều kiện nâng mức bảo hành theo số lần dùng Một nhóm thử độ bền ghi số lần sử dụng thành công trước hư đầu tiên. Chọn đối tượng được đưa vào bảng cần khảo sát. Xét nâng mức khi số lượt n {target} 16. Rà mẫu có 16 lượt. Đếm lại số mẫu giữ theo từng ngưỡng và giải thích cách xử lý mẫu chưa kết thúc thử. A, 15 lượt, Đã dừng B, 16 lượt, Đã dừng C, 19 lượt, Đã dừng"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 16,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "23b7e055ad25f9e7b61e63da900d5d373ee99fedff5c4e88580cd21a052fdc75"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      101,
+      62,
+      485,
+      446
+    ],
+    "roi_bbox": [
+      278,
+      241,
+      308,
+      268
+    ],
+    "roi_xyxy_in_crop": [
+      177,
+      179,
+      207,
+      206
+    ],
+    "coverage": 0.38836588541666667,
+    "target_anchor": {
+      "x": 287,
+      "baseline_y": 262,
+      "align": "left"
+    },
+    "inputs_sha256": "23b7e055ad25f9e7b61e63da900d5d373ee99fedff5c4e88580cd21a052fdc75"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nSo số frame hoạt ảnh bị loại giữa hai tốc độ\nỨng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10\ngiây kể từ lần bắt đầu.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nK1\n32\n30\nK2\n46\n46\nK3\n35\n38\nĐoạn cấu hình\nlabel = \"skipped_fast {target} skipped_slow\"\nViệc cần làm\nThay số và giải thích kết quả bằng ký\nhiệu. Giữ tốc độ và tổng frame gốc khi so\nlại lần thử khác.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      101,
+      62,
+      485,
+      446
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So số frame hoạt ảnh bị loại giữa hai tốc độ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        64,
+        742,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Ứng dụng thử hai tốc độ cho cùng hoạt ảnh và đếm frame đã bỏ. Các số đều lấy trong cửa 10",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1176,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "giây kể từ lần bắt đầu.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        141,
+        314,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K1",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        661,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "32",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        281,
+        847,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "30",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        281,
+        1052,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K2",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        661,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "46",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        823,
+        319,
+        848,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "46",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1027,
+        319,
+        1052,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "K3",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        662,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "35",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        847,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "38",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        357,
+        1052,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        202,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "label = \"skipped_fast ",
+      "x": 45,
+      "baseline_y": 262,
+      "bbox": [
+        46,
+        248,
+        275,
+        266
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " skipped_slow\"",
+      "x": 299,
+      "baseline_y": 262,
+      "bbox": [
+        311,
+        248,
+        450,
+        266
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 313,
+      "bbox": [
+        45,
+        294,
+        184,
+        318
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Thay số và giải thích kết quả bằng ký",
+      "x": 45,
+      "baseline_y": 349,
+      "bbox": [
+        44,
+        326,
+        529,
+        354
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hiệu. Giữ tốc độ và tổng frame gốc khi so",
+      "x": 45,
+      "baseline_y": 384,
+      "bbox": [
+        47,
+        362,
+        577,
+        389
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lại lần thử khác.",
+      "x": 45,
+      "baseline_y": 419,
+      "bbox": [
+        47,
+        398,
+        247,
+        424
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

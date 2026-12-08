@@ -1,0 +1,3320 @@
+{
+  "batch": "5C",
+  "parent_roster_sha256": "c1a4989faa3ac4afa8931af55c1d128b6cc071c92068f7f774418aa962a74a19",
+  "rows": [
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Chú giải lớp phủ ảnh",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "vẻ",
+        "vẽ"
+      ],
+      "target_slot": "Đặt nhãn lớp phủ là “{target}”.",
+      "shared_concept": "Lớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc.",
+      "shared_exercise": "Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu nhãn có dấu ở hai trạng thái bật và tắt.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P121",
+      "source_family_id": "cs406-train160-v2:F121",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu nhãn có dấu ở hai trạng thái bật và tắt.",
+      "layout": "signal_notes",
+      "presentation": "prose",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P031",
+          "jaccard": 0.00232
+        },
+        "roster": {
+          "pair_id": "P042",
+          "jaccard": 0.010309
+        }
+      },
+      "preview_path": "previews/P121",
+      "shared_lesson": {
+        "labels": [
+          "Ảnh gốc",
+          "Vùng chú giải",
+          "Bản hiển thị"
+        ],
+        "table": {
+          "headers": [
+            "Trạng thái",
+            "Raster gốc",
+            "Lớp phủ"
+          ],
+          "rows": [
+            [
+              "Tắt",
+              "Giữ nguyên",
+              "Ẩn"
+            ],
+            [
+              "Bật",
+              "Giữ nguyên",
+              "Hiện"
+            ]
+          ]
+        },
+        "analysis": "Khi kiểm, tách hai lần thao tác. Trước hết bật lớp phủ để tìm vùng chú giải. Tiếp theo tắt lớp và kiểm ảnh gốc vẫn cùng kích thước, kênh màu và dữ liệu. Tên lớp chỉ xuất hiện trong bảng quản lý lớp, kể cả khi vùng chú giải đang bị ẩn.",
+        "detail": "Một trình xem đặt vùng sáng bán trong suốt ở nơi cần chú ý. Khi xuất ảnh gốc, trình xem chỉ đọc dữ liệu ảnh. Khi xuất bản có chú giải, chương trình kết hợp ảnh với lớp phủ. Hãy lập tên riêng cho hai nút xuất để người dùng chọn đúng dữ liệu. Xem lại ảnh xuất ở chế độ bỏ lớp phủ trước khi bàn giao.",
+        "intro": "Lớp phủ đánh dấu vùng người xem cần chú ý và có thể bật tắt mà không đổi raster gốc.",
+        "figure": "mapping",
+        "concept": "Tách tên lớp khỏi nội dung ảnh rồi thử đối chiếu nhãn có dấu ở hai trạng thái bật và tắt.",
+        "task": "Đặt nhãn lớp phủ là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Ảnh gốc → Vùng chú giải → Bản hiển thị."
+      },
+      "preview_effective_target_slot": "Đặt nhãn lớp phủ là “{target}”.",
+      "clean_source_kind": "approved_stage2_preview",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Tỷ lệ thu nhỏ khi xem ảnh",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "6.4",
+        "64"
+      ],
+      "target_slot": "Tỷ lệ hiển thị là {target}%.",
+      "shared_concept": "Thu nhỏ thay đổi lưới hiển thị. Khi hai ảnh đầu vào giống nhau vẫn có thể thấy viền khác do thuật toán nội suy.",
+      "shared_exercise": "Tính số điểm ảnh hiển thị từ chiều rộng 1000 px rồi so sánh nearest và bilinear trên chữ nhỏ.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P122",
+      "source_family_id": "cs406-train160-v2:F122",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tính số điểm ảnh hiển thị từ chiều rộng 1000 px rồi so sánh nearest và bilinear trên chữ nhỏ.",
+      "layout": "signal_notes",
+      "presentation": "data_table",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P001",
+          "jaccard": 0.003215
+        },
+        "roster": {
+          "pair_id": "P074",
+          "jaccard": 0.02
+        }
+      },
+      "preview_path": "previews/P122",
+      "shared_lesson": {
+        "labels": [
+          "Đọc chiều rộng",
+          "Áp tỷ lệ",
+          "Kiểm ảnh xem"
+        ],
+        "table": {
+          "headers": [
+            "Ảnh",
+            "Chiều rộng gốc",
+            "Việc cần làm"
+          ],
+          "rows": [
+            [
+              "A",
+              "1000 px",
+              "Tính chiều rộng xem"
+            ],
+            [
+              "B",
+              "750 px",
+              "Tính chiều cao nếu khóa tỷ lệ"
+            ],
+            [
+              "C",
+              "640 px",
+              "Kiểm quy tắc làm tròn"
+            ]
+          ]
+        },
+        "analysis": "Tính số pixel ngang từ kích thước gốc rồi mới làm tròn về số nguyên. Nếu giữ tỷ lệ khung, chiều cao phải dùng cùng hệ số với chiều rộng. Đọc lại kích thước khi bảng xem đã hiển thị.",
+        "detail": "Đặt cạnh nhau một đường biên chéo và một vùng chữ nhỏ. Dùng cùng ảnh nguồn để so lấy mẫu gần nhất với nội suy song tuyến tính. Mức zoom dùng cho xem trước, còn dữ liệu xuất dựa vào kích thước nguồn ghi trong hồ sơ. Bài tập kiểm thêm một ảnh lẻ pixel để thấy khi nào quy tắc làm tròn ảnh hưởng kết quả.",
+        "intro": "Thu nhỏ thay đổi lưới hiển thị. Khi hai ảnh đầu vào giống nhau vẫn có thể thấy viền khác do thuật toán nội suy.",
+        "figure": "sequence",
+        "concept": "Tính số điểm ảnh hiển thị từ chiều rộng 1000 px rồi so sánh nearest và bilinear trên chữ nhỏ.",
+        "task": "Tỷ lệ hiển thị là {target}%.",
+        "practice": "Trình bày thứ tự kiểm: Đọc chiều rộng → Áp tỷ lệ → Kiểm ảnh xem."
+      },
+      "preview_effective_target_slot": "Tỷ lệ hiển thị là {target}%.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Giữ hệ số DCT có tần số thấp",
+      "kind": "lt",
+      "group": "compare",
+      "subtype": "lt_le",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "target_slot": "Giữ hệ số khi chỉ số đường chéo k {target} 6.",
+      "shared_concept": "Tổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối.",
+      "shared_exercise": "Liệt kê những ô có k bằng 5, 6, 7 được giữ theo điều kiện. Không dùng biên độ làm tiêu chí.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P123",
+      "source_family_id": "cs406-train160-v2:F123",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Liệt kê những ô có k bằng 5, 6, 7 được giữ theo điều kiện. Không dùng biên độ làm tiêu chí.",
+      "layout": "signal_notes",
+      "presentation": "formula",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P035",
+          "jaccard": 0.004762
+        },
+        "roster": {
+          "pair_id": "P115",
+          "jaccard": 0.009009
+        }
+      },
+      "preview_path": "previews/P123",
+      "shared_lesson": {
+        "labels": [
+          "Chọn khối",
+          "Tính k",
+          "Lập mask"
+        ],
+        "table": {
+          "headers": [
+            "Ô minh họa",
+            "Chỉ số hàng",
+            "Chỉ số cột"
+          ],
+          "rows": [
+            [
+              "A",
+              "2",
+              "3"
+            ],
+            [
+              "B",
+              "3",
+              "3"
+            ],
+            [
+              "C",
+              "3",
+              "4"
+            ]
+          ]
+        },
+        "analysis": "Dùng thông tin hàng và cột làm đầu vào cho mask. Ô B ở đúng đường chéo mốc. Chỉ giải thích thao tác chọn theo chỉ số tại bước này, sau đó mới khảo sát cách biến đổi ngược thay đổi ảnh khi đặt các hệ số bị loại bằng không.",
+        "detail": "Mỗi hệ số mang cặp chỉ số hàng và cột. Đường chéo ứng với tổng chỉ số không đổi. Với khối lớn hơn, có thể xuất hiện nhiều vị trí thuộc cùng đường chéo. Tạo mask để thấy điều kiện tại mốc có tác động cùng lúc lên nhiều hệ số, sau đó đọc mask theo hàng để đối chiếu bằng tay.",
+        "intro": "Tổng chỉ số hàng và cột là một cách đơn giản để phân vùng hệ số theo tần số trong khối.",
+        "figure": "diagonal_grid",
+        "concept": "Liệt kê những ô có k bằng 5, 6, 7 được giữ theo điều kiện. Không dùng biên độ làm tiêu chí.",
+        "task": "Giữ hệ số khi chỉ số đường chéo k {target} 6.",
+        "practice": "Trình bày thứ tự kiểm: Chọn khối → Tính k → Lập mask."
+      },
+      "preview_effective_target_slot": "Giữ hệ số khi chỉ số đường chéo k {target} 6.",
+      "clean_source_kind": "approved_stage2_preview",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Chọn ô phổ có tín hiệu nổi",
+      "kind": "gt",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "target_slot": "Xét ô phổ nếu công suất P {target} 12 dB.",
+      "shared_concept": "Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau.",
+      "shared_exercise": "Đánh giá các mức 11, 12, 13 dB rồi ghi chỉ số ô được chọn, kể cả ô đúng ngưỡng.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P124",
+      "source_family_id": "cs406-train160-v2:F124",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Đánh giá các mức 11, 12, 13 dB rồi ghi chỉ số ô được chọn, kể cả ô đúng ngưỡng.",
+      "layout": "table_flow",
+      "presentation": "comparison_rule",
+      "palette_reference": "light_warm",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P030",
+          "jaccard": 0.002358
+        },
+        "roster": {
+          "pair_id": "P118",
+          "jaccard": 0.009804
+        }
+      },
+      "preview_path": "previews/P124",
+      "shared_lesson": {
+        "labels": [
+          "Đọc phổ",
+          "So ngưỡng",
+          "Ghi ô chọn"
+        ],
+        "table": {
+          "headers": [
+            "Ô",
+            "Mức công suất",
+            "Tần số"
+          ],
+          "rows": [
+            [
+              "A",
+              "11 dB",
+              "400 Hz"
+            ],
+            [
+              "B",
+              "12 dB",
+              "500 Hz"
+            ],
+            [
+              "C",
+              "13 dB",
+              "600 Hz"
+            ]
+          ]
+        },
+        "analysis": "Ba số đo dùng cùng mức tham chiếu và cùng độ rộng ô phổ. Áp dụng điều kiện được giao cho từng ô. Giải thích riêng kết quả của ô B tại đúng ngưỡng, rồi liệt kê tần số các ô được chọn.",
+        "detail": "Giữ nguyên cửa sổ lấy mẫu khi so hai tín hiệu. Một đỉnh rơi giữa hai ô có thể phân tán công suất ra lân cận, nên đánh dấu trên bảng ô gốc trước khi vẽ lại. Nếu hệ đo lưu mức làm tròn, hãy ghi độ chính xác của mức dB để diễn giải phép thử tại biên.",
+        "intro": "Mức dB là thang logarit. Việc lọc công suất và chọn bán kính phổ là hai tiêu chí khác nhau.",
+        "figure": "mapping",
+        "concept": "Đánh giá các mức 11, 12, 13 dB rồi ghi chỉ số ô được chọn, kể cả ô đúng ngưỡng.",
+        "task": "Xét ô phổ nếu công suất P {target} 12 dB.",
+        "practice": "Trình bày thứ tự kiểm: Đọc phổ → So ngưỡng → Ghi ô chọn."
+      },
+      "preview_effective_target_slot": "Xét ô phổ nếu công suất P {target} 12 dB.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Lọc xung lỗi theo độ dài",
+      "kind": "gt",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "target_slot": "Gắn cờ đoạn xung nếu độ dài L {target} 5 mẫu.",
+      "shared_concept": "Đoạn xung được xác định từ những mẫu liên tiếp thỏa quy tắc nhị phân.",
+      "shared_exercise": "Dùng dãy độ dài 4, 5, 6 để tạo danh sách cờ và phân tích trường hợp một khoảng bị tách đôi.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P125",
+      "source_family_id": "cs406-train160-v2:F125",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng dãy độ dài 4, 5, 6 để tạo danh sách cờ và phân tích trường hợp một khoảng bị tách đôi.",
+      "layout": "graph_table",
+      "presentation": "comparison_rule",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P022",
+          "jaccard": 0.007317
+        },
+        "roster": {
+          "pair_id": "P101",
+          "jaccard": 0.019802
+        }
+      },
+      "preview_path": "previews/P125",
+      "shared_lesson": {
+        "labels": [
+          "Đọc cờ mẫu",
+          "Gộp đoạn",
+          "So chiều dài"
+        ],
+        "table": {
+          "headers": [
+            "Đoạn",
+            "Dãy chỉ số",
+            "Chiều dài"
+          ],
+          "rows": [
+            [
+              "A",
+              "12–15",
+              "4 mẫu"
+            ],
+            [
+              "B",
+              "21–25",
+              "5 mẫu"
+            ],
+            [
+              "C",
+              "33–38",
+              "6 mẫu"
+            ]
+          ]
+        },
+        "analysis": "Một đoạn gồm các mẫu kề nhau cùng mang cờ lỗi. Hai đầu mút đều thuộc đoạn, vì vậy chiều dài bằng hiệu chỉ số cộng một. Dùng điều kiện đã cho để xử lý từng đoạn và ghi riêng kết quả B.",
+        "detail": "Thử thêm một chuỗi có một mẫu tốt chen giữa hai nhóm mẫu lỗi. Tách chuỗi đó thành hai đoạn độc lập trước khi tính độ dài. Lưu cả điểm đầu và điểm cuối của đoạn được chọn để người rà có thể đối chiếu lại chuỗi mẫu gốc.",
+        "intro": "Đoạn xung được xác định từ những mẫu liên tiếp thỏa quy tắc nhị phân.",
+        "figure": "sequence",
+        "concept": "Dùng dãy độ dài 4, 5, 6 để tạo danh sách cờ và phân tích trường hợp một khoảng bị tách đôi.",
+        "task": "Gắn cờ đoạn xung nếu độ dài L {target} 5 mẫu.",
+        "practice": "Trình bày thứ tự kiểm: Đọc cờ mẫu → Gộp đoạn → So chiều dài."
+      },
+      "preview_effective_target_slot": "Gắn cờ đoạn xung nếu độ dài L {target} 5 mẫu.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Hai mẫu của tín hiệu DC",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Điều kiện đối chiếu là s[0] {target} s[1] = 0.",
+      "shared_concept": "Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng.",
+      "shared_exercise": "Dùng các giá trị mẫu âm, dương và không để phân tích điều kiện trong đúng hai ô đã nêu.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P126",
+      "source_family_id": "cs406-train160-v2:F126",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng các giá trị mẫu âm, dương và không để phân tích điều kiện trong đúng hai ô đã nêu.",
+      "layout": "signal_notes",
+      "presentation": "expression",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P040",
+          "jaccard": 0.006818
+        },
+        "roster": {
+          "pair_id": "P075",
+          "jaccard": 0.009434
+        }
+      },
+      "preview_path": "previews/P126",
+      "shared_lesson": {
+        "labels": [
+          "Chọn hai mẫu",
+          "Giữ dấu",
+          "Kiểm đẳng thức"
+        ],
+        "table": {
+          "headers": [
+            "Ca",
+            "Mẫu đầu",
+            "Mẫu sau"
+          ],
+          "rows": [
+            [
+              "A",
+              "2 mV",
+              "2 mV"
+            ],
+            [
+              "B",
+              "0 mV",
+              "0 mV"
+            ],
+            [
+              "C",
+              "−2 mV",
+              "2 mV"
+            ]
+          ]
+        },
+        "analysis": "Đọc hai giá trị có dấu trên cùng một thang điện áp rồi thay vào biểu thức được giao. Với chuỗi đẳng thức, mọi biểu thức liên kết phải có cùng giá trị. Ghi kết quả từng ca theo đúng hình thức đang xét.",
+        "detail": "Hai mẫu liên tiếp giúp kiểm một điều kiện cục bộ. Để đánh giá thành phần một chiều của toàn cửa sổ, cần nhiều mẫu hơn và một phép tổng hợp phù hợp. Ghi đơn vị, chỉ số mẫu và cách chọn gốc điện áp để có thể so lại trên lần đo khác.",
+        "intro": "Hai mẫu bằng nhau đủ cho một hiệu cục bộ bằng không nhưng chưa chứng minh tín hiệu toàn đoạn là hằng.",
+        "figure": "wave",
+        "concept": "Dùng các giá trị mẫu âm, dương và không để phân tích điều kiện trong đúng hai ô đã nêu.",
+        "task": "Điều kiện đối chiếu là s[0] {target} s[1] = 0.",
+        "practice": "Trình bày thứ tự kiểm: Chọn hai mẫu → Giữ dấu → Kiểm đẳng thức."
+      },
+      "preview_effective_target_slot": "Điều kiện đối chiếu là s[0] {target} s[1] = 0.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 0,
+      "topic": "Xử lý ảnh và tín hiệu",
+      "title": "Đối chiếu hai giá trị sau khử nền",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét B {target} F = 0 cho hai giá trị mức xám tại cùng tọa độ.",
+      "shared_concept": "Hiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau.",
+      "shared_exercise": "Thử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả điều kiện diễn đạt bằng từ.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P127",
+      "source_family_id": "cs406-train160-v2:F127",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Thử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả điều kiện diễn đạt bằng từ.",
+      "layout": "table_flow",
+      "presentation": "expression",
+      "palette_reference": "light_warm",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P024",
+          "jaccard": 0.021635
+        },
+        "roster": {
+          "pair_id": "P065",
+          "jaccard": 0.010101
+        }
+      },
+      "preview_path": "previews/P127",
+      "shared_lesson": {
+        "labels": [
+          "Lấy B và F",
+          "Kiểm biểu thức",
+          "Ghi mask"
+        ],
+        "table": {
+          "headers": [
+            "Mẫu",
+            "B",
+            "F"
+          ],
+          "rows": [
+            [
+              "A",
+              "4",
+              "4"
+            ],
+            [
+              "B",
+              "0",
+              "0"
+            ],
+            [
+              "C",
+              "4",
+              "0"
+            ]
+          ]
+        },
+        "analysis": "Hai mức đều lấy tại cùng một tọa độ nên trường hợp ảnh lệch không thuộc giả định. Dùng bảng để phân loại từng mẫu theo biểu thức đã cho. Nếu làm với ảnh thực, kiểm cưỡng bức kiểu số trước khi trừ để tránh hiệu âm bị cuộn vòng.",
+        "detail": "Giả sử giá trị B là ước lượng nền được lưu cho mỗi điểm và F là giá trị quan sát cùng thang đo. Lập bảng ghi từng giá trị trước khi biến đổi để có thể kiểm ngược. Khi một pixel bị che bởi vật thể di chuyển, giá trị F có thể khác B. Nhận xét giới hạn của ví dụ ba mẫu nếu mức nền thay đổi dần theo thời gian.",
+        "intro": "Hiệu bằng không và hai giá trị cùng bằng không là hai điều kiện khác nhau.",
+        "figure": "mapping",
+        "concept": "Thử (B,F) bằng (4,4), (0,0), (4,0), rồi mô tả điều kiện diễn đạt bằng từ.",
+        "task": "Xét B {target} F = 0 cho hai giá trị mức xám tại cùng tọa độ.",
+        "practice": "Trình bày thứ tự kiểm: Lấy B và F → Kiểm biểu thức → Ghi mask."
+      },
+      "preview_effective_target_slot": "Xét B {target} F = 0 cho hai giá trị mức xám tại cùng tọa độ.",
+      "clean_source_kind": "approved_stage2_preview",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Đổi nhãn đỉnh của đồ thị vô hướng",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "cổ",
+        "cỗ"
+      ],
+      "target_slot": "Đặt nhãn đỉnh đánh dấu là “{target}”.",
+      "shared_concept": "Đổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác.",
+      "shared_exercise": "Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và kiểm bậc, cạnh, thành phần khi tra nhãn chính xác.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P128",
+      "source_family_id": "cs406-train160-v2:F128",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và kiểm bậc, cạnh, thành phần khi tra nhãn chính xác.",
+      "layout": "geometry_notes",
+      "presentation": "prose",
+      "palette_reference": "light_warm",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P028",
+          "jaccard": 0.002375
+        },
+        "roster": {
+          "pair_id": "P160",
+          "jaccard": 0.0
+        }
+      },
+      "preview_path": "previews/P128",
+      "shared_lesson": {
+        "labels": [
+          "Đỉnh",
+          "Cạnh",
+          "Ánh xạ tên"
+        ],
+        "table": {
+          "headers": [
+            "Cạnh",
+            "Đầu 1",
+            "Đầu 2"
+          ],
+          "rows": [
+            [
+              "e1",
+              "A",
+              "B"
+            ],
+            [
+              "e2",
+              "B",
+              "C"
+            ],
+            [
+              "e3",
+              "C",
+              "D"
+            ]
+          ]
+        },
+        "analysis": "Trong ví dụ A–B–C–D, hai đỉnh trong có hai láng giềng và hai đầu có một láng giềng. Sau đổi tên B, vết đường đi từ A tới D phải có cùng số bước. Giữ cạnh vô hướng khi lập lại danh sách kề.",
+        "detail": "Một phép đổi tên hợp lệ cập nhật cả khóa trong danh sách đỉnh và từng đầu mút tương ứng trong bảng cạnh. Nếu cập nhật một phần, việc tìm láng giềng có thể trả về đỉnh thiếu. Liệt kê khóa trước và sau khi đổi rồi đối chiếu số cạnh và số đầu mút. Sơ đồ biểu diễn thứ tự các bước kiểm.",
+        "intro": "Đổi tên đỉnh không đổi cạnh nếu ánh xạ tên là song ánh. Hai nhãn Unicode khác nhau vẫn là hai tên khác.",
+        "figure": "graph_path",
+        "concept": "Tạo đồ thị bốn đỉnh rồi đổi tên một đỉnh và kiểm bậc, cạnh, thành phần khi tra nhãn chính xác.",
+        "task": "Đặt nhãn đỉnh đánh dấu là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Đỉnh → Cạnh → Ánh xạ tên."
+      },
+      "preview_effective_target_slot": "Đặt nhãn đỉnh đánh dấu là “{target}”.",
+      "clean_source_kind": "approved_stage2_preview",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Tính diện tích cột histogram",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "3.5",
+        "35"
+      ],
+      "target_slot": "Độ rộng lớp đang xét là {target} đơn vị.",
+      "shared_concept": "Histogram mật độ được đọc bằng diện tích cột, nên hai cột có cùng chiều cao có thể mang khối lượng khác.",
+      "shared_exercise": "Cho mật độ 0.01 trên lớp này. Tính diện tích rồi lập một cột có độ rộng 2 và cùng khối lượng.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P129",
+      "source_family_id": "cs406-train160-v2:F129",
+      "design_revision": "2.0-draft2",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Cho mật độ 0.01 trên lớp này. Tính diện tích rồi lập một cột có độ rộng 2 và cùng khối lượng.",
+      "layout": "geometry_notes",
+      "presentation": "data_table",
+      "palette_reference": "light_warm",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P039",
+          "jaccard": 0.002342
+        },
+        "roster": {
+          "pair_id": "P160",
+          "jaccard": 0.0
+        }
+      },
+      "preview_path": "previews/P129",
+      "shared_lesson": {
+        "labels": [
+          "Đọc cận",
+          "Tính bề rộng",
+          "Tính diện tích"
+        ],
+        "table": {
+          "headers": [
+            "Cột",
+            "Dữ kiện biết",
+            "Dữ kiện cần"
+          ],
+          "rows": [
+            [
+              "A",
+              "Mật độ 0.01",
+              "Khối lượng"
+            ],
+            [
+              "B",
+              "Độ rộng 2",
+              "Mật độ cùng khối lượng"
+            ]
+          ]
+        },
+        "analysis": "Khi ghép hai lớp kề nhau, diện tích mới phải bằng tổng diện tích hai lớp. Nếu chọn mật độ chung cho lớp hợp nhất, tính từ độ rộng mới và tổng khối lượng. Dùng phép kiểm này để nhận ra việc cộng trực tiếp các chiều cao cột.",
+        "detail": "Giả sử cột A bắt đầu tại giá trị 0 và kéo dài đúng bằng bề rộng theo đề. Chuyển chiều cao mật độ thành khối lượng bằng diện tích hình chữ nhật. Số trên trục đứng là mật độ trên một đơn vị trục ngang. Khi đổi bề rộng, kiểm lại cả đơn vị và tổng diện tích trên toàn biểu đồ.",
+        "intro": "Histogram mật độ được đọc bằng diện tích cột, nên hai cột có cùng chiều cao có thể mang khối lượng khác.",
+        "figure": "histogram_area",
+        "concept": "Cho mật độ 0.01 trên lớp này. Tính diện tích rồi lập một cột có độ rộng 2 và cùng khối lượng.",
+        "task": "Độ rộng lớp đang xét là {target} đơn vị.",
+        "practice": "Trình bày thứ tự kiểm: Đọc cận → Tính bề rộng → Tính diện tích."
+      },
+      "preview_effective_target_slot": "Độ rộng lớp đang xét là {target} đơn vị.",
+      "clean_source_kind": "approved_stage2_preview",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Độ dài bước trong tích phân số",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "1.5",
+        "15"
+      ],
+      "target_slot": "Độ dài mỗi khoảng là {target} cm.",
+      "shared_concept": "Quy tắc hình thang xấp xỉ diện tích bằng hai giá trị tại đầu mỗi khoảng.",
+      "shared_exercise": "Trên đoạn 60 cm, tính số khoảng, sau đó viết quy tắc khi các cao độ đo bằng cm.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P130",
+      "source_family_id": "cs406-train160-v2:F130",
+      "design_revision": "2.0-draft2",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Trên đoạn 60 cm, tính số khoảng, sau đó viết quy tắc khi các cao độ đo bằng cm.",
+      "layout": "table_flow",
+      "presentation": "data_table",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P016",
+          "jaccard": 0.004796
+        },
+        "roster": {
+          "pair_id": "P094",
+          "jaccard": 0.010309
+        }
+      },
+      "preview_path": "previews/P130",
+      "shared_lesson": {
+        "labels": [
+          "Chia đoạn",
+          "Đo độ cao",
+          "Cộng diện tích"
+        ],
+        "table": {
+          "headers": [
+            "Vị trí",
+            "Đại lượng",
+            "Đơn vị"
+          ],
+          "rows": [
+            [
+              "Đầu đoạn",
+              "x₀",
+              "cm"
+            ],
+            [
+              "Nút tiếp",
+              "x₁",
+              "cm"
+            ],
+            [
+              "Mỗi nút",
+              "Độ cao y",
+              "cm"
+            ]
+          ]
+        },
+        "analysis": "Chia đoạn dài 60 cm thành các khoảng bằng nhau và lấy cả hai đầu mút. Số nút nhiều hơn số khoảng một đơn vị. Dùng trung bình hai độ cao nhân độ dài khoảng để tính diện tích hình thang của từng khoảng.",
+        "detail": "Nếu độ cao ghi theo cm, kết quả cộng diện tích có đơn vị cm². Kiểm tổng chiều dài của mọi khoảng trước khi cộng diện tích. Trên cùng một đường cong, thay đổi bước lấy mẫu có thể đổi sai số, vì vậy khi so hai nghiệm gần đúng cần dùng chung đoạn tích phân và cùng bảng đơn vị.",
+        "intro": "Quy tắc hình thang xấp xỉ diện tích bằng hai giá trị tại đầu mỗi khoảng.",
+        "figure": "sequence",
+        "concept": "Trên đoạn 60 cm, tính số khoảng, sau đó viết quy tắc khi các cao độ đo bằng cm.",
+        "task": "Độ dài mỗi khoảng là {target} cm.",
+        "practice": "Trình bày thứ tự kiểm: Chia đoạn → Đo độ cao → Cộng diện tích."
+      },
+      "preview_effective_target_slot": "Độ dài mỗi khoảng là {target} cm.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Xác định biến cố từ tổng hai thẻ",
+      "kind": "lt",
+      "group": "compare",
+      "subtype": "lt_le",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "target_slot": "Biến cố A xảy ra nếu tổng S {target} 10.",
+      "shared_concept": "Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập.",
+      "shared_exercise": "Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P131",
+      "source_family_id": "cs406-train160-v2:F131",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10.",
+      "layout": "formula_diagram",
+      "presentation": "formula",
+      "palette_reference": "soft_blue",
+      "target_font_id": "mono",
+      "target_font_px": 32,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P011",
+          "jaccard": 0.009479
+        },
+        "roster": {
+          "pair_id": "P053",
+          "jaccard": 0.010101
+        }
+      },
+      "preview_path": "previews/P131",
+      "shared_lesson": {
+        "labels": [
+          "Rút một thẻ mỗi hộp",
+          "Cộng điểm",
+          "Đếm kết quả"
+        ],
+        "table": {
+          "headers": [
+            "Hộp A",
+            "Hộp B",
+            "Tổng S"
+          ],
+          "rows": [
+            [
+              "3",
+              "5 / 6 / 7",
+              "8 / 9 / 10"
+            ],
+            [
+              "4",
+              "5 / 6 / 7",
+              "9 / 10 / 11"
+            ],
+            [
+              "Cả hai",
+              "Sáu kết quả",
+              "Rà hai tổng bằng 10"
+            ]
+          ]
+        },
+        "analysis": "Rút đều một thẻ từ mỗi hộp, với hai lượt rút độc lập. Mỗi kết quả sơ cấp giữ thứ tự theo hộp để các tổ hợp đều có trọng số bằng nhau. Gạch dưới các cặp thỏa điều kiện, sau đó chia số cặp được chọn cho sáu.",
+        "detail": "Cùng tổng điểm có thể do nhiều cặp thẻ tạo ra. Khi lập bảng phân phối theo tổng, cộng tần suất của các cặp có chung số điểm. Kiểm tổng xác suất của phân phối và mô tả riêng việc xử lý các tổ hợp nằm đúng tại ngưỡng.",
+        "intro": "Không gian mẫu gồm cặp thẻ có thứ tự, lấy từ hai hộp độc lập.",
+        "figure": "mapping",
+        "concept": "Dùng hộp thứ nhất 3, 4 và hộp thứ hai 5, 6, 7. Đếm kết quả thuộc A, xét riêng tổng đúng 10.",
+        "task": "Biến cố A xảy ra nếu tổng S {target} 10.",
+        "practice": "Trình bày thứ tự kiểm: Rút một thẻ mỗi hộp → Cộng điểm → Đếm kết quả."
+      },
+      "preview_effective_target_slot": "Biến cố A xảy ra nếu tổng S {target} 10.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Thời gian chờ trong phân phối thực nghiệm",
+      "kind": "gt",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "target_slot": "Đếm quan sát nếu W {target} 6 phút.",
+      "shared_concept": "Mỗi bản ghi chứa thời gian chờ đã đo, có nhiều bản ghi cùng một giá trị sau khi làm tròn.",
+      "shared_exercise": "Dùng mẫu 5, 6, 6, 7, 9 để tính tần suất sự kiện. Nêu ảnh hưởng của làm tròn tại biên.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P132",
+      "source_family_id": "cs406-train160-v2:F132",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng mẫu 5, 6, 6, 7, 9 để tính tần suất sự kiện. Nêu ảnh hưởng của làm tròn tại biên.",
+      "layout": "geometry_notes",
+      "presentation": "comparison_rule",
+      "palette_reference": "light_paper",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P026",
+          "jaccard": 0.00271
+        },
+        "roster": {
+          "pair_id": "P091",
+          "jaccard": 0.018349
+        }
+      },
+      "preview_path": "previews/P132",
+      "shared_lesson": {
+        "labels": [
+          "Xếp thời gian",
+          "Giữ số lần lặp",
+          "Tính tỷ lệ"
+        ],
+        "table": {
+          "headers": [
+            "Mức",
+            "Số mẫu",
+            "Ghi chú"
+          ],
+          "rows": [
+            [
+              "5 phút",
+              "1",
+              "Dưới ngưỡng"
+            ],
+            [
+              "6 phút",
+              "2",
+              "Đúng ngưỡng"
+            ],
+            [
+              "7 và 9 phút",
+              "2",
+              "Trên ngưỡng"
+            ]
+          ]
+        },
+        "analysis": "Dùng năm thời gian chờ 5, 6, 6, 7 và 9 phút. Hai lần chờ 6 phút là hai quan sát có thật trong mẫu. Giữ cả hai khi lập bảng và dựa vào ký hiệu trong điều kiện để quyết định có đếm hay không.",
+        "detail": "Tỷ lệ thực nghiệm bằng số quan sát thỏa điều kiện chia cho năm. Nếu bổ sung phiên mới, thống nhất mốc bắt đầu chờ và quy tắc đổi sang phút. Tách quan sát còn dang dở khỏi các thời gian chờ đã đo trọn để tránh thay đổi mẫu số ngoài ý muốn.",
+        "intro": "Mỗi bản ghi chứa thời gian chờ đã đo, có nhiều bản ghi cùng một giá trị sau khi làm tròn.",
+        "figure": "mapping",
+        "concept": "Dùng mẫu 5, 6, 6, 7, 9 để tính tần suất sự kiện. Nêu ảnh hưởng của làm tròn tại biên.",
+        "task": "Đếm quan sát nếu W {target} 6 phút.",
+        "practice": "Trình bày thứ tự kiểm: Xếp thời gian → Giữ số lần lặp → Tính tỷ lệ."
+      },
+      "preview_effective_target_slot": "Đếm quan sát nếu W {target} 6 phút.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Kiểm hệ hai hàm khả năng",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét giá trị L₁ {target} L₂ = 0 trong một mô hình rời rạc.",
+      "shared_concept": "Một dữ kiện bất khả dĩ có thể cho khả năng bằng không trong mô hình, nhưng hai khả năng bằng nhau có thể cùng dương.",
+      "shared_exercise": "Thử 0.25 và 0.25, rồi 0 và 0. Phân biệt điều kiện bằng nhau với điều kiện bất khả dĩ theo cả hai mô hình.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P133",
+      "source_family_id": "cs406-train160-v2:F133",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Thử 0.25 và 0.25, rồi 0 và 0. Phân biệt điều kiện bằng nhau với điều kiện bất khả dĩ theo cả hai mô hình.",
+      "layout": "table_flow",
+      "presentation": "expression",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P011",
+          "jaccard": 0.006881
+        },
+        "roster": {
+          "pair_id": "P065",
+          "jaccard": 0.027273
+        }
+      },
+      "preview_path": "previews/P133",
+      "shared_lesson": {
+        "labels": [
+          "Cố định quan sát",
+          "Tính hai khả năng",
+          "Đối chiếu"
+        ],
+        "table": {
+          "headers": [
+            "Ca",
+            "L₁",
+            "L₂"
+          ],
+          "rows": [
+            [
+              "A",
+              "0.25",
+              "0.25"
+            ],
+            [
+              "B",
+              "0",
+              "0"
+            ],
+            [
+              "C",
+              "0.20",
+              "0.10"
+            ]
+          ]
+        },
+        "analysis": "Tại mỗi dòng, hai giá trị là xác suất của cùng quan sát theo hai giả thuyết rời rạc. Chọn biểu thức của đề và áp vào từng dòng. Với biểu thức hiệu, giữ dấu khi tính. Với chuỗi đẳng thức, kiểm cả hai quan hệ.",
+        "detail": "Ca B có thể xuất hiện khi quan sát nằm ngoài miền hỗ trợ của cả hai mô hình. Tách tình huống đó khi giải thích sức phân biệt giữa hai giả thuyết. Khi cần so mô hình từ nhiều mẫu độc lập, ghi rõ quy tắc gộp và giữ nguyên tập quan sát cho cả hai mô hình.",
+        "intro": "Một dữ kiện bất khả dĩ có thể cho khả năng bằng không trong mô hình, nhưng hai khả năng bằng nhau có thể cùng dương.",
+        "figure": "mapping",
+        "concept": "Thử 0.25 và 0.25, rồi 0 và 0. Phân biệt điều kiện bằng nhau với điều kiện bất khả dĩ theo cả hai mô hình.",
+        "task": "Xét giá trị L₁ {target} L₂ = 0 trong một mô hình rời rạc.",
+        "practice": "Trình bày thứ tự kiểm: Cố định quan sát → Tính hai khả năng → Đối chiếu."
+      },
+      "preview_effective_target_slot": "Xét giá trị L₁ {target} L₂ = 0 trong một mô hình rời rạc.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 1,
+      "topic": "Toán, xác suất và thống kê",
+      "title": "Đối chiếu phần dư của hai phép đo",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét phần dư r₁ {target} r₂ = 0.",
+      "shared_concept": "Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán.",
+      "shared_exercise": "Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P134",
+      "source_family_id": "cs406-train160-v2:F134",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp.",
+      "layout": "formula_diagram",
+      "presentation": "expression",
+      "palette_reference": "soft_blue",
+      "target_font_id": "mono",
+      "target_font_px": 32,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P006",
+          "jaccard": 0.002513
+        },
+        "roster": {
+          "pair_id": "P046",
+          "jaccard": 0.031915
+        }
+      },
+      "preview_path": "previews/P134",
+      "shared_lesson": {
+        "labels": [
+          "Đọc chuẩn",
+          "Tính phần dư",
+          "Ghi kết luận"
+        ],
+        "table": {
+          "headers": [
+            "Lần",
+            "Phần dư r₁",
+            "Phần dư r₂"
+          ],
+          "rows": [
+            [
+              "A",
+              "+1 mm",
+              "+1 mm"
+            ],
+            [
+              "B",
+              "0 mm",
+              "0 mm"
+            ],
+            [
+              "C",
+              "+1 mm",
+              "−1 mm"
+            ]
+          ]
+        },
+        "analysis": "Phần dư có dấu bằng giá trị đo trừ giá trị tham chiếu. Hai thiết bị dùng chung chuẩn và đơn vị. Điền kết luận từng dòng dựa vào chính biểu thức đã giao, rồi nêu dòng nào giúp phân biệt hai cách kiểm.",
+        "detail": "Hai phần dư bằng nhau có thể cùng lệch so với chuẩn. Khi đánh giá độ chệch của từng thiết bị, giữ bảng giá trị đo và chuẩn ban đầu cùng với kết quả kiểm. Với nhiều lần đo, nên xét sự thay đổi theo thời điểm thay vì diễn giải chung từ một cặp số.",
+        "intro": "Phần dư có dấu và so sánh hai phần dư đòi hỏi cùng quy ước quan sát trừ dự đoán.",
+        "figure": "vectors",
+        "concept": "Dùng cặp (+1,+1), (0,0) và (+1,−1). Diễn giải điều kiện cho mỗi cặp.",
+        "task": "Xét phần dư r₁ {target} r₂ = 0.",
+        "practice": "Trình bày thứ tự kiểm: Đọc chuẩn → Tính phần dư → Ghi kết luận."
+      },
+      "preview_effective_target_slot": "Xét phần dư r₁ {target} r₂ = 0.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 2,
+      "topic": "Lập trình, thuật toán và hệ thống",
+      "title": "Sắp xếp khóa hiển thị tiếng Việt",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "vẻ",
+        "vẽ"
+      ],
+      "target_slot": "Nhãn cần đưa vào danh sách là “{target}”.",
+      "shared_concept": "Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau.",
+      "shared_exercise": "Đưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và ghi một phép kiểm tránh làm mất dấu.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P135",
+      "source_family_id": "cs406-train160-v2:F135",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Đưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và ghi một phép kiểm tránh làm mất dấu.",
+      "layout": "matrix_notes",
+      "presentation": "prose",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P021",
+          "jaccard": 0.002525
+        },
+        "roster": {
+          "pair_id": "P105",
+          "jaccard": 0.018868
+        }
+      },
+      "preview_path": "previews/P135",
+      "shared_lesson": {
+        "labels": [
+          "Nhập chuỗi",
+          "Chuẩn hóa",
+          "Xếp khóa"
+        ],
+        "table": {
+          "headers": [
+            "Mục",
+            "Trường lưu",
+            "Trường xếp"
+          ],
+          "rows": [
+            [
+              "Nhãn gốc",
+              "Chuỗi đã nhập",
+              "Chưa tính"
+            ],
+            [
+              "Nhãn NFC",
+              "Chuỗi chuẩn hóa",
+              "Dữ liệu cho bộ so"
+            ],
+            [
+              "Khóa hiển thị",
+              "Không ghi đè",
+              "Quy tắc ngôn ngữ"
+            ]
+          ]
+        },
+        "analysis": "Ví dụ lưu nguyên nhãn hiển thị cùng với khóa dùng để sắp xếp. Chuẩn hóa NFC trước khi tạo khóa. Ghi cấu hình ngôn ngữ và phiên bản bộ đối chiếu nếu cần tái lập chính xác thứ tự trên máy khác.",
+        "detail": "Thêm hai nhãn có chung chữ cơ sở và khác dấu vào một danh sách kiểm. Đọc lại giá trị từng mục sau khi sắp và dùng ID riêng cho mỗi mục. Nếu cần tìm gần đúng, tạo chỉ mục phụ cho tìm kiếm và giữ nguyên chuỗi chính trong dữ liệu hiển thị.",
+        "intro": "Thứ tự mã Unicode và thứ tự từ điển theo ngôn ngữ có thể khác nhau.",
+        "figure": "mapping",
+        "concept": "Đưa ba nhãn đối chứng vào, chỉ rõ bộ so sánh và ghi một phép kiểm tránh làm mất dấu.",
+        "task": "Nhãn cần đưa vào danh sách là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Nhập chuỗi → Chuẩn hóa → Xếp khóa."
+      },
+      "preview_effective_target_slot": "Nhãn cần đưa vào danh sách là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 2,
+      "topic": "Lập trình, thuật toán và hệ thống",
+      "title": "Thời gian thử lại dịch vụ",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "6.5",
+        "65"
+      ],
+      "target_slot": "Lần thử lại đầu tiên đợi {target} s.",
+      "shared_concept": "Giãn cách thử lại theo hệ số hai giảm lần gọi dồn dập nhưng có thể tăng thời gian phục hồi.",
+      "shared_exercise": "Tính ba khoảng chờ của tác vụ nền khi không áp dụng jitter hay mức trần. Ghi riêng thời gian thực hiện mỗi lần gọi.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P136",
+      "source_family_id": "cs406-train160-v2:F136",
+      "design_revision": "2.0-draft2",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tính ba khoảng chờ của tác vụ nền khi không áp dụng jitter hay mức trần. Ghi riêng thời gian thực hiện mỗi lần gọi.",
+      "layout": "code_flow",
+      "presentation": "data_table",
+      "palette_reference": "soft_blue",
+      "target_font_id": "mono",
+      "target_font_px": 32,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P016",
+          "jaccard": 0.002331
+        },
+        "roster": {
+          "pair_id": "P109",
+          "jaccard": 0.009346
+        }
+      },
+      "preview_path": "previews/P136",
+      "shared_lesson": {
+        "labels": [
+          "Ghi lỗi",
+          "Tính thời gian đợi",
+          "Thử lần sau"
+        ],
+        "table": {
+          "headers": [
+            "Lượt thử lại",
+            "Hệ số",
+            "Hành động"
+          ],
+          "rows": [
+            [
+              "Một",
+              "1",
+              "Đợi từ khi phát hiện lỗi"
+            ],
+            [
+              "Hai",
+              "2",
+              "Ghi lại thời điểm bắt đầu"
+            ],
+            [
+              "Ba",
+              "4",
+              "Dừng nếu đã thành công"
+            ]
+          ]
+        },
+        "analysis": "Trong ví dụ mỗi lần đợi gấp đôi trước lần thử lại kế tiếp. Lượt thử lại đánh số từ 1. Tính ba thời gian chờ từ dữ kiện, rồi tính tổng thời gian đợi nếu hai lần đầu đều thất bại.",
+        "detail": "Thời gian thực thi của yêu cầu được ghi riêng với thời gian chờ. Tổng độ trễ đến lần thử sau gồm cả hai thành phần. Đoạn mã minh họa tính khoảng đợi tính theo giây. Bài tập thêm một giới hạn tổng thời gian và xác định khi nào giao thức nên dừng thử lại.",
+        "intro": "Giãn cách thử lại theo hệ số hai giảm lần gọi dồn dập nhưng có thể tăng thời gian phục hồi.",
+        "figure": "sequence",
+        "concept": "Tính ba khoảng chờ của tác vụ nền khi không áp dụng jitter hay mức trần. Ghi riêng thời gian thực hiện mỗi lần gọi.",
+        "task": "Lần thử lại đầu tiên đợi {target} s.",
+        "practice": "Trình bày thứ tự kiểm: Ghi lỗi → Tính thời gian đợi → Thử lần sau.",
+        "code": "def wait_seconds(initial, attempt):\n    return initial * (2 ** (attempt - 1))\n"
+      },
+      "preview_effective_target_slot": "Lần thử lại đầu tiên đợi {target} s.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 2,
+      "topic": "Lập trình, thuật toán và hệ thống",
+      "title": "Đánh giá tuổi bản chụp dữ liệu",
+      "kind": "lt",
+      "group": "compare",
+      "subtype": "lt_le",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "target_slot": "Cho dùng snapshot khi tuổi a {target} 30 phút.",
+      "shared_concept": "Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh.",
+      "shared_exercise": "Dùng a bằng 29, 30, 31 phút, ghi quyết định bằng bảng. Kiểm riêng trường hợp đồng hồ quay lùi.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P137",
+      "source_family_id": "cs406-train160-v2:F137",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng a bằng 29, 30, 31 phút, ghi quyết định bằng bảng. Kiểm riêng trường hợp đồng hồ quay lùi.",
+      "layout": "matrix_notes",
+      "presentation": "formula",
+      "palette_reference": "dark_navy",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P007",
+          "jaccard": 0.004831
+        },
+        "roster": {
+          "pair_id": "P120",
+          "jaccard": 0.009901
+        }
+      },
+      "preview_path": "previews/P137",
+      "shared_lesson": {
+        "labels": [
+          "Đọc mốc lưu",
+          "Tính tuổi",
+          "Rà hạn"
+        ],
+        "table": {
+          "headers": [
+            "Bản chụp",
+            "Tuổi",
+            "Mốc cần xét"
+          ],
+          "rows": [
+            [
+              "A",
+              "29 phút",
+              "Trước biên"
+            ],
+            [
+              "B",
+              "30 phút",
+              "Tại biên"
+            ],
+            [
+              "C",
+              "31 phút",
+              "Sau biên"
+            ]
+          ]
+        },
+        "analysis": "Tuổi được tính từ lúc ghi xong snapshot đến lúc cần đọc. Chuyển cả hai thời điểm sang cùng thang và dùng số phút chưa làm tròn khi so với biên. Nếu tuổi âm, làm rõ mốc thời gian trước khi đưa bản đó vào bảng.",
+        "detail": "Dùng thời gian trôi qua từ đồng hồ đơn điệu khi thực hiện trong cùng tiến trình. Kiểm riêng snapshot ở phút thứ 30 và ghi cách hiểu biên vào kết quả. Khi cần kiểm nội dung bản chụp, đọc thêm hash dữ liệu và mã định dạng đã lưu.",
+        "intro": "Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh.",
+        "figure": "mapping",
+        "concept": "Dùng a bằng 29, 30, 31 phút, ghi quyết định bằng bảng. Kiểm riêng trường hợp đồng hồ quay lùi.",
+        "task": "Cho dùng snapshot khi tuổi a {target} 30 phút.",
+        "practice": "Trình bày thứ tự kiểm: Đọc mốc lưu → Tính tuổi → Rà hạn."
+      },
+      "preview_effective_target_slot": "Cho dùng snapshot khi tuổi a {target} 30 phút.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 2,
+      "topic": "Lập trình, thuật toán và hệ thống",
+      "title": "Quy tắc dọn bộ nhớ trang",
+      "kind": "gt",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "target_slot": "Chọn trang ứng viên khi thời gian nhàn rỗi t {target} 20 s.",
+      "shared_concept": "Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt.",
+      "shared_exercise": "Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc tại biên. Ghi điều kiện riêng nếu trang đang được khóa.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P138",
+      "source_family_id": "cs406-train160-v2:F138",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc tại biên. Ghi điều kiện riêng nếu trang đang được khóa.",
+      "layout": "code_flow",
+      "presentation": "comparison_rule",
+      "palette_reference": "soft_mint",
+      "target_font_id": "mono",
+      "target_font_px": 32,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P019",
+          "jaccard": 0.004651
+        },
+        "roster": {
+          "pair_id": "P079",
+          "jaccard": 0.017391
+        }
+      },
+      "preview_path": "previews/P138",
+      "shared_lesson": {
+        "labels": [
+          "Tính tuổi truy cập",
+          "So ngưỡng",
+          "Kiểm cờ khóa"
+        ],
+        "table": {
+          "headers": [
+            "Trang",
+            "Nhàn rỗi",
+            "Đang khóa"
+          ],
+          "rows": [
+            [
+              "A",
+              "19 s",
+              "Không"
+            ],
+            [
+              "B",
+              "20 s",
+              "Không"
+            ],
+            [
+              "C",
+              "21 s",
+              "Có"
+            ]
+          ]
+        },
+        "analysis": "Tuổi nhàn rỗi bắt đầu từ lần truy cập cuối của từng trang. Áp dụng biểu thức trong đề để lập danh sách ứng viên. Sau đó lọc tiếp cờ khóa để quyết định trang có thể thu hồi tại thời điểm kiểm hay không.",
+        "detail": "Đoạn mã lấy số giây đã trôi qua từ mốc truy cập gần nhất. Viết phép so tương ứng với điều kiện trong đề và nêu quyết định cho trang B. Khi trang được dùng lại, tính tuổi từ mốc mới. Nên xác nhận lại cờ khóa lúc thu hồi nếu có nhiều tiến trình cùng truy cập bộ nhớ.",
+        "intro": "Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt.",
+        "figure": "sequence",
+        "concept": "Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc tại biên. Ghi điều kiện riêng nếu trang đang được khóa.",
+        "task": "Chọn trang ứng viên khi thời gian nhàn rỗi t {target} 20 s.",
+        "practice": "Trình bày thứ tự kiểm: Tính tuổi truy cập → So ngưỡng → Kiểm cờ khóa.",
+        "code": "def elapsed_seconds(page, now):\n    return now - page['last_seen']\n"
+      },
+      "preview_effective_target_slot": "Chọn trang ứng viên khi thời gian nhàn rỗi t {target} 20 s.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 2,
+      "topic": "Lập trình, thuật toán và hệ thống",
+      "title": "Đối chiếu số lần thử mạng",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét số lượt báo lỗi a {target} b = 0 của hai worker.",
+      "shared_concept": "Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian.",
+      "shared_exercise": "Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P139",
+      "source_family_id": "cs406-train160-v2:F139",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc.",
+      "layout": "table_workflow",
+      "presentation": "expression",
+      "palette_reference": "light_paper",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P020",
+          "jaccard": 0.004673
+        },
+        "roster": {
+          "pair_id": "P046",
+          "jaccard": 0.030612
+        }
+      },
+      "preview_path": "previews/P139",
+      "shared_lesson": {
+        "labels": [
+          "Gom báo lỗi",
+          "Tách worker",
+          "Kiểm quan hệ"
+        ],
+        "table": {
+          "headers": [
+            "Ca",
+            "Worker A",
+            "Worker B"
+          ],
+          "rows": [
+            [
+              "Đợt 1",
+              "2 lượt",
+              "2 lượt"
+            ],
+            [
+              "Đợt 2",
+              "0 lượt",
+              "0 lượt"
+            ],
+            [
+              "Đợt 3",
+              "1 lượt",
+              "3 lượt"
+            ]
+          ]
+        },
+        "analysis": "Đếm mỗi lượt đã báo lỗi theo mã lần thử, trong cùng cửa sổ theo dõi. Nếu một yêu cầu gửi lại nhiều lần, các mã lần thử có thể khác nhau. Điền kết quả cho từng đợt bằng biểu thức được giao.",
+        "detail": "Ghi cả mã yêu cầu gốc nếu cần một bảng bổ sung đếm yêu cầu gặp lỗi. Cùng số lượt báo lỗi giữa hai worker có thể do các yêu cầu khác nhau. Để tìm nhóm lỗi chung, so theo mã yêu cầu gốc và loại lỗi trong bảng gốc.",
+        "intro": "Bộ đếm cục bộ tách theo worker và được gom trong cùng cửa sổ thời gian.",
+        "figure": "sequence",
+        "concept": "Tạo ví dụ hai worker cùng có một lỗi, rồi hai worker không lỗi. So sánh tính đúng của quy tắc.",
+        "task": "Xét số lượt báo lỗi a {target} b = 0 của hai worker.",
+        "practice": "Trình bày thứ tự kiểm: Gom báo lỗi → Tách worker → Kiểm quan hệ."
+      },
+      "preview_effective_target_slot": "Xét số lượt báo lỗi a {target} b = 0 của hai worker.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 2,
+      "topic": "Lập trình, thuật toán và hệ thống",
+      "title": "Đối chiếu vị trí hai con trỏ",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét vị trí i {target} j = 0 trong bộ đệm.",
+      "shared_concept": "Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu.",
+      "shared_exercise": "Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P140",
+      "source_family_id": "cs406-train160-v2:F140",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau.",
+      "layout": "matrix_notes",
+      "presentation": "expression",
+      "palette_reference": "dark_navy",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P026",
+          "jaccard": 0.002717
+        },
+        "roster": {
+          "pair_id": "P153",
+          "jaccard": 0.019802
+        }
+      },
+      "preview_path": "previews/P140",
+      "shared_lesson": {
+        "labels": [
+          "Đọc hai vị trí",
+          "So quan hệ",
+          "Kiểm cờ đệm"
+        ],
+        "table": {
+          "headers": [
+            "Ca",
+            "Vị trí i",
+            "Vị trí j"
+          ],
+          "rows": [
+            [
+              "A",
+              "4",
+              "4"
+            ],
+            [
+              "B",
+              "0",
+              "0"
+            ],
+            [
+              "C",
+              "2",
+              "5"
+            ]
+          ]
+        },
+        "analysis": "Chỉ số bắt đầu từ 0. So hai vị trí đã lưu ở cùng một lát thời gian bằng biểu thức của đề. Khi diễn giải chuỗi đẳng thức, đánh giá riêng giá trị i và j cùng liên hệ với gốc 0.",
+        "detail": "Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng bộ đếm phần tử hoặc cờ trạng thái để phân biệt. Ghi rõ độ dài bộ đệm trước khi tính một khoảng theo vòng.",
+        "intro": "Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu.",
+        "figure": "mapping",
+        "concept": "Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau.",
+        "task": "Xét vị trí i {target} j = 0 trong bộ đệm.",
+        "practice": "Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm."
+      },
+      "preview_effective_target_slot": "Xét vị trí i {target} j = 0 trong bộ đệm.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Khối lượng riêng suy từ thể tích",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "4.8",
+        "48"
+      ],
+      "target_slot": "Thể tích mẫu là {target} cm³.",
+      "shared_concept": "Khối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ.",
+      "shared_exercise": "Dùng mẫu có khối lượng 12 g để tính khối lượng riêng theo g/cm³. Nêu đại lượng cần đo lại nếu kết quả khác giá trị tham chiếu.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P141",
+      "source_family_id": "cs406-train160-v2:F141",
+      "design_revision": "2.0-draft2",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng mẫu có khối lượng 12 g để tính khối lượng riêng theo g/cm³. Nêu đại lượng cần đo lại nếu kết quả khác giá trị tham chiếu.",
+      "layout": "timeline_table",
+      "presentation": "data_table",
+      "palette_reference": "light_paper",
+      "target_font_id": "sans",
+      "target_font_px": 20,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P026",
+          "jaccard": 0.002681
+        },
+        "roster": {
+          "pair_id": "P091",
+          "jaccard": 0.017699
+        }
+      },
+      "preview_path": "previews/P141",
+      "shared_lesson": {
+        "labels": [
+          "Cân mẫu",
+          "Đọc thể tích",
+          "Tính riêng"
+        ],
+        "table": {
+          "headers": [
+            "Mục",
+            "Giá trị",
+            "Đơn vị"
+          ],
+          "rows": [
+            [
+              "Khối lượng",
+              "12",
+              "g"
+            ],
+            [
+              "Thể tích",
+              "Theo đề",
+              "cm³"
+            ],
+            [
+              "Khối lượng riêng",
+              "Cần tính",
+              "g/cm³"
+            ]
+          ]
+        },
+        "analysis": "Mẫu giả định đồng nhất và khối lượng 12 g đã trừ bì. Chia khối lượng cho thể tích theo đề, rồi ghi kết quả bằng g/cm³. Khi làm tròn, giữ đủ chữ số trung gian để so hai phương án.",
+        "detail": "Nếu đo bằng chất lỏng dâng lên, thể tích mẫu bằng hiệu hai số đọc cùng đơn vị. Bọt khí bám ngoài có thể làm thể tích đo tăng. Trong báo cáo ghi cả cách đo và giả định mẫu đồng nhất để người đọc hiểu phạm vi phép tính.",
+        "intro": "Khối lượng riêng là khối lượng chia thể tích. Sai số thể tích có thể chi phối khi mẫu rất nhỏ.",
+        "figure": "sequence",
+        "concept": "Dùng mẫu có khối lượng 12 g để tính khối lượng riêng theo g/cm³. Nêu đại lượng cần đo lại nếu kết quả khác giá trị tham chiếu.",
+        "task": "Thể tích mẫu là {target} cm³.",
+        "practice": "Trình bày thứ tự kiểm: Cân mẫu → Đọc thể tích → Tính riêng."
+      },
+      "preview_effective_target_slot": "Thể tích mẫu là {target} cm³.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Lưu lượng qua ống đo",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "3.6",
+        "36"
+      ],
+      "target_slot": "Lưu lượng đo được là {target} L/min.",
+      "shared_concept": "Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống.",
+      "shared_exercise": "Đổi sang m³/s và tính vận tốc với tiết diện 0.002 m². Giữ nguyên đơn vị từng bước.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P142",
+      "source_family_id": "cs406-train160-v2:F142",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Đổi sang m³/s và tính vận tốc với tiết diện 0.002 m². Giữ nguyên đơn vị từng bước.",
+      "layout": "vector_notes",
+      "presentation": "data_table",
+      "palette_reference": "dark_navy",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P018",
+          "jaccard": 0.004831
+        },
+        "roster": {
+          "pair_id": "P160",
+          "jaccard": 0.0
+        }
+      },
+      "preview_path": "previews/P142",
+      "shared_lesson": {
+        "labels": [
+          "Đọc lưu lượng",
+          "Đổi đơn vị",
+          "Tính vận tốc"
+        ],
+        "table": {
+          "headers": [
+            "Mục",
+            "Giá trị",
+            "Đơn vị"
+          ],
+          "rows": [
+            [
+              "Diện tích ống",
+              "20",
+              "cm²"
+            ],
+            [
+              "Lưu lượng",
+              "Theo đề",
+              "L/min"
+            ],
+            [
+              "Vận tốc",
+              "Cần tính",
+              "m/s"
+            ]
+          ]
+        },
+        "analysis": "Ống được giả định chảy đầy với tiết diện 20 cm². Dùng lưu lượng theo đề chia cho diện tích tiết diện để tìm vận tốc trung bình. Đổi L/min sang m³/s và cm² sang m² trước khi chia.",
+        "detail": "Kết quả biểu diễn vận tốc trung bình theo mặt cắt. Tại từng điểm, vận tốc cục bộ có thể khác do hình dạng phân bố dòng. Khi so hai lần đo cần giữ cùng tiết diện và ghi vị trí đồng hồ để tránh trộn số liệu từ các đoạn ống khác nhau.",
+        "intro": "Lưu lượng thể tích và vận tốc trung bình liên hệ qua tiết diện hữu hiệu của ống.",
+        "figure": "vectors",
+        "concept": "Đổi sang m³/s và tính vận tốc với tiết diện 0.002 m². Giữ nguyên đơn vị từng bước.",
+        "task": "Lưu lượng đo được là {target} L/min.",
+        "practice": "Trình bày thứ tự kiểm: Đọc lưu lượng → Đổi đơn vị → Tính vận tốc."
+      },
+      "preview_effective_target_slot": "Lưu lượng đo được là {target} L/min.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Độ dày theo thước quang",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "1.2",
+        "12"
+      ],
+      "target_slot": "Độ dày ghi nhận là {target} mm.",
+      "shared_concept": "Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn.",
+      "shared_exercise": "Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P143",
+      "source_family_id": "cs406-train160-v2:F143",
+      "design_revision": "2.0-draft2",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần.",
+      "layout": "wave_table",
+      "presentation": "data_table",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P028",
+          "jaccard": 0.009547
+        },
+        "roster": {
+          "pair_id": "P083",
+          "jaccard": 0.017857
+        }
+      },
+      "preview_path": "previews/P143",
+      "shared_lesson": {
+        "labels": [
+          "Đọc kích thước",
+          "Đổi sang µm",
+          "Tính số pixel"
+        ],
+        "table": {
+          "headers": [
+            "Mục",
+            "Giá trị",
+            "Đơn vị"
+          ],
+          "rows": [
+            [
+              "Hệ số chuẩn",
+              "5",
+              "µm/px"
+            ],
+            [
+              "Trường nhìn",
+              "15",
+              "mm"
+            ],
+            [
+              "Mẫu",
+              "Theo đề",
+              "mm"
+            ]
+          ]
+        },
+        "analysis": "Dùng cùng tỷ lệ hiệu chuẩn 5 µm/px theo phương đo và trường nhìn rộng 15 mm. Đổi độ dày của mẫu từ mm sang µm rồi chia cho hệ số. Kiểm vị trí hai cạnh trong trường nhìn trước khi đo.",
+        "detail": "Nếu một cạnh bị cắt, đổi vị trí đặt mẫu hoặc trường nhìn rồi đo lại bằng hệ số hiệu chuẩn tương ứng. Ghi lại hai tọa độ mép và sai số đọc mép. Kiểm thêm việc chọn đúng trục vì thước ảnh có thể được hiệu chuẩn riêng theo hai phương.",
+        "intro": "Giá trị từ thước quang được suy ra từ hệ số chuyển đổi pixel và có độ phân giải hữu hạn.",
+        "figure": "sequence",
+        "concept": "Với vùng đo rộng ít nhất 15 mm, tính độ dày theo µm và số pixel ở chuẩn 5 µm/px. Ghi quy tắc làm tròn nếu cần.",
+        "task": "Độ dày ghi nhận là {target} mm.",
+        "practice": "Trình bày thứ tự kiểm: Đọc kích thước → Đổi sang µm → Tính số pixel."
+      },
+      "preview_effective_target_slot": "Độ dày ghi nhận là {target} mm.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Dung sai sai số đồng hồ áp",
+      "kind": "lt",
+      "group": "compare",
+      "subtype": "lt_le",
+      "target_values": [
+        "<",
+        "≤"
+      ],
+      "target_slot": "Chấp nhận nếu độ lệch e {target} 3 kPa.",
+      "shared_concept": "Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp.",
+      "shared_exercise": "Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P144",
+      "source_family_id": "cs406-train160-v2:F144",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số.",
+      "layout": "timeline_table",
+      "presentation": "formula",
+      "palette_reference": "light_warm",
+      "target_font_id": "mono",
+      "target_font_px": 20,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P031",
+          "jaccard": 0.004619
+        },
+        "roster": {
+          "pair_id": "P119",
+          "jaccard": 0.010101
+        }
+      },
+      "preview_path": "previews/P144",
+      "shared_lesson": {
+        "labels": [
+          "Đọc chuẩn",
+          "Tính độ lệch",
+          "So dung sai"
+        ],
+        "table": {
+          "headers": [
+            "Mốc",
+            "Độ lệch e",
+            "Ghi chú"
+          ],
+          "rows": [
+            [
+              "A",
+              "2 kPa",
+              "Dưới biên"
+            ],
+            [
+              "B",
+              "3 kPa",
+              "Tại biên"
+            ],
+            [
+              "C",
+              "4 kPa",
+              "Trên biên"
+            ]
+          ]
+        },
+        "analysis": "Độ lệch là trị tuyệt đối của hiệu giữa chỉ thị và áp suất tham chiếu. Kiểm ba mốc theo điều kiện được giao, ghi riêng mốc B. Dùng cùng đơn vị kPa cho cả sai số đo và giới hạn.",
+        "detail": "Nếu thiết bị hiển thị số đã làm tròn, lấy số thô khi có để quyết định ở sát biên. Ghi độ phân giải và mức không đảm bảo của phép đo. Trình bày quy tắc áp dụng biên cùng kết quả để lần kiểm sau có thể so sánh trên cùng tiêu chuẩn.",
+        "intro": "Độ lệch là trị tuyệt đối giữa phép đo và giá trị chuẩn tại cùng điểm áp.",
+        "figure": "sequence",
+        "concept": "Kiểm 2, 3, 4 kPa. Ghi riêng thiết bị đúng biên và cách báo làm tròn nếu số đọc còn chữ số.",
+        "task": "Chấp nhận nếu độ lệch e {target} 3 kPa.",
+        "practice": "Trình bày thứ tự kiểm: Đọc chuẩn → Tính độ lệch → So dung sai."
+      },
+      "preview_effective_target_slot": "Chấp nhận nếu độ lệch e {target} 3 kPa.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Phân loại rung theo biên độ",
+      "kind": "gt",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "target_slot": "Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s.",
+      "shared_concept": "RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương.",
+      "shared_exercise": "Dùng ba bản ghi RMS 3, 4, 5 mm/s. Giải thích vì sao giá trị tức thời không thay thế RMS.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P145",
+      "source_family_id": "cs406-train160-v2:F145",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng ba bản ghi RMS 3, 4, 5 mm/s. Giải thích vì sao giá trị tức thời không thay thế RMS.",
+      "layout": "vector_notes",
+      "presentation": "comparison_rule",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P015",
+          "jaccard": 0.004843
+        },
+        "roster": {
+          "pair_id": "P087",
+          "jaccard": 0.019231
+        }
+      },
+      "preview_path": "previews/P145",
+      "shared_lesson": {
+        "labels": [
+          "Chọn cửa sổ",
+          "Tính RMS",
+          "So ngưỡng"
+        ],
+        "table": {
+          "headers": [
+            "Bản ghi",
+            "RMS",
+            "Thời lượng"
+          ],
+          "rows": [
+            [
+              "A",
+              "3 mm/s",
+              "2 s"
+            ],
+            [
+              "B",
+              "4 mm/s",
+              "2 s"
+            ],
+            [
+              "C",
+              "5 mm/s",
+              "2 s"
+            ]
+          ]
+        },
+        "analysis": "Tất cả giá trị RMS tính từ vận tốc rung theo cùng một phương đo, trên cửa sổ 2 s. Áp dụng quy tắc được giao cho ba bản ghi. Nêu quyết định với bản B tại đúng ngưỡng.",
+        "detail": "Một đỉnh tức thời và RMS mô tả hai đặc trưng khác nhau. Ví dụ có thể có một xung ngắn cao trong cửa sổ còn lại yên. Nếu so cửa sổ mới, ghi cả tần số lấy mẫu, hướng cảm biến và khoảng thời gian đã dùng để tính RMS.",
+        "intro": "RMS được đo trong một cửa sổ và phối hợp cả các mẫu âm, dương qua bình phương.",
+        "figure": "vectors",
+        "concept": "Dùng ba bản ghi RMS 3, 4, 5 mm/s. Giải thích vì sao giá trị tức thời không thay thế RMS.",
+        "task": "Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s.",
+        "practice": "Trình bày thứ tự kiểm: Chọn cửa sổ → Tính RMS → So ngưỡng."
+      },
+      "preview_effective_target_slot": "Chọn bản ghi nếu RMS vận tốc V {target} 4 mm/s.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Hai gia tốc trên bệ đo",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Điều kiện là a₁ {target} a₂ = 0.",
+      "shared_concept": "Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị.",
+      "shared_exercise": "Phân tích cặp (1,1), (0,0), (−1,1), giải thích vì sao cùng gia tốc chưa có nghĩa bệ đứng yên.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P146",
+      "source_family_id": "cs406-train160-v2:F146",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Phân tích cặp (1,1), (0,0), (−1,1), giải thích vì sao cùng gia tốc chưa có nghĩa bệ đứng yên.",
+      "layout": "wave_table",
+      "presentation": "expression",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P016",
+          "jaccard": 0.007075
+        },
+        "roster": {
+          "pair_id": "P052",
+          "jaccard": 0.038095
+        }
+      },
+      "preview_path": "previews/P146",
+      "shared_lesson": {
+        "labels": [
+          "Chọn trục",
+          "Đọc gia tốc",
+          "Kiểm tại mốc"
+        ],
+        "table": {
+          "headers": [
+            "Mốc",
+            "Cảm biến 1",
+            "Cảm biến 2"
+          ],
+          "rows": [
+            [
+              "A",
+              "+1 m/s²",
+              "+1 m/s²"
+            ],
+            [
+              "B",
+              "0 m/s²",
+              "0 m/s²"
+            ],
+            [
+              "C",
+              "−1 m/s²",
+              "+1 m/s²"
+            ]
+          ]
+        },
+        "analysis": "Hai cảm biến đọc theo cùng chiều trục và được đồng bộ thời gian. Áp dụng biểu thức trong đề cho từng dòng rồi mô tả dòng nào gợi ý hai cảm biến đo giống nhau tại mốc đó.",
+        "detail": "Gia tốc bằng 0 tại một mốc có thể đi cùng vận tốc khác 0. Để suy vận tốc cần điều kiện đầu và thông tin gia tốc trong cả khoảng thời gian. Nếu so hai lần đo, kiểm cả mốc đồng bộ và định hướng cảm biến để tránh hiểu nhầm dấu.",
+        "intro": "Hai gia tốc đầu đo phụ thuộc hướng trục cảm biến. Các giá trị đã đưa về cùng trục và cùng đơn vị.",
+        "figure": "wave",
+        "concept": "Phân tích cặp (1,1), (0,0), (−1,1), giải thích vì sao cùng gia tốc chưa có nghĩa bệ đứng yên.",
+        "task": "Điều kiện là a₁ {target} a₂ = 0.",
+        "practice": "Trình bày thứ tự kiểm: Chọn trục → Đọc gia tốc → Kiểm tại mốc."
+      },
+      "preview_effective_target_slot": "Điều kiện là a₁ {target} a₂ = 0.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 3,
+      "topic": "Vật lý, kỹ thuật và đo lường",
+      "title": "Đối chiếu hai dòng điện nhánh",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét I₁ {target} I₂ = 0 với chiều dòng đã quy ước.",
+      "shared_concept": "Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước.",
+      "shared_exercise": "Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P147",
+      "source_family_id": "cs406-train160-v2:F147",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng.",
+      "layout": "timeline_table",
+      "presentation": "expression",
+      "palette_reference": "light_warm",
+      "target_font_id": "mono",
+      "target_font_px": 20,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P006",
+          "jaccard": 0.002457
+        },
+        "roster": {
+          "pair_id": "P154",
+          "jaccard": 0.038095
+        }
+      },
+      "preview_path": "previews/P147",
+      "shared_lesson": {
+        "labels": [
+          "Quy ước chiều",
+          "Đọc hai dòng",
+          "Đối chiếu"
+        ],
+        "table": {
+          "headers": [
+            "Ca",
+            "Dòng I₁",
+            "Dòng I₂"
+          ],
+          "rows": [
+            [
+              "A",
+              "−2 mA",
+              "−2 mA"
+            ],
+            [
+              "B",
+              "0 mA",
+              "0 mA"
+            ],
+            [
+              "C",
+              "+2 mA",
+              "0 mA"
+            ]
+          ]
+        },
+        "analysis": "Quy ước mũi tên trước khi đọc dòng. Số âm biểu diễn chiều ngược mũi tên. Hai dòng của mỗi ca đo tại cùng thời điểm. Thay giá trị vào biểu thức được giao rồi ghi kết luận của từng ca.",
+        "detail": "Nếu đo trên hai nhánh có quy ước khác nhau, chuyển sang cùng quy ước trước khi so sánh. Kiểm cửa sổ đồng thời nếu dạng dòng thay đổi theo thời gian. Ghi sơ đồ điểm đo, đơn vị và chiều tham chiếu để người khác lập lại đối chiếu.",
+        "intro": "Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước.",
+        "figure": "vectors",
+        "concept": "Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng.",
+        "task": "Xét I₁ {target} I₂ = 0 với chiều dòng đã quy ước.",
+        "practice": "Trình bày thứ tự kiểm: Quy ước chiều → Đọc hai dòng → Đối chiếu."
+      },
+      "preview_effective_target_slot": "Xét I₁ {target} I₂ = 0 với chiều dòng đã quy ước.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Gõ nhãn có dấu sau khi quét",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "mở",
+        "mỡ"
+      ],
+      "target_slot": "Chuỗi kiểm là “{target}”.",
+      "shared_concept": "Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ.",
+      "shared_exercise": "Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P148",
+      "source_family_id": "cs406-train160-v2:F148",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật.",
+      "layout": "table_flow",
+      "presentation": "prose",
+      "palette_reference": "soft_blue",
+      "target_font_id": "mono",
+      "target_font_px": 32,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P005",
+          "jaccard": 0.0125
+        },
+        "roster": {
+          "pair_id": "P121",
+          "jaccard": 0.010101
+        }
+      },
+      "preview_path": "previews/P148",
+      "shared_lesson": {
+        "labels": [
+          "Đọc bản quét",
+          "Gõ nhãn",
+          "Kiểm Unicode"
+        ],
+        "table": {
+          "headers": [
+            "Trường",
+            "Dữ liệu",
+            "Kiểm gì"
+          ],
+          "rows": [
+            [
+              "Ảnh gốc",
+              "Vùng nhãn",
+              "Vị trí dấu"
+            ],
+            [
+              "Raw",
+              "Chuỗi nhận dạng",
+              "So hình chữ"
+            ],
+            [
+              "NFC",
+              "Chuỗi chuẩn hóa",
+              "So mã khi lưu"
+            ]
+          ]
+        },
+        "analysis": "Phóng vùng chữ để định vị phần dấu trên và dấu dưới nếu có. Gõ lại nhãn theo ảnh nguồn rồi chuẩn hóa NFC trước khi lưu khóa so sánh. Hãy giữ liên kết với ảnh quét để có căn cứ xem lại trường hợp khó đọc.",
+        "detail": "Hai biểu diễn Unicode có thể cùng hình chữ. Bảng kiểm từng mã Unicode giúp xác nhận bước chuẩn hóa. Với cặp nhãn có dấu khác nhau, lưu riêng mỗi nhãn và ghi vùng ảnh cụ thể để người thứ hai kiểm độc lập.",
+        "intro": "Bàn phím có thể tạo ký tự dựng sẵn hoặc chuỗi tổ hợp. Giao diện phải có chính sách Unicode rõ.",
+        "figure": "mapping",
+        "concept": "Tạo hai dạng biểu diễn tương đương của chuỗi được giao, chuẩn hóa và so với chữ thay dấu thật.",
+        "task": "Chuỗi kiểm là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Đọc bản quét → Gõ nhãn → Kiểm Unicode."
+      },
+      "preview_effective_target_slot": "Chuỗi kiểm là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Mã phát âm trong bảng chú thích",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "ngả",
+        "ngã"
+      ],
+      "target_slot": "Từ thử trong phiếu phát âm là “{target}”.",
+      "shared_concept": "Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính.",
+      "shared_exercise": "Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P149",
+      "source_family_id": "cs406-train160-v2:F149",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập.",
+      "layout": "code_flow",
+      "presentation": "prose",
+      "palette_reference": "light_paper",
+      "target_font_id": "mono",
+      "target_font_px": 20,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P022",
+          "jaccard": 0.002427
+        },
+        "roster": {
+          "pair_id": "P098",
+          "jaccard": 0.009524
+        }
+      },
+      "preview_path": "previews/P149",
+      "shared_lesson": {
+        "labels": [
+          "Chép mục",
+          "Ghi cách đọc",
+          "Lưu khóa"
+        ],
+        "table": {
+          "headers": [
+            "Trường",
+            "Dữ liệu",
+            "Mục đích"
+          ],
+          "rows": [
+            [
+              "term",
+              "Từ thử",
+              "Khóa nhập gốc"
+            ],
+            [
+              "reading",
+              "Chú thích",
+              "Cách đọc đang ghi"
+            ],
+            [
+              "source",
+              "Mã dòng",
+              "Truy lại phiếu"
+            ]
+          ]
+        },
+        "analysis": "Phiếu có trường từ viết, chú thích phát âm và vùng dùng lời đọc. Giữ nguyên chính tả của từ thử trong trường term. Đoạn mã lấy khóa NFC của trường này, còn hướng dẫn đọc nằm ở trường khác.",
+        "detail": "Khi chưa ghi được cách đọc, để trường chú thích chờ rà thay vì suy ra bằng mã ký tự. Có thể lưu nhiều ghi chú đọc đi kèm một mục nếu có nguồn cho từng ghi chú. Dùng mã dòng để phân biệt các phiếu có chung chữ đầu hoặc chung nhãn.",
+        "intro": "Phiếu dùng chuỗi người nhập chọn. Văn bản nhận được phải được lưu riêng trước mọi bước hiệu đính.",
+        "figure": "sequence",
+        "concept": "Thiết kế cặp trường chuỗi nhận được và gợi ý hiệu đính để phân biệt lỗi OCR với biên tập.",
+        "task": "Từ thử trong phiếu phát âm là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Chép mục → Ghi cách đọc → Lưu khóa.",
+        "code": "from unicodedata import normalize\ndef source_key(entry):\n    return normalize('NFC', entry['term'])\n"
+      },
+      "preview_effective_target_slot": "Từ thử trong phiếu phát âm là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Nhập nhãn mô tả hình vẽ",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "vẻ",
+        "vẽ"
+      ],
+      "target_slot": "Từ cần gán nhãn trong từ điển là “{target}”.",
+      "shared_concept": "Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ.",
+      "shared_exercise": "Ghi mã Unicode của ký tự mang dấu, kiểm một phép đối chiếu đúng từ và một phép chỉ so chữ cái gốc.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P150",
+      "source_family_id": "cs406-train160-v2:F150",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Ghi mã Unicode của ký tự mang dấu, kiểm một phép đối chiếu đúng từ và một phép chỉ so chữ cái gốc.",
+      "layout": "graph_notes",
+      "presentation": "prose",
+      "palette_reference": "dark_navy",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P040",
+          "jaccard": 0.0
+        },
+        "roster": {
+          "pair_id": "P120",
+          "jaccard": 0.009709
+        }
+      },
+      "preview_path": "previews/P150",
+      "shared_lesson": {
+        "labels": [
+          "Xem từ gốc",
+          "Chọn mục",
+          "Lưu liên kết"
+        ],
+        "table": {
+          "headers": [
+            "Trường",
+            "Ví dụ lưu",
+            "Dùng để"
+          ],
+          "rows": [
+            [
+              "Từ gốc",
+              "Chuỗi có dấu",
+              "Tra mục từ"
+            ],
+            [
+              "Cụm ví dụ",
+              "Chứa từ gốc",
+              "Xem nghĩa"
+            ],
+            [
+              "Mã minh họa",
+              "Hình hoặc phiếu",
+              "Đối chiếu"
+            ]
+          ]
+        },
+        "analysis": "Gắn nhãn minh họa với một khóa từ và một cụm ví dụ phù hợp với nghĩa. Đọc dấu từ chính mục đã chọn rồi giữ nguyên trong khóa. Kiểm ký tự ẻ và ẽ bằng ảnh phóng to khi vùng chú thích có cỡ chữ nhỏ.",
+        "detail": "Một khóa có thể liên kết nhiều hình hoặc phiếu theo từng nghĩa. Lưu mã minh họa độc lập để việc thay hình có thể truy vết được. Khi hiển thị danh sách, giữ dấu trong cả khóa lẫn cụm ví dụ để người đọc đối chiếu ngay trên cùng một hàng.",
+        "intro": "Một hệ OCR cần giữ dấu hỏi và ngã dù ngữ cảnh nhỏ không đủ để đoán từ.",
+        "figure": "mapping",
+        "concept": "Ghi mã Unicode của ký tự mang dấu, kiểm một phép đối chiếu đúng từ và một phép chỉ so chữ cái gốc.",
+        "task": "Từ cần gán nhãn trong từ điển là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Xem từ gốc → Chọn mục → Lưu liên kết."
+      },
+      "preview_effective_target_slot": "Từ cần gán nhãn trong từ điển là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Phiếu từ điển cho dạng gần âm",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "sửa",
+        "sữa"
+      ],
+      "target_slot": "Mục tra cứu là “{target}”.",
+      "shared_concept": "Tra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode.",
+      "shared_exercise": "Viết một câu mới dùng từ được giao. Lưu chuỗi nguyên và ghi từ loại sau khi tra.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P151",
+      "source_family_id": "cs406-train160-v2:F151",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Viết một câu mới dùng từ được giao. Lưu chuỗi nguyên và ghi từ loại sau khi tra.",
+      "layout": "table_flow",
+      "presentation": "prose",
+      "palette_reference": "soft_mint",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P021",
+          "jaccard": 0.005128
+        },
+        "roster": {
+          "pair_id": "P110",
+          "jaccard": 0.010526
+        }
+      },
+      "preview_path": "previews/P151",
+      "shared_lesson": {
+        "labels": [
+          "Quan sát",
+          "Chép nguyên",
+          "Tra nghĩa"
+        ],
+        "table": {
+          "headers": [
+            "Trường",
+            "Nguồn",
+            "Chức năng"
+          ],
+          "rows": [
+            [
+              "Chuỗi",
+              "Ô nhập",
+              "Giữ dấu"
+            ],
+            [
+              "Từ loại",
+              "Tra cứu",
+              "Ghi riêng"
+            ],
+            [
+              "Câu ví dụ",
+              "Tự viết",
+              "Kiểm cách dùng"
+            ]
+          ]
+        },
+        "analysis": "Tách phần chép chuỗi và phần tra nghĩa trong phiếu. Chỉ dùng ngữ cảnh tự viết sau khi đã ghi chính xác mục từ. Khi tải lại phiếu, kiểm chuỗi đã lưu, dấu hiện trên màn hình và chuỗi được dùng để tra cứu.",
+        "detail": "Tổ chức phiếu như hai lớp thông tin. Lớp quan sát lưu đúng mục từ xuất hiện trên ảnh. Lớp biên tập ghi từ loại, ngữ nghĩa và ví dụ sử dụng. Khi nhóm thống nhất một mục từ khác cho bài luyện đọc, tạo phiếu mới để giữ được đường dẫn tới lần quan sát đầu tiên. Khi chấm, kiểm hai lớp theo hai tiêu chí riêng.",
+        "intro": "Tra nghĩa theo đúng chuỗi đã ghi và tách phần từ loại khỏi mã điểm Unicode.",
+        "figure": "mapping",
+        "concept": "Viết một câu mới dùng từ được giao. Lưu chuỗi nguyên và ghi từ loại sau khi tra.",
+        "task": "Mục tra cứu là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Quan sát → Chép nguyên → Tra nghĩa."
+      },
+      "preview_effective_target_slot": "Mục tra cứu là “{target}”.",
+      "clean_source_kind": "approved_stage2_preview",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Sửa chú thích ở mép bản scan",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "bẻ",
+        "bẽ"
+      ],
+      "target_slot": "Giá trị chú thích cạnh mép là “{target}”.",
+      "shared_concept": "Mép bản scan dễ bị thiếu dấu nếu crop chọn bằng chiều cao thân chữ. Nhãn giữ đủ dấu theo ảnh.",
+      "shared_exercise": "Vẽ bbox cho thân chữ và dấu, so giao hai bbox với một khung crop dự kiến.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P152",
+      "source_family_id": "cs406-train160-v2:F152",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Vẽ bbox cho thân chữ và dấu, so giao hai bbox với một khung crop dự kiến.",
+      "layout": "code_flow",
+      "presentation": "prose",
+      "palette_reference": "light_warm",
+      "target_font_id": "mono",
+      "target_font_px": 20,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P013",
+          "jaccard": 0.002198
+        },
+        "roster": {
+          "pair_id": "P160",
+          "jaccard": 0.0
+        }
+      },
+      "preview_path": "previews/P152",
+      "shared_lesson": {
+        "labels": [
+          "Đọc mép scan",
+          "Kiểm hộp chữ",
+          "Ghi chú"
+        ],
+        "table": {
+          "headers": [
+            "Tình huống",
+            "Hộp chữ x",
+            "Khung crop x"
+          ],
+          "rows": [
+            [
+              "A",
+              "[118, 153)",
+              "[90, 160)"
+            ],
+            [
+              "B",
+              "[118, 165)",
+              "[90, 160)"
+            ],
+            [
+              "C",
+              "[90, 160)",
+              "[90, 160)"
+            ]
+          ]
+        },
+        "analysis": "Một khung crop biểu diễn bằng khoảng nửa mở. Kiểm đầu trái và đầu phải của cả hộp chữ trong ví dụ. Giữ thêm phần lề quanh chú thích khi còn vùng ảnh hợp lệ và kiểm tương tự theo chiều dọc.",
+        "detail": "Dùng mã vùng và tọa độ ảnh gốc để tìm lại chú thích. Khi một nét chạm mép, mở ảnh scan gốc để xác định chữ đã bị cắt trước hay trong quá trình trích. Nếu nguồn bị mất nét, đánh dấu cần xác nhận trong phiếu sửa.",
+        "intro": "Mép bản scan dễ bị thiếu dấu nếu crop chọn bằng chiều cao thân chữ. Nhãn giữ đủ dấu theo ảnh.",
+        "figure": "sequence",
+        "concept": "Vẽ bbox cho thân chữ và dấu, so giao hai bbox với một khung crop dự kiến.",
+        "task": "Giá trị chú thích cạnh mép là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Đọc mép scan → Kiểm hộp chữ → Ghi chú.",
+        "code": "def covers_span(left, right, x0, x1):\n    return left <= x0 and x1 <= right\n"
+      },
+      "preview_effective_target_slot": "Giá trị chú thích cạnh mép là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Đối chiếu hai số lỗi dấu",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Điều kiện là e₁ {target} e₂ = 0.",
+      "shared_concept": "Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau.",
+      "shared_exercise": "Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P153",
+      "source_family_id": "cs406-train160-v2:F153",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí.",
+      "layout": "graph_notes",
+      "presentation": "expression",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P016",
+          "jaccard": 0.004773
+        },
+        "roster": {
+          "pair_id": "P066",
+          "jaccard": 0.020619
+        }
+      },
+      "preview_path": "previews/P153",
+      "shared_lesson": {
+        "labels": [
+          "Ghép vị trí chữ",
+          "Đếm lỗi",
+          "So hai lần"
+        ],
+        "table": {
+          "headers": [
+            "Mẫu",
+            "Lần 1",
+            "Lần 2"
+          ],
+          "rows": [
+            [
+              "A",
+              "2 lỗi",
+              "2 lỗi"
+            ],
+            [
+              "B",
+              "0 lỗi",
+              "0 lỗi"
+            ],
+            [
+              "C",
+              "0 lỗi",
+              "1 lỗi"
+            ]
+          ]
+        },
+        "analysis": "Cả hai lượt dùng cùng ảnh gốc và cùng quy tắc tính lỗi dấu. Đối chiếu văn bản theo từng vị trí đã căn trước khi đếm. Thay số đếm vào biểu thức của đề và ghi kết quả cho mỗi mẫu.",
+        "detail": "Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Khi tổng hợp, báo riêng số vị trí sai chung và số lỗi chỉ xuất hiện trong một lượt để biết cần rà đoạn nào.",
+        "intro": "Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau.",
+        "figure": "mapping",
+        "concept": "Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí.",
+        "task": "Điều kiện là e₁ {target} e₂ = 0.",
+        "practice": "Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần."
+      },
+      "preview_effective_target_slot": "Điều kiện là e₁ {target} e₂ = 0.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 4,
+      "topic": "Tiếng Việt, Unicode và OCR",
+      "title": "Độ dài còn lại hai dòng OCR",
+      "kind": "op",
+      "group": "operator",
+      "subtype": "op",
+      "target_values": [
+        "-",
+        "="
+      ],
+      "target_slot": "Xét số ký tự chưa ghép a {target} b = 0.",
+      "shared_concept": "Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự.",
+      "shared_exercise": "Thử (2,2), (0,0), (2,0) rồi giải thích giữa cùng số lỗi và cả hai dòng ghép hết.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P154",
+      "source_family_id": "cs406-train160-v2:F154",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Thử (2,2), (0,0), (2,0) rồi giải thích giữa cùng số lỗi và cả hai dòng ghép hết.",
+      "layout": "table_flow",
+      "presentation": "expression",
+      "palette_reference": "soft_blue",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P005",
+          "jaccard": 0.007444
+        },
+        "roster": {
+          "pair_id": "P107",
+          "jaccard": 0.061856
+        }
+      },
+      "preview_path": "previews/P154",
+      "shared_lesson": {
+        "labels": [
+          "Chuẩn hóa dòng",
+          "Ghép ký tự",
+          "Đếm còn lại"
+        ],
+        "table": {
+          "headers": [
+            "Ca",
+            "Dòng A",
+            "Dòng B"
+          ],
+          "rows": [
+            [
+              "A",
+              "2 ký tự",
+              "2 ký tự"
+            ],
+            [
+              "B",
+              "0 ký tự",
+              "0 ký tự"
+            ],
+            [
+              "C",
+              "2 ký tự",
+              "0 ký tự"
+            ]
+          ]
+        },
+        "analysis": "Sau khi áp cùng quy tắc NFC, lấy phần chưa ghép của mỗi dòng trên một phép căn đã cố định. Đếm theo ký tự Unicode ở đây. Dùng biểu thức được giao để xét ba ca rồi ghi riêng kết luận cho ca B.",
+        "detail": "Ghi rõ cách xử lý khoảng trắng và dấu câu trước khi so sánh các bản nhập. Hai đoạn chưa ghép cùng độ dài vẫn có thể mang văn bản khác nhau. Nếu cần ôn lỗi cụ thể, lưu chuỗi còn lại và chỉ số trong mỗi dòng.",
+        "intro": "Số ký tự chưa ghép tính sau khi chuẩn hóa NFC. Không dùng số byte thay cho số ký tự.",
+        "figure": "sequence",
+        "concept": "Thử (2,2), (0,0), (2,0) rồi giải thích giữa cùng số lỗi và cả hai dòng ghép hết.",
+        "task": "Xét số ký tự chưa ghép a {target} b = 0.",
+        "practice": "Trình bày thứ tự kiểm: Chuẩn hóa dòng → Ghép ký tự → Đếm còn lại."
+      },
+      "preview_effective_target_slot": "Xét số ký tự chưa ghép a {target} b = 0.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 5,
+      "topic": "Phân tích dữ liệu ứng dụng và bảng theo dõi",
+      "title": "Danh mục nhãn cho bảng khảo sát",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "vỏ",
+        "võ"
+      ],
+      "target_slot": "Mã danh mục thử là “{target}”.",
+      "shared_concept": "Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã.",
+      "shared_exercise": "Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P155",
+      "source_family_id": "cs406-train160-v2:F155",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng.",
+      "layout": "timeline_table",
+      "presentation": "prose",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P006",
+          "jaccard": 0.0025
+        },
+        "roster": {
+          "pair_id": "P067",
+          "jaccard": 0.01
+        }
+      },
+      "preview_path": "previews/P155",
+      "shared_lesson": {
+        "labels": [
+          "Đọc danh mục",
+          "Kiểm mã",
+          "Gắn ID"
+        ],
+        "table": {
+          "headers": [
+            "Trường",
+            "Ví dụ",
+            "Cách lưu"
+          ],
+          "rows": [
+            [
+              "Mã gốc",
+              "Theo phiếu",
+              "Giữ dấu"
+            ],
+            [
+              "Phiên bản",
+              "V2",
+              "Ghi cùng bảng"
+            ],
+            [
+              "ID danh mục",
+              "Cố định",
+              "Nối dữ liệu"
+            ]
+          ]
+        },
+        "analysis": "Mỗi phiếu chọn một mã đã định nghĩa trong đúng phiên bản danh mục. Rà chính tả và dấu trong mã cùng với mô tả danh mục, rồi lưu ID ổn định đi kèm. Ví dụ thay tên hiển thị theo yêu cầu mới vẫn nối được về ID cũ.",
+        "detail": "Nếu một phiếu dùng ký hiệu chưa có trong danh mục, ghi nó vào hàng chờ rà để tìm mã trước khi tính bảng tổng hợp. Một bảng ánh xạ có thể ghi ngày hiệu lực và lý do đổi. Kiểm khả năng tra ngược từ dữ liệu đã nhập về phiếu gốc.",
+        "intro": "Tên danh mục trong phép gộp báo cáo phải giữ nguyên dấu cho tới khi ánh xạ bảng mã.",
+        "figure": "sequence",
+        "concept": "Tạo hai mã gần giống, gộp theo khóa trước và sau một ánh xạ tường minh rồi đối chiếu số dòng.",
+        "task": "Mã danh mục thử là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Đọc danh mục → Kiểm mã → Gắn ID."
+      },
+      "preview_effective_target_slot": "Mã danh mục thử là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 5,
+      "topic": "Phân tích dữ liệu ứng dụng và bảng theo dõi",
+      "title": "Mã ca phản hồi trong cột TSV",
+      "kind": "vi",
+      "group": "vi_tone",
+      "subtype": "vi",
+      "target_values": [
+        "bảo",
+        "bão"
+      ],
+      "target_slot": "Mã ca cần xuất là “{target}”.",
+      "shared_concept": "TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ.",
+      "shared_exercise": "Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã bằng so sánh chuỗi chính xác.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P156",
+      "source_family_id": "cs406-train160-v2:F156",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã bằng so sánh chuỗi chính xác.",
+      "layout": "table_workflow",
+      "presentation": "prose",
+      "palette_reference": "soft_blue",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P005",
+          "jaccard": 0.002475
+        },
+        "roster": {
+          "pair_id": "P153",
+          "jaccard": 0.010204
+        }
+      },
+      "preview_path": "previews/P156",
+      "shared_lesson": {
+        "labels": [
+          "Chuẩn bị cột",
+          "Ghi bằng tab",
+          "Đọc thử"
+        ],
+        "table": {
+          "headers": [
+            "Cột",
+            "Giá trị",
+            "Kiểm lại"
+          ],
+          "rows": [
+            [
+              "id",
+              "142",
+              "Một dòng dữ liệu"
+            ],
+            [
+              "ma_ca",
+              "Theo đề",
+              "Chuỗi UTF-8"
+            ],
+            [
+              "phien",
+              "S1",
+              "Giữ số cột"
+            ]
+          ]
+        },
+        "analysis": "Tệp TSV phân cách các trường bằng tab. Ghi một hàng rồi đọc lại bằng bộ tách dùng đúng ký tự TAB. So mã ca đọc ra với nhãn trong phiếu, giữ nguyên dấu. Kiểm số trường của hàng cùng với tiêu đề.",
+        "detail": "Nếu trường tự do có tab hoặc xuống dòng, chọn và ghi rõ một quy ước ghi và đọc tương ứng trước khi xuất. Dùng UTF-8 nhất quán ở cả hai đầu. Trong bài tập, lưu ví dụ nhỏ rồi đối chiếu lại ID, mã ca và phiên để phát hiện lệch cột.",
+        "intro": "TSV phân cột theo tab. Nhãn tiếng Việt nên giữ Unicode NFC và quy tắc escape nếu có tab nội bộ.",
+        "figure": "sequence",
+        "concept": "Xuất một phiếu ba cột, nhập lại và kiểm giá trị mã bằng so sánh chuỗi chính xác.",
+        "task": "Mã ca cần xuất là “{target}”.",
+        "practice": "Trình bày thứ tự kiểm: Chuẩn bị cột → Ghi bằng tab → Đọc thử."
+      },
+      "preview_effective_target_slot": "Mã ca cần xuất là “{target}”.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 5,
+      "topic": "Phân tích dữ liệu ứng dụng và bảng theo dõi",
+      "title": "Chi phí theo phút vận hành",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "8.9",
+        "89"
+      ],
+      "target_slot": "Mức chi phí là {target} nghìn đồng/phút.",
+      "shared_concept": "Chi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng.",
+      "shared_exercise": "Tính chi phí vận hành thiết bị trong 45 phút, rồi dựng hai hàng cùng tổng với thời lượng khác để đối chiếu chi phí mỗi phút.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P157",
+      "source_family_id": "cs406-train160-v2:F157",
+      "design_revision": "2.0-draft2",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tính chi phí vận hành thiết bị trong 45 phút, rồi dựng hai hàng cùng tổng với thời lượng khác để đối chiếu chi phí mỗi phút.",
+      "layout": "graph_table",
+      "presentation": "data_table",
+      "palette_reference": "light_warm",
+      "target_font_id": "mono",
+      "target_font_px": 20,
+      "font_file": "NotoSansMono.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P017",
+          "jaccard": 0.006682
+        },
+        "roster": {
+          "pair_id": "P049",
+          "jaccard": 0.059406
+        }
+      },
+      "preview_path": "previews/P157",
+      "shared_lesson": {
+        "labels": [
+          "Đọc đơn giá",
+          "Tính số phút",
+          "Nhân chi phí"
+        ],
+        "table": {
+          "headers": [
+            "Mục",
+            "Giá trị",
+            "Đơn vị"
+          ],
+          "rows": [
+            [
+              "Thời lượng",
+              "45",
+              "phút"
+            ],
+            [
+              "Đơn giá",
+              "Theo đề",
+              "nghìn đồng/phút"
+            ],
+            [
+              "Chi phí",
+              "Cần tính",
+              "nghìn đồng"
+            ]
+          ]
+        },
+        "analysis": "Nhân mức chi phí trong đề với thời lượng 45 phút. Báo kết quả theo nghìn đồng và đổi sang đồng khi điền bảng hóa đơn. Ghi rõ bài toán giả định đơn giá cố định cho toàn bộ khoảng vận hành.",
+        "detail": "Nếu tách khoảng vận hành thành các đoạn có đơn giá khác nhau, tính chi phí từng đoạn trước khi cộng. Dùng cùng đơn vị phút cho mọi đoạn. Bài tập mở rộng là dự trù cùng một công việc theo hai lịch chạy và kiểm phần thời gian nào đang được tính tiền.",
+        "intro": "Chi phí đơn vị nhân với thời lượng. Tổng chỉ so được khi các mục dùng chung thời lượng.",
+        "figure": "sequence",
+        "concept": "Tính chi phí vận hành thiết bị trong 45 phút, rồi dựng hai hàng cùng tổng với thời lượng khác để đối chiếu chi phí mỗi phút.",
+        "task": "Mức chi phí là {target} nghìn đồng/phút.",
+        "practice": "Trình bày thứ tự kiểm: Đọc đơn giá → Tính số phút → Nhân chi phí."
+      },
+      "preview_effective_target_slot": "Mức chi phí là {target} nghìn đồng/phút.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 5,
+      "topic": "Phân tích dữ liệu ứng dụng và bảng theo dõi",
+      "title": "Chỉ số sử dụng tài nguyên",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "9.5",
+        "95"
+      ],
+      "target_slot": "Cột tỉ lệ sử dụng ghi {target}%.",
+      "shared_concept": "Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do.",
+      "shared_exercise": "Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P158",
+      "source_family_id": "cs406-train160-v2:F158",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số.",
+      "layout": "timeline_table",
+      "presentation": "data_table",
+      "palette_reference": "dark_plum",
+      "target_font_id": "sans",
+      "target_font_px": 26,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P033",
+          "jaccard": 0.002347
+        },
+        "roster": {
+          "pair_id": "P082",
+          "jaccard": 0.009091
+        }
+      },
+      "preview_path": "previews/P158",
+      "shared_lesson": {
+        "labels": [
+          "Đọc tỷ lệ",
+          "Nhân thời lượng",
+          "Tính mức chung"
+        ],
+        "table": {
+          "headers": [
+            "Phiên",
+            "Thời lượng",
+            "Tỷ lệ"
+          ],
+          "rows": [
+            [
+              "A",
+              "1 giờ",
+              "Theo đề"
+            ],
+            [
+              "B",
+              "2 giờ",
+              "40%"
+            ],
+            [
+              "Gộp",
+              "3 giờ",
+              "Cần tính"
+            ]
+          ]
+        },
+        "analysis": "Tỷ lệ sử dụng của hai phiên cùng áp dụng cho một tài nguyên. Tính lượng giờ sử dụng tương ứng của từng phiên, rồi chia tổng số giờ dùng cho 3 giờ. Kiểm phần trăm được đổi sang hệ số trước khi nhân.",
+        "detail": "Hai phiên có thời lượng khác nhau nên phiên dài hơn có trọng số lớn hơn. Khi so giữa ngày có ít phiên và ngày có nhiều phiên, ghi rõ thời gian tài nguyên sẵn sàng để biết mẫu số. Với tài nguyên dùng song song, thống nhất cách đo công suất trước khi tổng hợp.",
+        "intro": "Mức sử dụng của mỗi hàng cần lấy mẫu trên cùng quãng thời gian hoặc dùng trọng số có lý do.",
+        "figure": "sequence",
+        "concept": "Gộp một hàng 1 giờ có tỷ lệ này và một hàng 2 giờ có 40%. So trung bình thường và có trọng số.",
+        "task": "Cột tỉ lệ sử dụng ghi {target}%.",
+        "practice": "Trình bày thứ tự kiểm: Đọc tỷ lệ → Nhân thời lượng → Tính mức chung."
+      },
+      "preview_effective_target_slot": "Cột tỉ lệ sử dụng ghi {target}%.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 5,
+      "topic": "Phân tích dữ liệu ứng dụng và bảng theo dõi",
+      "title": "Tiêu hao vật tư theo giờ",
+      "kind": "dec",
+      "group": "decimal",
+      "subtype": "dec",
+      "target_values": [
+        "2.15",
+        "215"
+      ],
+      "target_slot": "Suất tiêu hao là {target} g/h.",
+      "shared_concept": "Suất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời.",
+      "shared_exercise": "Tính tiêu hao trong 8 giờ và báo thời lượng nếu có 1 kg vật tư.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P159",
+      "source_family_id": "cs406-train160-v2:F159",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Tính tiêu hao trong 8 giờ và báo thời lượng nếu có 1 kg vật tư.",
+      "layout": "table_workflow",
+      "presentation": "data_table",
+      "palette_reference": "soft_blue",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P014",
+          "jaccard": 0.002513
+        },
+        "roster": {
+          "pair_id": "P160",
+          "jaccard": 0.0
+        }
+      },
+      "preview_path": "previews/P159",
+      "shared_lesson": {
+        "labels": [
+          "Đọc suất dùng",
+          "Nhân số giờ",
+          "Đổi đơn vị"
+        ],
+        "table": {
+          "headers": [
+            "Mục",
+            "Giá trị",
+            "Đơn vị"
+          ],
+          "rows": [
+            [
+              "Ca làm",
+              "8",
+              "giờ"
+            ],
+            [
+              "Suất dùng",
+              "Theo đề",
+              "g/h"
+            ],
+            [
+              "Tồn đầu",
+              "1",
+              "kg"
+            ]
+          ]
+        },
+        "analysis": "Nhân suất tiêu hao trong đề với 8 giờ. Đổi tồn đầu từ kg sang g trước khi so kết quả. Nếu tồn đầu thấp hơn mức dự kiến, tính số giờ vận hành có thể đáp ứng với giả định suất tiêu hao đều.",
+        "detail": "Suất dùng trung bình có thể thay đổi nếu thiết bị chuyển chế độ. Khi có nhiều chế độ trong một ca, ghi riêng thời lượng và mức tiêu hao của từng đoạn. Đối chiếu lượng xuất kho thực với ước lượng và ghi trường hợp phải cấp thêm.",
+        "intro": "Suất tiêu hao là đại lượng trên thời gian, còn số lượng ở cột khác là tồn kho tức thời.",
+        "figure": "sequence",
+        "concept": "Tính tiêu hao trong 8 giờ và báo thời lượng nếu có 1 kg vật tư.",
+        "task": "Suất tiêu hao là {target} g/h.",
+        "practice": "Trình bày thứ tự kiểm: Đọc suất dùng → Nhân số giờ → Đổi đơn vị."
+      },
+      "preview_effective_target_slot": "Suất tiêu hao là {target} g/h.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    },
+    {
+      "topic_n": 5,
+      "topic": "Phân tích dữ liệu ứng dụng và bảng theo dõi",
+      "title": "Kích hoạt kiểm kê tồn kho",
+      "kind": "gt",
+      "group": "compare",
+      "subtype": "gt_ge",
+      "target_values": [
+        ">",
+        "≥"
+      ],
+      "target_slot": "Đưa vật tư vào danh sách rà nếu số đếm tồn T {target} 50 đơn vị.",
+      "shared_concept": "Số đếm đã bỏ các đơn bị giữ cho lượt khác. Bảng so theo quy tắc này luôn dùng tồn khả dụng.",
+      "shared_exercise": "Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo biểu thức và nêu cách xử lý bản ghi trùng.",
+      "content_source": "CS406 original authoring, Stage 2 v2.0",
+      "pair_id": "P160",
+      "source_family_id": "cs406-train160-v2:F160",
+      "design_revision": "2.0-draft1",
+      "split": "train",
+      "batch": "5C",
+      "learning_objective": "Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo biểu thức và nêu cách xử lý bản ghi trùng.",
+      "layout": "table_workflow",
+      "presentation": "comparison_rule",
+      "palette_reference": "soft_blue",
+      "target_font_id": "sans",
+      "target_font_px": 32,
+      "font_file": "DejaVuSans.ttf",
+      "source_state": "authored_design",
+      "design_status": "awaiting_review",
+      "render_status": "clean_validated",
+      "near_matches": {
+        "dev40": {
+          "pair_id": "P033",
+          "jaccard": 0.004619
+        },
+        "roster": {
+          "pair_id": "P118",
+          "jaccard": 0.009009
+        }
+      },
+      "preview_path": "previews/P160",
+      "shared_lesson": {
+        "labels": [
+          "Lấy số đếm",
+          "So ngưỡng",
+          "Lập danh sách"
+        ],
+        "table": {
+          "headers": [
+            "Mã vật tư",
+            "Số đếm",
+            "Ghi chú"
+          ],
+          "rows": [
+            [
+              "A",
+              "49",
+              "Dưới biên"
+            ],
+            [
+              "B",
+              "50",
+              "Đúng biên"
+            ],
+            [
+              "C",
+              "51",
+              "Trên biên"
+            ]
+          ]
+        },
+        "analysis": "Số đếm T lấy từ một bản chụp tồn kho tại cùng thời điểm. Áp dụng quy tắc để chọn vật tư cần rà, rồi kiểm riêng mã B. Nếu trong bảng có nhiều vị trí cho một mã, thống nhất cách gộp trước khi áp dụng ngưỡng.",
+        "detail": "Ghi mã vật tư và mốc thời gian vào danh sách để có thể xác minh lại. Khi một bản ghi xuất hiện hai lần, rà ID của bản ghi cùng vị trí trước khi cộng. Tách bảng tồn kho dùng cho quyết định này khỏi các giao dịch mới phát sinh sau mốc.",
+        "intro": "Số đếm đã bỏ các đơn bị giữ cho lượt khác. Bảng so theo quy tắc này luôn dùng tồn khả dụng.",
+        "figure": "sequence",
+        "concept": "Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo biểu thức và nêu cách xử lý bản ghi trùng.",
+        "task": "Đưa vật tư vào danh sách rà nếu số đếm tồn T {target} 50 đơn vị.",
+        "practice": "Trình bày thứ tự kiểm: Lấy số đếm → So ngưỡng → Lập danh sách."
+      },
+      "preview_effective_target_slot": "Đưa vật tư vào danh sách rà nếu số đếm tồn T {target} 50 đơn vị.",
+      "clean_source_kind": "rendered_stage5c",
+      "materialization_revision": "5C-1.0"
+    }
+  ]
+}

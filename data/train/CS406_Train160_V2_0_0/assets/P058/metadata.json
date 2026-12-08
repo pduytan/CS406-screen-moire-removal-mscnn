@@ -1,0 +1,661 @@
+{
+  "pair_id": "P058",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 457,
+    "baseline_y": 330,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      460,
+      311,
+      481,
+      328
+    ],
+    [
+      460,
+      311,
+      481,
+      330
+    ]
+  ],
+  "allowed_target_bbox": [
+    460,
+    311,
+    481,
+    330
+  ],
+  "roi_bbox": [
+    450,
+    301,
+    491,
+    340
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nHạn mức kích hoạt flush\nFlush đưa dữ liệu đã đệm xuống tầng lưu trữ, còn kích thước gói ghi phải xét riêng.\nĐếm byte\nKiểm mốc\nXả đệm\nXét trạng thái 4095, 4096, 4097 byte và vẽ\nvết hàng đợi khi một gói vượt mốc.\nDữ kiện cần phân tích\nKích hoạt flush nếu số byte chờ b {target} 4096.\nMã giả dùng số byte đang chờ ngay sau khi\nđã ghi một gói. Thao tác đánh giá điều kiện\ndiễn ra trước khi xả. Nếu điều kiện thỏa, ghi\nsự kiện flush rồi áp dụng chính sách sao lưu\nbộ đệm của hệ thống đang mô phỏng.\nTrạng thái\nByte chờ\nGhi chú\nA\n4095\nTrước mốc\nB\n4096\nĐúng mốc\nC\n4097\nSau mốc\nTrình bày thứ tự kiểm: Đếm byte → Kiểm mốc →\nXả đệm.\nGiữ nguyên khối lượng và thứ tự các gói khi so hai\nquy tắc. Dùng một chuỗi đưa bộ đệm từ 4095 lên\n4096 rồi lên 4097 nếu chưa xả. Vẽ trạng thái sau\nmỗi bước để thấy lựa chọn ở đúng mốc có thể\nthay đổi thời điểm flush.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        942,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        193,
+        576,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        33,
+        270,
+        562,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        357,
+        579,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        296,
+        1211,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        615,
+        374,
+        1241,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Hạn mức kích hoạt flush",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        42,
+        445,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Flush đưa dữ liệu đã đệm xuống tầng lưu trữ, còn kích thước gói ghi phải xét riêng.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        84,
+        942,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đếm byte",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        134,
+        124,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm mốc",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        134,
+        322,
+        149
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xả đệm",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        429,
+        135,
+        496,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Xét trạng thái 4095, 4096, 4097 byte và vẽ",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        31,
+        193,
+        576,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "vết hàng đợi khi một gói vượt mốc.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        31,
+        223,
+        467,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Kích hoạt flush nếu số byte chờ b ",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        33,
+        310,
+        448,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 4096.",
+      "x": 484,
+      "baseline_y": 330,
+      "bbox": [
+        493,
+        312,
+        562,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Mã giả dùng số byte đang chờ ngay sau khi",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        33,
+        357,
+        575,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "đã ghi một gói. Thao tác đánh giá điều kiện",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        32,
+        387,
+        573,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "diễn ra trước khi xả. Nếu điều kiện thỏa, ghi",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        32,
+        415,
+        579,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "sự kiện flush rồi áp dụng chính sách sao lưu",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        32,
+        447,
+        579,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bộ đệm của hệ thống đang mô phỏng.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        33,
+        477,
+        509,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trạng thái",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        620,
+        134,
+        722,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Byte chờ",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        908,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1037,
+        134,
+        1112,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        621,
+        173,
+        635,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4095",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        819,
+        173,
+        869,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trước mốc",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1035,
+        171,
+        1139,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        622,
+        211,
+        634,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4096",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        819,
+        211,
+        870,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đúng mốc",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1036,
+        209,
+        1138,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        622,
+        249,
+        634,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "4097",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        819,
+        249,
+        870,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sau mốc",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1037,
+        247,
+        1121,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đếm byte → Kiểm mốc →",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        614,
+        296,
+        1211,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Xả đệm.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        615,
+        327,
+        716,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giữ nguyên khối lượng và thứ tự các gói khi so hai",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        616,
+        374,
+        1241,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quy tắc. Dùng một chuỗi đưa bộ đệm từ 4095 lên",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        616,
+        402,
+        1232,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "4096 rồi lên 4097 nếu chưa xả. Vẽ trạng thái sau",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        434,
+        1228,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "mỗi bước để thấy lựa chọn ở đúng mốc có thể",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        462,
+        1191,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "thay đổi thời điểm flush.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        615,
+        493,
+        918,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5144422743055556,
+    "coverage_70_80": false,
+    "M_pixels": 240,
+    "R_pixels": 1599,
+    "visible_word_count": 200,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      385,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đếm byte",
+      "Kiểm mốc",
+      "Xả đệm"
+    ],
+    "table": {
+      "headers": [
+        "Trạng thái",
+        "Byte chờ",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "A",
+          "4095",
+          "Trước mốc"
+        ],
+        [
+          "B",
+          "4096",
+          "Đúng mốc"
+        ],
+        [
+          "C",
+          "4097",
+          "Sau mốc"
+        ]
+      ]
+    },
+    "analysis": "Mã giả dùng số byte đang chờ ngay sau khi đã ghi một gói. Thao tác đánh giá điều kiện diễn ra trước khi xả. Nếu điều kiện thỏa, ghi sự kiện flush rồi áp dụng chính sách sao lưu bộ đệm của hệ thống đang mô phỏng.",
+    "detail": "Giữ nguyên khối lượng và thứ tự các gói khi so hai quy tắc. Dùng một chuỗi đưa bộ đệm từ 4095 lên 4096 rồi lên 4097 nếu chưa xả. Vẽ trạng thái sau mỗi bước để thấy lựa chọn ở đúng mốc có thể thay đổi thời điểm flush.",
+    "intro": "Flush đưa dữ liệu đã đệm xuống tầng lưu trữ, còn kích thước gói ghi phải xét riêng.",
+    "figure": "mapping",
+    "concept": "Xét trạng thái 4095, 4096, 4097 byte và vẽ vết hàng đợi khi một gói vượt mốc.",
+    "task": "Kích hoạt flush nếu số byte chờ b {target} 4096.",
+    "practice": "Trình bày thứ tự kiểm: Đếm byte → Kiểm mốc → Xả đệm."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "2843b37d50ed4d8f23694ed397eeecab2dda17656b951f385e779efa4e90a6b3",
+    "v1.png": "56136c37b53fbba76f974a9fa8095cc4504e070bd82e5789511d801fc44897cd",
+    "R.png": "424b75261f4184aa1e715e4d3b68642a8190ebcb6a34d617df5ad108265fdcd6",
+    "M.png": "fc2d74a28634d4ac0b4fc68c2b26cecae358dd648c103b042bdde68a35669a93",
+    "common_canvas.png": "983b6ed13f01479165b77954dac672bd650babc69522c9c7ef6d887f719313cf",
+    "target_alpha_v0.png": "912f3c7b19f200f4574a2cefea8ddd897b5d6f0451e8cb5d9d3dd85937c79238",
+    "target_alpha_v1.png": "2b28a1edd47ec45c568c867303474fbeb89a3bb89b070889fa92f415c9b2992d",
+    "transcript_v0.txt": "8547bca46ff7090d156baf8ee5b7bba276c9ab95626cb6840ae806000399211f",
+    "transcript_v1.txt": "a97e35aa4a1ce45e932c0e317fdcd92e1894bfa8747d0dd78204740886967a00"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F058",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    278,
+    128,
+    662,
+    512
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

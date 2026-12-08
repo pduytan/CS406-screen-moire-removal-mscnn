@@ -1,0 +1,423 @@
+{
+  "design": {
+    "pair_id": "VAL-036",
+    "reservation_id": "VAL-036",
+    "source_family_id": "cs406-val40-v1:F036",
+    "source_content_id": "cs406-val40-v1:C036",
+    "split": "val",
+    "capture_batch": "B02",
+    "group": "operator",
+    "subtype": null,
+    "title": "So số trang của hai bản tài liệu sau ghép",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang nào được đưa vào.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "target_slot": "Hãy diễn giải N_A {target} N_B.",
+    "presentation": "prose_slide",
+    "palette": "soft_blue",
+    "font_id": "sans",
+    "font_px": 26,
+    "revision": 1,
+    "source_line": 36,
+    "content": {
+      "intro": "Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục.",
+      "task": "Hãy diễn giải N_A {target} N_B.",
+      "analysis": "Tính hoặc kiểm quan hệ theo đúng ký hiệu. Ghi rằng hai tập cùng số trang vẫn có thể khác ở trang nào được đưa vào.",
+      "detail": "Nếu có trang rời ở cuối, rà dãy số trang và mục lục trước khi đổi tên tập.",
+      "data": [
+        [
+          "T01",
+          "34 trang",
+          "34 trang"
+        ],
+        [
+          "T02",
+          "31 trang",
+          "33 trang"
+        ],
+        [
+          "T03",
+          "45 trang",
+          "42 trang"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      678,
+      32,
+      1062,
+      416
+    ],
+    "roi_bbox": [
+      851,
+      211,
+      890,
+      238
+    ],
+    "roi_xyxy_in_crop": [
+      173,
+      179,
+      212,
+      206
+    ],
+    "coverage": 0.3935047743055556,
+    "target_anchor": {
+      "x": 860,
+      "baseline_y": 233,
+      "align": "left"
+    },
+    "position": "phải trên",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nSo số trang của hai bản tài liệu sau ghép\nHai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nT01\n34 trang\n34 trang\nT02\n31 trang\n33 trang\nT03\n45 trang\n42 trang\nDữ kiện của bài\nHãy diễn giải N_A {target} N_B.\nViệc cần làm\nTính hoặc kiểm quan hệ theo đúng ký hiệu.\nGhi rằng hai tập cùng số trang vẫn có thể\nkhác ở trang nào được đưa vào.\nĐối chiếu phép đo hoặc bản ghi\nNếu có trang rời ở cuối, rà dãy số trang và mục lục trước khi đổi tên tập.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      678,
+      32,
+      1062,
+      416
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So số trang của hai bản tài liệu sau ghép",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        64,
+        699,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Hai lần đóng tập dùng chung bảng mục lục. Số trang lấy từ trang cuối đã in, với cả phụ lục.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1144,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T01",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        50,
+        249,
+        87,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "34 trang",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        249,
+        319,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "34 trang",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        420,
+        249,
+        503,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T02",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        50,
+        287,
+        87,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "31 trang",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        319,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "33 trang",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        287,
+        503,
+        306
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "T03",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        50,
+        325,
+        88,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "45 trang",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        235,
+        325,
+        319,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "42 trang",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        419,
+        325,
+        503,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        633,
+        179,
+        801,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hãy diễn giải N_A ",
+      "x": 631,
+      "baseline_y": 233,
+      "bbox": [
+        633,
+        211,
+        852,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " N_B.",
+      "x": 882,
+      "baseline_y": 233,
+      "bbox": [
+        892,
+        215,
+        945,
+        239
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hoặc kiểm quan hệ theo đúng ký hiệu.",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        630,
+        308,
+        1187,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ghi rằng hai tập cùng số trang vẫn có thể",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        632,
+        342,
+        1170,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khác ở trang nào được đưa vào.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        633,
+        379,
+        1039,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 452,
+      "bbox": [
+        45,
+        433,
+        392,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Nếu có trang rời ở cuối, rà dãy số trang và mục lục trước khi đổi tên tập.",
+      "x": 45,
+      "baseline_y": 487,
+      "bbox": [
+        47,
+        466,
+        949,
+        492
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

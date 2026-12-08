@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Thời lượng giữ mẫu là {target} phút.",
+    "target_values": [
+      "6.75",
+      "675"
+    ],
+    "learning_goal": "Đổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 8,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "46b0cf3a4b07f386162ad77d34bcee4d6d854ea1257143a38d395ea6d3cbd457"
+    },
+    "content": {
+      "intro": "Mẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu theo phút.",
+      "task": "note = \"Thời lượng giữ mẫu là {target} phút.\"",
+      "analysis": "Đổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm.",
+      "data": [
+        [
+          "S1",
+          "Phút 42",
+          "Mẫu giấy"
+        ],
+        [
+          "S2",
+          "Phút 42",
+          "Mẫu vải"
+        ],
+        [
+          "C1",
+          "Phút 42",
+          "Đối chứng"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-045",
+    "reservation_id": "TEST-045",
+    "source_line": 45,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F045",
+    "source_content_id": "cs406-test100-v1:C045",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "note = \"Thời lượng giữ mẫu là {target} phút.\"",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "trái trên",
+    "layout": "code_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+      "Mẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu theo phút.",
+      "note = \"Thời lượng giữ mẫu là {target} phút.\"",
+      "Đổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm.",
+      "S1, Phút 42, Mẫu giấy",
+      "S2, Phút 42, Mẫu vải",
+      "C1, Phút 42, Đối chứng"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy\nMẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu theo phút.\nnote = \"Thời lượng giữ mẫu là 6.75 phút.\"\nĐổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm.\nS1, Phút 42, Mẫu giấy\nS2, Phút 42, Mẫu vải\nC1, Phút 42, Đối chứng",
+      "v1": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy\nMẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu theo phút.\nnote = \"Thời lượng giữ mẫu là 675 phút.\"\nĐổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm.\nS1, Phút 42, Mẫu giấy\nS2, Phút 42, Mẫu vải\nC1, Phút 42, Đối chứng"
+    },
+    "source_review": {
+      "pair_id": "TEST-045",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn thời điểm lấy mẫu sau khi cân bằng buồng ẩm. Đã đối chiếu với P117 (Thời gian sử dụng khoang đệm), VAL-017 (Chu kỳ bánh quay chụp stroboscope), TEST-057 (Khoảng thời gian nghỉ để thủy ngân ổn định).",
+      "nearest": {
+        "train": {
+          "pair_id": "P117",
+          "score": 0.027891,
+          "title": "Thời gian sử dụng khoang đệm",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thời gian sử dụng khoang đệm Giá trị thập phân phút có phần lẻ tính theo 60 giây. Đọc nó thành giờ:phút thay đổi ý nghĩa. Đọc phút Đổi sang giây Tách hiển thị Đổi sang giây rồi trình bày lại dưới dạng phút và giây. Ghi rõ cột đầu vào đã dùng đơn vị nào. Dữ kiện cần phân tích Thời gian ghi trong bảng là {target} phút. Nhân toàn bộ số phút thập phân với 60 để lấy số giây. Khi cần trình bà"
+        },
+        "val": {
+          "pair_id": "VAL-017",
+          "score": 0.034046,
+          "title": "Chu kỳ bánh quay chụp stroboscope",
+          "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+        },
+        "test": {
+          "pair_id": "TEST-057",
+          "score": 0.032872,
+          "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+          "text_preview": "Khoảng thời gian nghỉ để thủy ngân ổn định Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp. Đưa bản ghi vào lô nhanh nếu t {target} 10 phút. So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định. A, 9 phút, Bể trái B, 10 phút, Bể giữa C, 11 phút, Bể phải"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P117",
+            "score": 0.027891,
+            "title": "Thời gian sử dụng khoang đệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thời gian sử dụng khoang đệm Giá trị thập phân phút có phần lẻ tính theo 60 giây. Đọc nó thành giờ:phút thay đổi ý nghĩa. Đọc phút Đổi sang giây Tách hiển thị Đổi sang giây rồi trình bày lại dưới dạng phút và giây. Ghi rõ cột đầu vào đã dùng đơn vị nào. Dữ kiện cần phân tích Thời gian ghi trong bảng là {target} phút. Nhân toàn bộ số phút thập phân với 60 để lấy số giây. Khi cần trình bà"
+          },
+          {
+            "pair_id": "P132",
+            "score": 0.027746,
+            "title": "Thời gian chờ trong phân phối thực nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thời gian chờ trong phân phối thực nghiệm Mỗi bản ghi chứa thời gian chờ đã đo, có nhiều bản ghi cùng một giá trị sau khi làm tròn. Xếp thời gian Giữ số lần lặp Tính tỷ lệ Dùng mẫu 5, 6, 6, 7, 9 để tính tần suất sự kiện. Nêu ảnh hưởng của làm tròn tại biên. Trình bày thứ tự kiểm: Xếp thời gian → Giữ số lần lặp → Tính tỷ lệ. Tỷ lệ thực nghiệm bằng số quan sát thỏa điều kiện chia cho năm."
+          },
+          {
+            "pair_id": "P137",
+            "score": 0.027663,
+            "title": "Đánh giá tuổi bản chụp dữ liệu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đánh giá tuổi bản chụp dữ liệu Snapshot có thời điểm tạo và TTL riêng. Tuổi phải dùng cùng đơn vị với mốc so sánh. Đọc mốc lưu Tính tuổi Rà hạn Dữ kiện cần phân tích Cho dùng snapshot khi tuổi a {target} 30 phút. Tuổi được tính từ lúc ghi xong snapshot đến lúc cần đọc. Chuyển cả hai thời điểm sang cùng thang và dùng số phút chưa làm tròn khi so với biên. Nếu tuổi âm, làm rõ mốc thời gia"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-017",
+            "score": 0.034046,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.03178,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          },
+          {
+            "pair_id": "VAL-007",
+            "score": 0.029013,
+            "title": "Tem đựng linh kiện thử truyền nhiệt",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Tem đựng linh kiện thử truyền nhiệt Ba miếng vật liệu được đặt lên cùng bàn nhiệt và nhận nhãn văn bản để đối chiếu ảnh. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H1 Nhôm 20 giây H2 Gốm 20 giây H3 Gỗ 20 giây Việc cần làm Mã hộp đi cùng bảng thời gian đo và dải nhiệt. Đọc nhãn từ ảnh trước khi xếp kết quả vào bảng. Ô cần đọc Nhãn của hộp thứ hai là “{target}”. Đối chiếu phép đo hoặc bản ghi Ha"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-057",
+            "score": 0.032872,
+            "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+            "text_preview": "Khoảng thời gian nghỉ để thủy ngân ổn định Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp. Đưa bản ghi vào lô nhanh nếu t {target} 10 phút. So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định. A, 9 phút, Bể trái B, 10 phút, Bể giữa C, 11 phút, Bể phải"
+          },
+          {
+            "pair_id": "TEST-046",
+            "score": 0.028344,
+            "title": "Năng lượng cung cấp cho ca thử chống ẩm",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Năng lượng cung cấp cho ca thử chống ẩm Một thiết bị nhỏ ghi năng lượng điện dùng trong một ca 8 giờ. Sổ phân biệt năng lượng và công suất trung bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca chính 8 h Theo đề Ca ngắn 2 h So quy đổi Ca nghỉ 0 h Đo nền Đọc các mốc trong bảng Ca chính Ca ngắn Ca nghỉ Việc cần làm Tính công suất trung bình rồi biểu diễn Wh theo joule. Tính thí nghiệm qua hai"
+          },
+          {
+            "pair_id": "TEST-020",
+            "score": 0.028054,
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "text_preview": "Tên trường tùy chọn xuất phụ đề Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8. option = \"{target}\" Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất. D15, 00:04, 00:06 D21, 00:10, 00:12 D34, 00:21, Thiếu mốc"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 8,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "46b0cf3a4b07f386162ad77d34bcee4d6d854ea1257143a38d395ea6d3cbd457"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      214,
+      67,
+      598,
+      451
+    ],
+    "roi_bbox": [
+      366,
+      240,
+      447,
+      278
+    ],
+    "roi_xyxy_in_crop": [
+      152,
+      173,
+      233,
+      211
+    ],
+    "coverage": 0.3952734375,
+    "target_anchor": {
+      "x": 375,
+      "baseline_y": 268,
+      "align": "left"
+    },
+    "inputs_sha256": "46b0cf3a4b07f386162ad77d34bcee4d6d854ea1257143a38d395ea6d3cbd457"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nThời lượng cân bằng buồng ẩm mẫu hộp giấy\nMẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu\ntheo phút.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nS1\nPhút 42\nMẫu giấy\nS2\nPhút 42\nMẫu vải\nC1\nPhút 42\nĐối chứng\nĐoạn cấu hình\nnote = \"Thời lượng giữ mẫu là {target} phút.\"\nViệc cần làm\nĐổi thời lượng sang giây. Tính thời điểm\ndỡ nếu tất cả bắt đầu ở phút 42 của đồng\nhồ thực nghiệm.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      214,
+      67,
+      598,
+      451
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        42,
+        62,
+        768,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Mẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1186,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "theo phút.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        43,
+        144,
+        165,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "S1",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        661,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phút 42",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        280,
+        899,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu giấy",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        279,
+        1118,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "S2",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        661,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phút 42",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        318,
+        899,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mẫu vải",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        318,
+        1103,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C1",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        662,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phút 42",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        356,
+        899,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đối chứng",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1027,
+        355,
+        1128,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        45,
+        210,
+        202,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "note = \"Thời lượng giữ mẫu là ",
+      "x": 45,
+      "baseline_y": 268,
+      "bbox": [
+        46,
+        250,
+        363,
+        272
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " phút.\"",
+      "x": 439,
+      "baseline_y": 268,
+      "bbox": [
+        451,
+        254,
+        513,
+        272
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 318,
+      "bbox": [
+        45,
+        299,
+        184,
+        323
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đổi thời lượng sang giây. Tính thời điểm",
+      "x": 45,
+      "baseline_y": 354,
+      "bbox": [
+        45,
+        332,
+        559,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "dỡ nếu tất cả bắt đầu ở phút 42 của đồng",
+      "x": 45,
+      "baseline_y": 389,
+      "bbox": [
+        46,
+        366,
+        583,
+        394
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hồ thực nghiệm.",
+      "x": 45,
+      "baseline_y": 424,
+      "bbox": [
+        47,
+        403,
+        252,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

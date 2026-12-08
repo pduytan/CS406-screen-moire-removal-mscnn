@@ -1,0 +1,28 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Rà số cửa sổ đang mở khi đổi bàn làm việc
+Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã
+ghi.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+C1
+8 cửa sổ
+Bàn X
+C2
+9 cửa sổ
+Bàn Y
+C3
+10 cửa sổ
+Bàn Z
+Việc cần làm
+Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10.
+Danh sách không tính cửa sổ đã đóng trong
+cùng cấu hình. Chỉ đếm những cửa sổ đang
+mở tại lúc thử đổi bàn. Cùng danh sách cửa
+sổ được dùng nếu đối chiếu biểu thức ở biên.
+Đoạn cấu hình
+rule = "windows < 9"
+Đối chiếu phép đo hoặc bản ghi
+Mẫu kiểm ghi mã bàn và danh sách cửa sổ. Giá trị điều kiện trong biến rule dùng cho bài đọc
+và chưa điều khiển bàn thật.

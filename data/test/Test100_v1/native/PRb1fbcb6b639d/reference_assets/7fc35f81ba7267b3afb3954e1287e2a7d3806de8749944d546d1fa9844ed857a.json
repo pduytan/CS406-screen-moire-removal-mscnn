@@ -1,0 +1,557 @@
+{
+  "design": {
+    "title": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn",
+    "topic": "Tiếng Việt, tài liệu số và OCR",
+    "topic_key": "V",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Đọc biểu thức H_trước {target} H_sau.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính số sơ đồ chênh lệch hoặc kiểm số lượng bằng nhau. Đối chiếu mã khu vực để phân biệt ảnh được thay với mục mới có sơ đồ.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 25,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+      "line_sha256": "c0047327914a3edb88dad2e920d39d7b132e6f4c578ac00c7c6bdee48f27e7ac"
+    },
+    "content": {
+      "intro": "Một sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng khu vực, kể cả mục dùng cùng một ảnh.",
+      "task": "Đọc biểu thức H_trước {target} H_sau.",
+      "analysis": "Tính số sơ đồ chênh lệch hoặc kiểm số lượng bằng nhau. Đối chiếu mã khu vực để phân biệt ảnh được thay với mục mới có sơ đồ.",
+      "data": [
+        [
+          "Tiền sảnh",
+          "8 mục",
+          "10 mục"
+        ],
+        [
+          "Thang máy",
+          "11 mục",
+          "11 mục"
+        ],
+        [
+          "Lối sau",
+          "14 mục",
+          "13 mục"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-086",
+    "reservation_id": "TEST-086",
+    "source_line": 86,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F086",
+    "source_content_id": "cs406-test100-v1:C086",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Đọc biểu thức H_trước {target} H_sau.",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "phải dưới",
+    "layout": "table_two_columns_2",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn",
+      "Một sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng khu vực, kể cả mục dùng cùng một ảnh.",
+      "Đọc biểu thức H_trước {target} H_sau.",
+      "Tính số sơ đồ chênh lệch hoặc kiểm số lượng bằng nhau. Đối chiếu mã khu vực để phân biệt ảnh được thay với mục mới có sơ đồ.",
+      "Tiền sảnh, 8 mục, 10 mục",
+      "Thang máy, 11 mục, 11 mục",
+      "Lối sau, 14 mục, 13 mục"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn\nMột sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng khu vực, kể cả mục dùng cùng một ảnh.\nĐọc biểu thức H_trước - H_sau.\nTính số sơ đồ chênh lệch hoặc kiểm số lượng bằng nhau. Đối chiếu mã khu vực để phân biệt ảnh được thay với mục mới có sơ đồ.\nTiền sảnh, 8 mục, 10 mục\nThang máy, 11 mục, 11 mục\nLối sau, 14 mục, 13 mục",
+      "v1": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn\nMột sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng khu vực, kể cả mục dùng cùng một ảnh.\nĐọc biểu thức H_trước = H_sau.\nTính số sơ đồ chênh lệch hoặc kiểm số lượng bằng nhau. Đối chiếu mã khu vực để phân biệt ảnh được thay với mục mới có sơ đồ.\nTiền sảnh, 8 mục, 10 mục\nThang máy, 11 mục, 11 mục\nLối sau, 14 mục, 13 mục"
+    },
+    "source_review": {
+      "pair_id": "TEST-086",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để so số mục kèm sơ đồ khi chuyển sổ chỉ đường sang bản in nổi. Đã đối chiếu với P147 (Đối chiếu hai dòng điện nhánh), VAL-032 (Ô đối chiếu hai tổng số vé vào cửa), TEST-100 (Đối chiếu số đoạn có chuyển giọng trong bản đọc). Đã thay bài so lỗi từ ghép ở hai cột sau khi đọc P153. Bản hiện tại kiểm số mục có sơ đồ giữa hai bản chỉ dẫn qua mã khu vực.",
+      "nearest": {
+        "train": {
+          "pair_id": "P147",
+          "score": 0.044191,
+          "title": "Đối chiếu hai dòng điện nhánh",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai dòng điện nhánh Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước. e₁ e₂ x y Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng. Quy ước mũi tên trước khi đọc dòng. Số âm biểu diễn chiều ngược mũi tên. Hai dòng của mỗi ca đo tại cùng thời điểm. Thay giá trị vào biểu thức được giao rồi ghi"
+        },
+        "val": {
+          "pair_id": "VAL-032",
+          "score": 0.034949,
+          "title": "Ô đối chiếu hai tổng số vé vào cửa",
+          "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+        },
+        "test": {
+          "pair_id": "TEST-100",
+          "score": 0.035932,
+          "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+          "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P147",
+            "score": 0.044191,
+            "title": "Đối chiếu hai dòng điện nhánh",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai dòng điện nhánh Dòng trong hai nhánh có thể bằng nhau kể cả cùng khác không. Trị số âm chỉ chiều ngược quy ước. e₁ e₂ x y Dùng (−2,−2), (0,0), (2,0) mA. Chỉ ra mức nào liên quan tới việc cả hai nhánh không có dòng. Quy ước mũi tên trước khi đọc dòng. Số âm biểu diễn chiều ngược mũi tên. Hai dòng của mỗi ca đo tại cùng thời điểm. Thay giá trị vào biểu thức được giao rồi ghi"
+          },
+          {
+            "pair_id": "P140",
+            "score": 0.041117,
+            "title": "Đối chiếu vị trí hai con trỏ",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu vị trí hai con trỏ Hai con trỏ dùng cùng hệ chỉ số. Chỉ số bằng nhau ở giữa buffer không đồng nghĩa cả hai ở đầu. Đọc hai vị trí So quan hệ Kiểm cờ đệm Thử i,j bằng 4,4 và 0,0 rồi kiểm một trường hợp vị trí khác nhau. Trình bày thứ tự kiểm: Đọc hai vị trí → So quan hệ → Kiểm cờ đệm. Với bộ đệm vòng, riêng việc hai vị trí trùng nhau có thể gặp ở cả trạng thái đầy và rỗng. Dùng "
+          },
+          {
+            "pair_id": "P153",
+            "score": 0.036839,
+            "title": "Đối chiếu hai số lỗi dấu",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Đối chiếu hai số lỗi dấu Hai bộ nhận dạng có thể có cùng số lỗi nhưng sai ở hai vị trí khác nhau. Ghép vị trí chữ Đếm lỗi So hai lần Tạo bảng ba trường hợp e₁,e₂, kiểm giá trị và chỉ ra cách đối chiếu lỗi theo vị trí. Trình bày thứ tự kiểm: Ghép vị trí chữ → Đếm lỗi → So hai lần. Giữ thêm danh sách vị trí lỗi bên cạnh số đếm. Hai lượt có thể sai tại chỗ khác nhau dù số lỗi bằng nhau. Kh"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-032",
+            "score": 0.034949,
+            "title": "Ô đối chiếu hai tổng số vé vào cửa",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Ô đối chiếu hai tổng số vé vào cửa Mỗi vé được quy về một loại vé vào cửa. Bảng giữ tổng của hai nhân viên đếm độc lập. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 48 vé 51 vé B 50 vé 50 vé C 43 vé 43 vé Ô cần đọc n_A {target} n_B Việc cần làm Đọc dòng trong ô đối chiếu và tính theo dạng được giao. Nếu là phép trừ, ghi dấu của kết quả sau khi thay số. Đối chiếu phép đo hoặc bản ghi Nếu tổ"
+          },
+          {
+            "pair_id": "VAL-039",
+            "score": 0.030389,
+            "title": "Biểu thức đối chiếu hai mức nước mưa theo ngày",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Biểu thức đối chiếu hai mức nước mưa theo ngày Hai bình hứng đặt cùng diện tích miệng. Tính độ cao mực nước từ cùng mốc đáy của bình. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Thứ hai 12 mm 10 mm Thứ tư 0 mm 0 mm Thứ sáu 8 mm 11 mm Đọc các mốc trong bảng Thứ hai Thứ tư Thứ sáu Việc cần làm Dùng công thức hoặc quan hệ đúng theo ký hiệu rồi giải thích giá trị ở ba ngày. Ghi đơn vị milimét khi báo chênh"
+          },
+          {
+            "pair_id": "VAL-038",
+            "score": 0.027511,
+            "title": "Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng đối chiếu hai tổng điểm tuyển chọn nội bộ Hai phiếu được chấm độc lập bằng cùng thang điểm. Bảng giữ hai tổng để rà khác biệt trước khi đối chiếu từng tiêu chí. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 31 điểm 28 điểm B 30 điểm 30 điểm C 27 điểm 29 điểm Việc cần làm Áp dụng cách hiểu của ký hiệu vào ba dòng. Tiếp theo chọn một dòng để giải thích việc hai tổng giống nhau vẫn có thể"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-100",
+            "score": 0.035932,
+            "title": "Đối chiếu số đoạn có chuyển giọng trong bản đọc",
+            "text_preview": "Đối chiếu số đoạn có chuyển giọng trong bản đọc Hai bản thu chứa các đoạn có chuyển giọng được đánh dấu thủ công. Cùng định nghĩa dấu mốc giọng cho cả hai. Dòng cần đọc là d_A {target} d_B. Giải biểu thức theo ký hiệu. Khi hai tổng trùng, ghi chỉ số đoạn khác nhau về thời điểm đổi giọng. A, 5 đoạn, 4 đoạn B, 7 đoạn, 7 đoạn C, 8 đoạn, 9 đoạn"
+          },
+          {
+            "pair_id": "TEST-034",
+            "score": 0.032816,
+            "title": "Kích cỡ mẫu hình dấu kiểm trong bản chú thích",
+            "text_preview": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR Kích cỡ mẫu hình dấu kiểm trong bản chú thích Bản chú thích dùng một dấu kiểm riêng cho mỗi mục. Nền in khổ lớn để có thể xem cả ký hiệu và chú giải ở tỉ lệ khác. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Trang 42 cm Khổ lớn Khung 24 cm Minh họa Dấu Theo đề Ghi chú Đọc các mốc trong bảng Trang Khung Dấu Việc cần làm Quy đổi ra cm. Tính tỷ lệ so với chiều cao trang 42 cm và kiểm ký hiệu vẫn nằ"
+          },
+          {
+            "pair_id": "TEST-076",
+            "score": 0.031971,
+            "title": "So góc mở hai thước trong bản ghi sai lệch cơ",
+            "text_preview": "So góc mở hai thước trong bản ghi sai lệch cơ Hai thước đĩa được đặt cùng vạch gốc trước phép đọc. Góc trong bảng dùng độ theo hướng thuận. Đọc α_A {target} α_B. Tính hoặc đối chiếu cho ba mốc. Khi đổi sang radian dùng cùng hệ số trước và sau phép so. A, 18°, 19° B, 24°, 24° C, 35°, 33°"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "op.txt",
+        "line": 25,
+        "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c",
+        "line_sha256": "c0047327914a3edb88dad2e920d39d7b132e6f4c578ac00c7c6bdee48f27e7ac"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      779,
+      256,
+      1163,
+      640
+    ],
+    "roi_bbox": [
+      955,
+      435,
+      988,
+      462
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      179,
+      209,
+      206
+    ],
+    "coverage": 0.41144639756944446,
+    "target_anchor": {
+      "x": 964,
+      "baseline_y": 458,
+      "align": "left"
+    },
+    "inputs_sha256": "c0047327914a3edb88dad2e920d39d7b132e6f4c578ac00c7c6bdee48f27e7ac"
+  },
+  "transcript_template": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR\nĐối chiếu số mục kèm hình trong hai sổ hướng dẫn\nMột sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng\nkhu vực, kể cả mục dùng cùng một ảnh.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nTiền sảnh\n8 mục\n10 mục\nThang máy\n11 mục\n11 mục\nLối sau\n14 mục\n13 mục\nViệc cần làm\nTính số sơ đồ chênh lệch hoặc kiểm số\nlượng bằng nhau. Đối chiếu mã khu vực\nđể phân biệt ảnh được thay với mục mới\ncó sơ đồ.\nÔ cần đọc\nĐọc biểu thức H_trước {target} H_sau.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      779,
+      256,
+      1163,
+      640
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT, TÀI LIỆU SỐ VÀ OCR",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        333,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu số mục kèm hình trong hai sổ hướng dẫn",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        43,
+        63,
+        859,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Một sổ chỉ đường được chuyển sang bản in nổi. Mục nào có sơ đồ ở mỗi bản được đếm theo từng",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1212,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "khu vực, kể cả mục dùng cùng một ảnh.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        141,
+        525,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tiền sảnh",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        50,
+        279,
+        146,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 mục",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        298,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 mục",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        443,
+        281,
+        515,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thang máy",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        50,
+        318,
+        163,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11 mục",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        239,
+        319,
+        311,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11 mục",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        443,
+        319,
+        515,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Lối sau",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        355,
+        119,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "14 mục",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        239,
+        357,
+        311,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "13 mục",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        443,
+        357,
+        515,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính số sơ đồ chênh lệch hoặc kiểm số",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        676,
+        235,
+        1175,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lượng bằng nhau. Đối chiếu mã khu vực",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        679,
+        269,
+        1187,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "để phân biệt ảnh được thay với mục mới",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        678,
+        305,
+        1196,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "có sơ đồ.",
+      "x": 677,
+      "baseline_y": 362,
+      "bbox": [
+        678,
+        341,
+        792,
+        362
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 677,
+      "baseline_y": 422,
+      "bbox": [
+        678,
+        401,
+        785,
+        427
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc biểu thức H_trước ",
+      "x": 677,
+      "baseline_y": 458,
+      "bbox": [
+        677,
+        437,
+        955,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " H_sau.",
+      "x": 980,
+      "baseline_y": 458,
+      "bbox": [
+        990,
+        440,
+        1070,
+        464
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

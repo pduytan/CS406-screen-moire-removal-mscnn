@@ -1,0 +1,52 @@
+XỬ LÝ ẢNH · PHÂN NGƯỠNG MỨC XÁM
+Ngưỡng hóa ảnh xám
+Ngưỡng hóa chuyển một ảnh xám thành ảnh nhị phân theo quy tắc cho trước. Một khác biệt ở điều kiện so
+sánh có thể ảnh hưởng các pixel nằm đúng tại ngưỡng.
+1. Ảnh xám và mức cường độ
+Ký hiệu I(x,y) là mức xám tại một vị trí ảnh. Với dữ liệu
+8 bit không dấu, giá trị được lưu từ 0 đến 255. Khi
+chuyển sang tính toán số thực, phải ghi rõ đã chuẩn
+hóa về khoảng nào. Không so một ảnh trong khoảng
+[0,1] với ngưỡng được hiểu theo thang [0,255] mà bỏ
+qua bước đổi đơn vị của giá trị. Ghi thêm kiểu dữ liệu
+của mảng. Đổi kiểu và đổi thang giá trị là hai bước
+khác nhau.
+2. Mẫu đầu vào chưa phân lớp
+16
+64
+128
+192
+240
+40
+96
+128
+160
+224
+0
+80
+120
+180
+255
+
+Lưới là một mảng mức xám nhỏ dùng để thảo luận. Hình
+chỉ thể hiện cường độ đầu vào; chưa tô nhãn 0 hoặc 1 sau
+phân ngưỡng. Không dùng hình này như đáp án đã xử lý.
+Các số trong ô thuộc thang 8 bit.
+3. Quy tắc cần triển khai
+Cho ngưỡng τ trong cùng thang mức xám với ảnh.
+B(x,y) = 1 nếu I(x,y) ≤ τ. Với các trường hợp còn lại,
+gán B(x,y) = 0. Hãy kiểm riêng một pixel có giá trị
+đúng bằng τ. Đầu ra phụ thuộc quy tắc được giao,
+không phải chỉ phụ thuộc việc pixel trông sáng hay tối
+khi trình chiếu. Nếu cần hiển thị hai mức 0 và 255,
+ánh xạ nhãn sau khi tính B. Không lẫn nhãn phân lớp
+với mức xám hiển thị.
+4. Đánh giá cách cài đặt
+Tạo mảng nhỏ chứa giá trị thấp hơn, bằng và cao hơn
+ngưỡng rồi tính đầu ra bằng tay. Đối chiếu từng vị trí
+trước khi thử ảnh lớn. Histogram mô tả phân bố cường
+độ nhưng không tự quyết định quy tắc tại biên. Bài
+tập mở rộng: giải thích vì sao cùng một ngưỡng toàn
+cục có thể chưa phù hợp khi độ chiếu sáng thay đổi
+theo vùng. So bảng kết quả của hai cách cài đặt tại
+các vị trí có giá trị bằng ngưỡng.

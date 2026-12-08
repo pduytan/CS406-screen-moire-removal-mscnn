@@ -1,0 +1,24 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Điều kiện dùng dạng đóng khung cho thông báo
+Bộ báo cáo đếm số dòng sau khi ngắt văn bản theo bề rộng khung. Kiểu hiển thị được chọn theo
+biểu thức trong cấu hình.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A
+7 dòng
+Mẫu dọc
+B
+8 dòng
+Mẫu dọc
+C
+9 dòng
+Mẫu dọc
+Việc cần làm
+Áp biểu thức cho ba ca rồi xác định ca 8 dòng dùng khung cuộn hay thẻ cố định. Cùng một văn bản
+có thể cho số dòng khác nhau khi thay đổi bề rộng khung.
+Đoạn cấu hình
+rule = "lines_wrap ≥ 8"
+Đối chiếu phép đo hoặc bản ghi
+Ghi chiều rộng khung cùng số dòng khi đổi cỡ chữ. Đối chiếu mẫu B với ký hiệu trên dòng cấu hình.

@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tên trạng thái trong máy hữu hạn
+Tên là mã do thiết kế chọn, còn chuyển trạng thái phụ thuộc sự kiện và bảng chuyển.
+def next_state(table, state, event):
+    return table.get((state, event))
+Nhận sự kiện
+Tra chuyển
+Ghi trạng thái
+Dùng tên trạng thái “mỡ”.
+Bảng chuyển lưu cặp trạng thái hiện tại và sự
+kiện. Tên hiển thị dùng để đối chiếu, còn ID nội
+bộ dùng làm khóa truy vết. Khi đổi cách hiển
+thị, giữ bản ánh xạ với đúng dấu của tên ban
+đầu.
+Trình bày thứ tự kiểm: Nhận sự kiện → Tra
+chuyển → Ghi trạng thái.
+Bước
+Sự kiện
+Việc cần lưu
+1
+Bắt đầu
+ID trạng thái mới
+2
+Xác nhận
+ID trước và sau
+3
+Quay lại
+ID sau chuyển
+Tạo chuỗi ba sự kiện rồi vết lại trạng thái bằng
+mã chính xác, kể cả khi giao diện đặt tên gần
+giống.
+Tạo hai trạng thái có tên gần giống nhưng
+chuyển khác nhau với cùng một sự kiện. Đọc
+lại log theo thứ tự ba bước và ghi trạng thái
+nếu có sự kiện không hợp lệ. Chỉ ra trường nào
+cho phép biết chính xác trạng thái đã đi qua.

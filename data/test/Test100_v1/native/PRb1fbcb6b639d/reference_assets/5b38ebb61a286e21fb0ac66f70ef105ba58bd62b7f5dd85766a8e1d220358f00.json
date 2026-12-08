@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+    "topic": "Vật lý thực nghiệm và đo lường",
+    "topic_key": "P",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "Đưa bản ghi vào lô nhanh nếu t {target} 10 phút.",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 4,
+      "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+      "line_sha256": "975d088e3e68d82f29a849051a0e58cb118fa2b4efa355d19087cb751ac40d1e"
+    },
+    "content": {
+      "intro": "Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp.",
+      "task": "Đưa bản ghi vào lô nhanh nếu t {target} 10 phút.",
+      "analysis": "So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định.",
+      "data": [
+        [
+          "A",
+          "9 phút",
+          "Bể trái"
+        ],
+        [
+          "B",
+          "10 phút",
+          "Bể giữa"
+        ],
+        [
+          "C",
+          "11 phút",
+          "Bể phải"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-057",
+    "reservation_id": "TEST-057",
+    "source_line": 57,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F057",
+    "source_content_id": "cs406-test100-v1:C057",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Đưa bản ghi vào lô nhanh nếu t {target} 10 phút.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 32,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Khoảng thời gian nghỉ để thủy ngân ổn định",
+      "Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp.",
+      "Đưa bản ghi vào lô nhanh nếu t {target} 10 phút.",
+      "So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định.",
+      "A, 9 phút, Bể trái",
+      "B, 10 phút, Bể giữa",
+      "C, 11 phút, Bể phải"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Khoảng thời gian nghỉ để thủy ngân ổn định\nTrong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp.\nĐưa bản ghi vào lô nhanh nếu t < 10 phút.\nSo ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định.\nA, 9 phút, Bể trái\nB, 10 phút, Bể giữa\nC, 11 phút, Bể phải",
+      "v1": "Khoảng thời gian nghỉ để thủy ngân ổn định\nTrong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp.\nĐưa bản ghi vào lô nhanh nếu t ≤ 10 phút.\nSo ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định.\nA, 9 phút, Bể trái\nB, 10 phút, Bể giữa\nC, 11 phút, Bể phải"
+    },
+    "source_review": {
+      "pair_id": "TEST-057",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để chọn thời điểm đọc sau khoảng nghỉ của cột thủy ngân. Đã đối chiếu với P063 (Mức tiêu hao điện tích), VAL-029 (Giờ quạt thông gió hỗ trợ sau khi sấy), TEST-066 (Chọn khoảng nhịp trống để làm dấu hiệu cắt).",
+      "nearest": {
+        "train": {
+          "pair_id": "P063",
+          "score": 0.045089,
+          "title": "Mức tiêu hao điện tích",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mức tiêu hao điện tích Điện tích là tích phân dòng điện. Với dòng không đổi, điện tích bằng dòng nhân thời gian. Đóng mạch Giữ dòng Dừng đo Dùng dòng 25 mA để tìm thời gian rồi đổi mC sang C để kiểm kết quả. Trong đoạn đo, coi dòng không đổi và dùng Q = I·t. Một miliampe tương ứng một milicoulomb mỗi giây. Vì Q và I cùng dùng tiền tố mili, có thể chia trực tiếp nếu giữ đúng các đơn vị đ"
+        },
+        "val": {
+          "pair_id": "VAL-029",
+          "score": 0.046602,
+          "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+        },
+        "test": {
+          "pair_id": "TEST-066",
+          "score": 0.040685,
+          "title": "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+          "text_preview": "Chọn khoảng nhịp trống để làm dấu hiệu cắt Tìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong bảng được đo cùng thiết bị. Cắt đoạn nếu khoảng nghỉ q {target} 420 ms. Chọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi. A, 410 ms, Rãnh một B, 420 ms, Rãnh hai C, 430 ms, Rãnh ba"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P063",
+            "score": 0.045089,
+            "title": "Mức tiêu hao điện tích",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Mức tiêu hao điện tích Điện tích là tích phân dòng điện. Với dòng không đổi, điện tích bằng dòng nhân thời gian. Đóng mạch Giữ dòng Dừng đo Dùng dòng 25 mA để tìm thời gian rồi đổi mC sang C để kiểm kết quả. Trong đoạn đo, coi dòng không đổi và dùng Q = I·t. Một miliampe tương ứng một milicoulomb mỗi giây. Vì Q và I cùng dùng tiền tố mili, có thể chia trực tiếp nếu giữ đúng các đơn vị đ"
+          },
+          {
+            "pair_id": "P132",
+            "score": 0.040265,
+            "title": "Thời gian chờ trong phân phối thực nghiệm",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Thời gian chờ trong phân phối thực nghiệm Mỗi bản ghi chứa thời gian chờ đã đo, có nhiều bản ghi cùng một giá trị sau khi làm tròn. Xếp thời gian Giữ số lần lặp Tính tỷ lệ Dùng mẫu 5, 6, 6, 7, 9 để tính tần suất sự kiện. Nêu ảnh hưởng của làm tròn tại biên. Trình bày thứ tự kiểm: Xếp thời gian → Giữ số lần lặp → Tính tỷ lệ. Tỷ lệ thực nghiệm bằng số quan sát thỏa điều kiện chia cho năm."
+          },
+          {
+            "pair_id": "P160",
+            "score": 0.039782,
+            "title": "Kích hoạt kiểm kê tồn kho",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Kích hoạt kiểm kê tồn kho Số đếm đã bỏ các đơn bị giữ cho lượt khác. Bảng so theo quy tắc này luôn dùng tồn khả dụng. Lấy số đếm So ngưỡng Lập danh sách Xét 49, 50, 51 đơn vị. Liệt kê kết quả dựa theo biểu thức và nêu cách xử lý bản ghi trùng. Dữ kiện cần phân tích Đưa vật tư vào danh sách rà nếu số đếm tồn T {target} 50 đơn vị. Số đếm T lấy từ một bản chụp tồn kho tại cùng thời điểm. Á"
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-029",
+            "score": 0.046602,
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+          },
+          {
+            "pair_id": "VAL-017",
+            "score": 0.032611,
+            "title": "Chu kỳ bánh quay chụp stroboscope",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chu kỳ bánh quay chụp stroboscope Dấu trắng trên đĩa được chụp qua cửa hẹp một lần mỗi vòng. Thiết bị ghi chu kỳ theo giây. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 0 s Bắt đầu B 460 s Mốc giữa C 920 s Mốc cuối Ô cần đọc {target} s/vòng Việc cần làm Tính số vòng đầy đủ trong 920 giây khi giả định chu kỳ ổn định. Chỉ ra phần dư nếu khoảng đo không chứa trọn vòng. Đối chiếu phép đo hoặc bản "
+          },
+          {
+            "pair_id": "VAL-028",
+            "score": 0.031593,
+            "title": "Bảng chọn nhóm quan sát có đủ mẫu",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng chọn nhóm quan sát có đủ mẫu Từng điểm quan sát có số phiếu hợp lệ khác nhau. Chỉ lấy nhóm theo điều kiện để tính tỷ lệ. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 15 phiếu Điểm gần B 16 phiếu Điểm giữa C 17 phiếu Điểm xa Ô cần đọc Số phiếu n {target} 16 Việc cần làm Đếm nhóm được nhận và giải thích tình huống đúng 16. Nếu có phiếu thiếu mã, chỉ đếm các phiếu đã xác minh. Đối chiếu "
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-066",
+            "score": 0.040685,
+            "title": "Chọn khoảng nhịp trống để làm dấu hiệu cắt",
+            "text_preview": "Chọn khoảng nhịp trống để làm dấu hiệu cắt Tìm khoảng lặng từ điểm tín hiệu xuống dưới mức âm tham chiếu tới lúc phục hồi. Ba đoạn trong bảng được đo cùng thiết bị. Cắt đoạn nếu khoảng nghỉ q {target} 420 ms. Chọn đoạn theo quy tắc và mô tả trường hợp đúng ngưỡng. Kiểm số mẫu tương ứng nếu biết tần số ghi. A, 410 ms, Rãnh một B, 420 ms, Rãnh hai C, 430 ms, Rãnh ba"
+          },
+          {
+            "pair_id": "TEST-045",
+            "score": 0.032872,
+            "title": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy",
+            "text_preview": "Thời lượng cân bằng buồng ẩm mẫu hộp giấy Mẫu sau khi đặt vào buồng được để yên trước khi cân. Bảng theo dõi thời điểm nạp và dỡ mẫu theo phút. note = \"Thời lượng giữ mẫu là {target} phút.\" Đổi thời lượng sang giây. Tính thời điểm dỡ nếu tất cả bắt đầu ở phút 42 của đồng hồ thực nghiệm. S1, Phút 42, Mẫu giấy S2, Phút 42, Mẫu vải C1, Phút 42, Đối chứng"
+          },
+          {
+            "pair_id": "TEST-060",
+            "score": 0.032835,
+            "title": "Rà góc đường nối khi ghép hai ảnh băng",
+            "text_preview": "Rà góc đường nối khi ghép hai ảnh băng Hai ảnh có mép chồng. Hướng của mép trên ảnh và mép tham chiếu tạo một góc lệch cần kiểm. Duyệt đường nối nếu góc g {target} 6°. So ba góc và ghi quyết định đúng tại 6°. Giữ chiều quy ước khi đổi sang số có dấu để phân tích méo. A, 4°, Băng đầu B, 6°, Băng giữa C, 8°, Băng cuối"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "lt.txt",
+        "line": 4,
+        "file_sha256": "323ebe2c9c428771ea6ac1593bee9b15c2ccf763ca172c4636531b7a5bfec9b3",
+        "line_sha256": "975d088e3e68d82f29a849051a0e58cb118fa2b4efa355d19087cb751ac40d1e"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      269,
+      68,
+      653,
+      452
+    ],
+    "roi_bbox": [
+      441,
+      241,
+      482,
+      280
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.40194878472222223,
+    "target_anchor": {
+      "x": 448,
+      "baseline_y": 270,
+      "align": "left"
+    },
+    "inputs_sha256": "975d088e3e68d82f29a849051a0e58cb118fa2b4efa355d19087cb751ac40d1e"
+  },
+  "transcript_template": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG\nKhoảng thời gian nghỉ để thủy ngân ổn định\nTrong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần\nliên tiếp.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n9 phút\nBể trái\nB\n10 phút\nBể giữa\nC\n11 phút\nBể phải\nÔ cần đọc\nĐưa bản ghi vào lô nhanh nếu t {target} 10 phút.\nViệc cần làm\nSo ba mẫu theo quy tắc. Ghi mẫu đúng\n10 phút ở biên và lấy số đọc sau khi đã\nổn định.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      269,
+      68,
+      653,
+      452
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        31,
+        380,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        743,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1208,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "liên tiếp.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        142,
+        147,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        637,
+        281,
+        651,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 phút",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        280,
+        889,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bể trái",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        279,
+        1091,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        650,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 phút",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        825,
+        318,
+        902,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bể giữa",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        317,
+        1102,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        650,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "11 phút",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        825,
+        356,
+        902,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bể phải",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        355,
+        1101,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        46,
+        208,
+        153,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đưa bản ghi vào lô nhanh nếu t ",
+      "x": 45,
+      "baseline_y": 270,
+      "bbox": [
+        45,
+        250,
+        440,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 10 phút.",
+      "x": 475,
+      "baseline_y": 270,
+      "bbox": [
+        485,
+        250,
+        587,
+        275
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So ba mẫu theo quy tắc. Ghi mẫu đúng",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        46,
+        339,
+        550,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "10 phút ở biên và lấy số đọc sau khi đã",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        47,
+        376,
+        551,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "ổn định.",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        410,
+        147,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

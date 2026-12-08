@@ -1,0 +1,544 @@
+{
+  "design": {
+    "title": "Bước kéo thanh chọn tần số mô phỏng",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Bước cấu hình là {target} Hz.",
+    "target_values": [
+      "5.25",
+      "525"
+    ],
+    "learning_goal": "Tính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 16,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "a4982d9750f90654a4de57b0fc3012f3e6b6e8e221b17ca6dbd6a73e7f51e112"
+    },
+    "content": {
+      "intro": "Bảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn ở biên.",
+      "task": "Bước cấu hình là {target} Hz.",
+      "analysis": "Tính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn.",
+      "data": [
+        [
+          "A",
+          "300 Hz",
+          "Tăng"
+        ],
+        [
+          "B",
+          "600 Hz",
+          "Giảm"
+        ],
+        [
+          "C",
+          "1000 Hz",
+          "Tăng"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-048",
+    "reservation_id": "TEST-048",
+    "source_line": 48,
+    "capture_batch": "B04",
+    "source_family_id": "cs406-test100-v1:F048",
+    "source_content_id": "cs406-test100-v1:C048",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Bước cấu hình là {target} Hz.",
+    "background": "soft",
+    "palette": "soft_mint",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "font_px": 26,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "table_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Bước kéo thanh chọn tần số mô phỏng",
+      "Bảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn ở biên.",
+      "Bước cấu hình là {target} Hz.",
+      "Tính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn.",
+      "A, 300 Hz, Tăng",
+      "B, 600 Hz, Giảm",
+      "C, 1000 Hz, Tăng"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Bước kéo thanh chọn tần số mô phỏng\nBảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn ở biên.\nBước cấu hình là 5.25 Hz.\nTính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn.\nA, 300 Hz, Tăng\nB, 600 Hz, Giảm\nC, 1000 Hz, Tăng",
+      "v1": "Bước kéo thanh chọn tần số mô phỏng\nBảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn ở biên.\nBước cấu hình là 525 Hz.\nTính trạng thái mới từ 300 Hz sau một lần nhấn. Khi đạt mức trần, ghi rõ giá trị sau bước chặn.\nA, 300 Hz, Tăng\nB, 600 Hz, Giảm\nC, 1000 Hz, Tăng"
+    },
+    "source_review": {
+      "pair_id": "TEST-048",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính các tần số đi qua khi kéo thanh chọn mô phỏng. Đã đối chiếu với P046 (Khớp hai hệ số phổ thực), VAL-040 (Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình), TEST-043 (Tỷ lệ pha phiếu có trọng số trong phép tính hội viên).",
+      "nearest": {
+        "train": {
+          "pair_id": "P046",
+          "score": 0.030714,
+          "title": "Khớp hai hệ số phổ thực",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+        },
+        "val": {
+          "pair_id": "VAL-040",
+          "score": 0.032604,
+          "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+          "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+        },
+        "test": {
+          "pair_id": "TEST-043",
+          "score": 0.029809,
+          "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+          "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P046",
+            "score": 0.030714,
+            "title": "Khớp hai hệ số phổ thực",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Khớp hai hệ số phổ thực Hệ số phổ có dấu và chỉ được đối chiếu khi dùng cùng quy ước chuẩn hóa. Căn khối So hệ số Ghi kết quả Hai hệ số trong bảng là phần thực tại cùng một chỉ số của hai phổ. Cặp hệ số âm vẫn có thể bằng nhau. Ghi rõ phép chuẩn hóa trước khi so vì nhân chung một phổ với một hằng số sẽ đổi giá trị hệ số. Lập cột kết quả cho biểu thức theo đề. Sau đó tạo thêm hai phổ cùn"
+          },
+          {
+            "pair_id": "P043",
+            "score": 0.030219,
+            "title": "Tần số cắt của bộ lọc thấp",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Tần số cắt của bộ lọc thấp Bộ lọc thông thấp làm suy giảm thành phần phổ cao. Giá trị cắt chỉ có nghĩa khi đặt cạnh tốc độ lấy mẫu. t s(t) Dữ kiện cần phân tích Tần số cắt đặt ở {target} Hz. So vị trí của hai thành phần với tần số cắt. Mức suy giảm cụ thể còn phụ thuộc bậc lọc và đáp ứng chuyển tiếp. Thực hiện ở trạng thái ổn định và ghi riêng đoạn quá độ đầu tín hiệu. Sơ đồ sóng dùng đ"
+          },
+          {
+            "pair_id": "P058",
+            "score": 0.02973,
+            "title": "Hạn mức kích hoạt flush",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Hạn mức kích hoạt flush Flush đưa dữ liệu đã đệm xuống tầng lưu trữ, còn kích thước gói ghi phải xét riêng. Đếm byte Kiểm mốc Xả đệm Xét trạng thái 4095, 4096, 4097 byte và vẽ vết hàng đợi khi một gói vượt mốc. Dữ kiện cần phân tích Kích hoạt flush nếu số byte chờ b {target} 4096. Mã giả dùng số byte đang chờ ngay sau khi đã ghi một gói. Thao tác đánh giá điều kiện diễn ra trước khi xả."
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-040",
+            "score": 0.032604,
+            "title": "Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Chuỗi biểu thức cho hai lần đo bộ nhớ tiến trình Tiến trình thử ghi bộ nhớ sử dụng trước và sau một lần tải tệp. Hai số đo lấy cùng đơn vị MiB. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 24 MiB 20 MiB B 28 MiB 28 MiB C 17 MiB 21 MiB Đoạn cấu hình label = \"after {target} before\" Việc cần làm Đọc chuỗi báo trên màn hình rồi áp dụng biểu thức hoặc quan hệ. Khi tính hiệu, giữ thứ tự after đứng trước befo"
+          },
+          {
+            "pair_id": "VAL-035",
+            "score": 0.031316,
+            "title": "Dòng hiển thị số tác vụ đã lưu và đã gửi",
+            "text_preview": "LẬP TRÌNH VÀ HỆ THỐNG Dòng hiển thị số tác vụ đã lưu và đã gửi Một panel đồng bộ đưa hai bộ đếm ra dòng trạng thái. Giá trị thuộc cùng một lần cập nhật. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B 09:00 12 10 09:05 16 16 09:10 16 18 Việc cần làm Chọn cách diễn giải trên dòng và áp vào ba thời điểm. Khi tính hiệu, hai bộ đếm lấy cùng một ảnh chụp trạng thái. Đoạn cấu hình message = \"written {target} sent\" Đối chiếu phép đo ho"
+          },
+          {
+            "pair_id": "VAL-022",
+            "score": 0.024783,
+            "title": "Bảng tuổi của các thư được xử lý trong ngày",
+            "text_preview": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT Bảng tuổi của các thư được xử lý trong ngày Sổ tiếp nhận tính tuổi thư từ lúc đóng dấu đến giờ tổng hợp. Mỗi thư có một mã để rà biên. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B H01 7 giờ Thư tay H06 8 giờ Bản sao H09 9 giờ Phiếu kèm Việc cần làm Chọn những hàng thỏa điều kiện đã giao và ghi rõ thư đúng 8 giờ. Dùng thời điểm trong ngày đã chuẩn hóa trước khi tính hiệu. Ô cần đọc Tuổi thư a"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-043",
+            "score": 0.029809,
+            "title": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên",
+            "text_preview": "Tỷ lệ pha phiếu có trọng số trong phép tính hội viên Bảng ghi số phiếu bổ sung theo kỳ, tính theo tỷ lệ trên số phiếu ban đầu. Tỷ lệ bổ sung có thể vượt 100% khi thu nhiều đợt. Tỷ lệ ghi trong ô là {target}%. Đọc ô về một giá trị số rồi ước lượng số phiếu từ 20.000 người. Đối chiếu số bổ sung với số phiếu ban đầu. Kỳ A, 20.000, Giữ mẫu Kỳ B, 12.600, Ca khác Kỳ C, 8.400, Ca khác"
+          },
+          {
+            "pair_id": "TEST-040",
+            "score": 0.028802,
+            "title": "Độ nâng nắp chặn từ chỉ số micromet",
+            "text_preview": "Độ nâng nắp chặn từ chỉ số micromet Đầu đo đặt cùng hướng chuyển động với nắp chặn. Giá trị ghi theo micromet và gốc được lấy ở trạng thái đóng. Độ nâng đầu dò là {target} µm. Đổi sang milimét. So độ nâng với hành trình tối đa 0,8 mm và chọn dụng cụ báo cáo thích hợp. Đóng, 0 mm, Gốc Nâng, Theo đề, Dọc trục Tới hạn, 0,8 mm, Cơ khí"
+          },
+          {
+            "pair_id": "TEST-020",
+            "score": 0.027087,
+            "title": "Tên trường tùy chọn xuất phụ đề",
+            "text_preview": "Tên trường tùy chọn xuất phụ đề Tệp tuỳ chọn phụ đề giữ tên điều khiển, số ký tự tối đa và gốc thời gian. Giá trị tên là chuỗi UTF-8. option = \"{target}\" Đọc chuỗi cấu hình rồi đối chiếu mốc bắt đầu ở từng dòng. Báo dòng không có mốc kết thúc để kiểm trước khi xuất. D15, 00:04, 00:06 D21, 00:10, 00:12 D34, 00:21, Thiếu mốc"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 16,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "a4982d9750f90654a4de57b0fc3012f3e6b6e8e221b17ca6dbd6a73e7f51e112"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      684,
+      63,
+      1068,
+      447
+    ],
+    "roi_bbox": [
+      839,
+      236,
+      914,
+      275
+    ],
+    "roi_xyxy_in_crop": [
+      155,
+      173,
+      230,
+      212
+    ],
+    "coverage": 0.3753168402777778,
+    "target_anchor": {
+      "x": 847,
+      "baseline_y": 265,
+      "align": "left"
+    },
+    "inputs_sha256": "a4982d9750f90654a4de57b0fc3012f3e6b6e8e221b17ca6dbd6a73e7f51e112"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nBước kéo thanh chọn tần số mô phỏng\nBảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn\nở biên.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n300 Hz\nTăng\nB\n600 Hz\nGiảm\nC\n1000 Hz\nTăng\nÔ cần đọc\nBước cấu hình là {target} Hz.\nViệc cần làm\nTính trạng thái mới từ 300 Hz sau một lần\nnhấn. Khi đạt mức trần, ghi rõ giá trị sau\nbước chặn.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      684,
+      63,
+      1068,
+      447
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bước kéo thanh chọn tần số mô phỏng",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        662,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bảng điều khiển có tần số mô phỏng 0–1000 Hz. Một lần nhấn thay đổi giá trị theo bước, có chặn",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1216,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "ở biên.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        143,
+        124,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "300 Hz",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        236,
+        281,
+        305,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tăng",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        418,
+        280,
+        467,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "600 Hz",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        319,
+        305,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giảm",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        318,
+        471,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "1000 Hz",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        237,
+        357,
+        318,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tăng",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        418,
+        356,
+        467,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        632,
+        208,
+        739,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bước cấu hình là ",
+      "x": 631,
+      "baseline_y": 265,
+      "bbox": [
+        633,
+        245,
+        838,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " Hz.",
+      "x": 906,
+      "baseline_y": 265,
+      "bbox": [
+        916,
+        247,
+        952,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính trạng thái mới từ 300 Hz sau một lần",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        630,
+        341,
+        1171,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhấn. Khi đạt mức trần, ghi rõ giá trị sau",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        633,
+        376,
+        1154,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "bước chặn.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        411,
+        770,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

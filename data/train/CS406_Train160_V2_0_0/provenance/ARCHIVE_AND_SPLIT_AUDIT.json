@@ -1,0 +1,22 @@
+{
+  "camera": {
+    "pairs": 40,
+    "frames": 80,
+    "native_exports": 3,
+    "role": "camera_evidence",
+    "archive": "D:\\Documents\\Codex\\CS406\\moire_pilot\\Train160_stage1_2_v2_0\\camera_archive",
+    "lineage": {
+      "path": "D:\\Documents\\Codex\\CS406\\moire_pilot\\Train160_stage1_2_v2_0\\camera_archive\\CAMERA_LINEAGE.json",
+      "sha256": "48188dd087dd619aa08b0bace896f019007aced75b4139595f98afbd8d2dd6e0"
+    }
+  },
+  "heldout_known": {
+    "val": 0,
+    "test": 0
+  },
+  "reservations": {
+    "val": 40,
+    "test": 100
+  },
+  "scope": "Current frozen split registers no held-out source. Historical Dev40 val stays evidence under its original assignment."
+}

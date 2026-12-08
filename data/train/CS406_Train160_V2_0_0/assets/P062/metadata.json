@@ -1,0 +1,661 @@
+{
+  "pair_id": "P062",
+  "target_values": [
+    "7.2",
+    "72"
+  ],
+  "target_anchor": {
+    "x": 235,
+    "baseline_y": 330,
+    "font_px": 32,
+    "font_id": "sans"
+  },
+  "target_ink_bboxes": [
+    [
+      237,
+      307,
+      283,
+      330
+    ],
+    [
+      237,
+      307,
+      273,
+      330
+    ]
+  ],
+  "allowed_target_bbox": [
+    237,
+    307,
+    283,
+    330
+  ],
+  "roi_bbox": [
+    227,
+    297,
+    293,
+    340
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nCông suất trên tải điện trở\nCông suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian.\nĐo công suất\nGhi thời lượng\nTính năng lượng\nTính năng lượng sau 60 s và đổi sang Wh.\nNêu giả định công suất không đổi.\nDữ kiện cần phân tích\nCông suất tải là {target} W.\nVới tải được cấp ổn định, công suất trung\nbình nhân thời gian cho năng lượng. Nhân\nW với giây thu được joule. Muốn đổi sang\nWh, dùng thời gian theo giờ hoặc chia số\njoule cho 3600.\nĐại lượng\nDữ kiện\nĐơn vị\nTải\nĐiện trở\n—\nThời gian\n60\ns\nĐầu ra\nE\nJ và Wh\nTrình bày thứ tự kiểm: Đo công suất → Ghi thời\nlượng → Tính năng lượng.\nGiữ nguyên khoảng đo khi đổi mức công suất\ntrong bài. Nếu công suất dao động, ghi thêm\nchuỗi số đọc hoặc lấy trung bình theo thời gian.\nDùng phép đổi đơn vị ngược để kiểm rằng hai cột\nJ và Wh cùng mô tả một năng lượng.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1157,
+        108
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        28,
+        124,
+        587,
+        161
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        192,
+        554,
+        248
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        270,
+        324,
+        335
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        356,
+        557,
+        502
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        612,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        614,
+        296,
+        1199,
+        352
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        613,
+        373,
+        1234,
+        519
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Công suất trên tải điện trở",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        484,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Công suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        32,
+        83,
+        1157,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đo công suất",
+      "x": 35,
+      "baseline_y": 149,
+      "bbox": [
+        35,
+        134,
+        153,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Ghi thời lượng",
+      "x": 232,
+      "baseline_y": 149,
+      "bbox": [
+        233,
+        135,
+        356,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính năng lượng",
+      "x": 429,
+      "baseline_y": 149,
+      "bbox": [
+        428,
+        135,
+        571,
+        153
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Tính năng lượng sau 60 s và đổi sang Wh.",
+      "x": 31,
+      "baseline_y": 213,
+      "bbox": [
+        30,
+        192,
+        554,
+        218
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nêu giả định công suất không đổi.",
+      "x": 31,
+      "baseline_y": 243,
+      "bbox": [
+        33,
+        222,
+        458,
+        248
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 289,
+      "bbox": [
+        33,
+        270,
+        271,
+        294
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Công suất tải là ",
+      "x": 31,
+      "baseline_y": 330,
+      "bbox": [
+        32,
+        310,
+        226,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " W.",
+      "x": 285,
+      "baseline_y": 330,
+      "bbox": [
+        293,
+        312,
+        324,
+        330
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Với tải được cấp ổn định, công suất trung",
+      "x": 31,
+      "baseline_y": 377,
+      "bbox": [
+        31,
+        356,
+        547,
+        382
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "bình nhân thời gian cho năng lượng. Nhân",
+      "x": 31,
+      "baseline_y": 407,
+      "bbox": [
+        33,
+        387,
+        557,
+        412
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "W với giây thu được joule. Muốn đổi sang",
+      "x": 31,
+      "baseline_y": 437,
+      "bbox": [
+        31,
+        416,
+        546,
+        442
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Wh, dùng thời gian theo giờ hoặc chia số",
+      "x": 31,
+      "baseline_y": 467,
+      "bbox": [
+        31,
+        447,
+        544,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "joule cho 3600.",
+      "x": 31,
+      "baseline_y": 497,
+      "bbox": [
+        30,
+        478,
+        222,
+        502
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đại lượng",
+      "x": 621,
+      "baseline_y": 150,
+      "bbox": [
+        621,
+        135,
+        716,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện",
+      "x": 819,
+      "baseline_y": 150,
+      "bbox": [
+        820,
+        134,
+        894,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị",
+      "x": 1036,
+      "baseline_y": 150,
+      "bbox": [
+        1036,
+        135,
+        1099,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Tải",
+      "x": 621,
+      "baseline_y": 188,
+      "bbox": [
+        620,
+        172,
+        649,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điện trở",
+      "x": 819,
+      "baseline_y": 188,
+      "bbox": [
+        819,
+        172,
+        901,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "—",
+      "x": 1036,
+      "baseline_y": 188,
+      "bbox": [
+        1036,
+        182,
+        1056,
+        184
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Thời gian",
+      "x": 621,
+      "baseline_y": 226,
+      "bbox": [
+        620,
+        210,
+        712,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "60",
+      "x": 819,
+      "baseline_y": 226,
+      "bbox": [
+        820,
+        211,
+        844,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "s",
+      "x": 1036,
+      "baseline_y": 226,
+      "bbox": [
+        1037,
+        215,
+        1046,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu ra",
+      "x": 621,
+      "baseline_y": 264,
+      "bbox": [
+        621,
+        247,
+        687,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "E",
+      "x": 819,
+      "baseline_y": 264,
+      "bbox": [
+        820,
+        249,
+        831,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "J và Wh",
+      "x": 1036,
+      "baseline_y": 264,
+      "bbox": [
+        1034,
+        248,
+        1109,
+        268
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Đo công suất → Ghi thời",
+      "x": 615,
+      "baseline_y": 317,
+      "bbox": [
+        614,
+        296,
+        1199,
+        322
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "lượng → Tính năng lượng.",
+      "x": 615,
+      "baseline_y": 347,
+      "bbox": [
+        617,
+        327,
+        931,
+        352
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Giữ nguyên khoảng đo khi đổi mức công suất",
+      "x": 615,
+      "baseline_y": 394,
+      "bbox": [
+        616,
+        373,
+        1182,
+        399
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "trong bài. Nếu công suất dao động, ghi thêm",
+      "x": 615,
+      "baseline_y": 424,
+      "bbox": [
+        615,
+        404,
+        1177,
+        429
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "chuỗi số đọc hoặc lấy trung bình theo thời gian.",
+      "x": 615,
+      "baseline_y": 454,
+      "bbox": [
+        616,
+        432,
+        1212,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Dùng phép đổi đơn vị ngược để kiểm rằng hai cột",
+      "x": 615,
+      "baseline_y": 484,
+      "bbox": [
+        617,
+        463,
+        1234,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "J và Wh cùng mô tả một năng lượng.",
+      "x": 615,
+      "baseline_y": 514,
+      "bbox": [
+        613,
+        494,
+        1071,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.5162543402777777,
+    "coverage_70_80": false,
+    "M_pixels": 323,
+    "R_pixels": 2838,
+    "visible_word_count": 196,
+    "drawn_text_runs": 35,
+    "table_cells": 12,
+    "column_heights": [
+      385,
+      402
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Đo công suất",
+      "Ghi thời lượng",
+      "Tính năng lượng"
+    ],
+    "table": {
+      "headers": [
+        "Đại lượng",
+        "Dữ kiện",
+        "Đơn vị"
+      ],
+      "rows": [
+        [
+          "Tải",
+          "Điện trở",
+          "—"
+        ],
+        [
+          "Thời gian",
+          "60",
+          "s"
+        ],
+        [
+          "Đầu ra",
+          "E",
+          "J và Wh"
+        ]
+      ]
+    },
+    "analysis": "Với tải được cấp ổn định, công suất trung bình nhân thời gian cho năng lượng. Nhân W với giây thu được joule. Muốn đổi sang Wh, dùng thời gian theo giờ hoặc chia số joule cho 3600.",
+    "detail": "Giữ nguyên khoảng đo khi đổi mức công suất trong bài. Nếu công suất dao động, ghi thêm chuỗi số đọc hoặc lấy trung bình theo thời gian. Dùng phép đổi đơn vị ngược để kiểm rằng hai cột J và Wh cùng mô tả một năng lượng.",
+    "intro": "Công suất và năng lượng khác đơn vị. Năng lượng tiêu thụ bằng tích công suất trung bình và thời gian.",
+    "figure": "mapping",
+    "concept": "Tính năng lượng sau 60 s và đổi sang Wh. Nêu giả định công suất không đổi.",
+    "task": "Công suất tải là {target} W.",
+    "practice": "Trình bày thứ tự kiểm: Đo công suất → Ghi thời lượng → Tính năng lượng."
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "7ae28247113dd54d0ea2e636cd8ae53b1f255dc50466d2cbd787f89922dc4839",
+    "v1.png": "f4455df7b38e2a75308bf3966090fe4bdf72f90f50a0145e4963287e564359be",
+    "R.png": "39a32c621fb9a4510faaa6c702031a5d8dc02e5b94b075be47b26cc2fbaaece3",
+    "M.png": "29ca238e57b53de15dde9fe0759a90940f002b4f76c1c1a803aefa1d419b2339",
+    "common_canvas.png": "dcdd2a16793670688d9fd225c6532414feac15819b16d92e55863ff7102c9ca0",
+    "target_alpha_v0.png": "4fdd016d88f5208550526da437f80408a67ba4862fcffbe4ecbc4b6cc5faaf56",
+    "target_alpha_v1.png": "ba19e276b86e5acfceec49ebba94419c8b07152cf96a52ab5c7d4f2115051118",
+    "transcript_v0.txt": "e52768016481de7afca276c3366a489cc4c99b86cd7523701711f8e4dc2696b1",
+    "transcript_v1.txt": "2c1cca26865527c4c07212e4be1f14875b034ac994944e4ae2c5f33d545328d3"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F062",
+  "design_revision": "2.0-draft2",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    68,
+    126,
+    452,
+    510
+  ],
+  "target_font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+}

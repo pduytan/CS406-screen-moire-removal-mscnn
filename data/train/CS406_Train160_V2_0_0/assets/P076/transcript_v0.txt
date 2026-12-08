@@ -1,0 +1,34 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Tốc độ tải bàn giao số liệu
+Tốc độ trung bình dùng số bản ghi hoàn tất, các bản thử lại được theo dõi riêng.
+Chốt đầu
+Đếm nhận
+Chốt cuối
+Từ bảng đếm theo 20 giây, suy ra số bản ghi hoàn
+tất và mô tả ảnh hưởng của một lượt retry.
+Mức tải được tính bằng số bản ghi hoàn tất chia
+số giây đo. Nếu retry cùng một ID đã hoàn tất, chỉ
+đếm một bản ghi thành công theo quy tắc của
+báo cáo. Lượt gọi và số bản ghi là hai bộ đếm
+riêng.
+Trình bày thứ tự kiểm: Chốt đầu → Đếm nhận →
+Chốt cuối.
+Trường
+Dữ kiện
+Đơn vị
+Cửa sổ
+20
+s
+Hoàn tất
+Cần tính
+bản ghi
+Retry
+1
+lượt thử lại
+Dữ kiện cần phân tích
+Mức tải quan sát là 5.25 bản ghi/s.
+Ghi quy ước tại hai đầu cửa sổ để bản ghi
+đúng mốc được tính một lần. Sau khi suy ra
+số hoàn tất, thêm kịch bản một retry dời
+bản ghi qua mốc chốt. Kiểm tải quan sát
+cùng số lỗi và tỷ lệ hoàn tất.

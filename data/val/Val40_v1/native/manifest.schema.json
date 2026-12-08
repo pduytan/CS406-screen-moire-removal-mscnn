@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "record_id",
+    "group_id",
+    "pair_id",
+    "phase",
+    "split",
+    "source_type",
+    "condition_id",
+    "render_version",
+    "variants",
+    "delta_mask_path",
+    "metadata_path"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "variants": {
+      "type": "object",
+      "required": [
+        "v0",
+        "v1"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "input_path",
+          "target_path",
+          "roi_path",
+          "valid_mask_path",
+          "target_text",
+          "capture_id",
+          "raw_hash"
+        ],
+        "properties": {
+          "input_path": {
+            "type": "string"
+          },
+          "target_path": {
+            "type": "string"
+          },
+          "roi_path": {
+            "type": "string"
+          },
+          "valid_mask_path": {
+            "type": "string"
+          },
+          "target_text": {
+            "type": "string"
+          },
+          "capture_id": {
+            "type": "string"
+          },
+          "raw_hash": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

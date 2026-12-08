@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Độ trễ và thông lượng mạng
+Độ trễ và thông lượng mô tả hai khía cạnh khác nhau của một hệ truyền dữ liệu. Bảng là dữ liệu bài tập minh
+họa, không phải đo một mạng thật. Cần ghi rõ mốc bắt đầu, mốc kết thúc và đơn vị của mỗi phép tính.
+Gửi gói
+Liên kết
+Nhận gói
+Đối chiếu mốc
+Sơ đồ gửi, truyền và nhận chỉ biểu diễn thứ tự công việc,
+không có chiều dài tỉ lệ với số mili giây. Khi so thông lượng
+ứng dụng với tốc độ liên kết, cần phân biệt dữ liệu hữu ích với
+các byte tiêu đề và cơ chế truyền lại. Một giá trị trung bình cần
+đi kèm số mẫu và điều kiện lấy mẫu; một lần ghi không đủ mô
+tả biến thiên của hệ thống.
+Bài tập: chọn kích thước gói theo byte rồi đổi sang bit trước
+khi dùng công thức. Lập riêng bảng thời gian truyền và bảng
+độ trễ quan sát để tránh cộng trùng một thành phần. Thử giải
+thích một trường hợp liên kết có tốc độ cao nhưng thời gian
+khứ hồi lớn. Khi dùng số liệu thực sau này, lưu log thời gian và
+cách đồng bộ đồng hồ.
+Đại lượng minh
+họa
+Ký hiệu
+Đơn vị
+Kích thước gói
+L
+bit
+Tốc độ liên kết
+R
+bit/s
+Thời gian truyền
+L/R
+s
+Thời gian đưa toàn bộ L bit lên một liên kết tốc độ R
+bit mỗi giây trong mô hình lý tưởng là L/R. Thời gian
+lan truyền còn phụ thuộc chiều dài đường đi và tốc độ
+truyền tín hiệu. Một gói có thể chịu thêm xử lý hoặc
+xếp hàng. Độ trễ một chiều và thời gian khứ hồi không
+thể thay cho nhau nếu chưa nêu cấu hình phép đo.
+Dữ kiện cần phân tích
+Độ trễ ghi nhận: 125 ms. Xem đây là một giá trị
+đầu vào của bài tập và giữ nguyên đơn vị. Hãy xác
+định cần thêm thông tin gì trước khi dùng nó để suy ra
+khoảng cách hoặc tốc độ liên kết. Không có đáp số
+thông lượng được gán sẵn theo giá trị này.

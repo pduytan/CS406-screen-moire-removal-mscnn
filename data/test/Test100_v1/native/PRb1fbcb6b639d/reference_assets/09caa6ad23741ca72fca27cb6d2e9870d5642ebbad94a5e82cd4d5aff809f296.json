@@ -1,0 +1,531 @@
+{
+  "design": {
+    "title": "Bước dịch của đầu mài kiểm vết bề mặt",
+    "topic": "Xử lý ảnh, tín hiệu và kỹ thuật ứng dụng",
+    "topic_key": "I",
+    "kind": "dec",
+    "group": "decimal",
+    "subtype": null,
+    "authored_slot": "Bước bàn trượt là {target} µm.",
+    "target_values": [
+      "8.12",
+      "812"
+    ],
+    "learning_goal": "Ước lượng số bước vừa trong dải rồi xác định vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay không.",
+    "source": {
+      "kind": "original_authored",
+      "file": "dec.txt",
+      "line": 21,
+      "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+      "line_sha256": "89b7f4a0f2ca7026e38e8708f97681f3b62dc4291ee3586af2b01609d7712dc2"
+    },
+    "content": {
+      "intro": "Máy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên.",
+      "task": "Bước bàn trượt là {target} µm.",
+      "analysis": "Ước lượng số bước vừa trong dải rồi xác định vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay không.",
+      "data": [
+        [
+          "Đầu dải",
+          "0 mm",
+          "Điểm bắt đầu"
+        ],
+        [
+          "Giữa",
+          "6 mm",
+          "Mốc rà"
+        ],
+        [
+          "Cuối",
+          "12 mm",
+          "Chặn biên"
+        ]
+      ]
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-032",
+    "reservation_id": "TEST-032",
+    "source_line": 32,
+    "capture_batch": "B02",
+    "source_family_id": "cs406-test100-v1:F032",
+    "source_content_id": "cs406-test100-v1:C032",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "prose_slide",
+    "target_slot": "Bước bàn trượt là {target} µm.",
+    "background": "light",
+    "palette": "light_paper",
+    "colors": {
+      "name": "Sáng giấy",
+      "category": "Sáng",
+      "bg": "#fafbfe",
+      "fg": "#213448",
+      "accent": "#146b78",
+      "muted": "#3f5369",
+      "panel": "#edf2f7"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "phải trên",
+    "layout": "prose_slide_two_columns_0",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Bước dịch của đầu mài kiểm vết bề mặt",
+      "Máy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên.",
+      "Bước bàn trượt là {target} µm.",
+      "Ước lượng số bước vừa trong dải rồi xác định vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay không.",
+      "Đầu dải, 0 mm, Điểm bắt đầu",
+      "Giữa, 6 mm, Mốc rà",
+      "Cuối, 12 mm, Chặn biên"
+    ],
+    "render_status": "design_only",
+    "variant_transcripts": {
+      "v0": "Bước dịch của đầu mài kiểm vết bề mặt\nMáy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên.\nBước bàn trượt là 8.12 µm.\nƯớc lượng số bước vừa trong dải rồi xác định vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay không.\nĐầu dải, 0 mm, Điểm bắt đầu\nGiữa, 6 mm, Mốc rà\nCuối, 12 mm, Chặn biên",
+      "v1": "Bước dịch của đầu mài kiểm vết bề mặt\nMáy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên.\nBước bàn trượt là 812 µm.\nƯớc lượng số bước vừa trong dải rồi xác định vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay không.\nĐầu dải, 0 mm, Điểm bắt đầu\nGiữa, 6 mm, Mốc rà\nCuối, 12 mm, Chặn biên"
+    },
+    "source_review": {
+      "pair_id": "TEST-032",
+      "revision": 1,
+      "status": "independent_in_design_review",
+      "basis": "Bài Test dùng dữ kiện riêng để tính các vị trí đầu mài khi khảo sát vết bề mặt. Đã đối chiếu với P035 (Miền tròn và điều kiện biên), VAL-029 (Giờ quạt thông gió hỗ trợ sau khi sấy), TEST-062 (Giữ màu mực trong ranh dải hiệu chỉnh).",
+      "nearest": {
+        "train": {
+          "pair_id": "P035",
+          "score": 0.029978,
+          "title": "Miền tròn và điều kiện biên",
+          "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Miền tròn và điều kiện biên Một miền trong mặt phẳng có thể được mô tả bằng điều kiện trên khoảng cách tới gốc tọa độ. Đường tròn giúp xác định vị trí biên nhưng chưa cho biết biên thuộc tập cần xét hay không. Hình chỉ vẽ đường chuẩn, không tô miền nghiệm. r x y Dữ kiện cần phân tích Miền khảo sát: x² + y² {target} r². Hãy mô tả tập điểm, phần trong và quan hệ với đường biên của hình. K"
+        },
+        "val": {
+          "pair_id": "VAL-029",
+          "score": 0.029388,
+          "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+          "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+        },
+        "test": {
+          "pair_id": "TEST-062",
+          "score": 0.034004,
+          "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+          "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+        }
+      },
+      "ranking": {
+        "train": [
+          {
+            "pair_id": "P035",
+            "score": 0.029978,
+            "title": "Miền tròn và điều kiện biên",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Miền tròn và điều kiện biên Một miền trong mặt phẳng có thể được mô tả bằng điều kiện trên khoảng cách tới gốc tọa độ. Đường tròn giúp xác định vị trí biên nhưng chưa cho biết biên thuộc tập cần xét hay không. Hình chỉ vẽ đường chuẩn, không tô miền nghiệm. r x y Dữ kiện cần phân tích Miền khảo sát: x² + y² {target} r². Hãy mô tả tập điểm, phần trong và quan hệ với đường biên của hình. K"
+          },
+          {
+            "pair_id": "P138",
+            "score": 0.029852,
+            "title": "Quy tắc dọn bộ nhớ trang",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Quy tắc dọn bộ nhớ trang Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt. def elapsed_seconds(page, now): return now - page['last_seen'] Tính tuổi truy cập So ngưỡng Kiểm cờ khóa Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc tại biên. Ghi điều kiện riêng nếu trang đang được khóa. Đoạn mã lấy số giây đã trôi qua từ mốc truy cập gần nhấ"
+          },
+          {
+            "pair_id": "P096",
+            "score": 0.029601,
+            "title": "Truy cập phần tử vòng theo chỉ số",
+            "text_preview": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN Truy cập phần tử vòng theo chỉ số Miền chỉ số bắt đầu từ 0. Vòng modulo và bộ lọc cận trên là các bước độc lập. Kiểm cận Tính modulo Truy cập Thử 7, 8, 9 và giải thích trường hợp i=8 trước khi quyết định có áp dụng phép modulo. Dữ kiện cần phân tích Chấp nhận chỉ số i nếu i {target} 8 ở bước lọc trên cận trên. Lập một cột kết quả lọc và một cột ô vật lý cho những giá trị được giữ. Kiểm "
+          }
+        ],
+        "val": [
+          {
+            "pair_id": "VAL-029",
+            "score": 0.029388,
+            "title": "Giờ quạt thông gió hỗ trợ sau khi sấy",
+            "text_preview": "KỸ THUẬT VÀ MÔI TRƯỜNG Giờ quạt thông gió hỗ trợ sau khi sấy Quạt phụ được xét đưa vào khi nhiệt cuối buồng đủ lớn. Ba giá trị đo dùng cùng cảm biến. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B Ca A 37 °C Mẻ nhỏ Ca B 38 °C Mẻ vừa Ca C 39 °C Mẻ lớn Đọc các mốc trong bảng Ca A Ca B Ca C Điều kiện hoặc biểu thức Bật hỗ trợ nếu nhiệt T {target} 38 °C. Việc cần làm Ghi quyết định cả ba ca, kể cả đúng 38 độ. Giữ cùng vị trí cảm bi"
+          },
+          {
+            "pair_id": "VAL-021",
+            "score": 0.02931,
+            "title": "Chọn vệt mực khi đo rung con lắc",
+            "text_preview": "VẬT LÝ THỰC NGHIỆM VÀ ĐO LƯỜNG Chọn vệt mực khi đo rung con lắc Máy in dấu theo nhịp cố định lên dải giấy. Dùng độ lệch tâm để quyết định giữ dấu cho lần đọc đối chứng. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B D1 17 mm Đầu dải D2 18 mm Giữa dải D3 19 mm Cuối dải Dữ kiện của bài Giữ dấu nếu độ lệch d {target} 18 mm. Việc cần làm Đặt vạch 0 ở tâm cơ khí, đọc độ lệch dương sang phải. Xét riêng điểm có độ lệch 18 mm trước khi"
+          },
+          {
+            "pair_id": "VAL-016",
+            "score": 0.028473,
+            "title": "Chiều cao minh họa chữ nổi đánh vần",
+            "text_preview": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ Chiều cao minh họa chữ nổi đánh vần Phiếu vật liệu ghi độ nổi của mẫu chữ theo milimét. Bài tập yêu cầu đọc đúng dạng lưu của ô. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A Bìa Mặt phẳng B Nhựa Mặt nhám C Gỗ Mặt nhẵn Dữ kiện của bài Độ nổi được ghi là {target} mm. Việc cần làm Đọc giá trị dạng số thập phân và đo độ sâu khay. So độ nổi với mẫu phẳng sau khi xác định gốc thước. Đối chiếu phép đo hoặ"
+          }
+        ],
+        "test": [
+          {
+            "pair_id": "TEST-062",
+            "score": 0.034004,
+            "title": "Giữ màu mực trong ranh dải hiệu chỉnh",
+            "text_preview": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG Giữ màu mực trong ranh dải hiệu chỉnh Máy thử ghi độ lệch sắc độ từ miếng giấy chuẩn. Dùng cùng thang độ lệch và nguồn sáng để so ba dải. Dữ liệu minh họa Mã / mốc Dữ kiện A Dữ kiện B A 10 Dải sáng B 11 Dải giữa C 12 Dải tối Việc cần làm Rà mức 10, 11, 12 rồi xác định có phải hiệu chỉnh dải đúng biên. Giữ điều kiện chiếu trắng trong báo cáo. Lấy miếng giấy chuẩn ở đầu mỗi ca. Chỉ số độ "
+          },
+          {
+            "pair_id": "TEST-065",
+            "score": 0.033036,
+            "title": "Quy tắc đánh dấu cột dữ liệu xóa trống",
+            "text_preview": "Quy tắc đánh dấu cột dữ liệu xóa trống Mỗi cột có số ô trống đo sau khi chuẩn hóa chuỗi rỗng. Bảng báo kỹ thuật ghi quy tắc dưới dạng biểu thức. rule = \"blank_cells {target} 7\" Đọc dòng cấu hình rồi xác định cột nào xuất vào trang rà. Trường hợp đúng 7 phải ghi rõ. Cột A, 6 ô, Biểu đồ Cột B, 7 ô, Chú thích Cột C, 8 ô, Nhật ký"
+          },
+          {
+            "pair_id": "TEST-057",
+            "score": 0.027465,
+            "title": "Khoảng thời gian nghỉ để thủy ngân ổn định",
+            "text_preview": "Khoảng thời gian nghỉ để thủy ngân ổn định Trong thí nghiệm đọc nhiệt kế, t là thời gian từ lúc bắt đầu tới lúc số đọc không đổi trong hai lần liên tiếp. Đưa bản ghi vào lô nhanh nếu t {target} 10 phút. So ba mẫu theo quy tắc. Ghi mẫu đúng 10 phút ở biên và lấy số đọc sau khi đã ổn định. A, 9 phút, Bể trái B, 10 phút, Bể giữa C, 11 phút, Bể phải"
+          }
+        ]
+      },
+      "original_source": {
+        "kind": "original_authored",
+        "file": "dec.txt",
+        "line": 21,
+        "file_sha256": "4462e7729e216bb05894309597df3239c5478f4b1c039c30fe6b8a1898df7fd2",
+        "line_sha256": "89b7f4a0f2ca7026e38e8708f97681f3b62dc4291ee3586af2b01609d7712dc2"
+      }
+    },
+    "illustration": {
+      "source": "original",
+      "kind": "original_data_table",
+      "external_assets": []
+    },
+    "build_path": "new_render",
+    "render_revision": 1,
+    "crop_xyxy": [
+      685,
+      32,
+      1069,
+      416
+    ],
+    "roi_bbox": [
+      846,
+      207,
+      908,
+      242
+    ],
+    "roi_xyxy_in_crop": [
+      161,
+      175,
+      223,
+      210
+    ],
+    "coverage": 0.3399848090277778,
+    "target_anchor": {
+      "x": 855,
+      "baseline_y": 232,
+      "align": "left"
+    },
+    "inputs_sha256": "89b7f4a0f2ca7026e38e8708f97681f3b62dc4291ee3586af2b01609d7712dc2"
+  },
+  "transcript_template": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG\nBước dịch của đầu mài kiểm vết bề mặt\nMáy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nĐầu dải\n0 mm\nĐiểm bắt đầu\nGiữa\n6 mm\nMốc rà\nCuối\n12 mm\nChặn biên\nDữ kiện của bài\nBước bàn trượt là {target} µm.\nViệc cần làm\nƯớc lượng số bước vừa trong dải rồi xác định\nvị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay\nkhông.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      685,
+      32,
+      1069,
+      416
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH, TÍN HIỆU VÀ KỸ THUẬT ỨNG DỤNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        43,
+        30,
+        465,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bước dịch của đầu mài kiểm vết bề mặt",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        682,
+        97
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Máy quét các vết mài dọc dải 12 mm. Dữ kiện bước dịch quyết định số vị trí lấy mẫu nguyên.",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1166,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 189,
+      "bbox": [
+        47,
+        171,
+        231,
+        194
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 226,
+      "bbox": [
+        52,
+        209,
+        140,
+        227
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 226,
+      "bbox": [
+        236,
+        210,
+        332,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 226,
+      "bbox": [
+        420,
+        210,
+        515,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đầu dải",
+      "x": 51,
+      "baseline_y": 264,
+      "bbox": [
+        51,
+        247,
+        127,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "0 mm",
+      "x": 235,
+      "baseline_y": 264,
+      "bbox": [
+        236,
+        249,
+        291,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Điểm bắt đầu",
+      "x": 419,
+      "baseline_y": 264,
+      "bbox": [
+        419,
+        246,
+        553,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Giữa",
+      "x": 51,
+      "baseline_y": 302,
+      "bbox": [
+        52,
+        286,
+        97,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6 mm",
+      "x": 235,
+      "baseline_y": 302,
+      "bbox": [
+        236,
+        287,
+        291,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mốc rà",
+      "x": 419,
+      "baseline_y": 302,
+      "bbox": [
+        420,
+        285,
+        484,
+        302
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Cuối",
+      "x": 51,
+      "baseline_y": 340,
+      "bbox": [
+        52,
+        323,
+        94,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "12 mm",
+      "x": 235,
+      "baseline_y": 340,
+      "bbox": [
+        237,
+        325,
+        304,
+        340
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chặn biên",
+      "x": 419,
+      "baseline_y": 340,
+      "bbox": [
+        420,
+        324,
+        519,
+        344
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện của bài",
+      "x": 631,
+      "baseline_y": 197,
+      "bbox": [
+        633,
+        179,
+        801,
+        202
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Bước bàn trượt là ",
+      "x": 631,
+      "baseline_y": 232,
+      "bbox": [
+        633,
+        212,
+        846,
+        237
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " µm.",
+      "x": 900,
+      "baseline_y": 232,
+      "bbox": [
+        910,
+        218,
+        954,
+        237
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 294,
+      "bbox": [
+        631,
+        275,
+        770,
+        299
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Ước lượng số bước vừa trong dải rồi xác định",
+      "x": 631,
+      "baseline_y": 330,
+      "bbox": [
+        633,
+        309,
+        1211,
+        335
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "vị trí cuối. Ghi quy tắc có lấy mẫu ở gốc hay",
+      "x": 631,
+      "baseline_y": 365,
+      "bbox": [
+        631,
+        342,
+        1196,
+        370
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "không.",
+      "x": 631,
+      "baseline_y": 400,
+      "bbox": [
+        633,
+        379,
+        717,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ]
+}

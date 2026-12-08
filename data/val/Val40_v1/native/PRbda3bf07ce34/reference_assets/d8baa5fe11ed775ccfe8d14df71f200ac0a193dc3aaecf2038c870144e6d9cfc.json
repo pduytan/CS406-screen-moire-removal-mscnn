@@ -1,0 +1,436 @@
+{
+  "design": {
+    "pair_id": "VAL-012",
+    "reservation_id": "VAL-012",
+    "source_family_id": "cs406-val40-v1:F012",
+    "source_content_id": "cs406-val40-v1:C012",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "decimal",
+    "subtype": null,
+    "title": "Suất đặt cọc trong sổ mượn nhạc cụ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "learning_goal": "Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngày khác.",
+    "target_values": [
+      "2.7",
+      "27"
+    ],
+    "target_slot": "{target} nghìn đồng/tuần",
+    "presentation": "table",
+    "palette": "soft_mint",
+    "font_id": "mono",
+    "font_px": 20,
+    "revision": 1,
+    "source_line": 12,
+    "content": {
+      "intro": "Chi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một loại nhạc cụ.",
+      "task": "{target} nghìn đồng/tuần",
+      "analysis": "Tính khoản đặt cọc cho ba lịch và ghi đơn vị tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng nhưng bắt đầu vào ngày khác.",
+      "detail": "Khi trả sớm, số tuần hoàn lại theo quy định cho mượn. Để đối chiếu ví dụ ban đầu, giả định giữ nhạc cụ qua đủ số tuần.",
+      "data": [
+        [
+          "A",
+          "Đàn gỗ",
+          "2 tuần"
+        ],
+        [
+          "B",
+          "Sáo",
+          "3 tuần"
+        ],
+        [
+          "C",
+          "Trống",
+          "5 tuần"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      457,
+      65,
+      841,
+      449
+    ],
+    "roi_bbox": [
+      622,
+      240,
+      676,
+      274
+    ],
+    "roi_xyxy_in_crop": [
+      165,
+      175,
+      219,
+      209
+    ],
+    "coverage": 0.5019487847222223,
+    "target_anchor": {
+      "x": 631,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "position": "trái trên",
+    "colors": {
+      "name": "Màu nhạt bạc hà",
+      "category": "Màu nhạt",
+      "bg": "#eaf5ee",
+      "fg": "#253d35",
+      "accent": "#386650",
+      "muted": "#3f5b50",
+      "panel": "#daeadf"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nSuất đặt cọc trong sổ mượn nhạc cụ\nChi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một\nloại nhạc cụ.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\nĐàn gỗ\n2 tuần\nB\nSáo\n3 tuần\nC\nTrống\n5 tuần\nÔ cần đọc\n{target} nghìn đồng/tuần\nViệc cần làm\nTính khoản đặt cọc cho ba lịch và ghi đơn vị\ntiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng\nnhưng bắt đầu vào ngày khác.\nĐối chiếu phép đo hoặc bản ghi\nKhi trả sớm, số tuần hoàn lại theo quy định cho mượn. Để đối chiếu ví dụ ban đầu, giả định\ngiữ nhạc cụ qua đủ số tuần.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      457,
+      65,
+      841,
+      449
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Suất đặt cọc trong sổ mượn nhạc cụ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        45,
+        63,
+        623,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Chi phí giữ chỗ được tính theo mỗi tuần mượn. Sổ ghi quãng mượn trọn tuần và mức thu theo một",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        44,
+        109,
+        1225,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "loại nhạc cụ.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        145,
+        195,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 235,
+      "baseline_y": 258,
+      "bbox": [
+        236,
+        242,
+        332,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 419,
+      "baseline_y": 258,
+      "bbox": [
+        420,
+        242,
+        515,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đàn gỗ",
+      "x": 235,
+      "baseline_y": 296,
+      "bbox": [
+        235,
+        280,
+        307,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "2 tuần",
+      "x": 419,
+      "baseline_y": 296,
+      "bbox": [
+        420,
+        279,
+        482,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Sáo",
+      "x": 235,
+      "baseline_y": 334,
+      "bbox": [
+        236,
+        318,
+        272,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "3 tuần",
+      "x": 419,
+      "baseline_y": 334,
+      "bbox": [
+        420,
+        317,
+        482,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Trống",
+      "x": 235,
+      "baseline_y": 372,
+      "bbox": [
+        234,
+        355,
+        291,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5 tuần",
+      "x": 419,
+      "baseline_y": 372,
+      "bbox": [
+        420,
+        355,
+        482,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 631,
+      "baseline_y": 229,
+      "bbox": [
+        632,
+        208,
+        739,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": " nghìn đồng/tuần",
+      "x": 667,
+      "baseline_y": 264,
+      "bbox": [
+        677,
+        244,
+        880,
+        269
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 631,
+      "baseline_y": 326,
+      "bbox": [
+        631,
+        307,
+        770,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính khoản đặt cọc cho ba lịch và ghi đơn vị",
+      "x": 631,
+      "baseline_y": 362,
+      "bbox": [
+        630,
+        341,
+        1195,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tiền ở mỗi tổng. Chú ý hai lịch cùng thời lượng",
+      "x": 631,
+      "baseline_y": 397,
+      "bbox": [
+        631,
+        375,
+        1221,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhưng bắt đầu vào ngày khác.",
+      "x": 631,
+      "baseline_y": 432,
+      "bbox": [
+        633,
+        409,
+        1022,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 484,
+      "bbox": [
+        45,
+        465,
+        392,
+        489
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khi trả sớm, số tuần hoàn lại theo quy định cho mượn. Để đối chiếu ví dụ ban đầu, giả định",
+      "x": 45,
+      "baseline_y": 519,
+      "bbox": [
+        47,
+        498,
+        1184,
+        524
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "giữ nhạc cụ qua đủ số tuần.",
+      "x": 45,
+      "baseline_y": 553,
+      "bbox": [
+        46,
+        533,
+        393,
+        558
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

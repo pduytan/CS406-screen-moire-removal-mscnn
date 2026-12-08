@@ -1,0 +1,23 @@
+LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG
+Hệ số dịch con trỏ theo vòng núm mã hóa
+Bộ giả lập chuyển số vòng núm thành độ dịch con trỏ. Hệ số ghi theo pixel mỗi vòng. Con trỏ bắt
+đầu tại x = 100 trên dải rộng 2048 pixel.
+Dữ liệu minh họa
+Mã / mốc
+Dữ kiện A
+Dữ kiện B
+A
+0,25 vòng
+Xoay chậm
+B
+1 vòng
+Đủ một vòng
+C
+2 vòng
+Lặp lại
+Đoạn cấu hình
+gain = 8.76
+Việc cần làm
+Tính vị trí thực cho từng lượt, sau đó mới
+làm tròn khi vẽ. Giữ phần lẻ giữa các lượt
+để kiểm sai số tích lũy.

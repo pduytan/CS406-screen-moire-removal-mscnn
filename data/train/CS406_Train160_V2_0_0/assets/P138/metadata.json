@@ -1,0 +1,710 @@
+{
+  "pair_id": "P138",
+  "target_values": [
+    ">",
+    "≥"
+  ],
+  "target_anchor": {
+    "x": 1211,
+    "baseline_y": 323,
+    "font_px": 32,
+    "font_id": "mono"
+  },
+  "target_ink_bboxes": [
+    [
+      1213,
+      303,
+      1228,
+      320
+    ],
+    [
+      1213,
+      303,
+      1229,
+      323
+    ]
+  ],
+  "allowed_target_bbox": [
+    1213,
+    303,
+    1229,
+    323
+  ],
+  "roi_bbox": [
+    1203,
+    293,
+    1239,
+    333
+  ],
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nQuy tắc dọn bộ nhớ trang\nTuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt.\ndef elapsed_seconds(page, now):\n    return now - page['last_seen']\nTính tuổi truy cập\nSo ngưỡng\nKiểm cờ khóa\nCho ba trang tuổi 19, 20, 21 s và kiểm quy tắc\ntại biên. Ghi điều kiện riêng nếu trang đang\nđược khóa.\nĐoạn mã lấy số giây đã trôi qua từ mốc truy\ncập gần nhất. Viết phép so tương ứng với điều\nkiện trong đề và nêu quyết định cho trang B.\nKhi trang được dùng lại, tính tuổi từ mốc mới.\nNên xác nhận lại cờ khóa lúc thu hồi nếu có\nnhiều tiến trình cùng truy cập bộ nhớ.\nTrang\nNhàn rỗi\nĐang khóa\nA\n19 s\nKhông\nB\n20 s\nKhông\nC\n21 s\nCó\nChọn trang ứng viên khi thời gian nhàn rỗi t {target}\n20 s.\nTuổi nhàn rỗi bắt đầu từ lần truy cập cuối của\ntừng trang. Áp dụng biểu thức trong đề để lập\ndanh sách ứng viên. Sau đó lọc tiếp cờ khóa để\nquyết định trang có thể thu hồi tại thời điểm\nkiểm hay không.\nTrình bày thứ tự kiểm: Tính tuổi truy cập → So\nngưỡng → Kiểm cờ khóa.\n",
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        11,
+        1122,
+        108
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        130,
+        401,
+        173
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        39,
+        224,
+        615,
+        265
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        300,
+        613,
+        386
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        408,
+        610,
+        583
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        124,
+        1252,
+        276
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        301,
+        1229,
+        353
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        378,
+        1248,
+        525
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        654,
+        546,
+        1230,
+        602
+      ]
+    }
+  ],
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Quy tắc dọn bộ nhớ trang",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        32,
+        40,
+        470,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt.",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        30,
+        84,
+        1122,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "def elapsed_seconds(page, now):",
+      "x": 31,
+      "baseline_y": 144,
+      "bbox": [
+        32,
+        130,
+        368,
+        148
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "    return now - page['last_seen']",
+      "x": 31,
+      "baseline_y": 169,
+      "bbox": [
+        76,
+        155,
+        401,
+        173
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Tính tuổi truy cập",
+      "x": 40,
+      "baseline_y": 261,
+      "bbox": [
+        39,
+        246,
+        198,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "So ngưỡng",
+      "x": 281,
+      "baseline_y": 261,
+      "bbox": [
+        282,
+        247,
+        374,
+        265
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Kiểm cờ khóa",
+      "x": 494,
+      "baseline_y": 261,
+      "bbox": [
+        495,
+        246,
+        615,
+        261
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc",
+      "x": 31,
+      "baseline_y": 321,
+      "bbox": [
+        32,
+        300,
+        613,
+        326
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "tại biên. Ghi điều kiện riêng nếu trang đang",
+      "x": 31,
+      "baseline_y": 351,
+      "bbox": [
+        31,
+        331,
+        576,
+        356
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "được khóa.",
+      "x": 31,
+      "baseline_y": 381,
+      "bbox": [
+        32,
+        361,
+        166,
+        386
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đoạn mã lấy số giây đã trôi qua từ mốc truy",
+      "x": 31,
+      "baseline_y": 428,
+      "bbox": [
+        31,
+        408,
+        582,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "cập gần nhất. Viết phép so tương ứng với điều",
+      "x": 31,
+      "baseline_y": 458,
+      "bbox": [
+        32,
+        438,
+        610,
+        463
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiện trong đề và nêu quyết định cho trang B.",
+      "x": 31,
+      "baseline_y": 488,
+      "bbox": [
+        33,
+        468,
+        592,
+        493
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Khi trang được dùng lại, tính tuổi từ mốc mới.",
+      "x": 31,
+      "baseline_y": 518,
+      "bbox": [
+        33,
+        497,
+        599,
+        523
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Nên xác nhận lại cờ khóa lúc thu hồi nếu có",
+      "x": 31,
+      "baseline_y": 548,
+      "bbox": [
+        33,
+        528,
+        578,
+        553
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "nhiều tiến trình cùng truy cập bộ nhớ.",
+      "x": 31,
+      "baseline_y": 578,
+      "bbox": [
+        33,
+        558,
+        506,
+        583
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trang",
+      "x": 661,
+      "baseline_y": 150,
+      "bbox": [
+        660,
+        135,
+        717,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nhàn rỗi",
+      "x": 847,
+      "baseline_y": 150,
+      "bbox": [
+        848,
+        134,
+        930,
+        150
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đang khóa",
+      "x": 1051,
+      "baseline_y": 150,
+      "bbox": [
+        1051,
+        134,
+        1159,
+        154
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 661,
+      "baseline_y": 188,
+      "bbox": [
+        661,
+        173,
+        675,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "19 s",
+      "x": 847,
+      "baseline_y": 188,
+      "bbox": [
+        849,
+        173,
+        889,
+        188
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không",
+      "x": 1051,
+      "baseline_y": 188,
+      "bbox": [
+        1052,
+        172,
+        1113,
+        192
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 661,
+      "baseline_y": 226,
+      "bbox": [
+        662,
+        211,
+        674,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "20 s",
+      "x": 847,
+      "baseline_y": 226,
+      "bbox": [
+        848,
+        211,
+        889,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Không",
+      "x": 1051,
+      "baseline_y": 226,
+      "bbox": [
+        1052,
+        210,
+        1113,
+        230
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 661,
+      "baseline_y": 264,
+      "bbox": [
+        662,
+        249,
+        674,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "21 s",
+      "x": 847,
+      "baseline_y": 264,
+      "bbox": [
+        848,
+        249,
+        889,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Có",
+      "x": 1051,
+      "baseline_y": 264,
+      "bbox": [
+        1052,
+        248,
+        1077,
+        264
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Chọn trang ứng viên khi thời gian nhàn rỗi t ",
+      "x": 655,
+      "baseline_y": 323,
+      "bbox": [
+        656,
+        301,
+        1203,
+        328
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "20 s.",
+      "x": 655,
+      "baseline_y": 353,
+      "bbox": [
+        656,
+        335,
+        714,
+        353
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Tuổi nhàn rỗi bắt đầu từ lần truy cập cuối của",
+      "x": 655,
+      "baseline_y": 400,
+      "bbox": [
+        654,
+        378,
+        1227,
+        405
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "từng trang. Áp dụng biểu thức trong đề để lập",
+      "x": 655,
+      "baseline_y": 430,
+      "bbox": [
+        655,
+        407,
+        1233,
+        435
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "danh sách ứng viên. Sau đó lọc tiếp cờ khóa để",
+      "x": 655,
+      "baseline_y": 460,
+      "bbox": [
+        656,
+        439,
+        1248,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "quyết định trang có thể thu hồi tại thời điểm",
+      "x": 655,
+      "baseline_y": 490,
+      "bbox": [
+        656,
+        469,
+        1212,
+        495
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "kiểm hay không.",
+      "x": 655,
+      "baseline_y": 520,
+      "bbox": [
+        657,
+        499,
+        860,
+        525
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Trình bày thứ tự kiểm: Tính tuổi truy cập → So",
+      "x": 655,
+      "baseline_y": 567,
+      "bbox": [
+        654,
+        546,
+        1230,
+        572
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "ngưỡng → Kiểm cờ khóa.",
+      "x": 655,
+      "baseline_y": 597,
+      "bbox": [
+        657,
+        576,
+        960,
+        602
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ],
+  "layout_policy": "token_box_natural",
+  "metrics": {
+    "layout_coverage": 0.58306640625,
+    "coverage_70_80": false,
+    "M_pixels": 134,
+    "R_pixels": 1440,
+    "visible_word_count": 229,
+    "drawn_text_runs": 38,
+    "table_cells": 12,
+    "column_heights": [
+      466,
+      485
+    ],
+    "body_start": 124
+  },
+  "renderer": {
+    "name": "cs406_dev40_contextual_renderer",
+    "version": "1.0.1",
+    "python": "3.12.10",
+    "pillow": "13.0.0",
+    "freetype": "2.14.3",
+    "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+  },
+  "lesson": {
+    "labels": [
+      "Tính tuổi truy cập",
+      "So ngưỡng",
+      "Kiểm cờ khóa"
+    ],
+    "table": {
+      "headers": [
+        "Trang",
+        "Nhàn rỗi",
+        "Đang khóa"
+      ],
+      "rows": [
+        [
+          "A",
+          "19 s",
+          "Không"
+        ],
+        [
+          "B",
+          "20 s",
+          "Không"
+        ],
+        [
+          "C",
+          "21 s",
+          "Có"
+        ]
+      ]
+    },
+    "analysis": "Tuổi nhàn rỗi bắt đầu từ lần truy cập cuối của từng trang. Áp dụng biểu thức trong đề để lập danh sách ứng viên. Sau đó lọc tiếp cờ khóa để quyết định trang có thể thu hồi tại thời điểm kiểm hay không.",
+    "detail": "Đoạn mã lấy số giây đã trôi qua từ mốc truy cập gần nhất. Viết phép so tương ứng với điều kiện trong đề và nêu quyết định cho trang B. Khi trang được dùng lại, tính tuổi từ mốc mới. Nên xác nhận lại cờ khóa lúc thu hồi nếu có nhiều tiến trình cùng truy cập bộ nhớ.",
+    "intro": "Tuổi nhàn rỗi đo từ lần truy cập gần nhất. Chọn ứng viên và thực hiện thu hồi là các bước tách biệt.",
+    "figure": "sequence",
+    "concept": "Cho ba trang tuổi 19, 20, 21 s và kiểm quy tắc tại biên. Ghi điều kiện riêng nếu trang đang được khóa.",
+    "task": "Chọn trang ứng viên khi thời gian nhàn rỗi t {target} 20 s.",
+    "practice": "Trình bày thứ tự kiểm: Tính tuổi truy cập → So ngưỡng → Kiểm cờ khóa.",
+    "code": "def elapsed_seconds(page, now):\n    return now - page['last_seen']\n"
+  },
+  "layout_config": {
+    "body": 25,
+    "notes": 25,
+    "gap": 11
+  },
+  "hashes": {
+    "v0.png": "d7692c5c9c6ebcf038bb76f523019e830509ba570dc5cea737d2cfab6a532798",
+    "v1.png": "28e63ca08cb699a0d4db408f4bfa1986b733825687ddb7eafedd01cbc9f034c7",
+    "R.png": "a99600aa31ad480e2ec990431bb69b9a9366393d055d353a5df767375bcac640",
+    "M.png": "6892ac3b95421856012743e08c7498bff8cb9630367f49b2b39fdd8a3ee3fab0",
+    "common_canvas.png": "8647877aea9b9703bc4ee7e0ec5ea91c89b114d49503a86e52765d5c53eb73af",
+    "target_alpha_v0.png": "560284a7b8f5c42a59fce3890da4d8e992bb3519d7d6c74cd8ae2c9253cc32db",
+    "target_alpha_v1.png": "82802e8635fb3b4fc59befd202412ef236f2dfc70bef0f4271926ad1d66fbd88",
+    "transcript_v0.txt": "7fd4d600ebe5279a12e8f7d390dac263ff9fd7e1510345226e34083bbb7011d0",
+    "transcript_v1.txt": "a3072a481001003801dbe328db6f62b2a89182de264ba96e8bc87ffcfe3a2127"
+  },
+  "label_metadata_version": "2.0",
+  "coordinate_frame": "clean_full_px",
+  "bbox_convention": "xyxy_half_open",
+  "source_family_id": "cs406-train160-v2:F138",
+  "design_revision": "2.0-draft1",
+  "transcript_scope": "clean_full",
+  "crop_xyxy": [
+    896,
+    121,
+    1280,
+    505
+  ],
+  "target_font_sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+}

@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Nhãn lớp ảnh của mục từ
+Khi tạo bộ OCR, nhãn ở mức ảnh cần tách với phán đoán ngữ nghĩa của câu.
+Xem ảnh
+Ghi ký tự
+So nhãn
+Ghi riêng dấu trên ảnh và nghĩa từ sau tra cứu.
+So sánh hai cách chấm nếu OCR đúng chữ cái
+nhưng sai dấu.
+Một nhãn OCR ở cấp từ gồm cả chữ cái và dấu
+thanh. Nếu dùng phép chấm bỏ dấu, hãy ghi
+chính sách đó trước khi tổng hợp để giữ ý
+nghĩa của điểm. Giá trị nghĩa từ được tra cứu
+sau khi chép đúng nhãn.
+Trình bày thứ tự kiểm: Xem ảnh → Ghi ký tự →
+So nhãn.
+Thành phần
+Nguồn
+Cách đối chiếu
+Chữ gốc
+Ảnh mục từ
+Nhìn nét
+Thanh điệu
+Ảnh mục từ
+Zoom dấu
+Giải nghĩa
+Phiếu tra
+Trình bày
+Dữ kiện cần phân tích
+Mục từ cần đọc là “nghĩ”.
+Dùng một trường hợp sai duy nhất dấu hỏi
+hoặc ngã để kiểm hai phép chấm. Giữ nguyên
+ảnh và nhãn chuẩn khi thử. Nếu ký tự gốc và
+dấu được ghi riêng để thống kê lỗi, lưu thêm
+dạng NFC đã ghép để truy ra nhãn đầy đủ.

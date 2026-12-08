@@ -1,0 +1,47 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Trung bình và trung vị của mẫu số
+Trung bình và trung vị mô tả vị trí của dữ liệu theo hai cách khác nhau. Một quan sát thay đổi có thể ảnh
+hưởng chúng không giống nhau. Dữ liệu trong bảng là bài tập minh họa; chưa công bố thống kê phụ thuộc giá
+trị đang khảo sát.
+Mẫu đầy đủ
+Sắp tăng dần
+Lấy vị trí giữa
+Với n quan sát số, trung bình bằng tổng chia cho n. Trung
+vị được xác định sau khi sắp thứ tự: lấy phần tử giữa khi n
+lẻ và trung bình hai phần tử giữa khi n chẵn. Phép sắp xếp
+không làm mất dữ liệu nhưng thay thứ tự lưu. Cần phân
+biệt vị trí một quan sát trong tệp với thứ hạng của nó sau
+khi sắp.
+Dữ kiện cần phân tích
+Quan sát thứ ba: 25. Ghép giá trị này với bốn quan sát
+cố định trong bảng để lập mẫu hoàn chỉnh. Hãy tính hai
+thống kê theo đúng mẫu của phiên bản đang có. Không
+giữ một kết quả tính từ một giá trị khác rồi thay riêng dữ
+kiện trên slide.
+Thứ tự trong tệp
+Giá trị đầu vào
+Ghi nhận
+1
+1
+Cố định
+2
+2
+Cố định
+4
+7
+Cố định
+5
+9
+Cố định
+Lập bảng chỉ số trước và sau sắp xếp giúp kiểm tra cách
+tìm phần tử giữa. Khi thử thay một quan sát, nên giữ
+nguyên những quan sát còn lại và ghi rõ mẫu đã dùng.
+Trung bình nhạy với độ lớn mọi giá trị; trung vị phụ thuộc
+vị trí trong dãy đã sắp. Điều này không có nghĩa trung vị
+luôn là lựa chọn tốt hơn cho mọi mục đích.
+Bài tập: đối chiếu phép tính tay với một hàm thống kê,
+kiểm thêm mẫu có số phần tử chẵn và mẫu có giá trị lặp.
+Nếu dữ liệu chứa ô thiếu hoặc giá trị không hữu hạn, nêu
+quy tắc xử lý trước khi tính. Ghi cả đơn vị nếu các quan sát
+là đại lượng đo; việc bỏ đơn vị có thể làm cách diễn giải
+sai dù phép cộng đúng.

@@ -1,0 +1,35 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+So độ lệch hai mốc baseline
+Độ lệch baseline có thể âm hoặc dương. Cùng độ lệch chưa cho thấy hai dòng đều đúng mốc tham chiếu.
+Chọn baseline
+Đo lệch
+So hai mốc
+Xét hai độ lệch bằng nhau 2 px và hai độ lệch
+0 px. Ghi cách phân biệt bằng tọa độ mốc.
+Dữ kiện cần phân tích
+Điều kiện là y₁ - y₂ = 0 với độ lệch so mốc
+chung.
+Hai độ lệch được đo từ cùng baseline. Ghi
+chiều dương của trục ảnh và sự khác biệt giữa
+tọa độ tuyệt đối và khoảng lệch có dấu. Bảng
+chỉ có hai dòng chữ cần so, ngay cả khi trang
+có nhiều baseline.
+Bản ghi
+y₁ (px)
+y₂ (px)
+A
+2
+2
+B
+0
+0
+C
+−1
+0
+Trình bày thứ tự kiểm: Chọn baseline → Đo
+lệch → So hai mốc.
+Thêm vào hai tọa độ tuyệt đối cùng lượng dịch
+rồi tính lại độ lệch theo baseline mới. Ghi phần
+nào giữ nguyên và phần nào đi theo mốc. Khi
+rà, dùng một ví dụ hai mốc tuyệt đối khác
+nhau để tránh nhầm hiệu với tọa độ.

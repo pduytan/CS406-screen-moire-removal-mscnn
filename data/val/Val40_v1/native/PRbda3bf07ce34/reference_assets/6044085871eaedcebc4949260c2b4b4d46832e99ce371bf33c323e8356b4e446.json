@@ -1,0 +1,488 @@
+{
+  "design": {
+    "pair_id": "VAL-026",
+    "reservation_id": "VAL-026",
+    "source_family_id": "cs406-val40-v1:F026",
+    "source_content_id": "cs406-val40-v1:C026",
+    "split": "val",
+    "capture_batch": "B01",
+    "group": "compare",
+    "subtype": "gt_ge",
+    "title": "Rà khoảng trống giữa tiêu đề và chú thích",
+    "topic": "Tiếng Việt và tài liệu số",
+    "learning_goal": "So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font.",
+    "target_values": [
+      ">",
+      "≥"
+    ],
+    "target_slot": "Khoảng trống đạt khi g {target} 26 px.",
+    "presentation": "math",
+    "palette": "dark_navy",
+    "font_id": "sans",
+    "font_px": 32,
+    "revision": 1,
+    "source_line": 26,
+    "content": {
+      "intro": "Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần kiểm lại.",
+      "task": "Khoảng trống đạt khi g {target} 26 px.",
+      "analysis": "So ba phép đo với điều kiện được giao. Xét riêng mẫu đúng 26 px và ghi nhận kết quả trước khi thay font.",
+      "detail": "Đo khoảng theo mép hộp chữ và giữ cùng quy ước khi chuyển tài liệu sang trang tiếp theo.",
+      "data": [
+        [
+          "A",
+          "25 px",
+          "Bản tin"
+        ],
+        [
+          "B",
+          "26 px",
+          "Mục lục"
+        ],
+        [
+          "C",
+          "27 px",
+          "Ghi chú"
+        ]
+      ]
+    },
+    "crop_xyxy": [
+      793,
+      226,
+      1177,
+      610
+    ],
+    "roi_bbox": [
+      965,
+      399,
+      1006,
+      438
+    ],
+    "roi_xyxy_in_crop": [
+      172,
+      173,
+      213,
+      212
+    ],
+    "coverage": 0.5539800347222222,
+    "target_anchor": {
+      "x": 972,
+      "baseline_y": 428,
+      "align": "left"
+    },
+    "position": "phải dưới",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "inputs_sha256": "344d7ca252e5b614574c18a0702cb6b4faee6d727d864330ae838befc262fdaf"
+  },
+  "transcript_template": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ\nRà khoảng trống giữa tiêu đề và chú thích\nBản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần\nkiểm lại.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nA\n25 px\nBản tin\nB\n26 px\nMục lục\nC\n27 px\nGhi chú\nĐọc các mốc trong bảng\nA\nB\nC\nViệc cần làm\nSo ba phép đo với điều kiện được giao.\nXét riêng mẫu đúng 26 px và ghi nhận\nkết quả trước khi thay font.\nĐiều kiện hoặc biểu thức\nKhoảng trống đạt khi g {target} 26 px.\nĐối chiếu phép đo hoặc bản ghi\nĐo khoảng theo mép hộp chữ và giữ cùng quy ước khi chuyển tài liệu sang trang tiếp theo.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      793,
+      226,
+      1177,
+      610
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TIẾNG VIỆT VÀ TÀI LIỆU SỐ",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        282,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Rà khoảng trống giữa tiêu đề và chú thích",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        716,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bản dàn trang có khoảng trống đo giữa hộp tiêu đề và hộp chú thích. Khoảng dưới ngưỡng cần",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        110,
+        1185,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "kiểm lại.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        141,
+        145,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        203,
+        231,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 51,
+      "baseline_y": 258,
+      "bbox": [
+        52,
+        241,
+        140,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 237,
+      "baseline_y": 258,
+      "bbox": [
+        238,
+        242,
+        334,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 441,
+      "baseline_y": 258,
+      "bbox": [
+        442,
+        242,
+        537,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "A",
+      "x": 51,
+      "baseline_y": 296,
+      "bbox": [
+        51,
+        281,
+        65,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "25 px",
+      "x": 237,
+      "baseline_y": 296,
+      "bbox": [
+        238,
+        281,
+        294,
+        300
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bản tin",
+      "x": 441,
+      "baseline_y": 296,
+      "bbox": [
+        442,
+        280,
+        511,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "B",
+      "x": 51,
+      "baseline_y": 334,
+      "bbox": [
+        52,
+        319,
+        64,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "26 px",
+      "x": 237,
+      "baseline_y": 334,
+      "bbox": [
+        238,
+        319,
+        294,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mục lục",
+      "x": 441,
+      "baseline_y": 334,
+      "bbox": [
+        442,
+        319,
+        517,
+        338
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C",
+      "x": 51,
+      "baseline_y": 372,
+      "bbox": [
+        52,
+        357,
+        64,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "27 px",
+      "x": 237,
+      "baseline_y": 372,
+      "bbox": [
+        238,
+        357,
+        294,
+        376
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ghi chú",
+      "x": 441,
+      "baseline_y": 372,
+      "bbox": [
+        442,
+        356,
+        517,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đọc các mốc trong bảng",
+      "x": 45,
+      "baseline_y": 427,
+      "bbox": [
+        45,
+        408,
+        310,
+        432
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "A",
+      "x": 77,
+      "baseline_y": 465,
+      "bbox": [
+        77,
+        451,
+        90,
+        465
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "B",
+      "x": 317,
+      "baseline_y": 531,
+      "bbox": [
+        318,
+        517,
+        329,
+        531
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "C",
+      "x": 557,
+      "baseline_y": 554,
+      "bbox": [
+        558,
+        540,
+        570,
+        554
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        677,
+        202,
+        816,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "So ba phép đo với điều kiện được giao.",
+      "x": 677,
+      "baseline_y": 257,
+      "bbox": [
+        678,
+        236,
+        1179,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Xét riêng mẫu đúng 26 px và ghi nhận",
+      "x": 677,
+      "baseline_y": 292,
+      "bbox": [
+        677,
+        270,
+        1175,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "kết quả trước khi thay font.",
+      "x": 677,
+      "baseline_y": 327,
+      "bbox": [
+        679,
+        306,
+        1026,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Điều kiện hoặc biểu thức",
+      "x": 677,
+      "baseline_y": 387,
+      "bbox": [
+        677,
+        368,
+        951,
+        392
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Khoảng trống đạt khi g ",
+      "x": 677,
+      "baseline_y": 428,
+      "bbox": [
+        679,
+        408,
+        962,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " 26 px.",
+      "x": 999,
+      "baseline_y": 428,
+      "bbox": [
+        1008,
+        410,
+        1084,
+        433
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 601,
+      "bbox": [
+        45,
+        582,
+        392,
+        606
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đo khoảng theo mép hộp chữ và giữ cùng quy ước khi chuyển tài liệu sang trang tiếp theo.",
+      "x": 45,
+      "baseline_y": 636,
+      "bbox": [
+        45,
+        615,
+        1185,
+        641
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

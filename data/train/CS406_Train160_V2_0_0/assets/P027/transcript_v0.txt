@@ -1,0 +1,45 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Hết hạn dữ liệu trong bộ nhớ đệm
+Một bộ nhớ đệm cần quy tắc quyết định khi nào dữ liệu còn được dùng. Tuổi bản ghi được tính từ mốc lưu đến
+thời điểm xét. Hình trục thời gian và bảng chưa gán hit hoặc miss cho các thời điểm; quyết định phải theo
+đúng điều kiện.
+Thời gian tăng
+t_saved
+t_now
+Đặt t_saved là thời điểm lưu và t_now là thời điểm đang xét
+trên cùng một hệ đồng hồ. Trong mô hình này age = t_now -
+t_saved, thời hạn T dương và tuổi không âm. Khi triển khai,
+cần nêu cách xử lý đồng hồ quay lui hoặc thay đổi. Đồng hồ
+đơn điệu thường phù hợp đo khoảng thời gian hơn một đồng
+hồ lịch có thể được hiệu chỉnh.
+Việc bản ghi còn trong bộ nhớ khác với việc bản ghi được
+phép phục vụ một yêu cầu. Một hệ thống có thể xóa chậm
+nhưng vẫn từ chối dùng dữ liệu hết hạn. Bảng thời điểm chỉ là
+các đầu vào kiểm thử. Khi đổi đơn vị giây sang mili giây, cần
+đổi nhất quán cả tuổi lẫn ngưỡng; sai đơn vị có thể trông
+giống lỗi ở phép so sánh.
+Thời điểm kiểm
+Tuổi biểu diễn
+Trạng thái
+Ngay khi lưu
+0
+Tự xét
+Sau một khoảng
+T/2
+Tự xét
+Tại mốc thời hạn
+T
+Tự xét
+Dữ kiện cần phân tích
+Dùng bản ghi khi age < T. Hãy xét một truy cập có
+tuổi đúng bằng T và giải thích quyết định theo ký hiệu
+đang có. Không đọc trạng thái từ màu của trục thời
+gian. Quy tắc thời hạn là một phần của chính sách bộ
+nhớ đệm, không suy ra từ tên biến.
+Bài tập: viết một hàm kiểm tính hợp lệ nhận age và T;
+kiểm các giá trị ở dưới, bằng và trên ngưỡng. Lưu
+chính sách đã chọn trong cấu hình có phiên bản. Thử
+một trường hợp thời điểm truy cập bằng thời điểm lưu
+và một trường hợp đầu vào tuổi âm để quyết định
+cách báo lỗi. Không dùng kết quả từ một thư viện khác
+làm đáp án khi chưa đọc chính sách của nó.

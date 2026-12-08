@@ -1,0 +1,504 @@
+{
+  "design": {
+    "title": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+    "topic": "Lập trình, thuật toán và hệ thống",
+    "topic_key": "S",
+    "kind": "lt",
+    "group": "compare",
+    "subtype": "lt_le",
+    "authored_slot": "rule = \"windows {target} 9\"",
+    "target_values": [
+      "<",
+      "≤"
+    ],
+    "learning_goal": "Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình.",
+    "source": {
+      "kind": "original_authored",
+      "file": "lt.txt",
+      "line": 6,
+      "file_sha256": "8eb3e0d3ad4a94327daf38ca285bf780960f5378b0617401f0cd3d9b06983e44"
+    },
+    "content": {
+      "intro": "Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi.",
+      "task": "rule = \"windows {target} 9\"",
+      "analysis": "Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc thử đổi bàn. Cùng danh sách cửa sổ được dùng nếu đối chiếu biểu thức ở biên.",
+      "data": [
+        [
+          "C1",
+          "8 cửa sổ",
+          "Bàn X"
+        ],
+        [
+          "C2",
+          "9 cửa sổ",
+          "Bàn Y"
+        ],
+        [
+          "C3",
+          "10 cửa sổ",
+          "Bàn Z"
+        ]
+      ],
+      "detail": "Mẫu kiểm ghi mã bàn và danh sách cửa sổ. Giá trị điều kiện trong biến rule dùng cho bài đọc và chưa điều khiển bàn thật."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-051",
+    "reservation_id": "TEST-051",
+    "source_line": 51,
+    "capture_batch": "B01",
+    "source_family_id": "cs406-test100-v1:F051",
+    "source_content_id": "cs406-test100-v1:C051",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "code",
+    "target_slot": "rule = \"windows {target} 9\"",
+    "background": "dark",
+    "palette": "dark_navy",
+    "colors": {
+      "name": "Tối xanh",
+      "category": "Tối",
+      "bg": "#142638",
+      "fg": "#eef3f9",
+      "accent": "#83ddcf",
+      "muted": "#c7d4e2",
+      "panel": "#20384e"
+    },
+    "font_px": 26,
+    "font_id": "mono",
+    "position": "trái dưới",
+    "layout": "code_two_columns_3",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+      "Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã ghi.",
+      "rule = \"windows {target} 9\"",
+      "Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10. Danh sách không tính cửa sổ đã đóng trong cùng cấu hình. Chỉ đếm những cửa sổ đang mở tại lúc thử đổi bàn. Cùng danh sách cửa sổ được dùng nếu đối chiếu biểu thức ở biên.",
+      "Mẫu kiểm ghi mã bàn và danh sách cửa sổ. Giá trị điều kiện trong biến rule dùng cho bài đọc và chưa điều khiển bàn thật.",
+      "C1, 8 cửa sổ, Bàn X",
+      "C2, 9 cửa sổ, Bàn Y",
+      "C3, 10 cửa sổ, Bàn Z"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      36,
+      296,
+      420,
+      680
+    ],
+    "roi_bbox": [
+      212,
+      470,
+      245,
+      506
+    ],
+    "roi_xyxy_in_crop": [
+      176,
+      174,
+      209,
+      210
+    ],
+    "coverage": 0.5450010850694444,
+    "target_anchor": {
+      "x": 221,
+      "baseline_y": 496,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG\nRà số cửa sổ đang mở khi đổi bàn làm việc\nBộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã\nghi.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nC1\n8 cửa sổ\nBàn X\nC2\n9 cửa sổ\nBàn Y\nC3\n10 cửa sổ\nBàn Z\nViệc cần làm\nĐọc chuỗi quy tắc rồi phân loại ca 8, 9, 10.\nDanh sách không tính cửa sổ đã đóng trong\ncùng cấu hình. Chỉ đếm những cửa sổ đang\nmở tại lúc thử đổi bàn. Cùng danh sách cửa\nsổ được dùng nếu đối chiếu biểu thức ở biên.\nĐoạn cấu hình\nrule = \"windows {target} 9\"\nĐối chiếu phép đo hoặc bản ghi\nMẫu kiểm ghi mã bàn và danh sách cửa sổ. Giá trị điều kiện trong biến rule dùng cho bài đọc\nvà chưa điều khiển bàn thật.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      36,
+      296,
+      420,
+      680
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "LẬP TRÌNH, THUẬT TOÁN VÀ HỆ THỐNG",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        44,
+        29,
+        399,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Rà số cửa sổ đang mở khi đổi bàn làm việc",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        63,
+        729,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Bộ nhập thiết kế máy tính lưu quy tắc cho phép đổi bàn khi số cửa sổ đang mở nằm trong miền đã",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        45,
+        109,
+        1233,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "ghi.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        44,
+        145,
+        86,
+        168
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 677,
+      "baseline_y": 221,
+      "bbox": [
+        679,
+        203,
+        863,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 683,
+      "baseline_y": 258,
+      "bbox": [
+        684,
+        241,
+        772,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 867,
+      "baseline_y": 258,
+      "bbox": [
+        868,
+        242,
+        964,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1051,
+      "baseline_y": 258,
+      "bbox": [
+        1052,
+        242,
+        1147,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C1",
+      "x": 683,
+      "baseline_y": 296,
+      "bbox": [
+        684,
+        281,
+        708,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8 cửa sổ",
+      "x": 867,
+      "baseline_y": 296,
+      "bbox": [
+        868,
+        279,
+        950,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bàn X",
+      "x": 1051,
+      "baseline_y": 296,
+      "bbox": [
+        1052,
+        280,
+        1110,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C2",
+      "x": 683,
+      "baseline_y": 334,
+      "bbox": [
+        684,
+        319,
+        708,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9 cửa sổ",
+      "x": 867,
+      "baseline_y": 334,
+      "bbox": [
+        868,
+        317,
+        950,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bàn Y",
+      "x": 1051,
+      "baseline_y": 334,
+      "bbox": [
+        1052,
+        318,
+        1109,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "C3",
+      "x": 683,
+      "baseline_y": 372,
+      "bbox": [
+        684,
+        357,
+        709,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "10 cửa sổ",
+      "x": 867,
+      "baseline_y": 372,
+      "bbox": [
+        869,
+        355,
+        963,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bàn Z",
+      "x": 1051,
+      "baseline_y": 372,
+      "bbox": [
+        1052,
+        356,
+        1109,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 221,
+      "bbox": [
+        45,
+        202,
+        184,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Đọc chuỗi quy tắc rồi phân loại ca 8, 9, 10.",
+      "x": 45,
+      "baseline_y": 257,
+      "bbox": [
+        45,
+        234,
+        597,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Danh sách không tính cửa sổ đã đóng trong",
+      "x": 45,
+      "baseline_y": 292,
+      "bbox": [
+        47,
+        270,
+        609,
+        297
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "cùng cấu hình. Chỉ đếm những cửa sổ đang",
+      "x": 45,
+      "baseline_y": 327,
+      "bbox": [
+        46,
+        305,
+        601,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "mở tại lúc thử đổi bàn. Cùng danh sách cửa",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        47,
+        340,
+        603,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "sổ được dùng nếu đối chiếu biểu thức ở biên.",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        46,
+        375,
+        623,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đoạn cấu hình",
+      "x": 45,
+      "baseline_y": 457,
+      "bbox": [
+        45,
+        438,
+        202,
+        462
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "rule = \"windows ",
+      "x": 45,
+      "baseline_y": 496,
+      "bbox": [
+        46,
+        482,
+        208,
+        496
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": " 9\"",
+      "x": 237,
+      "baseline_y": 496,
+      "bbox": [
+        249,
+        483,
+        267,
+        496
+      ],
+      "font_id": "mono",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 540,
+      "bbox": [
+        45,
+        521,
+        392,
+        545
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mẫu kiểm ghi mã bàn và danh sách cửa sổ. Giá trị điều kiện trong biến rule dùng cho bài đọc",
+      "x": 45,
+      "baseline_y": 575,
+      "bbox": [
+        47,
+        553,
+        1209,
+        580
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "và chưa điều khiển bàn thật.",
+      "x": 45,
+      "baseline_y": 609,
+      "bbox": [
+        45,
+        588,
+        402,
+        614
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN
+Thời gian bay của xung siêu âm
+Thời gian từ phát xung đến echo cho quãng đường đi và về, còn khoảng cách chỉ là một chiều.
+Phát xung
+Phản xạ
+Nhận lại
+Dùng vận tốc 340 m/s để tính khoảng cách.
+Giải thích cách kiểm đơn vị trước khi chia hai.
+Dữ kiện cần phân tích
+Thời gian khứ hồi là 2.4 ms.
+Thời gian ở cột đo bắt đầu từ lúc phát và kết
+thúc khi nhận echo. Sơ đồ dùng một đường đi
+và đường về có cùng độ dài. Nếu cảm biến có
+độ trễ cố định đã biết, nêu vị trí phải trừ độ trễ
+trước khi tính chiều dài.
+Thông số
+Giá trị
+Ghi chú
+Vận tốc
+340 m/s
+Giả định cố định
+Đường đi
+Hai chiều
+Cùng đường
+Đầu ra
+m
+Một chiều
+Trình bày thứ tự kiểm: Phát xung → Phản xạ →
+Nhận lại.
+Ví dụ này dùng xung phản xạ từ một mặt
+phẳng đứng trước cảm biến. Máy ghi thời gian
+kể từ lần phát và lấy lần dội phù hợp với cửa
+sổ đo. Nếu hai mặt tạo hai lần dội, ghi cả hai
+thời điểm và kiểm xem lần đến trước có thực
+sự thuộc mục tiêu gần nhất hay do một đường
+phản xạ khác.

@@ -1,0 +1,834 @@
+{
+  "pair_id": "P034",
+  "pair_revision": 2,
+  "source_family_id": "cs406-pilot40-contextual:F034",
+  "source_content_id": "cs406-pilot40-contextual:C034",
+  "title": "Nhiễu Gaussian và độ lệch chuẩn",
+  "topic": "Hiểu đơn vị mức xám, phân bố nhiễu và vai trò của độ lệch chuẩn.",
+  "context_type": "prose_slide",
+  "edit_type": "decimal",
+  "target_ref": "dec_48",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "soft_blue",
+  "target_font": {
+    "font_id": "mono",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 226,
+    "baseline_y": 320,
+    "align": "left"
+  },
+  "transcript_template": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN\nNhiễu Gaussian và độ lệch chuẩn\nMô hình nhiễu Gaussian cộng mô tả một biến ngẫu nhiên theo trung bình và độ lệch chuẩn. Ô ảnh ở đây là\nảnh xám gốc cố định; không sinh một ảnh nhiễu phụ thuộc tham số rồi giữ nó làm đáp án cho cả hai biến thể.\n0\n64\n128\n192\n255\n0\n64\n128\n192\n255\nDữ kiện cần phân tích\nTham số nhiễu σ = {target}. Trong bài này I dùng thang mức\nxám từ 0 đến 255 trước khi đổi sang số thực để tính. Hãy\nlập mô tả phép sinh theo tham số đang có. Chưa công bố\nảnh J, histogram nhiễu hoặc một giá trị sai số tính từ tham\nsố này.\nBài tập: chọn một patch có cường độ hằng khác biên rồi\ntạo nhiễu trong một chương trình riêng. Kiểm thống kê\ntrước clipping và sau clipping, ghi seed chỉ để tái lập phép\nlấy mẫu của ví dụ đó. Khi chuẩn hóa ảnh sang [0,1], đổi cả\nđơn vị σ tương ứng. Không dùng một ảnh trông có vân\ntuần hoàn như bằng chứng rằng mô hình Gaussian độc lập\nđã mô phỏng được moiré.\nĐại lượng\nVai trò\nĐơn vị xét\nI\nẢnh gốc\nMức xám\nσ\nĐộ lệch chuẩn\nMức xám\nσ²\nPhương sai\nBình phương đơn\nvị\nXét mô hình J = I + n với n có trung bình không và độ lệch\nchuẩn σ. Đơn vị của σ phải cùng thang số với I khi cộng\ntrực tiếp. Phương sai bằng bình phương độ lệch chuẩn.\nNếu giả thiết nhiễu độc lập giữa các pixel, đó là một giả\nthiết mô hình cần ghi, không suy ra chỉ từ việc mỗi biến có\nphân bố Gaussian.\nKhi cộng nhiễu, chuyển sang kiểu số có dấu hoặc số thực\nđể tránh tràn uint8. Nếu cắt giá trị về khoảng hiển thị,\nphân bố quan sát sau clipping không còn giống hoàn toàn\nbiến nhiễu ban đầu. Trung bình và độ lệch chuẩn ước\nlượng từ một mẫu hữu hạn có thể khác tham số lý thuyết;\ncần lưu số mẫu và quy trình lấy mẫu khi kiểm mô phỏng.\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P034/v0.png",
+      "transcript_path": "pairs/P034/transcript_v0.txt",
+      "target_text": "4.8",
+      "target_ink_bbox": [
+        227,
+        302,
+        272,
+        320
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P034/v1.png",
+      "transcript_path": "pairs/P034/transcript_v1.txt",
+      "target_text": "48",
+      "target_ink_bbox": [
+        227,
+        302,
+        256,
+        320
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    227,
+    302,
+    272,
+    320
+  ],
+  "roi_bbox": [
+    217,
+    292,
+    282,
+    330
+  ],
+  "roi_path": "pairs/P034/R.png",
+  "delta_mask_path": "pairs/P034/M.png",
+  "common_runs": [
+    {
+      "text": "BÀI HỌC MINH HỌA · NỘI DUNG TỰ BIÊN SOẠN",
+      "x": 31,
+      "baseline_y": 26,
+      "bbox": [
+        32,
+        11,
+        428,
+        30
+      ],
+      "font_id": "sans",
+      "font_px": 17
+    },
+    {
+      "text": "Nhiễu Gaussian và độ lệch chuẩn",
+      "x": 31,
+      "baseline_y": 69,
+      "bbox": [
+        34,
+        39,
+        600,
+        76
+      ],
+      "font_id": "sans",
+      "font_px": 34
+    },
+    {
+      "text": "Mô hình nhiễu Gaussian cộng mô tả một biến ngẫu nhiên theo trung bình và độ lệch chuẩn. Ô ảnh ở đây là",
+      "x": 31,
+      "baseline_y": 103,
+      "bbox": [
+        33,
+        82,
+        1203,
+        108
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "ảnh xám gốc cố định; không sinh một ảnh nhiễu phụ thuộc tham số rồi giữ nó làm đáp án cho cả hai biến thể.",
+      "x": 31,
+      "baseline_y": 130,
+      "bbox": [
+        32,
+        111,
+        1234,
+        135
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "0",
+      "x": 46,
+      "baseline_y": 179,
+      "bbox": [
+        47,
+        166,
+        57,
+        179
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "64",
+      "x": 160,
+      "baseline_y": 179,
+      "bbox": [
+        161,
+        166,
+        182,
+        179
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "128",
+      "x": 274,
+      "baseline_y": 179,
+      "bbox": [
+        275,
+        166,
+        307,
+        179
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "192",
+      "x": 388,
+      "baseline_y": 179,
+      "bbox": [
+        389,
+        166,
+        420,
+        179
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "255",
+      "x": 502,
+      "baseline_y": 179,
+      "bbox": [
+        503,
+        166,
+        534,
+        179
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "0",
+      "x": 46,
+      "baseline_y": 221,
+      "bbox": [
+        47,
+        208,
+        57,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "64",
+      "x": 160,
+      "baseline_y": 221,
+      "bbox": [
+        161,
+        208,
+        182,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "128",
+      "x": 274,
+      "baseline_y": 221,
+      "bbox": [
+        275,
+        208,
+        307,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "192",
+      "x": 388,
+      "baseline_y": 221,
+      "bbox": [
+        389,
+        208,
+        420,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "255",
+      "x": 502,
+      "baseline_y": 221,
+      "bbox": [
+        503,
+        208,
+        534,
+        221
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Dữ kiện cần phân tích",
+      "x": 31,
+      "baseline_y": 284,
+      "bbox": [
+        33,
+        265,
+        271,
+        289
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "lập mô tả phép sinh theo tham số đang có. Chưa công bố",
+      "x": 31,
+      "baseline_y": 369,
+      "bbox": [
+        32,
+        352,
+        603,
+        373
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "ảnh J, histogram nhiễu hoặc một giá trị sai số tính từ tham",
+      "x": 31,
+      "baseline_y": 394,
+      "bbox": [
+        32,
+        377,
+        613,
+        398
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "số này.",
+      "x": 31,
+      "baseline_y": 419,
+      "bbox": [
+        32,
+        402,
+        101,
+        423
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bài tập: chọn một patch có cường độ hằng khác biên rồi",
+      "x": 31,
+      "baseline_y": 453,
+      "bbox": [
+        32,
+        435,
+        591,
+        457
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tạo nhiễu trong một chương trình riêng. Kiểm thống kê",
+      "x": 31,
+      "baseline_y": 478,
+      "bbox": [
+        31,
+        461,
+        581,
+        482
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trước clipping và sau clipping, ghi seed chỉ để tái lập phép",
+      "x": 31,
+      "baseline_y": 503,
+      "bbox": [
+        31,
+        486,
+        617,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lấy mẫu của ví dụ đó. Khi chuẩn hóa ảnh sang [0,1], đổi cả",
+      "x": 31,
+      "baseline_y": 528,
+      "bbox": [
+        32,
+        511,
+        618,
+        532
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đơn vị σ tương ứng. Không dùng một ảnh trông có vân",
+      "x": 31,
+      "baseline_y": 553,
+      "bbox": [
+        32,
+        537,
+        575,
+        557
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "tuần hoàn như bằng chứng rằng mô hình Gaussian độc lập",
+      "x": 31,
+      "baseline_y": 578,
+      "bbox": [
+        31,
+        560,
+        620,
+        582
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "đã mô phỏng được moiré.",
+      "x": 31,
+      "baseline_y": 603,
+      "bbox": [
+        32,
+        587,
+        286,
+        607
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đại lượng",
+      "x": 661,
+      "baseline_y": 177,
+      "bbox": [
+        661,
+        162,
+        756,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Vai trò",
+      "x": 847,
+      "baseline_y": 177,
+      "bbox": [
+        847,
+        161,
+        913,
+        177
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Đơn vị xét",
+      "x": 1051,
+      "baseline_y": 177,
+      "bbox": [
+        1051,
+        161,
+        1154,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "I",
+      "x": 661,
+      "baseline_y": 215,
+      "bbox": [
+        662,
+        200,
+        665,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ảnh gốc",
+      "x": 847,
+      "baseline_y": 215,
+      "bbox": [
+        847,
+        195,
+        928,
+        219
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức xám",
+      "x": 1051,
+      "baseline_y": 215,
+      "bbox": [
+        1052,
+        199,
+        1140,
+        215
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "σ",
+      "x": 661,
+      "baseline_y": 253,
+      "bbox": [
+        662,
+        242,
+        674,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Độ lệch chuẩn",
+      "x": 847,
+      "baseline_y": 253,
+      "bbox": [
+        847,
+        236,
+        989,
+        257
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Mức xám",
+      "x": 1051,
+      "baseline_y": 253,
+      "bbox": [
+        1052,
+        237,
+        1140,
+        253
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "σ²",
+      "x": 661,
+      "baseline_y": 291,
+      "bbox": [
+        662,
+        276,
+        681,
+        291
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Phương sai",
+      "x": 847,
+      "baseline_y": 291,
+      "bbox": [
+        848,
+        276,
+        955,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Bình phương đơn",
+      "x": 1051,
+      "baseline_y": 291,
+      "bbox": [
+        1052,
+        275,
+        1222,
+        295
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "vị",
+      "x": 1051,
+      "baseline_y": 316,
+      "bbox": [
+        1051,
+        301,
+        1067,
+        320
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Xét mô hình J = I + n với n có trung bình không và độ lệch",
+      "x": 655,
+      "baseline_y": 355,
+      "bbox": [
+        655,
+        339,
+        1238,
+        359
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "chuẩn σ. Đơn vị của σ phải cùng thang số với I khi cộng",
+      "x": 655,
+      "baseline_y": 380,
+      "bbox": [
+        656,
+        363,
+        1211,
+        384
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "trực tiếp. Phương sai bằng bình phương độ lệch chuẩn.",
+      "x": 655,
+      "baseline_y": 405,
+      "bbox": [
+        655,
+        387,
+        1205,
+        409
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Nếu giả thiết nhiễu độc lập giữa các pixel, đó là một giả",
+      "x": 655,
+      "baseline_y": 430,
+      "bbox": [
+        656,
+        413,
+        1214,
+        434
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "thiết mô hình cần ghi, không suy ra chỉ từ việc mỗi biến có",
+      "x": 655,
+      "baseline_y": 455,
+      "bbox": [
+        655,
+        438,
+        1244,
+        459
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phân bố Gaussian.",
+      "x": 655,
+      "baseline_y": 480,
+      "bbox": [
+        656,
+        463,
+        840,
+        484
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Khi cộng nhiễu, chuyển sang kiểu số có dấu hoặc số thực",
+      "x": 655,
+      "baseline_y": 514,
+      "bbox": [
+        656,
+        497,
+        1227,
+        518
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "để tránh tràn uint8. Nếu cắt giá trị về khoảng hiển thị,",
+      "x": 655,
+      "baseline_y": 539,
+      "bbox": [
+        656,
+        521,
+        1199,
+        543
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "phân bố quan sát sau clipping không còn giống hoàn toàn",
+      "x": 655,
+      "baseline_y": 564,
+      "bbox": [
+        656,
+        547,
+        1237,
+        568
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "biến nhiễu ban đầu. Trung bình và độ lệch chuẩn ước",
+      "x": 655,
+      "baseline_y": 589,
+      "bbox": [
+        656,
+        572,
+        1190,
+        593
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "lượng từ một mẫu hữu hạn có thể khác tham số lý thuyết;",
+      "x": 655,
+      "baseline_y": 614,
+      "bbox": [
+        656,
+        597,
+        1232,
+        618
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "cần lưu số mẫu và quy trình lấy mẫu khi kiểm mô phỏng.",
+      "x": 655,
+      "baseline_y": 639,
+      "bbox": [
+        656,
+        622,
+        1225,
+        643
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        32,
+        11,
+        1234,
+        135
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        38,
+        151,
+        608,
+        235
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        30,
+        265,
+        613,
+        423
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        31,
+        435,
+        620,
+        607
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        652,
+        151,
+        1252,
+        327
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        655,
+        339,
+        1244,
+        484
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        656,
+        497,
+        1237,
+        643
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "Codex",
+    "generator_version": "dev40_local1.0.1",
+    "references": [
+      "https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.normal.html"
+    ],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P034/scene.json",
+    "notes": "Fixed original educational content and deterministic procedural schematic; no target-specific answer, solution shading or measured experiment. Source relationships audited outside the bundle before locking."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "common_canvas_path": "sources/P034/common_canvas.png",
+      "target_alpha_paths": [
+        "sources/P034/target_alpha_v0.png",
+        "sources/P034/target_alpha_v1.png"
+      ],
+      "target_color": "#263d58"
+    },
+    "cs406.dev40": {
+      "design_version": "dev40.design.1.0",
+      "role_assignment_external": "DEV40_ROLE_ASSIGNMENT.json; collection role val, capture phase remains pilot",
+      "preview_reused": false,
+      "preview_input_sha256": null,
+      "renderer_provenance": {
+        "name": "cs406_dev40_contextual_renderer",
+        "version": "1.0.1",
+        "python": "3.12.10",
+        "pillow": "13.0.0",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow.ImageFont.Layout.BASIC"
+      },
+      "actual_metrics": {
+        "layout_coverage": 0.7228526475694445,
+        "coverage_70_80": true,
+        "M_pixels": 307,
+        "R_pixels": 2470,
+        "visible_word_count": 378,
+        "drawn_text_runs": 53,
+        "table_cells": 12,
+        "column_heights": [
+          464,
+          500
+        ],
+        "body_start": 151
+      },
+      "all_original_common_runs_in_source_evidence": true,
+      "content_review_required": false,
+      "subject": "Nhiễu Gaussian và độ lệch chuẩn",
+      "actual_layout_template": "image_table"
+    }
+  }
+}

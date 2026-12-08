@@ -1,0 +1,652 @@
+{
+  "pair_id": "P001",
+  "pair_revision": 1,
+  "source_family_id": "cs406-pilot40-contextual:F001",
+  "source_content_id": "cs406-pilot40-contextual:C001",
+  "title": "Bảo toàn nội dung khi số hóa tài liệu",
+  "topic": "Số hóa và phục hồi ảnh tài liệu",
+  "context_type": "prose_slide",
+  "edit_type": "vi_tone",
+  "target_ref": "vi_ma",
+  "target_id": "target",
+  "layout_policy": "token_box_natural",
+  "layout_variant": "two_columns",
+  "style_id": "navy_header_light_body_01",
+  "target_font": {
+    "font_id": "sans",
+    "font_px": 26
+  },
+  "target_anchor": {
+    "x": 278,
+    "baseline_y": 510,
+    "align": "left"
+  },
+  "transcript_template": "XỬ LÝ ẢNH VÀ ỨNG DỤNG\nBảo toàn nội dung khi số hóa tài liệu\nTừ ảnh số đến thông tin: độ rõ nét cần đi cùng khả năng đọc đúng ký tự.\nVùng xem Câu hỏi đối chiếu\nToàn ảnh Rõ và ít vân?\nVùng chữ Đọc đúng nội dung?\n01. Nội dung cần được giữ đúng\nẢnh tài liệu chứa chữ, số và ký hiệu. Một chi tiết nhỏ bị mất có thể làm đổi cách đọc, dù phần lớn trang vẫn rõ.\nVì vậy, chất lượng phục hồi cần được xem xét ở cả bố cục chung và những nét có ý nghĩa trong từng từ.\n02. Một từ trong đoạn ghi chép\nNgười đọc gặp từ {target} trong đoạn ghi chép và cần nhận diện đúng nội dung đang có trên ảnh.\nKhông tự thêm hoặc bỏ dấu theo suy đoán. Khi quan sát, hãy kiểm tra toàn bộ từ và các nét nhỏ đi kèm.\n03. Quan sát sau khi xử lý\nẢnh rõ hơn chưa chắc đã đúng hơn. Một bộ lọc có thể làm ảnh mượt nhưng đồng thời xóa mất nét chữ mảnh.\nCần quan sát mức giảm vân, độ sắc nét và khả năng đọc đúng ký tự sau xử lý.\nẢnh đầu vào\nPhục hồi\nĐọc nội dung\nĐối chiếu chất lượng và nội dung\n04. Kết hợp các cách đánh giá\nĐánh giá toàn ảnh cho biết chất lượng chung; kiểm tra vùng chữ cho biết những lỗi nhỏ có ảnh hưởng đến nội dung.\nVí dụ minh họa về ảnh tài liệu · Nội dung tự biên soạn\n",
+  "variants": {
+    "v0": {
+      "clean_path": "pairs/P001/v0.png",
+      "transcript_path": "pairs/P001/transcript_v0.txt",
+      "target_text": "ma",
+      "target_ink_bbox": [
+        280,
+        496,
+        317,
+        510
+      ]
+    },
+    "v1": {
+      "clean_path": "pairs/P001/v1.png",
+      "transcript_path": "pairs/P001/transcript_v1.txt",
+      "target_text": "má",
+      "target_ink_bbox": [
+        280,
+        489,
+        317,
+        510
+      ]
+    }
+  },
+  "allowed_target_bbox": [
+    280,
+    489,
+    317,
+    510
+  ],
+  "roi_bbox": [
+    270,
+    479,
+    327,
+    520
+  ],
+  "roi_path": "pairs/P001/R.png",
+  "delta_mask_path": "pairs/P001/M.png",
+  "common_runs": [
+    {
+      "text": "XỬ LÝ ẢNH VÀ ỨNG DỤNG",
+      "x": 48,
+      "baseline_y": 31,
+      "bbox": [
+        48,
+        14,
+        284,
+        35
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Bảo toàn nội dung khi số hóa tài liệu",
+      "x": 48,
+      "baseline_y": 84,
+      "bbox": [
+        51,
+        52,
+        740,
+        92
+      ],
+      "font_id": "sans",
+      "font_px": 38
+    },
+    {
+      "text": "Từ ảnh số đến thông tin: độ rõ nét cần đi cùng khả năng đọc đúng ký tự.",
+      "x": 48,
+      "baseline_y": 119,
+      "bbox": [
+        47,
+        101,
+        809,
+        123
+      ],
+      "font_id": "sans",
+      "font_px": 21
+    },
+    {
+      "text": "Vùng xem",
+      "x": 892,
+      "baseline_y": 45,
+      "bbox": [
+        892,
+        32,
+        972,
+        48
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Câu hỏi đối chiếu",
+      "x": 1005,
+      "baseline_y": 45,
+      "bbox": [
+        1005,
+        31,
+        1141,
+        45
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Toàn ảnh",
+      "x": 892,
+      "baseline_y": 79,
+      "bbox": [
+        891,
+        66,
+        966,
+        79
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Rõ và ít vân?",
+      "x": 1005,
+      "baseline_y": 79,
+      "bbox": [
+        1006,
+        66,
+        1107,
+        79
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Vùng chữ",
+      "x": 892,
+      "baseline_y": 113,
+      "bbox": [
+        892,
+        100,
+        968,
+        116
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "Đọc đúng nội dung?",
+      "x": 1005,
+      "baseline_y": 113,
+      "bbox": [
+        1005,
+        100,
+        1163,
+        116
+      ],
+      "font_id": "sans",
+      "font_px": 16
+    },
+    {
+      "text": "01. Nội dung cần được giữ đúng",
+      "x": 48,
+      "baseline_y": 176,
+      "bbox": [
+        49,
+        155,
+        431,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Ảnh tài liệu chứa chữ, số và ký hiệu. Một chi",
+      "x": 48,
+      "baseline_y": 217,
+      "bbox": [
+        48,
+        191,
+        610,
+        222
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "tiết nhỏ bị mất có thể làm đổi cách đọc, dù",
+      "x": 48,
+      "baseline_y": 251,
+      "bbox": [
+        48,
+        229,
+        601,
+        256
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "phần lớn trang vẫn rõ.",
+      "x": 48,
+      "baseline_y": 285,
+      "bbox": [
+        50,
+        263,
+        334,
+        290
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Vì vậy, chất lượng phục hồi cần được xem",
+      "x": 48,
+      "baseline_y": 327,
+      "bbox": [
+        48,
+        306,
+        585,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "xét ở cả bố cục chung và những nét có ý",
+      "x": 48,
+      "baseline_y": 361,
+      "bbox": [
+        48,
+        340,
+        570,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nghĩa trong từng từ.",
+      "x": 48,
+      "baseline_y": 395,
+      "bbox": [
+        50,
+        374,
+        305,
+        400
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "02. Một từ trong đoạn ghi chép",
+      "x": 48,
+      "baseline_y": 469,
+      "bbox": [
+        49,
+        450,
+        421,
+        474
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "trong đoạn ghi chép",
+      "x": 331,
+      "baseline_y": 510,
+      "bbox": [
+        331,
+        489,
+        592,
+        515
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "và cần nhận diện đúng nội dung đang có",
+      "x": 48,
+      "baseline_y": 544,
+      "bbox": [
+        48,
+        523,
+        575,
+        549
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "trên ảnh.",
+      "x": 48,
+      "baseline_y": 578,
+      "bbox": [
+        48,
+        557,
+        163,
+        578
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Không tự thêm hoặc bỏ dấu theo suy đoán.",
+      "x": 48,
+      "baseline_y": 620,
+      "bbox": [
+        50,
+        599,
+        605,
+        625
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Khi quan sát, hãy kiểm tra toàn bộ từ và",
+      "x": 48,
+      "baseline_y": 654,
+      "bbox": [
+        50,
+        632,
+        566,
+        659
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "các nét nhỏ đi kèm.",
+      "x": 48,
+      "baseline_y": 688,
+      "bbox": [
+        49,
+        667,
+        300,
+        688
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "03. Quan sát sau khi xử lý",
+      "x": 664,
+      "baseline_y": 176,
+      "bbox": [
+        665,
+        156,
+        980,
+        181
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Ảnh rõ hơn chưa chắc đã đúng hơn. Một bộ",
+      "x": 664,
+      "baseline_y": 217,
+      "bbox": [
+        664,
+        191,
+        1218,
+        222
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lọc có thể làm ảnh mượt nhưng đồng thời",
+      "x": 664,
+      "baseline_y": 251,
+      "bbox": [
+        666,
+        229,
+        1194,
+        256
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "xóa mất nét chữ mảnh.",
+      "x": 664,
+      "baseline_y": 285,
+      "bbox": [
+        664,
+        264,
+        961,
+        285
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Cần quan sát mức giảm vân, độ sắc nét và",
+      "x": 664,
+      "baseline_y": 327,
+      "bbox": [
+        665,
+        304,
+        1214,
+        332
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "khả năng đọc đúng ký tự sau xử lý.",
+      "x": 664,
+      "baseline_y": 361,
+      "bbox": [
+        666,
+        340,
+        1114,
+        366
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Ảnh đầu vào",
+      "x": 690,
+      "baseline_y": 468,
+      "bbox": [
+        690,
+        451,
+        802,
+        468
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Phục hồi",
+      "x": 910,
+      "baseline_y": 468,
+      "bbox": [
+        911,
+        453,
+        985,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đọc nội dung",
+      "x": 1091,
+      "baseline_y": 468,
+      "bbox": [
+        1091,
+        454,
+        1208,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Đối chiếu chất lượng và nội dung",
+      "x": 791,
+      "baseline_y": 515,
+      "bbox": [
+        791,
+        499,
+        1103,
+        519
+      ],
+      "font_id": "sans",
+      "font_px": 19
+    },
+    {
+      "text": "04. Kết hợp các cách đánh giá",
+      "x": 664,
+      "baseline_y": 559,
+      "bbox": [
+        665,
+        538,
+        1027,
+        564
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Đánh giá toàn ảnh cho biết chất lượng",
+      "x": 664,
+      "baseline_y": 600,
+      "bbox": [
+        664,
+        579,
+        1156,
+        605
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chung; kiểm tra vùng chữ cho biết những",
+      "x": 664,
+      "baseline_y": 634,
+      "bbox": [
+        665,
+        612,
+        1193,
+        639
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "lỗi nhỏ có ảnh hưởng đến nội dung.",
+      "x": 664,
+      "baseline_y": 668,
+      "bbox": [
+        666,
+        646,
+        1117,
+        673
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    }
+  ],
+  "content_blocks": [
+    {
+      "type": "text",
+      "bbox": [
+        47,
+        14,
+        809,
+        123
+      ]
+    },
+    {
+      "type": "table",
+      "bbox": [
+        884,
+        22,
+        1232,
+        124
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        48,
+        155,
+        610,
+        400
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        48,
+        450,
+        605,
+        688
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        664,
+        156,
+        1218,
+        366
+      ]
+    },
+    {
+      "type": "figure",
+      "bbox": [
+        664,
+        404,
+        1232,
+        519
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        664,
+        538,
+        1193,
+        673
+      ]
+    },
+    {
+      "type": "text",
+      "bbox": [
+        48,
+        697,
+        473,
+        714
+      ]
+    }
+  ],
+  "source": {
+    "origin_kind": "ai_assisted",
+    "generator_name": "ChatGPT",
+    "generator_version": null,
+    "references": [],
+    "related_family_ids": [],
+    "illustration_assets": [],
+    "source_path": "sources/P001/scene.json",
+    "notes": "Nội dung bài học tự biên soạn với AI hỗ trợ; model không được ghi nhận. Sơ đồ tự vẽ bằng primitive Pillow, không dùng ảnh của bên thứ ba. Đây là nguồn phát triển quy trình pilot; chưa có người dùng duyệt hay ảnh camera."
+  },
+  "extensions": {
+    "cs406.sample": {
+      "renderer_environment": {
+        "python": "3.12.14",
+        "pillow": "13.0.0",
+        "numpy": "2.3.5",
+        "freetype": "2.14.3",
+        "layout_engine": "Pillow ImageFont.Layout.BASIC",
+        "shaping": "Each NFC word and target rendered as complete strings; frozen word advances; no cross-run kerning",
+        "font_version": "Version 2.35"
+      },
+      "builder_path": "sources/build_sample.py",
+      "target_alpha_paths": [
+        "sources/P001/target_alpha_v0.png",
+        "sources/P001/target_alpha_v1.png"
+      ],
+      "common_canvas_path": "sources/P001/common_canvas.png",
+      "target_color": "#243b53",
+      "layout_coverage_method": "union_of_logical_text_and_figure_blocks_on_clean_canvas",
+      "layout_coverage": 0.7043294270833333
+    }
+  }
+}

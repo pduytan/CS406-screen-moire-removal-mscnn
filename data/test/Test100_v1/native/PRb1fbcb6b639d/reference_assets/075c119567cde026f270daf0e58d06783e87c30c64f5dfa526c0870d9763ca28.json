@@ -1,0 +1,517 @@
+{
+  "design": {
+    "title": "Hai số phần tử của phân hoạch theo cỡ",
+    "topic": "Toán, thống kê và dữ liệu quan sát",
+    "topic_key": "M",
+    "kind": "op",
+    "group": "operator",
+    "subtype": null,
+    "authored_slot": "Xét số phần tử n_A {target} n_B.",
+    "target_values": [
+      "-",
+      "="
+    ],
+    "learning_goal": "Tính hiệu hoặc xét bằng nhau. Chọn thêm hai danh sách có cùng kích thước rồi kiểm giao giữa chúng.",
+    "source": {
+      "kind": "original_authored",
+      "file": "op.txt",
+      "line": 1,
+      "file_sha256": "451b49562a959460e029890bf764e123efc0de515cb50fbf2dc100a70381176c"
+    },
+    "content": {
+      "intro": "Tập nhãn cho ba phân hoạch. Các khối cùng số phần tử có thể chứa các phần tử hoàn toàn khác nhau.",
+      "task": "Xét số phần tử n_A {target} n_B.",
+      "analysis": "Tính hiệu hoặc xét bằng nhau. Chọn thêm hai danh sách có cùng kích thước rồi kiểm giao giữa chúng. Khối A và khối B dùng nhãn phần tử riêng. Có thể xếp cùng số thẻ vào hai khối dù không có phần tử nào chung.",
+      "data": [
+        [
+          "P1",
+          "7",
+          "5"
+        ],
+        [
+          "P2",
+          "8",
+          "8"
+        ],
+        [
+          "P3",
+          "6",
+          "9"
+        ]
+      ],
+      "detail": "Hãy tự điền các mã thẻ cho một dòng có hai cỡ bằng nhau. Ghi tập giao bên cạnh số phần tử để kiểm nội dung phân hoạch."
+    },
+    "aliases": [],
+    "related_family_ids": [],
+    "pair_id": "TEST-089",
+    "reservation_id": "TEST-089",
+    "source_line": 89,
+    "capture_batch": "B03",
+    "source_family_id": "cs406-test100-v1:F089",
+    "source_content_id": "cs406-test100-v1:C089",
+    "split": "test",
+    "revision": 1,
+    "source_renderer": "cs406_test100 v1.0.0 on Val40/Dev40",
+    "presentation": "table",
+    "target_slot": "Xét số phần tử n_A {target} n_B.",
+    "background": "soft",
+    "palette": "soft_blue",
+    "colors": {
+      "name": "Màu nhạt xanh",
+      "category": "Màu nhạt",
+      "bg": "#eaf1fb",
+      "fg": "#263d58",
+      "accent": "#365c91",
+      "muted": "#485e78",
+      "panel": "#d8e5f7"
+    },
+    "font_px": 20,
+    "font_id": "sans",
+    "position": "trái trên",
+    "layout": "table_two_columns_1",
+    "variant_order": [
+      "v0",
+      "v1"
+    ],
+    "shared_draft": [
+      "Hai số phần tử của phân hoạch theo cỡ",
+      "Tập nhãn cho ba phân hoạch. Các khối cùng số phần tử có thể chứa các phần tử hoàn toàn khác nhau.",
+      "Xét số phần tử n_A {target} n_B.",
+      "Tính hiệu hoặc xét bằng nhau. Chọn thêm hai danh sách có cùng kích thước rồi kiểm giao giữa chúng. Khối A và khối B dùng nhãn phần tử riêng. Có thể xếp cùng số thẻ vào hai khối dù không có phần tử nào chung.",
+      "Hãy tự điền các mã thẻ cho một dòng có hai cỡ bằng nhau. Ghi tập giao bên cạnh số phần tử để kiểm nội dung phân hoạch.",
+      "P1, 7, 5",
+      "P2, 8, 8",
+      "P3, 6, 9"
+    ],
+    "preview_source_revision": 1,
+    "crop_xyxy": [
+      105,
+      66,
+      489,
+      450
+    ],
+    "roi_bbox": [
+      280,
+      245,
+      315,
+      271
+    ],
+    "roi_xyxy_in_crop": [
+      175,
+      179,
+      210,
+      205
+    ],
+    "coverage": 0.5652072482638889,
+    "target_anchor": {
+      "x": 290,
+      "baseline_y": 264,
+      "align": "left"
+    },
+    "inputs_sha256": "c0e1c464c16caebe76f0905cb617ec1c583961928105dfab865c632b007b7175"
+  },
+  "transcript_template": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT\nHai số phần tử của phân hoạch theo cỡ\nTập nhãn cho ba phân hoạch. Các khối cùng số phần tử có thể chứa các phần tử hoàn toàn khác\nnhau.\nDữ liệu minh họa\nMã / mốc\nDữ kiện A\nDữ kiện B\nP1\n7\n5\nP2\n8\n8\nP3\n6\n9\nÔ cần đọc\nXét số phần tử n_A {target} n_B.\nViệc cần làm\nTính hiệu hoặc xét bằng nhau. Chọn thêm\nhai danh sách có cùng kích thước rồi kiểm\ngiao giữa chúng. Khối A và khối B dùng\nnhãn phần tử riêng. Có thể xếp cùng số\nthẻ vào hai khối dù không có phần tử nào\nchung.\nĐối chiếu phép đo hoặc bản ghi\nHãy tự điền các mã thẻ cho một dòng có hai cỡ bằng nhau. Ghi tập giao bên cạnh số phần tử\nđể kiểm nội dung phân hoạch.\n",
+  "full_to_crop": {
+    "frame": "clean_canvas_px",
+    "crop_frame": "clean_crop_px",
+    "bbox_convention": "xyxy_half_open",
+    "crop_xyxy": [
+      105,
+      66,
+      489,
+      450
+    ]
+  },
+  "all_common_runs": [
+    {
+      "text": "TOÁN, THỐNG KÊ VÀ DỮ LIỆU QUAN SÁT",
+      "x": 43,
+      "baseline_y": 47,
+      "bbox": [
+        42,
+        29,
+        409,
+        51
+      ],
+      "font_id": "sans",
+      "font_px": 18
+    },
+    {
+      "text": "Hai số phần tử của phân hoạch theo cỡ",
+      "x": 43,
+      "baseline_y": 91,
+      "bbox": [
+        46,
+        64,
+        673,
+        98
+      ],
+      "font_id": "sans",
+      "font_px": 32
+    },
+    {
+      "text": "Tập nhãn cho ba phân hoạch. Các khối cùng số phần tử có thể chứa các phần tử hoàn toàn khác",
+      "x": 43,
+      "baseline_y": 131,
+      "bbox": [
+        42,
+        109,
+        1208,
+        136
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "nhau.",
+      "x": 43,
+      "baseline_y": 163,
+      "bbox": [
+        45,
+        145,
+        109,
+        163
+      ],
+      "font_id": "sans",
+      "font_px": 24
+    },
+    {
+      "text": "Dữ liệu minh họa",
+      "x": 631,
+      "baseline_y": 221,
+      "bbox": [
+        633,
+        203,
+        817,
+        226
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Mã / mốc",
+      "x": 637,
+      "baseline_y": 258,
+      "bbox": [
+        638,
+        241,
+        726,
+        259
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện A",
+      "x": 823,
+      "baseline_y": 258,
+      "bbox": [
+        824,
+        242,
+        920,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Dữ kiện B",
+      "x": 1027,
+      "baseline_y": 258,
+      "bbox": [
+        1028,
+        242,
+        1123,
+        262
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P1",
+      "x": 637,
+      "baseline_y": 296,
+      "bbox": [
+        638,
+        281,
+        660,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "7",
+      "x": 823,
+      "baseline_y": 296,
+      "bbox": [
+        824,
+        281,
+        835,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "5",
+      "x": 1027,
+      "baseline_y": 296,
+      "bbox": [
+        1028,
+        281,
+        1038,
+        296
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P2",
+      "x": 637,
+      "baseline_y": 334,
+      "bbox": [
+        638,
+        319,
+        660,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 823,
+      "baseline_y": 334,
+      "bbox": [
+        824,
+        319,
+        835,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "8",
+      "x": 1027,
+      "baseline_y": 334,
+      "bbox": [
+        1028,
+        319,
+        1039,
+        334
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "P3",
+      "x": 637,
+      "baseline_y": 372,
+      "bbox": [
+        638,
+        357,
+        661,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "6",
+      "x": 823,
+      "baseline_y": 372,
+      "bbox": [
+        824,
+        357,
+        835,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "9",
+      "x": 1027,
+      "baseline_y": 372,
+      "bbox": [
+        1028,
+        357,
+        1039,
+        372
+      ],
+      "font_id": "sans",
+      "font_px": 20
+    },
+    {
+      "text": "Ô cần đọc",
+      "x": 45,
+      "baseline_y": 229,
+      "bbox": [
+        46,
+        208,
+        153,
+        234
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Xét số phần tử n_A ",
+      "x": 45,
+      "baseline_y": 264,
+      "bbox": [
+        45,
+        244,
+        282,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": " n_B.",
+      "x": 307,
+      "baseline_y": 264,
+      "bbox": [
+        317,
+        246,
+        367,
+        270
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "Việc cần làm",
+      "x": 45,
+      "baseline_y": 326,
+      "bbox": [
+        45,
+        307,
+        184,
+        331
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Tính hiệu hoặc xét bằng nhau. Chọn thêm",
+      "x": 45,
+      "baseline_y": 362,
+      "bbox": [
+        44,
+        339,
+        584,
+        367
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "hai danh sách có cùng kích thước rồi kiểm",
+      "x": 45,
+      "baseline_y": 397,
+      "bbox": [
+        47,
+        375,
+        586,
+        402
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "giao giữa chúng. Khối A và khối B dùng",
+      "x": 45,
+      "baseline_y": 432,
+      "bbox": [
+        46,
+        411,
+        549,
+        437
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "nhãn phần tử riêng. Có thể xếp cùng số",
+      "x": 45,
+      "baseline_y": 467,
+      "bbox": [
+        47,
+        445,
+        556,
+        472
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "thẻ vào hai khối dù không có phần tử nào",
+      "x": 45,
+      "baseline_y": 502,
+      "bbox": [
+        45,
+        481,
+        580,
+        507
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "chung.",
+      "x": 45,
+      "baseline_y": 537,
+      "bbox": [
+        46,
+        517,
+        130,
+        542
+      ],
+      "font_id": "sans",
+      "font_px": 26
+    },
+    {
+      "text": "Đối chiếu phép đo hoặc bản ghi",
+      "x": 45,
+      "baseline_y": 589,
+      "bbox": [
+        45,
+        570,
+        392,
+        594
+      ],
+      "font_id": "sans",
+      "font_px": 22
+    },
+    {
+      "text": "Hãy tự điền các mã thẻ cho một dòng có hai cỡ bằng nhau. Ghi tập giao bên cạnh số phần tử",
+      "x": 45,
+      "baseline_y": 624,
+      "bbox": [
+        47,
+        603,
+        1214,
+        629
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    },
+    {
+      "text": "để kiểm nội dung phân hoạch.",
+      "x": 45,
+      "baseline_y": 658,
+      "bbox": [
+        46,
+        637,
+        423,
+        663
+      ],
+      "font_id": "sans",
+      "font_px": 25
+    }
+  ]
+}
