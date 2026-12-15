@@ -1,0 +1,24 @@
+{
+  "eval_id": "val40_d03_pilot",
+  "dataset_root": "data/val/Val40_v1",
+  "output_root": "runs/eval/val",
+  "predictions_root": "runs/eval/val/val40_d02_baselines/predictions",
+  "predictions_eval_id": "val40_d02_baselines",
+  "methods": ["U", "G", "Med"],
+  "subset_pairs": [
+    "VAL-001",
+    "VAL-006",
+    "VAL-011",
+    "VAL-016",
+    "VAL-021",
+    "VAL-028",
+    "VAL-031",
+    "VAL-036"
+  ],
+  "blind_eval": {
+    "seed": 42,
+    "box_wh": [224, 112],
+    "zoom_scale": 3
+  },
+  "render_figures": true
+}

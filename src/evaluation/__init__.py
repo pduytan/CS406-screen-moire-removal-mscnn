@@ -1,4 +1,9 @@
-"""Evaluation package utilities and I/O contract matching EVAL_PROTOCOL_V1."""
+"""Gói đánh giá chuẩn EVAL_PROTOCOL_V1: hợp đồng I/O, nạp dữ liệu, baseline, độ đo, chấm mù, trực quan hóa và điều phối."""
+
+from __future__ import annotations
+
+import importlib
+from typing import Any
 
 from .io_contract import (
     ADJUDICATION_LOG_COLUMNS,
@@ -62,6 +67,73 @@ from .io_contract import (
     validate_summary_table,
 )
 
+# Xuất lười (PEP 562) cho các module phụ thuộc cv2/skimage/PIL nặng để tránh nạp sớm và tránh cảnh báo runpy.
+_LAZY_EXPORTS: dict[str, str] = {
+    # dataset_adapter
+    "audit_dataset_integrity": ".dataset_adapter",
+    "crop_array": ".dataset_adapter",
+    "load_manifest": ".dataset_adapter",
+    "load_mask_crop": ".dataset_adapter",
+    "load_rgb_crop": ".dataset_adapter",
+    "load_sample_tensors": ".dataset_adapter",
+    # baselines
+    "apply_baseline": ".baselines",
+    "apply_gaussian": ".baselines",
+    "apply_median": ".baselines",
+    "apply_u": ".baselines",
+    "run_baseline_method": ".baselines",
+    "run_from_config": ".baselines",
+    # metrics
+    "aggregate_cer": ".metrics",
+    "aggregate_method_metrics": ".metrics",
+    "attach_u_transitions": ".metrics",
+    "build_per_pair_rows": ".metrics",
+    "build_summary_table_rows": ".metrics",
+    "compute_cer": ".metrics",
+    "compute_common_support": ".metrics",
+    "compute_masked_mse_psnr": ".metrics",
+    "compute_paired_bootstrap_ci": ".metrics",
+    "compute_pixel_metrics": ".metrics",
+    "compute_ssim_on_valid": ".metrics",
+    "compute_subgroup_summary": ".metrics",
+    "find_largest_valid_rect": ".metrics",
+    "rank_methods_val40": ".metrics",
+    # blind_eval
+    "DEFAULT_BLIND_SEED": ".blind_eval",
+    "DEFAULT_CONTEXT_BOX_WH": ".blind_eval",
+    "DEFAULT_ZOOM_SCALE": ".blind_eval",
+    "compute_context_box_xyxy": ".blind_eval",
+    "export_blind_moire_pack": ".blind_eval",
+    "export_blind_reading_pack": ".blind_eval",
+    "load_and_resolve_blind_reading": ".blind_eval",
+    "make_target_context_crop": ".blind_eval",
+    "summarize_blind_moire": ".blind_eval",
+    # visualize
+    "build_rm_overlay": ".visualize",
+    "compose_comparison_strip_image": ".visualize",
+    "render_comparison_strip": ".visualize",
+    "render_pair_comparison_figure": ".visualize",
+    # evaluator
+    "load_eval_config": ".evaluator",
+    "run_evaluation": ".evaluator",
+    "run_export_blind": ".evaluator",
+}
+
+
+def __getattr__(name: str) -> Any:
+    module_name = _LAZY_EXPORTS.get(name)
+    if module_name is None:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+    mod = importlib.import_module(module_name, __name__)
+    val = getattr(mod, name)
+    globals()[name] = val
+    return val
+
+
+def __dir__() -> list[str]:
+    return sorted(set(globals().keys()) | set(__all__))
+
+
 __all__ = [
     "ADJUDICATION_LOG_COLUMNS",
     "BASELINE_METHODS",
@@ -73,6 +145,9 @@ __all__ = [
     "BOOTSTRAP_CONFIG",
     "CANVAS_SIZE",
     "ContractError",
+    "DEFAULT_BLIND_SEED",
+    "DEFAULT_CONTEXT_BOX_WH",
+    "DEFAULT_ZOOM_SCALE",
     "EXPECTED_SPLIT_COUNTS",
     "LOCKED_CROP_SIZE",
     "LOCKED_FRAME",
@@ -93,22 +168,61 @@ __all__ = [
     "VALID_SPLITS",
     "VALID_TRANSITIONS",
     "VALID_VARIANTS",
+    "aggregate_cer",
+    "aggregate_method_metrics",
+    "apply_baseline",
+    "apply_gaussian",
+    "apply_median",
+    "apply_u",
+    "attach_u_transitions",
+    "audit_dataset_integrity",
+    "build_per_pair_rows",
     "build_prediction_record",
+    "build_rm_overlay",
+    "build_summary_table_rows",
     "checked_relative_path",
     "classify_transition",
+    "compose_comparison_strip_image",
+    "compute_cer",
+    "compute_common_support",
+    "compute_context_box_xyxy",
+    "compute_masked_mse_psnr",
+    "compute_paired_bootstrap_ci",
+    "compute_pixel_metrics",
+    "compute_ssim_on_valid",
+    "compute_subgroup_summary",
+    "crop_array",
+    "export_blind_moire_pack",
+    "export_blind_reading_pack",
+    "find_largest_valid_rect",
     "is_answer_correct",
     "is_sha256_hex",
+    "load_and_resolve_blind_reading",
     "load_dataset_index",
+    "load_eval_config",
+    "load_manifest",
+    "load_mask_crop",
     "load_prediction_png_float",
+    "load_rgb_crop",
+    "load_sample_tensors",
     "make_composite_key",
     "make_sample_id",
+    "make_target_context_crop",
     "normalize_answer",
     "normalize_cer_text",
     "parse_sample_id",
     "quantize_rgb_float_to_uint8",
+    "rank_methods_val40",
+    "render_comparison_strip",
+    "render_pair_comparison_figure",
     "require",
+    "run_baseline_method",
+    "run_evaluation",
+    "run_export_blind",
+    "run_from_config",
     "save_prediction_png",
     "sha256_file",
+    "summarize_blind_moire",
     "validate_adjudication_log",
     "validate_blind_moire_key",
     "validate_blind_moire_sheet",
