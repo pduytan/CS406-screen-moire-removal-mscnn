@@ -1,0 +1,11 @@
+{
+  "eval_id": "val40_d04_locked",
+  "dataset_root": "data/val/Val40_v1",
+  "output_root": "runs/eval/val",
+  "warmup": 2,
+  "methods": {
+    "U":   {"run_id": "U_identity", "params": {}},
+    "G":   {"run_id": "G_k3_s0.7",  "params": {"ksize": 3, "sigma": 0.7}},
+    "Med": {"run_id": "Med_k3",     "params": {"ksize": 3}}
+  }
+}

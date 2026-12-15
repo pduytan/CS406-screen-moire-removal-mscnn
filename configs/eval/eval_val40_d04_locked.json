@@ -1,0 +1,16 @@
+{
+  "eval_id": "val40_d04_locked",
+  "dataset_root": "data/val/Val40_v1",
+  "output_root": "runs/eval/val",
+  "predictions_root": "runs/eval/val/val40_d04_locked/predictions",
+  "predictions_eval_id": "val40_d04_locked",
+  "methods": ["U", "G", "Med"],
+  "blind_eval": {
+    "seed": 42,
+    "box_wh": [224, 112],
+    "zoom_scale": 3,
+    "draw_roi_guide": true,
+    "guide_pad_px": 6
+  },
+  "render_figures": true
+}

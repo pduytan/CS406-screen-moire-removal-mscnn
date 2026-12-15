@@ -1,0 +1,44 @@
+{
+  "eval_id": "val40_d04_sweep",
+  "dataset_root": "data/val/Val40_v1",
+  "output_root": "runs/eval/val",
+  "warmup": 2,
+  "candidates": [
+    {"candidate_id": "U_identity", "method": "U",   "run_id": "U_identity", "params": {}},
+    {"candidate_id": "G_k3_s0.5",  "method": "G",   "run_id": "G_k3_s0.5",  "params": {"ksize": 3, "sigma": 0.5}},
+    {"candidate_id": "G_k3_s0.7",  "method": "G",   "run_id": "G_k3_s0.7",  "params": {"ksize": 3, "sigma": 0.7}},
+    {"candidate_id": "G_k3_s0.8",  "method": "G",   "run_id": "G_k3_s0.8",  "params": {"ksize": 3, "sigma": 0.8}},
+    {"candidate_id": "G_k3_s0.9",  "method": "G",   "run_id": "G_k3_s0.9",  "params": {"ksize": 3, "sigma": 0.9}},
+    {"candidate_id": "G_k3_s1.2",  "method": "G",   "run_id": "G_k3_s1.2",  "params": {"ksize": 3, "sigma": 1.2}},
+    {"candidate_id": "G_k5_s0.8",  "method": "G",   "run_id": "G_k5_s0.8",  "params": {"ksize": 5, "sigma": 0.8}},
+    {"candidate_id": "G_k5_s1.0",  "method": "G",   "run_id": "G_k5_s1.0",  "params": {"ksize": 5, "sigma": 1.0}},
+    {"candidate_id": "G_k5_s1.5",  "method": "G",   "run_id": "G_k5_s1.5",  "params": {"ksize": 5, "sigma": 1.5}},
+    {"candidate_id": "G_k7_s1.5",  "method": "G",   "run_id": "G_k7_s1.5",  "params": {"ksize": 7, "sigma": 1.5}},
+    {"candidate_id": "G_k7_s2.0",  "method": "G",   "run_id": "G_k7_s2.0",  "params": {"ksize": 7, "sigma": 2.0}},
+    {"candidate_id": "Med_k3",     "method": "Med", "run_id": "Med_k3",     "params": {"ksize": 3}},
+    {"candidate_id": "Med_k5",     "method": "Med", "run_id": "Med_k5",     "params": {"ksize": 5}},
+    {"candidate_id": "Med_k7",     "method": "Med", "run_id": "Med_k7",     "params": {"ksize": 7}}
+  ],
+  "tradeoff_figure_pairs": [
+    "VAL-001",
+    "VAL-006",
+    "VAL-011",
+    "VAL-016",
+    "VAL-021",
+    "VAL-028",
+    "VAL-031",
+    "VAL-036"
+  ],
+  "tradeoff_figure_candidates": [
+    "U_identity",
+    "G_k3_s0.7",
+    "G_k5_s1.5",
+    "Med_k3",
+    "Med_k5"
+  ],
+  "blind_eval": {
+    "seed": 42,
+    "box_wh": [224, 112],
+    "zoom_scale": 3
+  }
+}

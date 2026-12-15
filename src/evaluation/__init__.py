@@ -117,6 +117,11 @@ _LAZY_EXPORTS: dict[str, str] = {
     "load_eval_config": ".evaluator",
     "run_evaluation": ".evaluator",
     "run_export_blind": ".evaluator",
+    # val_selection
+    "export_candidate_blind_pack": ".val_selection",
+    "load_and_resolve_candidate_blind_reading": ".val_selection",
+    "rank_val40_candidates": ".val_selection",
+    "run_baseline_sweep": ".val_selection",
 }
 
 
@@ -194,10 +199,12 @@ __all__ = [
     "crop_array",
     "export_blind_moire_pack",
     "export_blind_reading_pack",
+    "export_candidate_blind_pack",
     "find_largest_valid_rect",
     "is_answer_correct",
     "is_sha256_hex",
     "load_and_resolve_blind_reading",
+    "load_and_resolve_candidate_blind_reading",
     "load_dataset_index",
     "load_eval_config",
     "load_manifest",
@@ -213,10 +220,12 @@ __all__ = [
     "parse_sample_id",
     "quantize_rgb_float_to_uint8",
     "rank_methods_val40",
+    "rank_val40_candidates",
     "render_comparison_strip",
     "render_pair_comparison_figure",
     "require",
     "run_baseline_method",
+    "run_baseline_sweep",
     "run_evaluation",
     "run_export_blind",
     "run_from_config",

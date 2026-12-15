@@ -21,6 +21,8 @@ from PIL import Image
 from .blind_eval import (
     DEFAULT_BLIND_SEED,
     DEFAULT_CONTEXT_BOX_WH,
+    DEFAULT_DRAW_ROI_GUIDE,
+    DEFAULT_ROI_GUIDE_PAD_PX,
     DEFAULT_ZOOM_SCALE,
     export_blind_moire_pack,
     export_blind_reading_pack,
@@ -359,6 +361,8 @@ def run_export_blind(
     box_wh: tuple[int, int] = DEFAULT_CONTEXT_BOX_WH,
     zoom_scale: int = DEFAULT_ZOOM_SCALE,
     moire_pairs: Iterable[tuple[str, str]] | None = None,
+    draw_roi_guide: bool = DEFAULT_DRAW_ROI_GUIDE,
+    guide_pad_px: int = DEFAULT_ROI_GUIDE_PAD_PX,
 ) -> dict[str, Any]:
     """Kiểm chuẩn dự đoán đầu vào và xuất gói phiếu chấm mù vào runs/eval/{val|test}/<eval_id>/metrics/."""
     ds_root = Path(dataset_root).resolve()
@@ -394,6 +398,8 @@ def run_export_blind(
         seed=seed,
         box_wh=box_wh,
         scale=zoom_scale,
+        draw_roi_guide=draw_roi_guide,
+        guide_pad_px=guide_pad_px,
     )
 
     moire_info: dict[str, Any] | None = None
@@ -1114,6 +1120,13 @@ def _merge_config_with_args(args: argparse.Namespace) -> dict[str, Any]:
     seed = getattr(args, "seed", None)
     if seed is None:
         seed = int(blind_cfg.get("seed", DEFAULT_BLIND_SEED))
+    if getattr(args, "no_roi_guide", False):
+        draw_roi_guide = False
+    else:
+        draw_roi_guide = bool(blind_cfg.get("draw_roi_guide", DEFAULT_DRAW_ROI_GUIDE))
+    guide_pad_px = getattr(args, "guide_pad_px", None)
+    if guide_pad_px is None:
+        guide_pad_px = int(blind_cfg.get("guide_pad_px", DEFAULT_ROI_GUIDE_PAD_PX))
 
     if not dataset_root or not eval_id or not output_root:
         raise ValueError("Thiếu tham số bắt buộc: cần cung cấp đủ dataset_root, eval_id và output_root (qua --config hoặc CLI)")
@@ -1130,6 +1143,8 @@ def _merge_config_with_args(args: argparse.Namespace) -> dict[str, Any]:
         "box_wh": (int(box_wh[0]), int(box_wh[1])),
         "zoom_scale": int(zoom_scale),
         "seed": int(seed),
+        "draw_roi_guide": draw_roi_guide,
+        "guide_pad_px": int(guide_pad_px),
         "render_figures": bool(getattr(args, "render_figures", False) or cfg.get("render_figures", False)),
     }
 
@@ -1167,6 +1182,8 @@ def main() -> None:
     _add_shared_eval_args(p_blind)
     p_blind.add_argument("--seed", type=int, default=None, help="Seed cố định để xáo trộn blind_id (mặc định: 42)")
     p_blind.add_argument("--moire-pairs", nargs="+", default=None, help="Các cặp phương pháp chấm vân dạng A:B (vd: C:B G:U)")
+    p_blind.add_argument("--no-roi-guide", action="store_true", help="Tắt khung định vị ngoài vùng R trên crop chấm đọc")
+    p_blind.add_argument("--guide-pad-px", type=int, default=None, help="Khoảng đệm ngoài vùng R của khung định vị (mặc định: 6)")
 
     subparsers.add_parser("self-test", help="Chạy toàn bộ bộ kiểm thử tự động đầu-cuối")
 
@@ -1225,6 +1242,8 @@ def main() -> None:
             box_wh=merged["box_wh"],
             zoom_scale=merged["zoom_scale"],
             moire_pairs=_parse_moire_pairs(args.moire_pairs),
+            draw_roi_guide=merged["draw_roi_guide"],
+            guide_pad_px=merged["guide_pad_px"],
         )
         print(
             f"PASS export-blind: eval_id={res['eval_id']} | split={res['split']} | "

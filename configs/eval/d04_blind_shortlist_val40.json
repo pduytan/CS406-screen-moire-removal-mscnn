@@ -1,0 +1,56 @@
+{
+  "eval_id": "val40_d04_shortlist_blind",
+  "dataset_root": "data/val/Val40_v1",
+  "output_dir": "runs/eval/val/val40_d04_sweep/blind_shortlist",
+  "reading_protocol": "single_reader_val_self_check",
+  "u_candidate_id": "U_identity",
+  "blind_eval": {
+    "seed": 42,
+    "box_wh": [224, 112],
+    "zoom_scale": 3,
+    "draw_roi_guide": true,
+    "guide_pad_px": 6
+  },
+  "candidates": [
+    {
+      "candidate_id": "U_identity",
+      "method": "U",
+      "run_id": "U_identity",
+      "params": {},
+      "pred_dir": "runs/eval/val/val40_d04_sweep/candidates/U_identity/predictions/U",
+      "pred_eval_id": "val40_d04_sweep__U_identity"
+    },
+    {
+      "candidate_id": "G_k3_s0.7",
+      "method": "G",
+      "run_id": "G_k3_s0.7",
+      "params": {"ksize": 3, "sigma": 0.7},
+      "pred_dir": "runs/eval/val/val40_d04_sweep/candidates/G_k3_s0.7/predictions/G",
+      "pred_eval_id": "val40_d04_sweep__G_k3_s0.7"
+    },
+    {
+      "candidate_id": "G_k5_s1.5",
+      "method": "G",
+      "run_id": "G_k5_s1.5",
+      "params": {"ksize": 5, "sigma": 1.5},
+      "pred_dir": "runs/eval/val/val40_d04_sweep/candidates/G_k5_s1.5/predictions/G",
+      "pred_eval_id": "val40_d04_sweep__G_k5_s1.5"
+    },
+    {
+      "candidate_id": "Med_k3",
+      "method": "Med",
+      "run_id": "Med_k3",
+      "params": {"ksize": 3},
+      "pred_dir": "runs/eval/val/val40_d04_sweep/candidates/Med_k3/predictions/Med",
+      "pred_eval_id": "val40_d04_sweep__Med_k3"
+    },
+    {
+      "candidate_id": "Med_k5",
+      "method": "Med",
+      "run_id": "Med_k5",
+      "params": {"ksize": 5},
+      "pred_dir": "runs/eval/val/val40_d04_sweep/candidates/Med_k5/predictions/Med",
+      "pred_eval_id": "val40_d04_sweep__Med_k5"
+    }
+  ]
+}

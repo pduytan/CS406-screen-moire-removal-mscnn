@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from .io_contract import (
     ADJUDICATION_LOG_COLUMNS,
@@ -41,6 +41,10 @@ from .io_contract import (
 DEFAULT_CONTEXT_BOX_WH = (224, 112)
 DEFAULT_ZOOM_SCALE = 3
 DEFAULT_BLIND_SEED = 42
+DEFAULT_DRAW_ROI_GUIDE = True
+DEFAULT_ROI_GUIDE_PAD_PX = 6
+DEFAULT_ROI_GUIDE_COLOR = (255, 80, 0)
+DEFAULT_ROI_GUIDE_WIDTH = 2
 
 
 def _write_csv(path: Path, columns: tuple[str, ...], rows: list[dict[str, Any]]) -> None:
@@ -202,6 +206,10 @@ def make_target_context_crop(
     roi_xyxy_in_crop: list[int] | tuple[int, int, int, int],
     box_wh: tuple[int, int] = DEFAULT_CONTEXT_BOX_WH,
     scale: int = DEFAULT_ZOOM_SCALE,
+    draw_roi_guide: bool = False,
+    guide_pad_px: int = DEFAULT_ROI_GUIDE_PAD_PX,
+    guide_color: tuple[int, int, int] = DEFAULT_ROI_GUIDE_COLOR,
+    guide_width: int = DEFAULT_ROI_GUIDE_WIDTH,
 ) -> np.ndarray:
     """Cắt khung ngữ cảnh cố định quanh R và phóng đại nguyên lần bằng nội suy NEAREST."""
     if not isinstance(img_rgb_u8, np.ndarray):
@@ -215,8 +223,36 @@ def make_target_context_crop(
     x0, y0, x1, y1 = compute_context_box_xyxy(roi_xyxy_in_crop, box_wh=box_wh)
     patch = img_rgb_u8[y0:y1, x0:x1]
     if scale == 1:
-        return patch.copy()
-    return np.repeat(np.repeat(patch, scale, axis=0), scale, axis=1)
+        zoomed = patch.copy()
+    else:
+        zoomed = np.repeat(np.repeat(patch, scale, axis=0), scale, axis=1)
+
+    if not draw_roi_guide:
+        return zoomed
+
+    if not (isinstance(guide_width, int) and not isinstance(guide_width, bool) and guide_width >= 1):
+        raise ValueError(f"guide_width phải là số nguyên >= 1, nhận được {guide_width!r}")
+    if not (isinstance(guide_pad_px, int) and not isinstance(guide_pad_px, bool) and guide_pad_px >= guide_width):
+        raise ValueError(
+            f"guide_pad_px ({guide_pad_px!r}) phải là số nguyên >= guide_width ({guide_width}) để không che pixel của R"
+        )
+
+    rx0, ry0, rx1, ry1 = [int(v) for v in roi_xyxy_in_crop]
+    zx0 = (rx0 - x0) * scale
+    zy0 = (ry0 - y0) * scale
+    zx1 = (rx1 - x0) * scale
+    zy1 = (ry1 - y0) * scale
+
+    zh, zw = zoomed.shape[:2]
+    gx0 = max(0, zx0 - guide_pad_px)
+    gy0 = max(0, zy0 - guide_pad_px)
+    gx1 = min(zw - 1, zx1 - 1 + guide_pad_px)
+    gy1 = min(zh - 1, zy1 - 1 + guide_pad_px)
+
+    pil_img = Image.fromarray(zoomed, mode="RGB")
+    draw = ImageDraw.Draw(pil_img)
+    draw.rectangle([gx0, gy0, gx1, gy1], outline=guide_color, width=guide_width)
+    return np.asarray(pil_img, dtype=np.uint8)
 
 
 def export_blind_reading_pack(
@@ -228,6 +264,8 @@ def export_blind_reading_pack(
     seed: int = DEFAULT_BLIND_SEED,
     box_wh: tuple[int, int] = DEFAULT_CONTEXT_BOX_WH,
     scale: int = DEFAULT_ZOOM_SCALE,
+    draw_roi_guide: bool = DEFAULT_DRAW_ROI_GUIDE,
+    guide_pad_px: int = DEFAULT_ROI_GUIDE_PAD_PX,
 ) -> dict[str, Any]:
     """Xuất gói chấm mù độ đúng ký hiệu (crops/BL-*.png, blind_reading_sheet.csv, blind_reading_key.json)."""
     if not isinstance(eval_id, str) or not eval_id.strip():
@@ -272,7 +310,14 @@ def export_blind_reading_pack(
             raise ValueError(f"Mẫu {sid} thiếu roi_xyxy_in_crop; hãy nạp bằng dataset_adapter.load_manifest()")
 
         img_u8 = _load_prediction_uint8(resolved_dirs[method], sid, pred_path_maps[method])
-        zoomed = make_target_context_crop(img_u8, roi_xyxy, box_wh=box_wh, scale=scale)
+        zoomed = make_target_context_crop(
+            img_u8,
+            roi_xyxy,
+            box_wh=box_wh,
+            scale=scale,
+            draw_roi_guide=draw_roi_guide,
+            guide_pad_px=guide_pad_px,
+        )
 
         blind_id = f"BL-{idx:04d}"
         rel_crop_path = f"crops/{blind_id}.png"
@@ -323,6 +368,8 @@ def export_blind_reading_pack(
         "seed": seed,
         "box_wh": list(box_wh),
         "scale": scale,
+        "draw_roi_guide": bool(draw_roi_guide),
+        "guide_pad_px": int(guide_pad_px),
     }
 
 
@@ -711,7 +758,20 @@ def run_self_test() -> None:
     dy, dx = 170 - by0, 180 - bx0
     assert tuple(zoom[dy * 3, dx * 3]) == (12, 34, 56)
     assert tuple(zoom[dy * 3 + 2, dx * 3 + 2]) == (12, 34, 56)
-    print("PASS kiểm tra khung ngữ cảnh quanh R (kẹp biên & phóng đại NEAREST)")
+
+    zoom_guided = make_target_context_crop(
+        grad,
+        [160, 160, 200, 190],
+        box_wh=(224, 112),
+        scale=3,
+        draw_roi_guide=True,
+        guide_pad_px=DEFAULT_ROI_GUIDE_PAD_PX,
+    )
+    zx0, zy0 = (160 - bx0) * 3, (160 - by0) * 3
+    zx1, zy1 = (200 - bx0) * 3, (190 - by0) * 3
+    assert np.array_equal(zoom_guided[zy0:zy1, zx0:zx1], zoom[zy0:zy1, zx0:zx1])
+    assert tuple(zoom_guided[zy0 - DEFAULT_ROI_GUIDE_PAD_PX, zx0 - DEFAULT_ROI_GUIDE_PAD_PX]) == DEFAULT_ROI_GUIDE_COLOR
+    print("PASS kiểm tra khung ngữ cảnh quanh R (kẹp biên, phóng đại NEAREST & khung định vị ngoài R)")
 
     with tempfile.TemporaryDirectory(prefix="blind_eval_test_") as tmp:
         tmp_path = Path(tmp)

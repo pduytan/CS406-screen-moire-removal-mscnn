@@ -1,0 +1,145 @@
+{
+  "protocol_version": "EVAL_PROTOCOL_V1",
+  "lock_stage": "D04",
+  "locked_at_utc": "2026-12-15T15:12:00+00:00",
+  "locked_on_dataset": {
+    "path": "data/val/Val40_v1",
+    "split": "val",
+    "pairs": 40,
+    "samples": 80,
+    "pixel_eligible": 80,
+    "reading_eligible": 80,
+    "v_full_valid_samples": 80
+  },
+  "anti_leakage_attestation": {
+    "test100_opened_for_tuning": false,
+    "test100_eval_executed": false,
+    "single_reader_forbidden_on_test": true
+  },
+  "input_and_metrics": {
+    "frame": "crop",
+    "crop_size_wh": [384, 384],
+    "canvas_size_wh": [1280, 720],
+    "color_space": "RGB",
+    "quantization": "round(clip(x, 0.0, 1.0) * 255) -> PNG uint8 -> float32 / 255.0",
+    "ssim_params": {
+      "data_range": 1.0,
+      "win_size": 7,
+      "channel_axis": -1
+    },
+    "bootstrap_config": {
+      "unit": "source_family_id",
+      "resamples": 10000,
+      "seed": 42,
+      "ci": 0.95
+    }
+  },
+  "blind_reading_crop": {
+    "box_wh": [224, 112],
+    "zoom_scale": 3,
+    "interpolation": "NEAREST",
+    "output_wh": [672, 336],
+    "seed": 42,
+    "draw_roi_guide": true,
+    "guide_pad_px": 6,
+    "guide_color_rgb": [255, 80, 0],
+    "guide_width_px": 2,
+    "val40_roi_bounds_px": {
+      "width_min": 30,
+      "width_max": 95,
+      "height_min": 26,
+      "height_max": 50
+    },
+    "val40_box_overflow_count": 0
+  },
+  "reading_protocol": {
+    "val40_d04_and_t05": "single_reader_val_self_check",
+    "test100_d05": "two_independent_readers_plus_third_adjudicator"
+  },
+  "locked_baselines": {
+    "U": {
+      "candidate_id": "U_identity",
+      "run_id": "U_identity",
+      "params": {},
+      "val40_evidence": {
+        "n_pixel": 80,
+        "n_read": 80,
+        "n_pair": 40,
+        "n_harm": 80,
+        "psnr_mean": 16.513598644565153,
+        "ssim_mean": 0.7104995109140873,
+        "acc_target_pct": 100.0,
+        "pair_acc_pct": 100.0,
+        "harm_rate_pct": 0.0
+      }
+    },
+    "G": {
+      "candidate_id": "G_k3_s0.7",
+      "run_id": "G_k3_s0.7",
+      "params": {
+        "ksize": 3,
+        "sigma": 0.7
+      },
+      "border_type": "BORDER_REFLECT_101",
+      "val40_evidence": {
+        "sweep_grid_size": 10,
+        "n_pixel": 80,
+        "n_read": 80,
+        "n_pair": 40,
+        "n_harm": 80,
+        "psnr_mean": 16.649634418799778,
+        "ssim_mean": 0.7223856791853904,
+        "acc_target_pct": 100.0,
+        "pair_acc_pct": 100.0,
+        "harm_rate_pct": 0.0,
+        "tie_breaker_vs_runner_up": "psnr_mean (16.6496 dB vs G_k5_s1.5 16.4170 dB)"
+      }
+    },
+    "Med": {
+      "candidate_id": "Med_k3",
+      "run_id": "Med_k3",
+      "params": {
+        "ksize": 3
+      },
+      "mode": "channel_wise_rgb_uint8",
+      "val40_evidence": {
+        "sweep_grid_size": 3,
+        "n_pixel": 80,
+        "n_read": 80,
+        "n_pair": 40,
+        "n_harm": 80,
+        "psnr_mean": 16.599689202189786,
+        "ssim_mean": 0.7259214535355568,
+        "acc_target_pct": 100.0,
+        "pair_acc_pct": 100.0,
+        "harm_rate_pct": 0.0,
+        "tie_breaker_vs_runner_up": "acc_target_pct (100.00% vs Med_k5 82.50%, HarmRate 0.00% vs 17.50%)"
+      }
+    }
+  },
+  "checkpoint_selection_rule": {
+    "priority_order": [
+      "1. acc_target_pct (desc)",
+      "2. psnr_mean on V (desc)",
+      "3. pair_acc_pct (desc)",
+      "4. harm_rate_pct (asc)",
+      "5. ssim_mean (desc)",
+      "6. candidate_id (asc)"
+    ],
+    "require_common_support_all_equal": true,
+    "psnr_inf_handling": "Counted in psnr_inf_count; psnr_mean averaged over finite samples; +inf ranks above finite values.",
+    "harm_den_zero_label": "N/A",
+    "ranking_modes": {
+      "official": "full_val40_protocol",
+      "screening_only": "pixel_only_screening_not_final"
+    }
+  },
+  "locked_configs": {
+    "d04_filter_sweep_val40": "configs/eval/d04_filter_sweep_val40.json",
+    "d04_blind_shortlist_val40": "configs/eval/d04_blind_shortlist_val40.json",
+    "baselines_val40_locked": "configs/eval/baselines_val40_locked.json",
+    "baselines_test100_locked": "configs/eval/baselines_test100_locked.json",
+    "eval_val40_d04_locked": "configs/eval/eval_val40_d04_locked.json",
+    "t05_checkpoint_selection_template": "configs/eval/t05_checkpoint_selection_template.json"
+  }
+}

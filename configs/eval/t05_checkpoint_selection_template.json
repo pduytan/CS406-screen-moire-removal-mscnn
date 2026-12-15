@@ -1,0 +1,74 @@
+{
+  "eval_id": "val40_t05_checkpoint_selection",
+  "dataset_root": "data/val/Val40_v1",
+  "output_dir": "runs/eval/val/val40_t05_checkpoint_selection",
+  "reading_protocol": "single_reader_val_self_check",
+  "u_candidate_id": "U_identity",
+  "reuse_u_blind_dir": "runs/eval/val/val40_d04_locked/metrics",
+  "blind_eval": {
+    "seed": 42,
+    "box_wh": [224, 112],
+    "zoom_scale": 3,
+    "draw_roi_guide": true,
+    "guide_pad_px": 6
+  },
+  "candidates": [
+    {
+      "candidate_id": "U_identity",
+      "method": "U",
+      "run_id": "U_identity",
+      "params": {},
+      "pred_dir": "runs/eval/val/val40_d04_locked/predictions/U",
+      "pred_eval_id": "val40_d04_locked"
+    },
+    {
+      "candidate_id": "P_uhdm",
+      "method": "P",
+      "run_id": "P_uhdm_baseline",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/P_uhdm/predictions/P",
+      "pred_eval_id": "val40_t05_P_uhdm"
+    },
+    {
+      "candidate_id": "A_step1600",
+      "method": "A",
+      "run_id": "A_seed42_run01",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/A_step1600/predictions/A",
+      "pred_eval_id": "val40_t05_A_step1600"
+    },
+    {
+      "candidate_id": "A_step3200",
+      "method": "A",
+      "run_id": "A_seed42_run01",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/A_step3200/predictions/A",
+      "pred_eval_id": "val40_t05_A_step3200"
+    },
+    {
+      "candidate_id": "B_step1600",
+      "method": "B",
+      "run_id": "B_seed42_run01",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/B_step1600/predictions/B",
+      "pred_eval_id": "val40_t05_B_step1600"
+    },
+    {
+      "candidate_id": "B_step3200",
+      "method": "B",
+      "run_id": "B_seed42_run01",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/B_step3200/predictions/B",
+      "pred_eval_id": "val40_t05_B_step3200"
+    },
+    {
+      "candidate_id": "C_step1600",
+      "method": "C",
+      "run_id": "C_seed42_run01",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/C_step1600/predictions/C",
+      "pred_eval_id": "val40_t05_C_step1600"
+    },
+    {
+      "candidate_id": "C_step3200",
+      "method": "C",
+      "run_id": "C_seed42_run01",
+      "pred_dir": "runs/eval/val/val40_t05_candidates/C_step3200/predictions/C",
+      "pred_eval_id": "val40_t05_C_step3200"
+    }
+  ]
+}
