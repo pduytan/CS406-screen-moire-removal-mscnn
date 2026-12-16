@@ -5,6 +5,10 @@ from PIL import Image
 import numpy as np 
 from .io_contract import LOCKED_CROP_SIZE as CROP_SIZE
 
+def _as_dict(value):
+    return value if isinstance(value, dict) else {}
+
+
 def load_manifest(dataset_root, check_exists=False, load_native_meta=True): 
     root = Path(dataset_root).resolve()
     manifest_path = root / "manifest.jsonl"
@@ -39,9 +43,9 @@ def load_manifest(dataset_root, check_exists=False, load_native_meta=True):
             if load_native_meta and native_metadata_path is not None and native_metadata_path.is_file(): 
                 nm = json.loads(native_metadata_path.read_text(encoding="utf-8"))
 
-                scene = nm.get("render", {}).get("info", {}).get("scene", {})
+                scene = _as_dict(_as_dict(_as_dict(nm.get("render")).get("info")).get("scene"))
                 alignments_by_id = {
-                    a["id"]: a for a in nm.get("alignments", []) if isinstance(a, dict) and "id" in a
+                    a["id"]: a for a in (nm.get("alignments") or []) if isinstance(a, dict) and "id" in a
                 }
 
             for v in row["variants"]: 
@@ -57,11 +61,11 @@ def load_manifest(dataset_root, check_exists=False, load_native_meta=True):
                     qc_data = qc_raw.copy()
                     qc_data["issues"] = list(qc_raw.get("issues") or [])
 
-                al_meta = alignments_by_id.get(v["alignment_id"], {}).get("meta", {})
+                al_meta = _as_dict(_as_dict(alignments_by_id.get(v["alignment_id"])).get("meta"))
                 marker_ids = al_meta.get("marker_ids")
                 existing_mc = ds_index["samples_by_id"][sample_id].get("marker_count")
                 marker_count = len(marker_ids) if isinstance(marker_ids, list) else existing_mc
-                footprint_px = al_meta.get("local", {}).get("footprint", {}).get("footprint_px")
+                footprint_px = _as_dict(_as_dict(al_meta.get("local")).get("footprint")).get("footprint_px")
 
                 ds_index["samples_by_id"][sample_id].update({
                     "roi_xyxy_in_crop": roi_xyxy_in_crop, 
@@ -292,6 +296,11 @@ def audit_dataset_integrity(ds_index, subset_pair_ids=None, check_qc_csv=True):
                 errors.append(f"{sid}: mask M bị rỗng")
             if (M & ~R).any():
                 errors.append(f"{sid}: M lọt ra ngoài R")
+            rx0, ry0, rx1, ry1 = [int(v) for v in sample["roi_xyxy_in_crop"]]
+            expected_r = np.zeros_like(R)
+            expected_r[ry0:ry1, rx0:rx1] = True
+            if not np.array_equal(R, expected_r):
+                errors.append(f"{sid}: mask R không khớp hộp roi_xyxy_in_crop={sample['roi_xyxy_in_crop']}")
 
             # 7. Kiểm clean crop khớp labels/.../clean_crop_v{0|1}.png
             with Image.open(sample["clean_crop_path"]) as im:

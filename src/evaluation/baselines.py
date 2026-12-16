@@ -133,6 +133,9 @@ def run_baseline_method(
 
     pred_path = Path(pred_dir)
     pred_path.mkdir(parents=True, exist_ok=True)
+    for stale_png in pred_path.glob("*.png"):
+        if stale_png.is_file():
+            stale_png.unlink()
 
     if warmup > 0:
         first_cam = load_sample_tensors(sample_records[0], load_clean=False, load_mask=False)["camera"]

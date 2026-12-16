@@ -23,6 +23,48 @@ from .io_contract import (
     normalize_cer_text,
 )
 
+RQ3_FOOTPRINT_MIN_BINS_PX = (15.0, 25.0)
+RQ3_EXTENDED_SUBGROUP_FIELDS = (
+    "group",
+    "subtype",
+    "capture_batch",
+    "marker_count",
+    "font",
+    "font_px",
+    "style_id",
+    "bg_theme",
+    "footprint_min_bin",
+)
+
+
+def classify_footprint_min_bin(footprint_px: Any) -> str:
+    """Phân khoảng cạnh ngắn nhất footprint_px trên camera theo ngưỡng vật lý cố định (<15px, 15-25px, >=25px)."""
+    if not isinstance(footprint_px, (list, tuple)) or len(footprint_px) != 2:
+        return ""
+    try:
+        w = float(footprint_px[0])
+        h = float(footprint_px[1])
+    except (TypeError, ValueError):
+        return ""
+    if not (math.isfinite(w) and math.isfinite(h) and w > 0.0 and h > 0.0):
+        return ""
+    min_side = min(w, h)
+    if min_side < RQ3_FOOTPRINT_MIN_BINS_PX[0]:
+        return "<15px"
+    if min_side < RQ3_FOOTPRINT_MIN_BINS_PX[1]:
+        return "15-25px"
+    return ">=25px"
+
+
+def classify_bg_theme(style_id: Any) -> str:
+    """Phân nhóm nền tối/sáng từ style_id (dark* -> dark, ngược lại -> light)."""
+    if style_id is None:
+        return ""
+    s = str(style_id).strip()
+    if not s:
+        return ""
+    return "dark" if s.lower().startswith("dark") else "light"
+
 
 def _validate_rgb_crop(arr: np.ndarray, name: str, require_locked_size: bool = True) -> None:
     """Kiểm tra mảng ảnh RGB là kiểu số thực hữu hạn theo định dạng HWC (3 kênh)."""
@@ -612,6 +654,158 @@ def compute_common_support(
     }
 
 
+def compute_pair_common_support(
+    per_pair_rows: list[dict[str, Any]],
+    methods: Iterable[str] | None = None,
+) -> dict[str, Any]:
+    """Tìm tập giao pair_id hợp lệ chung giữa các phương pháp cho chỉ số PairAcc."""
+    method_list = (
+        list(dict.fromkeys(methods))
+        if methods is not None
+        else list(dict.fromkeys(str(r["method"]) for r in per_pair_rows))
+    )
+    if not method_list:
+        raise ValueError("Không có phương pháp nào để tính tập mẫu số chung cấp cặp")
+
+    by_method: dict[str, set[str]] = {m: set() for m in method_list}
+    for pr in per_pair_rows:
+        m = str(pr["method"])
+        if m in by_method and _to_bool(pr["pair_reading_eligible"]):
+            if _parse_optional_binary(pr.get("pair_correct")) in (0, 1):
+                by_method[m].add(str(pr["pair_id"]))
+
+    sets = list(by_method.values())
+    common = sorted(set.intersection(*sets)) if sets else []
+    per_method_counts = {m: len(by_method[m]) for m in method_list}
+    all_equal = all(by_method[m] == by_method[method_list[0]] for m in method_list)
+    return {
+        "criterion": "pair",
+        "methods": method_list,
+        "common_pair_ids": common,
+        "common_count": len(common),
+        "per_method_counts": per_method_counts,
+        "all_equal": all_equal,
+    }
+
+
+def aggregate_common_support_metrics(
+    per_sample_rows: list[dict[str, Any]],
+    per_pair_rows: list[dict[str, Any]] | None = None,
+    methods: Iterable[str] | None = None,
+) -> dict[str, dict[str, Any]]:
+    """Tổng hợp lại từng chỉ số trên đúng tập giao hợp lệ chung (Common Support) giữa các phương pháp."""
+    if per_pair_rows is None:
+        per_pair_rows = build_per_pair_rows(per_sample_rows)
+
+    method_list = (
+        list(dict.fromkeys(methods))
+        if methods is not None
+        else list(dict.fromkeys(str(r["method"]) for r in per_sample_rows))
+    )
+    if not method_list:
+        return {}
+
+    cs_pixel = set(compute_common_support(per_sample_rows, methods=method_list, criterion="pixel")["common_sample_ids"])
+    cs_read = set(compute_common_support(per_sample_rows, methods=method_list, criterion="reading")["common_sample_ids"])
+    cs_harm = set(compute_common_support(per_sample_rows, methods=method_list, criterion="harm")["common_sample_ids"])
+    cs_pair = set(compute_pair_common_support(per_pair_rows, methods=method_list)["common_pair_ids"])
+
+    samples_by_method: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in per_sample_rows:
+        samples_by_method[str(row["method"])].append(row)
+
+    pairs_by_method: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in per_pair_rows:
+        pairs_by_method[str(row["method"])].append(row)
+
+    out: dict[str, dict[str, Any]] = {}
+    for method in method_list:
+        finite_psnrs: list[float] = []
+        ssim_vals: list[float] = []
+        n_pixel = 0
+        psnr_inf_count = 0
+
+        n_read = 0
+        acc_target_num = 0
+        n_harm = 0
+        harm_num = 0
+        transitions = {t: 0 for t in VALID_TRANSITIONS}
+
+        for row in samples_by_method.get(method, []):
+            sid = str(row["sample_id"])
+            if sid in cs_pixel and _to_bool(row["pixel_eligible"]):
+                mse_val = _parse_optional_float(row.get("mse"))
+                psnr_val = _parse_optional_float(row.get("psnr"))
+                ssim_val = _parse_optional_float(row.get("ssim"))
+                if mse_val is not None and math.isfinite(mse_val) and ssim_val is not None and math.isfinite(ssim_val):
+                    n_pixel += 1
+                    ssim_vals.append(ssim_val)
+                    if psnr_val is not None and math.isinf(psnr_val) and psnr_val > 0:
+                        psnr_inf_count += 1
+                    elif psnr_val is not None and math.isfinite(psnr_val):
+                        finite_psnrs.append(psnr_val)
+
+            if _to_bool(row["reading_eligible"]):
+                is_ok = _parse_optional_binary(row.get("is_correct"))
+                if is_ok is not None:
+                    if sid in cs_read:
+                        n_read += 1
+                        acc_target_num += is_ok
+                    if sid in cs_harm:
+                        u_ok = _parse_optional_binary(row.get("u_correct"))
+                        if u_ok == 1:
+                            n_harm += 1
+                            if is_ok == 0:
+                                harm_num += 1
+                            trans = _normalize_optional_str(row.get("transition_from_u"))
+                            if not trans:
+                                trans = classify_transition(u_ok, is_ok)
+                            if trans in transitions:
+                                transitions[trans] += 1
+
+        n_pair = 0
+        pair_acc_num = 0
+        for row in pairs_by_method.get(method, []):
+            pid = str(row["pair_id"])
+            if pid in cs_pair and _to_bool(row["pair_reading_eligible"]):
+                pair_ok = _parse_optional_binary(row.get("pair_correct"))
+                if pair_ok is not None:
+                    n_pair += 1
+                    pair_acc_num += pair_ok
+
+        psnr_mean = float(statistics.fmean(finite_psnrs)) if finite_psnrs else None
+        ssim_mean = float(statistics.fmean(ssim_vals)) if ssim_vals else None
+        acc_target_pct = float(100.0 * acc_target_num / n_read) if n_read > 0 else None
+        pair_acc_pct = float(100.0 * pair_acc_num / n_pair) if n_pair > 0 else None
+        if n_harm > 0:
+            harm_rate_pct: float | str | None = float(100.0 * harm_num / n_harm)
+        elif n_read > 0:
+            harm_rate_pct = "N/A"
+        else:
+            harm_rate_pct = None
+
+        out[method] = {
+            "method": method,
+            "n_pixel": n_pixel,
+            "n_read": n_read,
+            "n_pair": n_pair,
+            "n_harm": n_harm,
+            "psnr_mean": psnr_mean,
+            "psnr_inf_count": psnr_inf_count,
+            "ssim_mean": ssim_mean,
+            "acc_target_num": acc_target_num,
+            "acc_target_pct": acc_target_pct,
+            "pair_acc_num": pair_acc_num,
+            "pair_acc_pct": pair_acc_pct,
+            "harm_rate_pct": harm_rate_pct,
+            "harm_num": harm_num,
+            "harm_den": n_harm,
+            "transitions": transitions,
+        }
+
+    return out
+
+
 def aggregate_method_metrics(
     per_sample_rows: list[dict[str, Any]],
     per_pair_rows: list[dict[str, Any]] | None = None,
@@ -831,23 +1025,28 @@ def compute_paired_bootstrap_ci(
 def rank_methods_val40(method_summaries: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     """Xếp hạng các phương pháp trên Val40 theo thứ tự ưu tiên ở Mục 7.1 của EVAL_PROTOCOL_V1."""
 
-    def _sort_key(item: tuple[str, dict[str, Any]]) -> tuple[float, float, float, float, float, str]:
+    def _sort_key(item: tuple[str, dict[str, Any]]) -> tuple[float, float, int, float, float, float, str]:
         method, s = item
         acc = -1.0 if s.get("acc_target_pct") is None else float(s["acc_target_pct"])
         psnr_raw = s.get("psnr_mean")
+        psnr_inf_cnt = int(s.get("psnr_inf_count", 0))
         if psnr_raw is not None:
             psnr_score = float(psnr_raw)
-        elif int(s.get("psnr_inf_count", 0)) > 0:
+        elif psnr_inf_cnt > 0:
             psnr_score = math.inf
         else:
             psnr_score = -1e9
         pair_acc = -1.0 if s.get("pair_acc_pct") is None else float(s["pair_acc_pct"])
         harm_raw = s.get("harm_rate_pct")
-        harm_score = float(harm_raw) if isinstance(harm_raw, (int, float)) else math.inf
+        harm_score = (
+            float(harm_raw)
+            if isinstance(harm_raw, (int, float)) and not isinstance(harm_raw, bool)
+            else math.inf
+        )
         ssim_raw = s.get("ssim_mean")
         ssim_score = -1.0 if ssim_raw is None else float(ssim_raw)
-        # Đảo dấu các tiêu chí lấy lớn hơn (Acc, PSNR, PairAcc, SSIM); giữ nguyên HarmRate (nhỏ hơn tốt hơn); cuối cùng theo tên phương pháp.
-        return (-acc, -psnr_score, -pair_acc, harm_score, -ssim_score, method)
+        # Đảo dấu các tiêu chí lấy lớn hơn (Acc, PSNR, psnr_inf_count, PairAcc, SSIM); giữ nguyên HarmRate; cuối cùng theo tên phương pháp.
+        return (-acc, -psnr_score, -psnr_inf_cnt, -pair_acc, harm_score, -ssim_score, method)
 
     ranked: list[dict[str, Any]] = []
     for idx, (method, s) in enumerate(sorted(method_summaries.items(), key=_sort_key), start=1):
@@ -874,6 +1073,7 @@ def compute_subgroup_summary(
     per_sample_rows: list[dict[str, Any]],
     per_pair_rows: list[dict[str, Any]] | None = None,
     subgroup_fields: Iterable[str] = ("group", "subtype", "capture_batch", "marker_count"),
+    sample_meta_by_sid: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Tính bảng phân tách chỉ số theo phân nhóm (RQ3) trên các trường metadata yêu cầu."""
     if per_pair_rows is None:
@@ -885,7 +1085,13 @@ def compute_subgroup_summary(
         pair_buckets: dict[str, list[dict[str, Any]]] = defaultdict(list)
 
         for row in per_sample_rows:
-            val_str = _normalize_optional_str(row.get(field))
+            if field in row:
+                raw_val = row.get(field)
+            elif sample_meta_by_sid is not None:
+                raw_val = sample_meta_by_sid.get(str(row["sample_id"]), {}).get(field)
+            else:
+                raw_val = None
+            val_str = _normalize_optional_str(raw_val)
             if val_str != "":
                 sample_buckets[val_str].append(row)
 
@@ -1123,10 +1329,56 @@ def run_self_test() -> None:
     ranked = rank_methods_val40(cand)
     assert [r["method"] for r in ranked] == ["C", "B", "A", "P"]
 
-    # 8. Kiểm tra tổng hợp phân nhóm RQ3
-    sub = compute_subgroup_summary(rows_with_u, per_pair_rows=pair_rows)
+    # 8. Kiểm tra tổng hợp phân nhóm RQ3 (gồm cả metadata ngoài per_sample_metrics.csv)
+    assert classify_footprint_min_bin([12.0, 18.0]) == "<15px"
+    assert classify_footprint_min_bin([25.0, 18.0]) == "15-25px"
+    assert classify_footprint_min_bin([30.0, 25.0]) == ">=25px"
+    assert classify_footprint_min_bin(None) == ""
+    assert classify_bg_theme("dark_navy") == "dark"
+    assert classify_bg_theme("light_paper") == "light"
+    assert classify_bg_theme(None) == ""
+
+    meta_by_sid = {
+        "VAL-001_v0": {"font": "sans", "font_px": 20, "style_id": "light_paper", "bg_theme": "light", "footprint_min_bin": "<15px"},
+        "VAL-001_v1": {"font": "sans", "font_px": 20, "style_id": "light_paper", "bg_theme": "light", "footprint_min_bin": "15-25px"},
+        "VAL-002_v0": {"font": "mono", "font_px": 26, "style_id": "dark_navy", "bg_theme": "dark", "footprint_min_bin": ">=25px"},
+        "VAL-002_v1": {"font": "mono", "font_px": 26, "style_id": "dark_navy", "bg_theme": "dark", "footprint_min_bin": ">=25px"},
+        "VAL-003_v0": {"font": "sans", "font_px": 32, "style_id": "soft_blue", "bg_theme": "light", "footprint_min_bin": "15-25px"},
+        "VAL-003_v1": {"font": "sans", "font_px": 32, "style_id": "soft_blue", "bg_theme": "light", "footprint_min_bin": "15-25px"},
+    }
+    sub = compute_subgroup_summary(
+        rows_with_u,
+        per_pair_rows=pair_rows,
+        subgroup_fields=RQ3_EXTENDED_SUBGROUP_FIELDS,
+        sample_meta_by_sid=meta_by_sid,
+    )
     assert "vi_tone" in sub["group"] and sub["group"]["vi_tone"]["n_families"] == 3
-    print("PASS xếp hạng ưu tiên Val40 & tổng hợp phân nhóm RQ3")
+    assert set(sub.keys()) == set(RQ3_EXTENDED_SUBGROUP_FIELDS)
+    # VAL-001 có v0 (<15px) và v1 (15-25px) khác bin -> chỉ VAL-003 (cả 2 biến thể 15-25px) có pair reading
+    assert sub["footprint_min_bin"]["<15px"]["methods"]["C"]["n_pair"] == 0
+    assert sub["bg_theme"]["dark"]["n_families"] == 1
+
+    # 9. Kiểm tra aggregate_common_support_metrics khi các phương pháp lệch N_read & rank tie-break psnr_inf_count
+    uneven_rows = [
+        _make_sample_row("U", "VAL-001", "v0", "F1", is_correct=1),
+        _make_sample_row("U", "VAL-001", "v1", "F1", is_correct=1),
+        _make_sample_row("B", "VAL-001", "v0", "F1", is_correct=1),
+        _make_sample_row("B", "VAL-001", "v1", "F1", is_correct=1),
+        _make_sample_row("G", "VAL-001", "v0", "F1", is_correct=0),
+        _make_sample_row("G", "VAL-001", "v1", "F1", is_correct=None),
+    ]
+    uneven_u = attach_u_transitions(uneven_rows)
+    uneven_pairs = build_per_pair_rows(uneven_u)
+    cs_agg = aggregate_common_support_metrics(uneven_u, uneven_pairs, methods=("U", "B", "G"))
+    assert cs_agg["B"]["n_read"] == 1 and cs_agg["B"]["n_pair"] == 0
+    assert cs_agg["G"]["n_read"] == 1 and cs_agg["G"]["acc_target_pct"] == 0.0
+
+    inf_tie = {
+        "A": {"acc_target_pct": 100.0, "psnr_mean": 25.0, "psnr_inf_count": 0, "pair_acc_pct": 100.0, "harm_rate_pct": 0.0, "ssim_mean": 0.9},
+        "B": {"acc_target_pct": 100.0, "psnr_mean": 25.0, "psnr_inf_count": 2, "pair_acc_pct": 100.0, "harm_rate_pct": 0.0, "ssim_mean": 0.9},
+    }
+    assert [r["method"] for r in rank_methods_val40(inf_tie)] == ["B", "A"]
+    print("PASS xếp hạng ưu tiên Val40, tổng hợp phân nhóm RQ3 mở rộng & Common Support")
 
 
 def main() -> None:

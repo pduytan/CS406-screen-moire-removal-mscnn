@@ -18,8 +18,8 @@ Trích từ `runs/eval/val/val40_d04_locked/metrics/eval_run_log.json` và [eval
 | **Vùng suy luận & đánh giá** | `frame="crop"` (`384×384` RGB, canvas `1280×720`) | Chia hết cho `32`, khớp patch `Train160`; tính metric sau khi lượng tử hóa `round(clip(x,0,1)*255)` về PNG `uint8` rồi chia `255.0` |
 | **Độ đo pixel (`PSNR` / `SSIM`)** | `PSNR` trên vùng hợp lệ `V`; `SSIM` (`data_range=1.0`, `win_size=7`, `channel_axis=-1`) | Thực hiện kiểm định `audit_dataset_integrity` trên `Val40_v1`: **PASS** (`40` cặp / `80` ảnh, `V` hợp lệ `100%`, `pixel_eligible=80`, `reading_eligible=80`, `qc_csv_mismatches=0`) |
 | **Crop chấm mù (`blind_eval`)** | `box_wh=[224, 112]`, `zoom_scale=3` (`NEAREST`), xuất `672×336 px`, `seed=42` | Kiểm tra toàn bộ `80/80` ảnh `Val40_v1`: ROI thực tế rộng `30–95 px`, cao `26–50 px` → **0 ca tràn biên** |
-| **Khung định vị ngoài `R`** | `draw_roi_guide=True`, `guide_pad_px=6`, màu cam `(255, 80, 0)`, nét `2 px` | Vẽ hoàn toàn **bên ngoài hộp `R`** (đã kiểm chứng tự động 0 pixel bên trong `R` bị sửa; không gây rò rỉ vì `R` giống nhau ở `v0/v1` và mọi phương pháp) |
-| **Chế độ người đọc** | `Val40` (`D04`, `T05`): `single_reader_val_self_check` (`--single-reader`) <br> `Test100` (`D05`): **2 người đọc độc lập + người thứ 3 phân xử** | Mã nguồn [val_selection.py](../../../src/evaluation/val_selection.py) **chặn cứng** `--single-reader` nếu `split="test"`; [evaluator.py](../../../src/evaluation/evaluator.py) bắt buộc đủ 2 cột trên `Test100` |
+| **Khung định vị ngoài `R`** | `draw_roi_guide=True`, `guide_pad_px=6`, màu cam `(255, 80, 0)`, nét `2 px` | Vẽ hoàn toàn **bên ngoài hộp `R`** (chỉ vẽ cạnh nào đủ khoảng trống ngoài `R` và tự kiểm 0 pixel trong `R` bị sửa; không gây rò rỉ vì `R` giống nhau ở `v0/v1` và mọi phương pháp) |
+| **Chế độ người đọc & toàn vẹn phiếu** | `Val40` (`D04`, `T05`): `single_reader_val_self_check` (`--single-reader`) <br> `Test100` (`D05`): **2 người đọc độc lập + người thứ 3 phân xử** | Cả [val_selection.py](../../../src/evaluation/val_selection.py), [evaluator.py](../../../src/evaluation/evaluator.py) và [io_contract.py](../../../src/evaluation/io_contract.py) đều **chặn cứng** `--single-reader` nếu `split="test"`; khóa khớp `pred_sha256` trong blind key, tách liền kề cùng `pair_id` khi xáo trộn, cân bằng 50/50 Trái–Phải chấm vân |
 | **Bootstrap CI (`RQ1`)** | `unit="source_family_id"`, `resamples=10000`, `seed=42`, `ci=0.95` | Sẵn sàng dùng cho so sánh `C` vs `B` ở `D06` |
 
 > **Ghi nhận minh bạch cải tiến QC trong `D04` (khung định vị ngoài `R`):**
@@ -110,6 +110,11 @@ Trích từ `runs/eval/val/val40_d04_locked/metrics/summary_metrics.json`:
 | `operator` | 10 / 20 | 16.1115 / 0.6957 | **16.2735** / 0.7079 | 16.2232 / **0.7115** | 100% / 100% / 100% |
 | Đợt `B01` | 20 / 40 | 16.9806 / 0.7187 | **17.1328** / 0.7298 | 17.0579 / **0.7341** | 100% / 100% / 100% |
 | Đợt `B02` | 20 / 40 | 16.0466 / 0.7023 | **16.1664** / 0.7149 | 16.1414 / **0.7178** | 100% / 100% / 100% |
+| Font `sans` | 25 / 50 | 16.6269 / 0.7167 | **16.7311** / 0.7271 | 16.6867 / **0.7307** | 100% / 100% / 100% |
+| Font `mono` | 15 / 30 | 16.3248 / 0.7001 | **16.5138** / 0.7145 | 16.4547 / **0.7179** | 100% / 100% / 100% |
+| Cỡ chữ `20` / `26` / `32 px` | 14/28 · 13/26 · 13/26 | 16.4264 · 16.3839 · 16.7371 | **16.5494 · 16.5604 · 16.8469** | 16.5112 · 16.4938 · 16.8008 | 100% / 100% / 100% |
+| Nền `light` / `dark` | 28/56 · 12/24 | 16.2591 / 0.6659 · 17.1074 / 0.8145 | **16.3232** / 0.6822 · **17.4114** / 0.8163 | 16.3124 / **0.6844** · 17.2701 / **0.8228** | 100% / 100% / 100% |
+| `footprint_min_bin` (`<15` / `15–25` / `>=25 px`) | 12/24 · 14/23 · 19/33 | 16.3439 · 16.5823 · 16.5891 | **16.5109 · 16.6671 · 16.7384** | 16.4529 · 16.6385 · 16.6794 | 100% / 100% / 100% |
 
 ---
 
@@ -168,9 +173,9 @@ python -m src.evaluation.val_selection sweep-baselines --config configs/eval/d04
 python -m src.evaluation.val_selection rank-candidates --config configs/eval/d04_blind_shortlist_val40.json --blind-dir runs/eval/val/val40_d04_sweep/blind_shortlist --single-reader --group-by-method
 
 python -m src.evaluation.baselines --config configs/eval/baselines_val40_locked.json
-python -m src.evaluation.evaluator evaluate --config configs/eval/eval_val40_d04_locked.json --blind-dir runs/eval/val/val40_d04_locked/metrics
+python -m src.evaluation.evaluator evaluate --config configs/eval/eval_val40_d04_locked.json --blind-dir runs/eval/val/val40_d04_locked/metrics --single-reader
 python -m src.evaluation.io_contract --validate-predictions runs/eval/val/val40_d04_locked/predictions/U --dataset-root data/val/Val40_v1 --method U
 python -m src.evaluation.io_contract --validate-predictions runs/eval/val/val40_d04_locked/predictions/G --dataset-root data/val/Val40_v1 --method G
 python -m src.evaluation.io_contract --validate-predictions runs/eval/val/val40_d04_locked/predictions/Med --dataset-root data/val/Val40_v1 --method Med
-python -m src.evaluation.io_contract --validate-metrics runs/eval/val/val40_d04_locked/metrics --require-filled-blind
+python -m src.evaluation.io_contract --validate-metrics runs/eval/val/val40_d04_locked/metrics --require-filled-blind --single-reader-val
 ```

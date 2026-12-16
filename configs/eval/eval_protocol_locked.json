@@ -134,6 +134,29 @@
       "screening_only": "pixel_only_screening_not_final"
     }
   },
+  "rq3_subgroups_locked": {
+    "fields": [
+      "group",
+      "subtype",
+      "capture_batch",
+      "marker_count",
+      "font",
+      "font_px",
+      "style_id",
+      "bg_theme",
+      "footprint_min_bin"
+    ],
+    "footprint_min_bins_px": [15.0, 25.0],
+    "footprint_min_bin_labels": ["<15px", "15-25px", ">=25px"],
+    "bg_theme_rule": "dark* -> dark, else light"
+  },
+  "blind_integrity_guards": {
+    "pred_sha256_locked": true,
+    "roi_guide_zero_occlusion_assert": true,
+    "min_separation_shuffle": true,
+    "moire_exact_lr_balance": true,
+    "single_reader_val_only_enforced_in_evaluator_and_contract": true
+  },
   "locked_configs": {
     "d04_filter_sweep_val40": "configs/eval/d04_filter_sweep_val40.json",
     "d04_blind_shortlist_val40": "configs/eval/d04_blind_shortlist_val40.json",

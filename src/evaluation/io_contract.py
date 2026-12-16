@@ -753,7 +753,11 @@ def _check_blind_path_no_leak(path_str: str, context: str) -> None:
             f"Potential blinding leak in {context} path: {path_str!r}")
 
 
-def validate_blind_reading_sheet(csv_path: Path, require_filled: bool = False) -> int:
+def validate_blind_reading_sheet(
+    csv_path: Path,
+    require_filled: bool = False,
+    single_reader_val: bool = False,
+) -> int:
     """Validate metrics/blind_reading_sheet.csv has no identity/method leaks."""
     rows = validate_csv_schema(
         csv_path,
@@ -768,12 +772,20 @@ def validate_blind_reading_sheet(csv_path: Path, require_filled: bool = False) -
         seen.add(bid)
         _check_blind_path_no_leak(row["crop_image_path"], f"blind_reading_sheet row {i}")
         if require_filled:
-            require(_is_nonempty_str(row["reader_1_text"]) and _is_nonempty_str(row["reader_2_text"]),
-                    f"Missing reader response at row {i} ({bid})")
+            if single_reader_val:
+                require(
+                    _is_nonempty_str(row["reader_1_text"]),
+                    f"Missing reader_1_text response at row {i} ({bid})",
+                )
+            else:
+                require(
+                    _is_nonempty_str(row["reader_1_text"]) and _is_nonempty_str(row["reader_2_text"]),
+                    f"Missing reader response at row {i} ({bid})",
+                )
     return len(rows)
 
 
-def validate_blind_reading_key(json_path: Path) -> int:
+def validate_blind_reading_key(json_path: Path, require_pred_sha256: bool = False) -> int:
     """Validate metrics/blind_reading_key.json mapping."""
     data = _read_json(json_path)
     require(isinstance(data, dict) and len(data) > 0, f"blind_reading_key.json must be non-empty dict: {json_path}")
@@ -785,6 +797,11 @@ def validate_blind_reading_key(json_path: Path) -> int:
         require(entry["method"] in VALID_METHODS, f"Invalid method for {bid}: {entry['method']!r}")
         require(entry["sample_id"] == make_sample_id(entry["pair_id"], entry["variant"]),
                 f"sample_id mismatch for {bid}")
+        if require_pred_sha256 or "pred_sha256" in entry:
+            require(
+                is_sha256_hex(entry.get("pred_sha256")),
+                f"Invalid pred_sha256 for {bid}: {entry.get('pred_sha256')!r}",
+            )
     return len(data)
 
 
@@ -823,6 +840,12 @@ def validate_blind_moire_key(json_path: Path) -> int:
         require(entry["left_method"] != entry["right_method"], f"left_method equals right_method for {bid}")
         require(entry["sample_id"] == make_sample_id(entry["pair_id"], entry["variant"]),
                 f"sample_id mismatch for {bid}")
+        for sha_key in ("left_pred_sha256", "right_pred_sha256"):
+            if sha_key in entry:
+                require(
+                    is_sha256_hex(entry[sha_key]),
+                    f"Invalid {sha_key} for {bid}: {entry[sha_key]!r}",
+                )
     return len(data)
 
 
@@ -831,24 +854,59 @@ def validate_adjudication_log(csv_path: Path) -> int:
     rows = validate_csv_schema(csv_path, ADJUDICATION_LOG_COLUMNS)
     for i, row in enumerate(rows, start=1):
         require(_is_nonempty_str(row["blind_id"]), f"Empty blind_id at adjudication row {i}")
+        require(_is_nonempty_str(row["sample_id"]), f"Empty sample_id at adjudication row {i}")
         require(row["method"] in VALID_METHODS, f"Invalid method at adjudication row {i}: {row['method']!r}")
         require(_is_nonempty_str(row["final_text"]), f"Empty final_text at adjudication row {i}")
+        require(_is_nonempty_str(row["adjudicator"]), f"Empty adjudicator at adjudication row {i}")
+        require(_is_nonempty_str(row["reason"]), f"Empty reason at adjudication row {i}")
     return len(rows)
 
 
-def validate_metrics_dir(metrics_dir: Path, require_filled_blind: bool = False) -> dict[str, int]:
+def validate_metrics_dir(
+    metrics_dir: Path,
+    require_filled_blind: bool = False,
+    require_filled_reading: bool | None = None,
+    require_filled_moire: bool | None = None,
+    single_reader_val: bool = False,
+) -> dict[str, int]:
     """Validate all present EVAL_PROTOCOL_V1 files inside a metrics/ directory."""
     metrics_dir = Path(metrics_dir).resolve()
     require(metrics_dir.is_dir(), f"Missing metrics directory: {metrics_dir}")
+    req_read = require_filled_blind if require_filled_reading is None else require_filled_reading
+    req_moire = require_filled_blind if require_filled_moire is None else require_filled_moire
+
+    if single_reader_val:
+        splits_checked: set[str] = set()
+        key_path = metrics_dir / "blind_reading_key.json"
+        if key_path.exists():
+            key_data = _read_json(key_path)
+            if isinstance(key_data, dict):
+                for entry in key_data.values():
+                    if isinstance(entry, dict) and "split" in entry:
+                        splits_checked.add(str(entry["split"]))
+        summary_path = metrics_dir / "summary_metrics.json"
+        if summary_path.exists():
+            summary_data = _read_json(summary_path)
+            if isinstance(summary_data, dict) and "split" in summary_data:
+                splits_checked.add(str(summary_data["split"]))
+        require(
+            len(splits_checked) > 0 and splits_checked == {"val"},
+            "single_reader_val is only allowed on split='val'",
+        )
+
     checked: dict[str, int] = {}
     validators = {
         "per_sample_metrics.csv": validate_per_sample_metrics,
         "per_pair_metrics.csv": validate_per_pair_metrics,
         "summary_table.csv": validate_summary_table,
         "summary_metrics.json": lambda p: len(validate_summary_metrics_json(p)["methods"]),
-        "blind_reading_sheet.csv": lambda p: validate_blind_reading_sheet(p, require_filled=require_filled_blind),
+        "blind_reading_sheet.csv": lambda p: validate_blind_reading_sheet(
+            p,
+            require_filled=req_read,
+            single_reader_val=single_reader_val,
+        ),
         "blind_reading_key.json": validate_blind_reading_key,
-        "blind_moire_sheet.csv": lambda p: validate_blind_moire_sheet(p, require_filled=require_filled_blind),
+        "blind_moire_sheet.csv": lambda p: validate_blind_moire_sheet(p, require_filled=req_moire),
         "blind_moire_key.json": validate_blind_moire_key,
         "adjudication_log.csv": validate_adjudication_log,
     }
@@ -1244,6 +1302,133 @@ def run_self_test(val_root: Path | None = None, test_root: Path | None = None) -
         checked_metrics = validate_metrics_dir(mdir, require_filled_blind=True)
         assert len(checked_metrics) == 9
 
+        # Additional positive & negative checks: single_reader_val, allow_unfilled_moire, pred_sha256, adjudication fields
+        _write_csv(
+            mdir / "blind_reading_sheet.csv",
+            BLIND_READING_SHEET_COLUMNS,
+            [
+                {
+                    "blind_id": "BL-0001",
+                    "crop_image_path": "crops/BL-0001.png",
+                    "reader_1_text": "canh",
+                    "reader_2_text": "",
+                    "notes": "",
+                }
+            ],
+        )
+        _write_csv(
+            mdir / "blind_moire_sheet.csv",
+            BLIND_MOIRE_SHEET_COLUMNS,
+            [
+                {
+                    "moire_blind_id": "MB-0001",
+                    "left_image_path": "moire_crops/MB-0001_L.png",
+                    "right_image_path": "moire_crops/MB-0001_R.png",
+                    "choice": "",
+                }
+            ],
+        )
+        checked_sr = validate_metrics_dir(
+            mdir,
+            require_filled_reading=True,
+            require_filled_moire=False,
+            single_reader_val=True,
+        )
+        assert checked_sr["blind_reading_sheet.csv"] == 1 and checked_sr["blind_moire_sheet.csv"] == 1
+
+        _expect_contract_error(
+            "single_reader_requires_r1",
+            lambda: validate_blind_reading_sheet(mdir / "blind_reading_sheet.csv", require_filled=True, single_reader_val=False),
+            "Missing reader response",
+        )
+        _expect_contract_error(
+            "unfilled_moire_rejected_when_required",
+            lambda: validate_metrics_dir(
+                mdir,
+                require_filled_reading=True,
+                require_filled_moire=True,
+                single_reader_val=True,
+            ),
+            "Invalid moire choice",
+        )
+
+        # Reject single_reader_val when split == 'test'
+        (mdir / "summary_metrics.json").write_text(
+            json.dumps(
+                {
+                    "eval_id": "test100_eval",
+                    "split": "test",
+                    "methods": {"C": {"acc_target_pct": 95.0}},
+                    "rq1_delta_c_minus_b": {},
+                    "rq2_summary": {},
+                    "rq3_subgroups": {},
+                }
+            ),
+            encoding="utf-8",
+        )
+        _expect_contract_error(
+            "single_reader_on_test",
+            lambda: validate_metrics_dir(mdir, require_filled_reading=True, require_filled_moire=False, single_reader_val=True),
+            "single_reader_val is only allowed on split='val'",
+        )
+
+        # Reject invalid pred_sha256 in blind_reading_key.json
+        bad_key_path = mdir / "bad_reading_key.json"
+        bad_key_path.write_text(
+            json.dumps(
+                {
+                    "BL-0001": {
+                        "eval_id": "val40_test_eval",
+                        "split": "val",
+                        "method": "C",
+                        "sample_id": "VAL-001_v0",
+                        "pair_id": "VAL-001",
+                        "source_family_id": "cs406-val40-v1:F001",
+                        "variant": "v0",
+                        "gt_target": "canh",
+                        "pred_sha256": "not-a-sha256",
+                    }
+                }
+            ),
+            encoding="utf-8",
+        )
+        _expect_contract_error("bad_key_pred_sha", lambda: validate_blind_reading_key(bad_key_path), "Invalid pred_sha256")
+
+        # Reject missing adjudicator/reason in adjudication_log.csv
+        bad_adj = mdir / "bad_adj.csv"
+        _write_csv(
+            bad_adj,
+            ADJUDICATION_LOG_COLUMNS,
+            [
+                {
+                    "blind_id": "BL-0002",
+                    "sample_id": "VAL-001_v1",
+                    "method": "B",
+                    "reader_1_text": "canh",
+                    "reader_2_text": "cảnh",
+                    "final_text": "cảnh",
+                    "adjudicator": "",
+                    "reason": "Rõ dấu",
+                }
+            ],
+        )
+        _expect_contract_error("adj_missing_adjudicator", lambda: validate_adjudication_log(bad_adj), "Empty adjudicator")
+
+        # Restore valid dual-reader sheets on mdir before running leak tests
+        _write_csv(
+            mdir / "blind_reading_sheet.csv",
+            BLIND_READING_SHEET_COLUMNS,
+            [
+                {
+                    "blind_id": "BL-0001",
+                    "crop_image_path": "crops/BL-0001.png",
+                    "reader_1_text": "canh",
+                    "reader_2_text": "canh",
+                    "notes": "",
+                }
+            ],
+        )
+
         # Negative blinding tests
         leak_col = mdir / "leak_col.csv"
         _write_csv(
@@ -1297,6 +1482,16 @@ def main() -> None:
     parser.add_argument("--eval-id", type=str, default=None, help="Expected eval_id")
     parser.add_argument("--validate-metrics", type=Path, default=None, help="Path to metrics/ directory")
     parser.add_argument("--require-filled-blind", action="store_true", help="Require non-empty blind sheet responses")
+    parser.add_argument(
+        "--single-reader-val",
+        action="store_true",
+        help="Validate Val40 single-reader blind sheet (only allowed when split='val')",
+    )
+    parser.add_argument(
+        "--allow-unfilled-moire",
+        action="store_true",
+        help="Allow empty choice cells in blind_moire_sheet.csv when --require-filled-blind is set",
+    )
     args = parser.parse_args()
 
     if args.self_test:
@@ -1312,7 +1507,15 @@ def main() -> None:
         print(f"PASS predictions: eval_id={res['eval_id']}, split={res['split']}, "
               f"method={res['method']}, samples={res['sample_count']}")
     elif args.validate_metrics is not None:
-        checked = validate_metrics_dir(args.validate_metrics, require_filled_blind=args.require_filled_blind)
+        req_read = args.require_filled_blind
+        req_moire = args.require_filled_blind and not args.allow_unfilled_moire
+        checked = validate_metrics_dir(
+            args.validate_metrics,
+            require_filled_blind=args.require_filled_blind,
+            require_filled_reading=req_read,
+            require_filled_moire=req_moire,
+            single_reader_val=args.single_reader_val,
+        )
         print(f"PASS metrics: {checked}")
     else:
         parser.print_help()

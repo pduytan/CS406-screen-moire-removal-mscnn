@@ -25,6 +25,7 @@ from .blind_eval import (
     DEFAULT_ROI_GUIDE_PAD_PX,
     DEFAULT_ZOOM_SCALE,
     make_target_context_crop,
+    shuffle_with_min_separation,
 )
 from .dataset_adapter import audit_dataset_integrity, load_manifest, load_sample_tensors
 from .evaluator import _collect_environment_info, _make_synthetic_dataset_for_self_test
@@ -315,6 +316,7 @@ def _validate_candidate_prediction_dir(
     )
 
     pred_path_by_sid = {str(r["sample_id"]): str(r["pred_path"]) for r in rows}
+    pred_sha256_by_sid = {str(r["sample_id"]): str(r["pred_sha256"]) for r in rows}
     run_ids = sorted({str(r["run_id"]) for r in rows if r.get("run_id")})
     ckpt_paths = sorted({str(r["checkpoint_path"]) for r in rows if r.get("checkpoint_path")})
     ckpt_shas = sorted({str(r["checkpoint_sha256"]) for r in rows if r.get("checkpoint_sha256")})
@@ -323,6 +325,7 @@ def _validate_candidate_prediction_dir(
         "pred_dir": pred_dir,
         "validation": val_res,
         "pred_path_by_sid": pred_path_by_sid,
+        "pred_sha256_by_sid": pred_sha256_by_sid,
         "manifest_eval_id": val_res["eval_id"],
         "run_id": cand.get("run_id") or (run_ids[0] if len(run_ids) == 1 else "|".join(run_ids) or None),
         "checkpoint_path": cand.get("checkpoint_path") or (ckpt_paths[0] if len(ckpt_paths) == 1 else None),
@@ -363,7 +366,7 @@ def _explain_tie_breaker(winner: dict[str, Any], runner_up: dict[str, Any] | Non
 
     def _harm_val(row: dict[str, Any]) -> float:
         hv = row.get("harm_rate_pct")
-        return float(hv) if isinstance(hv, (int, float)) else math.inf
+        return float(hv) if isinstance(hv, (int, float)) and not isinstance(hv, bool) else math.inf
 
     w_acc = -1.0 if winner.get("acc_target_pct") is None else float(winner["acc_target_pct"])
     r_acc = -1.0 if runner_up.get("acc_target_pct") is None else float(runner_up["acc_target_pct"])
@@ -372,6 +375,9 @@ def _explain_tie_breaker(winner: dict[str, Any], runner_up: dict[str, Any] | Non
 
     if abs(_psnr_val(winner) - _psnr_val(runner_up)) > 1e-9:
         return "psnr_mean (tie-breaker 1)"
+
+    if int(winner.get("psnr_inf_count", 0)) != int(runner_up.get("psnr_inf_count", 0)):
+        return "psnr_inf_count (tie-breaker 1b)"
 
     w_pair = -1.0 if winner.get("pair_acc_pct") is None else float(winner["pair_acc_pct"])
     r_pair = -1.0 if runner_up.get("pair_acc_pct") is None else float(runner_up["pair_acc_pct"])
@@ -729,14 +735,23 @@ def export_candidate_blind_pack(
     reused_u_info: dict[str, Any] | None = None
     if reuse_u_blind_dir is not None:
         u_dir = Path(reuse_u_blind_dir).resolve()
+        u_cands = [c for c in validated_cands if c["method"] == "U"]
+        expected_u_shas: dict[tuple[str, str], str] | None = None
+        if len(u_cands) == 1:
+            u_cid = u_cands[0]["candidate_id"]
+            expected_u_shas = {
+                (u_cid, sid): sha
+                for sid, sha in cand_infos[u_cid]["pred_sha256_by_sid"].items()
+                if sid in set(eligible_sids)
+            }
         u_res = load_and_resolve_candidate_blind_reading(
             blind_dir=u_dir,
             ds_index=ds_index,
             single_reader=True,
             require_complete=True,
             export_pending_adjudication=False,
+            expected_pred_sha256_by_cid_sid=expected_u_shas,
         )
-        u_cands = [c for c in validated_cands if c["method"] == "U"]
         u_sids_found = {
             sid for (cid, sid), item in u_res["resolved_by_candidate_sample"].items() if item["method"] == "U"
         }
@@ -750,17 +765,18 @@ def export_candidate_blind_pack(
             "reuse_u_blind_dir": str(u_dir),
             "skipped_u_candidates": [c["candidate_id"] for c in u_cands],
             "u_samples_covered": len(eligible_sids),
+            "u_reuse_reading_protocol": u_res["stats"]["reading_protocol"],
         }
 
     if not export_cands:
         raise ValueError("Không còn ứng viên nào cần xuất crop chấm mù sau khi loại U tái sử dụng")
 
-    # Sắp xếp tất định trước khi xáo trộn theo seed
+    # Sắp xếp tất định và xáo trộn tách liền kề cùng pair_id theo seed
     export_cid_sorted = sorted(c["candidate_id"] for c in export_cands)
     cand_by_id = {c["candidate_id"]: c for c in export_cands}
-    items: list[tuple[str, str]] = [(sid, cid) for sid in eligible_sids for cid in export_cid_sorted]
-    rng = random.Random(seed)
-    rng.shuffle(items)
+    raw_items: list[tuple[str, str]] = [(sid, cid) for sid in eligible_sids for cid in export_cid_sorted]
+    pair_id_of = {sid: str(samples_by_id[sid]["pair_id"]) for sid in eligible_sids}
+    items = shuffle_with_min_separation(raw_items, pair_id_of=pair_id_of, seed=seed)
 
     out_dir = Path(output_dir).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -819,7 +835,9 @@ def export_candidate_blind_pack(
             "variant": sample["variant"],
             "gt_target": sample["target"],
         }
-        key_map[bid] = {k: key_entry[k] for k in CANDIDATE_BLIND_KEY_FIELDS}
+        key_rec = {k: key_entry[k] for k in CANDIDATE_BLIND_KEY_FIELDS}
+        key_rec["pred_sha256"] = info["pred_sha256_by_sid"][sid]
+        key_map[bid] = key_rec
 
     sheet_path = out_dir / "blind_reading_sheet.csv"
     key_path = out_dir / "candidate_blind_key.json"
@@ -861,6 +879,7 @@ def load_and_resolve_candidate_blind_reading(
     single_reader: bool = False,
     require_complete: bool = True,
     export_pending_adjudication: bool = True,
+    expected_pred_sha256_by_cid_sid: dict[tuple[str, str], str] | None = None,
 ) -> dict[str, Any]:
     """Nạp phiếu chấm mù ứng viên; hỗ trợ --single-reader riêng cho Val40 hoặc 2 người đọc + phân xử."""
     if single_reader and ds_index.get("split") != "val":
@@ -873,7 +892,11 @@ def load_and_resolve_candidate_blind_reading(
     sheet_path = b_dir / "blind_reading_sheet.csv"
     adj_path = Path(adjudication_path).resolve() if adjudication_path is not None else (b_dir / "adjudication_log.csv")
 
-    validate_blind_reading_sheet(sheet_path, require_filled=(require_complete and not single_reader))
+    validate_blind_reading_sheet(
+        sheet_path,
+        require_filled=(require_complete and not single_reader),
+        single_reader_val=single_reader,
+    )
     _, sheet_rows = _read_csv_with_header(sheet_path)
     key_map = _load_key_map(b_dir)
 
@@ -896,6 +919,10 @@ def load_and_resolve_candidate_blind_reading(
                 raise ValueError(f"blind_id không hợp lệ/trùng tại {adj_path} dòng {idx_a}: {bid!r}")
             if not adj_row["final_text"].strip():
                 raise ValueError(f"Thiếu final_text tại {adj_path} dòng {idx_a} ({bid})")
+            if not adj_row["adjudicator"].strip():
+                raise ValueError(f"Thiếu adjudicator tại {adj_path} dòng {idx_a} ({bid})")
+            if not adj_row["reason"].strip():
+                raise ValueError(f"Thiếu reason tại {adj_path} dòng {idx_a} ({bid})")
             meta = key_map[bid]
             if adj_row["sample_id"].strip() != meta["sample_id"] or adj_row["method"].strip() != meta["method"]:
                 raise ValueError(f"Lệch sample_id/method tại {adj_path} cho {bid}")
@@ -912,6 +939,8 @@ def load_and_resolve_candidate_blind_reading(
     adjudicated_count = 0
     unreadable_count = 0
     dual_checked_count = 0
+    pred_sha256_verified_count = 0
+    pred_sha256_missing_legacy_count = 0
 
     for row in sheet_rows:
         bid = row["blind_id"]
@@ -920,11 +949,37 @@ def load_and_resolve_candidate_blind_reading(
         method = str(meta["method"])
         sid = str(meta["sample_id"])
 
+        if meta.get("split") != ds_index["split"]:
+            raise ValueError(f"Lệch split cho {bid}: {meta.get('split')!r} != {ds_index['split']!r}")
         if sid not in samples_by_id:
             raise ValueError(f"Không tìm thấy sample_id {sid!r} ({bid}) trong ds_index")
         sample = samples_by_id[sid]
         if meta["gt_target"] != sample["target"]:
             raise ValueError(f"Lệch gt_target cho {sid} ({bid}): {meta['gt_target']!r} != {sample['target']!r}")
+
+        if expected_pred_sha256_by_cid_sid is not None:
+            lookup_sha = expected_pred_sha256_by_cid_sid.get((cid, sid))
+            if lookup_sha is None and method == "U":
+                # Hỗ trợ reuse U từ val40_d04_locked (candidate_id trong key là "U", trong T05 là "U_identity")
+                lookup_sha = next(
+                    (
+                        sha
+                        for (c_k, s_k), sha in expected_pred_sha256_by_cid_sid.items()
+                        if s_k == sid and (c_k == "U" or c_k.startswith("U_"))
+                    ),
+                    None,
+                )
+            if lookup_sha is not None:
+                key_sha = meta.get("pred_sha256")
+                if isinstance(key_sha, str) and key_sha.strip():
+                    if key_sha != lookup_sha:
+                        raise ValueError(
+                            f"Lệch pred_sha256 cho ({cid}, {sid}) tại {bid}: "
+                            f"blind_key={key_sha} != predictions={lookup_sha}"
+                        )
+                    pred_sha256_verified_count += 1
+                else:
+                    pred_sha256_missing_legacy_count += 1
 
         r1_raw = row["reader_1_text"].strip()
         r2_raw = row["reader_2_text"].strip()
@@ -976,6 +1031,12 @@ def load_and_resolve_candidate_blind_reading(
                         }
                     )
                     continue
+                adj_r1_norm = normalize_answer(adj_entry["reader_1_text"].strip(), group)
+                adj_r2_norm = normalize_answer(adj_entry["reader_2_text"].strip(), group)
+                if adj_r1_norm != r1_norm or adj_r2_norm != r2_norm:
+                    raise ValueError(
+                        f"Dòng phân xử {bid} trong {adj_path} không khớp câu trả lời hiện tại trong phiếu chấm"
+                    )
                 final_raw = adj_entry["final_text"].strip()
                 final_norm = normalize_answer(final_raw, group)
                 adjudicated = True
@@ -1028,6 +1089,8 @@ def load_and_resolve_candidate_blind_reading(
             "disagreement_rate_pct": disagree_rate,
             "adjudicated_count": adjudicated_count,
             "unreadable_count": unreadable_count,
+            "pred_sha256_verified_count": pred_sha256_verified_count,
+            "pred_sha256_missing_legacy_count": pred_sha256_missing_legacy_count,
         },
     }
 
@@ -1122,6 +1185,13 @@ def rank_val40_candidates(
             total_dataset_samples=ds_index["sample_count"],
         )
 
+    expected_sha_by_cid_sid: dict[tuple[str, str], str] = {}
+    selected_sid_set = set(selected_sample_ids)
+    for cid, info in cand_infos.items():
+        for sid, sha in info["pred_sha256_by_sid"].items():
+            if sid in selected_sid_set:
+                expected_sha_by_cid_sid[(cid, sid)] = sha
+
     blind_resolved: dict[tuple[str, str], dict[str, Any]] = {}
     blind_stats: dict[str, Any] | None = None
     if blind_dir is not None:
@@ -1131,21 +1201,34 @@ def rank_val40_candidates(
             adjudication_path=adjudication_log,
             single_reader=single_reader,
             require_complete=require_complete_blind,
+            expected_pred_sha256_by_cid_sid=expected_sha_by_cid_sid,
         )
         blind_resolved.update(blind_pack["resolved_by_candidate_sample"])
         blind_stats = blind_pack["stats"]
 
     u_ref_cid = _resolve_u_reference_candidate(validated_cands, u_candidate_id)
     u_correct_by_sid: dict[str, int] = {}
+    u_reuse_reading_protocol: str | None = None
 
     if reuse_u_blind_dir is not None:
+        u_expected_sha = (
+            {
+                (u_ref_cid, sid): expected_sha_by_cid_sid[(u_ref_cid, sid)]
+                for sid in selected_sample_ids
+                if (u_ref_cid, sid) in expected_sha_by_cid_sid
+            }
+            if u_ref_cid is not None
+            else None
+        )
         u_pack = load_and_resolve_candidate_blind_reading(
             blind_dir=reuse_u_blind_dir,
             ds_index=ds_index,
             single_reader=True,
             require_complete=True,
             export_pending_adjudication=False,
+            expected_pred_sha256_by_cid_sid=u_expected_sha,
         )
+        u_reuse_reading_protocol = u_pack["stats"]["reading_protocol"]
         for (_, sid), item in u_pack["resolved_by_candidate_sample"].items():
             if item["method"] == "U":
                 u_correct_by_sid[sid] = int(item["is_correct"])
@@ -1331,6 +1414,7 @@ def rank_val40_candidates(
             ],
             "common_support": common_support,
             "blind_reading_stats": blind_stats,
+            "u_reuse_reading_protocol": u_reuse_reading_protocol,
             "environment": _collect_environment_info(),
             "ranked_overall": overall_enriched,
             "ranked_by_method": ranked_by_method,
@@ -1472,7 +1556,12 @@ def run_self_test() -> None:
         )
         assert b1["total_items"] == 20  # 5 mẫu reading_eligible x 4 ứng viên
         assert Path(b1["key_path"]).read_text(encoding="utf-8") == Path(b2["key_path"]).read_text(encoding="utf-8")
-        print("PASS kiểm thử export_candidate_blind_pack (tái lập theo seed, chống rò rỉ)")
+        b1_key_check = json.loads(Path(b1["key_path"]).read_text(encoding="utf-8"))
+        assert all("pred_sha256" in v and len(v["pred_sha256"]) == 64 for v in b1_key_check.values())
+        _, b1_sheet_check = _read_csv_with_header(Path(b1["sheet_path"]))
+        b1_pids = [b1_key_check[r["blind_id"]]["pair_id"] for r in b1_sheet_check]
+        assert all(b1_pids[i] != b1_pids[i + 1] for i in range(len(b1_pids) - 1))
+        print("PASS kiểm thử export_candidate_blind_pack (tái lập theo seed, tách liền kề, pred_sha256, chống rò rỉ)")
 
         # 3. Kiểm tra chế độ --single-reader trên Val40 & chặn single-reader trên Test
         b1_dir = Path(tmp_path / "blind_1")
@@ -1606,6 +1695,59 @@ def run_self_test() -> None:
         assert "psnr_mean" in t05_ranked["winners_by_method"]["B"]["tie_breaker_vs_next"]
         assert t05_ranked["winners_by_method"]["C"]["candidate_id"] == "C_step1600"
         assert t05_ranked["winners_by_method"]["C"]["tie_breaker_vs_next"] == "acc_target_pct"
+        t05_report = json.loads(Path(t05_ranked["report_json"]).read_text(encoding="utf-8"))
+        assert t05_report["u_reuse_reading_protocol"] == "single_reader_val_self_check"
+        assert t05_report["blind_reading_stats"]["pred_sha256_verified_count"] == 20
+
+        # Kiểm tra chặn lệch pred_sha256 (cả trực tiếp và qua reuse_u_blind_dir)
+        tampered_dir = tmp_path / "t05_tampered_sha"
+        tampered_dir.mkdir(parents=True, exist_ok=True)
+        _write_csv(tampered_dir / "blind_reading_sheet.csv", BLIND_READING_SHEET_COLUMNS, t05_rows)
+        tampered_key = {k: dict(v) for k, v in t05_key.items()}
+        first_tk = next(iter(tampered_key))
+        tampered_key[first_tk]["pred_sha256"] = "0" * 64
+        _write_json(tampered_dir / "candidate_blind_key.json", tampered_key)
+        try:
+            rank_val40_candidates(
+                dataset_root=ds_root,
+                candidates=t05_all_cands,
+                output_dir=tmp_path / "t05_rank_bad_sha",
+                eval_id="t05_rank_bad_sha",
+                blind_dir=tampered_dir,
+                reuse_u_blind_dir=b1_dir,
+                subset_pair_ids=pilot_pairs,
+                group_by_method=True,
+            )
+        except ValueError as exc:
+            assert "pred_sha256" in str(exc)
+        else:
+            raise AssertionError("Lệch pred_sha256 trong candidate_blind_key nhưng không bị chặn")
+
+        tampered_u_dir = tmp_path / "u_tampered_sha"
+        tampered_u_dir.mkdir(parents=True, exist_ok=True)
+        _write_csv(tampered_u_dir / "blind_reading_sheet.csv", BLIND_READING_SHEET_COLUMNS, sheet_rows)
+        tampered_u_key = {k: dict(v) for k, v in key_map.items()}
+        for k, v in tampered_u_key.items():
+            if v["method"] == "U":
+                v["pred_sha256"] = "0" * 64
+                break
+        _write_json(tampered_u_dir / "candidate_blind_key.json", tampered_u_key)
+        try:
+            rank_val40_candidates(
+                dataset_root=ds_root,
+                candidates=t05_all_cands,
+                output_dir=tmp_path / "t05_rank_bad_u_sha",
+                eval_id="t05_rank_bad_u_sha",
+                blind_dir=t05_blind_dir,
+                adjudication_log=t05_blind_dir / "adjudication_log.csv",
+                reuse_u_blind_dir=tampered_u_dir,
+                subset_pair_ids=pilot_pairs,
+                group_by_method=True,
+            )
+        except ValueError as exc:
+            assert "pred_sha256" in str(exc)
+        else:
+            raise AssertionError("Lệch pred_sha256 khi reuse U nhưng không bị chặn")
 
         # Kiểm tra chặn lệch Common Support nếu 1 ứng viên thiếu 1 mẫu trong phiếu chấm
         bad_rows = [r for r in t05_rows if r["blind_id"] != disagree_bid]

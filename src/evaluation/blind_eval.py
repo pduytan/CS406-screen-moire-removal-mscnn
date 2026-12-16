@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image
 
 from .io_contract import (
     ADJUDICATION_LOG_COLUMNS,
@@ -30,6 +30,7 @@ from .io_contract import (
     load_prediction_png_float,
     normalize_answer,
     quantize_rgb_float_to_uint8,
+    sha256_file,
     validate_adjudication_log,
     validate_blind_moire_key,
     validate_blind_moire_sheet,
@@ -91,15 +92,25 @@ def _load_pred_path_map(pred_dir: Path, expected_method: str) -> dict[str, str]:
     return path_map
 
 
-def _load_prediction_uint8(pred_dir: Path, sample_id: str, pred_path_map: dict[str, str]) -> np.ndarray:
-    """Nạp ảnh dự đoán PNG RGB (384x384) dưới dạng uint8 thông qua chuẩn io_contract."""
+def _load_prediction_uint8_and_sha(
+    pred_dir: Path,
+    sample_id: str,
+    pred_path_map: dict[str, str],
+) -> tuple[np.ndarray, str]:
+    """Nạp ảnh dự đoán PNG RGB (384x384) dạng uint8 và trả kèm SHA-256 của file PNG."""
     rel_path = pred_path_map.get(sample_id)
     if rel_path is not None:
         png_path = checked_relative_path(pred_dir, rel_path)
     else:
         png_path = pred_dir / f"{sample_id}.png"
     arr_float = load_prediction_png_float(png_path)
-    return quantize_rgb_float_to_uint8(arr_float)
+    return quantize_rgb_float_to_uint8(arr_float), sha256_file(png_path)
+
+
+def _load_prediction_uint8(pred_dir: Path, sample_id: str, pred_path_map: dict[str, str]) -> np.ndarray:
+    """Nạp ảnh dự đoán PNG RGB (384x384) dưới dạng uint8 thông qua chuẩn io_contract."""
+    arr_u8, _ = _load_prediction_uint8_and_sha(pred_dir, sample_id, pred_path_map)
+    return arr_u8
 
 
 def _resolve_sample_ids(
@@ -244,15 +255,80 @@ def make_target_context_crop(
     zy1 = (ry1 - y0) * scale
 
     zh, zw = zoomed.shape[:2]
-    gx0 = max(0, zx0 - guide_pad_px)
-    gy0 = max(0, zy0 - guide_pad_px)
-    gx1 = min(zw - 1, zx1 - 1 + guide_pad_px)
-    gy1 = min(zh - 1, zy1 - 1 + guide_pad_px)
+    pad_l = min(guide_pad_px, zx0)
+    pad_t = min(guide_pad_px, zy0)
+    pad_r = min(guide_pad_px, zw - zx1)
+    pad_b = min(guide_pad_px, zh - zy1)
 
-    pil_img = Image.fromarray(zoomed, mode="RGB")
-    draw = ImageDraw.Draw(pil_img)
-    draw.rectangle([gx0, gy0, gx1, gy1], outline=guide_color, width=guide_width)
-    return np.asarray(pil_img, dtype=np.uint8)
+    x_out0 = zx0 - pad_l
+    x_out1 = zx1 + pad_r
+    y_out0 = zy0 - pad_t
+    y_out1 = zy1 + pad_b
+
+    guided = zoomed.copy()
+    if pad_t >= guide_width:
+        guided[y_out0 : y_out0 + guide_width, x_out0:x_out1] = guide_color
+    if pad_b >= guide_width:
+        guided[y_out1 - guide_width : y_out1, x_out0:x_out1] = guide_color
+    if pad_l >= guide_width:
+        guided[y_out0:y_out1, x_out0 : x_out0 + guide_width] = guide_color
+    if pad_r >= guide_width:
+        guided[y_out0:y_out1, x_out1 - guide_width : x_out1] = guide_color
+
+    if not np.array_equal(guided[zy0:zy1, zx0:zx1], zoomed[zy0:zy1, zx0:zx1]):
+        raise RuntimeError("Khung định vị cam đã xâm phạm vào vùng pixel bên trong ROI R")
+    return guided
+
+
+def shuffle_with_min_separation(
+    items: list[tuple[str, str]],
+    pair_id_of: dict[str, str],
+    seed: int,
+) -> list[tuple[str, str]]:
+    """Xáo trộn tất định các mục chấm (sample_id, label) sao cho hạn chế tối đa hai mục cùng pair_id đứng cạnh nhau."""
+    if len(items) <= 1:
+        return list(items)
+
+    rng = random.Random(seed)
+    by_pair: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for sid, label in items:
+        by_pair[pair_id_of[sid]].append((sid, label))
+
+    for pid in sorted(by_pair.keys()):
+        rng.shuffle(by_pair[pid])
+
+    ordered: list[tuple[str, str]] = []
+    remaining = len(items)
+    last_pid: str | None = None
+    last_sid: str | None = None
+
+    while remaining > 0:
+        non_empty = [pid for pid, bucket in by_pair.items() if bucket]
+        eligible = [pid for pid in non_empty if pid != last_pid]
+        if not eligible:
+            eligible = non_empty
+
+        max_sz = max(len(by_pair[pid]) for pid in eligible)
+        # Nếu một pair_id chiếm quá nửa số mục còn lại, ưu tiên lấy từ nhóm lớn nhất để tránh kẹt liền kề về sau.
+        if max_sz * 2 > remaining:
+            pool = [pid for pid in eligible if len(by_pair[pid]) == max_sz]
+        else:
+            pool = eligible
+
+        chosen_pid = rng.choice(pool)
+        bucket = by_pair[chosen_pid]
+        pick_idx = len(bucket) - 1
+        for i in range(len(bucket) - 1, -1, -1):
+            if bucket[i][0] != last_sid:
+                pick_idx = i
+                break
+        item = bucket.pop(pick_idx)
+        ordered.append(item)
+        last_pid = chosen_pid
+        last_sid = item[0]
+        remaining -= 1
+
+    return ordered
 
 
 def export_blind_reading_pack(
@@ -287,10 +363,11 @@ def export_blind_reading_pack(
 
     pred_path_maps = {m: _load_pred_path_map(pdir, m) for m, pdir in resolved_dirs.items()}
 
-    # 2. Tạo danh sách mục chấm độc lập và xáo trộn tất định theo seed
-    items: list[tuple[str, str]] = [(sid, method) for sid in eligible_sids for method in sorted_methods]
-    rng = random.Random(seed)
-    rng.shuffle(items)
+    # 2. Tạo danh sách mục chấm độc lập và xáo trộn tất định tách liền kề cùng pair_id theo seed
+    raw_items: list[tuple[str, str]] = [(sid, method) for sid in eligible_sids for method in sorted_methods]
+    samples_by_id = ds_index["samples_by_id"]
+    pair_id_of = {sid: str(samples_by_id[sid]["pair_id"]) for sid in eligible_sids}
+    items = shuffle_with_min_separation(raw_items, pair_id_of=pair_id_of, seed=seed)
 
     # 3. Chuẩn bị thư mục xuất và dọn ảnh crop cũ (nếu có)
     out_dir = Path(metrics_dir).resolve()
@@ -299,7 +376,6 @@ def export_blind_reading_pack(
     crops_dir.mkdir(parents=True, exist_ok=True)
     _clean_stale_pngs(crops_dir, "BL-")
 
-    samples_by_id = ds_index["samples_by_id"]
     sheet_rows: list[dict[str, Any]] = []
     key_map: dict[str, dict[str, Any]] = {}
 
@@ -309,7 +385,7 @@ def export_blind_reading_pack(
         if roi_xyxy is None:
             raise ValueError(f"Mẫu {sid} thiếu roi_xyxy_in_crop; hãy nạp bằng dataset_adapter.load_manifest()")
 
-        img_u8 = _load_prediction_uint8(resolved_dirs[method], sid, pred_path_maps[method])
+        img_u8, pred_sha = _load_prediction_uint8_and_sha(resolved_dirs[method], sid, pred_path_maps[method])
         zoomed = make_target_context_crop(
             img_u8,
             roi_xyxy,
@@ -339,8 +415,11 @@ def export_blind_reading_pack(
             "source_family_id": sample["source_family_id"],
             "variant": sample["variant"],
             "gt_target": sample["target"],
+            "pred_sha256": pred_sha,
         }
-        key_map[blind_id] = {field: key_entry[field] for field in BLIND_READING_KEY_FIELDS}
+        key_rec = {field: key_entry[field] for field in BLIND_READING_KEY_FIELDS}
+        key_rec["pred_sha256"] = pred_sha
+        key_map[blind_id] = key_rec
 
     # 4. Ghi phiếu + khóa ánh xạ và tự kiểm chống rò rỉ bằng io_contract
     sheet_path = out_dir / "blind_reading_sheet.csv"
@@ -377,17 +456,30 @@ def load_and_resolve_blind_reading(
     metrics_dir: Path | str,
     ds_index: dict[str, Any],
     adjudication_path: Path | str | None = None,
+    single_reader: bool = False,
     require_complete: bool = True,
     export_pending_adjudication: bool = True,
+    expected_eval_id: str | None = None,
+    expected_pred_sha256_by_method_sample: dict[tuple[str, str], str] | None = None,
 ) -> dict[str, Any]:
     """Nạp phiếu chấm mù đã điền, chuẩn hóa đáp án, phân xử bất đồng và chấm đúng/sai theo (method, sample_id)."""
+    if single_reader and ds_index.get("split") != "val":
+        raise ValueError(
+            "Chế độ --single-reader chỉ được phép dùng trên tập val (Val40); "
+            "tập test bắt buộc 2 người đọc độc lập và người thứ 3 phân xử."
+        )
+
     m_dir = Path(metrics_dir).resolve()
     sheet_path = m_dir / "blind_reading_sheet.csv"
     key_path = m_dir / "blind_reading_key.json"
     adj_path = Path(adjudication_path).resolve() if adjudication_path is not None else (m_dir / "adjudication_log.csv")
 
     # 1. Kiểm tra schema và chống rò rỉ đầu vào qua io_contract
-    validate_blind_reading_sheet(sheet_path, require_filled=require_complete)
+    validate_blind_reading_sheet(
+        sheet_path,
+        require_filled=(require_complete and not single_reader),
+        single_reader_val=single_reader,
+    )
     validate_blind_reading_key(key_path)
 
     sheet_rows = _read_csv(sheet_path)
@@ -429,6 +521,9 @@ def load_and_resolve_blind_reading(
     disagreement_count = 0
     adjudicated_count = 0
     unreadable_count = 0
+    dual_checked_count = 0
+    pred_sha256_verified_count = 0
+    pred_sha256_missing_legacy_count = 0
 
     # 3. Chuẩn hóa đáp án trước khi so đồng thuận giữa 2 người đọc
     for row in sheet_rows:
@@ -437,6 +532,10 @@ def load_and_resolve_blind_reading(
         sid = meta["sample_id"]
         method = meta["method"]
 
+        if meta["split"] != ds_index["split"]:
+            raise ValueError(
+                f"Lệch split trong blind_reading_key cho {bid}: {meta['split']!r} != {ds_index['split']!r}"
+            )
         if sid not in samples_by_id:
             raise ValueError(f"Không tìm thấy sample_id {sid!r} (blind_id={bid}) trong ds_index")
         sample = samples_by_id[sid]
@@ -445,43 +544,83 @@ def load_and_resolve_blind_reading(
                 f"Lệch gt_target cho {sid} ({bid}): key={meta['gt_target']!r} != dataset={sample['target']!r}"
             )
 
+        if expected_pred_sha256_by_method_sample is not None and (method, sid) in expected_pred_sha256_by_method_sample:
+            expected_sha = expected_pred_sha256_by_method_sample[(method, sid)]
+            key_sha = meta.get("pred_sha256")
+            if isinstance(key_sha, str) and key_sha.strip():
+                if key_sha != expected_sha:
+                    raise ValueError(
+                        f"Lệch pred_sha256 cho ({method}, {sid}) tại {bid}: "
+                        f"blind_key={key_sha} != predictions={expected_sha}. Phiếu chấm mù không khớp ảnh dự đoán hiện tại!"
+                    )
+                pred_sha256_verified_count += 1
+            else:
+                pred_sha256_missing_legacy_count += 1
+                if expected_eval_id is not None and meta.get("eval_id") != expected_eval_id:
+                    raise ValueError(
+                        f"Lệch eval_id trên blind key cũ (thiếu pred_sha256) cho {bid}: "
+                        f"{meta.get('eval_id')!r} != {expected_eval_id!r}"
+                    )
+
         r1_raw = row["reader_1_text"].strip()
         r2_raw = row["reader_2_text"].strip()
-        if not r1_raw or not r2_raw:
-            if require_complete:
-                raise ValueError(f"Thiếu câu trả lời người đọc ở dòng {bid}")
-            skipped_unfilled += 1
-            continue
+        if single_reader:
+            if not r1_raw:
+                if require_complete:
+                    raise ValueError(f"Thiếu reader_1_text ở dòng {bid} (chế độ single-reader)")
+                skipped_unfilled += 1
+                continue
+        else:
+            if not r1_raw or not r2_raw:
+                if require_complete:
+                    raise ValueError(f"Thiếu câu trả lời người đọc ở dòng {bid}")
+                skipped_unfilled += 1
+                continue
 
         group = sample["group"]
-        r1_norm = normalize_answer(r1_raw, group)
-        r2_norm = normalize_answer(r2_raw, group)
-
-        if r1_norm == r2_norm:
+        if single_reader and not r2_raw:
             final_raw = r1_raw
-            final_norm = r1_norm
+            final_norm = normalize_answer(final_raw, group)
             disagreed = False
             adjudicated = False
         else:
-            disagreed = True
-            disagreement_count += 1
-            adj_entry = adj_map.get(bid)
-            if adj_entry is None:
-                unresolved_rows.append({
-                    "blind_id": bid,
-                    "sample_id": sid,
-                    "method": method,
-                    "reader_1_text": r1_raw,
-                    "reader_2_text": r2_raw,
-                    "final_text": "",
-                    "adjudicator": "",
-                    "reason": "",
-                })
-                continue
-            final_raw = adj_entry["final_text"].strip()
-            final_norm = normalize_answer(final_raw, group)
-            adjudicated = True
-            adjudicated_count += 1
+            dual_checked_count += 1
+            r1_norm = normalize_answer(r1_raw, group)
+            r2_norm = normalize_answer(r2_raw, group)
+
+            if r1_norm == r2_norm:
+                final_raw = r1_raw
+                final_norm = r1_norm
+                disagreed = False
+                adjudicated = False
+            else:
+                disagreed = True
+                disagreement_count += 1
+                adj_entry = adj_map.get(bid)
+                if adj_entry is None:
+                    unresolved_rows.append({
+                        "blind_id": bid,
+                        "sample_id": sid,
+                        "method": method,
+                        "reader_1_text": r1_raw,
+                        "reader_2_text": r2_raw,
+                        "final_text": "",
+                        "adjudicator": "",
+                        "reason": "",
+                    })
+                    continue
+                adj_r1_norm = normalize_answer(adj_entry["reader_1_text"].strip(), group)
+                adj_r2_norm = normalize_answer(adj_entry["reader_2_text"].strip(), group)
+                if adj_r1_norm != r1_norm or adj_r2_norm != r2_norm:
+                    raise ValueError(
+                        f"Dòng phân xử {bid} trong {adj_path} không khớp câu trả lời hiện tại trong phiếu chấm "
+                        f"(adj=({adj_entry['reader_1_text']!r}, {adj_entry['reader_2_text']!r}) != "
+                        f"sheet=({r1_raw!r}, {r2_raw!r}))"
+                    )
+                final_raw = adj_entry["final_text"].strip()
+                final_norm = normalize_answer(final_raw, group)
+                adjudicated = True
+                adjudicated_count += 1
 
         # 4. Chấm đúng/sai bằng quy tắc chuẩn hóa & nhãn không đọc được của io_contract
         correct = int(is_answer_correct(final_raw, meta["gt_target"], group))
@@ -520,19 +659,34 @@ def load_and_resolve_blind_reading(
             msg += f" Đã xuất danh sách chờ phân xử tại: {pending_path}"
         raise ValueError(msg)
 
+    if pred_sha256_missing_legacy_count > 0:
+        print(
+            f"Cảnh báo tương thích cũ: {pred_sha256_missing_legacy_count} mục trong {key_path.name} "
+            "chưa có trường pred_sha256."
+        )
+
     total_scored = len(resolved)
-    disagreement_rate_pct = float(100.0 * disagreement_count / total_scored) if total_scored > 0 else 0.0
+    disagreement_rate_pct = float(100.0 * disagreement_count / dual_checked_count) if dual_checked_count > 0 else 0.0
+    reading_protocol = (
+        "single_reader_val_self_check"
+        if (single_reader and dual_checked_count == 0)
+        else "two_readers_with_adjudication"
+    )
     stats = {
+        "reading_protocol": reading_protocol,
         "total_items": total_scored,
+        "dual_checked_items": dual_checked_count,
         "skipped_unfilled": skipped_unfilled,
         "disagreement_count": disagreement_count,
         "disagreement_rate_pct": disagreement_rate_pct,
         "adjudicated_count": adjudicated_count,
         "unreadable_count": unreadable_count,
+        "pred_sha256_verified_count": pred_sha256_verified_count,
+        "pred_sha256_missing_legacy_count": pred_sha256_missing_legacy_count,
     }
     print(
-        f"Đã nạp & khớp phiếu chấm mù: {total_scored} mục | "
-        f"bất đồng={disagreement_count}/{total_scored} ({disagreement_rate_pct:.2f}%) | "
+        f"Đã nạp & khớp phiếu chấm mù ({reading_protocol}): {total_scored} mục | "
+        f"bất đồng={disagreement_count}/{dual_checked_count} ({disagreement_rate_pct:.2f}%) | "
         f"đã phân xử={adjudicated_count} | không đọc được={unreadable_count}"
     )
     return {
@@ -586,10 +740,21 @@ def export_blind_moire_pack(
     needed_methods = sorted({m for pair in normalized_pairs for m in pair})
     pred_path_maps = {m: _load_pred_path_map(resolved_dirs[m], m) for m in needed_methods}
 
-    # 2. Tạo danh sách cặp so sánh, xáo trộn thứ tự và tráo Trái-Phải 50/50 theo seed
-    tasks = [(sid, m_a, m_b) for sid in sample_ids for (m_a, m_b) in normalized_pairs]
+    # 2. Tạo danh sách cặp so sánh, cân bằng chính xác 50/50 Trái-Phải cho mỗi cặp phương pháp rồi xáo trộn thứ tự
     rng = random.Random(seed)
-    rng.shuffle(tasks)
+    n_samples = len(sample_ids)
+    oriented_tasks: list[tuple[str, str, str]] = []
+    for m_a, m_b in normalized_pairs:
+        half = n_samples // 2
+        flags = [True] * half + [False] * (n_samples - half)
+        if n_samples % 2 == 1 and rng.random() < 0.5:
+            # Khi số mẫu lẻ, ngẫu nhiên đảo phần dư giữa m_a và m_b để không thiên vị cố định
+            flags[-1] = True
+        rng.shuffle(flags)
+        for sid, a_on_left in zip(sample_ids, flags):
+            left_m, right_m = (m_a, m_b) if a_on_left else (m_b, m_a)
+            oriented_tasks.append((sid, left_m, right_m))
+    rng.shuffle(oriented_tasks)
 
     out_dir = Path(metrics_dir).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -601,16 +766,14 @@ def export_blind_moire_pack(
     sheet_rows: list[dict[str, Any]] = []
     key_map: dict[str, dict[str, Any]] = {}
 
-    for idx, (sid, m_a, m_b) in enumerate(tasks, start=1):
+    for idx, (sid, left_m, right_m) in enumerate(oriented_tasks, start=1):
         sample = samples_by_id[sid]
         roi_xyxy = sample.get("roi_xyxy_in_crop")
         if roi_xyxy is None:
             raise ValueError(f"Mẫu {sid} thiếu roi_xyxy_in_crop; hãy nạp bằng dataset_adapter.load_manifest()")
 
-        left_m, right_m = (m_a, m_b) if rng.random() < 0.5 else (m_b, m_a)
-
-        left_u8 = _load_prediction_uint8(resolved_dirs[left_m], sid, pred_path_maps[left_m])
-        right_u8 = _load_prediction_uint8(resolved_dirs[right_m], sid, pred_path_maps[right_m])
+        left_u8, left_sha = _load_prediction_uint8_and_sha(resolved_dirs[left_m], sid, pred_path_maps[left_m])
+        right_u8, right_sha = _load_prediction_uint8_and_sha(resolved_dirs[right_m], sid, pred_path_maps[right_m])
         left_zoom = make_target_context_crop(left_u8, roi_xyxy, box_wh=box_wh, scale=scale)
         right_zoom = make_target_context_crop(right_u8, roi_xyxy, box_wh=box_wh, scale=scale)
 
@@ -636,7 +799,10 @@ def export_blind_moire_pack(
             "left_method": left_m,
             "right_method": right_m,
         }
-        key_map[mb_id] = {field: key_entry[field] for field in BLIND_MOIRE_KEY_FIELDS}
+        key_rec = {field: key_entry[field] for field in BLIND_MOIRE_KEY_FIELDS}
+        key_rec["left_pred_sha256"] = left_sha
+        key_rec["right_pred_sha256"] = right_sha
+        key_map[mb_id] = key_rec
 
     # 3. Ghi file và hậu kiểm chống rò rỉ bằng io_contract
     sheet_path = out_dir / "blind_moire_sheet.csv"
@@ -771,7 +937,22 @@ def run_self_test() -> None:
     zx1, zy1 = (200 - bx0) * 3, (190 - by0) * 3
     assert np.array_equal(zoom_guided[zy0:zy1, zx0:zx1], zoom[zy0:zy1, zx0:zx1])
     assert tuple(zoom_guided[zy0 - DEFAULT_ROI_GUIDE_PAD_PX, zx0 - DEFAULT_ROI_GUIDE_PAD_PX]) == DEFAULT_ROI_GUIDE_COLOR
-    print("PASS kiểm tra khung ngữ cảnh quanh R (kẹp biên, phóng đại NEAREST & khung định vị ngoài R)")
+
+    # Ca biên: ROI sát góc trên-trái [0, 0, 40, 30] -> khung cam không được vẽ đè vào R
+    corner_roi = [0, 0, 40, 30]
+    zoom_corner_raw = make_target_context_crop(grad, corner_roi, box_wh=(224, 112), scale=3, draw_roi_guide=False)
+    zoom_corner_guided = make_target_context_crop(
+        grad, corner_roi, box_wh=(224, 112), scale=3, draw_roi_guide=True, guide_pad_px=DEFAULT_ROI_GUIDE_PAD_PX
+    )
+    assert np.array_equal(zoom_corner_guided[0 : 30 * 3, 0 : 40 * 3], zoom_corner_raw[0 : 30 * 3, 0 : 40 * 3])
+
+    # Kiểm tra xáo trộn tách liền kề cùng pair_id và sample_id
+    sep_items = [(f"VAL-{p:03d}_{v}", m) for p in range(1, 5) for v in ("v0", "v1") for m in ("U", "G", "Med")]
+    sep_pair_of = {sid: sid.rsplit("_", 1)[0] for sid, _ in sep_items}
+    shuffled_sep = shuffle_with_min_separation(sep_items, sep_pair_of, seed=42)
+    assert len(shuffled_sep) == len(sep_items)
+    assert all(sep_pair_of[shuffled_sep[i][0]] != sep_pair_of[shuffled_sep[i + 1][0]] for i in range(len(shuffled_sep) - 1))
+    print("PASS kiểm tra khung ngữ cảnh quanh R (kẹp biên, 0 pixel trong R bị che, tách liền kề)")
 
     with tempfile.TemporaryDirectory(prefix="blind_eval_test_") as tmp:
         tmp_path = Path(tmp)
@@ -909,6 +1090,107 @@ def run_self_test() -> None:
         assert res_read["stats"]["disagreement_count"] == 1
         assert res_read["stats"]["adjudicated_count"] == 1
         assert res_read["stats"]["unreadable_count"] == 1
+        assert res_read["stats"]["reading_protocol"] == "two_readers_with_adjudication"
+
+        # Kiểm tra khóa pred_sha256, stale adjudication_log, legacy key và single_reader trên test
+        expected_shas = {}
+        for bid, meta in key_map.items():
+            assert "pred_sha256" in meta
+            expected_shas[(meta["method"], meta["sample_id"])] = meta["pred_sha256"]
+
+        res_sha_ok = load_and_resolve_blind_reading(
+            m_dir_1,
+            ds_index,
+            require_complete=True,
+            expected_pred_sha256_by_method_sample=expected_shas,
+        )
+        assert res_sha_ok["stats"]["pred_sha256_verified_count"] == 6
+
+        bad_shas = dict(expected_shas)
+        first_k = next(iter(bad_shas))
+        bad_shas[first_k] = "0" * 64
+        try:
+            load_and_resolve_blind_reading(
+                m_dir_1,
+                ds_index,
+                require_complete=True,
+                expected_pred_sha256_by_method_sample=bad_shas,
+            )
+        except ValueError as exc:
+            assert "pred_sha256" in str(exc)
+        else:
+            raise AssertionError("Lệch pred_sha256 nhưng load_and_resolve_blind_reading không chặn")
+
+        # Chặn single_reader trên split='test'
+        ds_fake_test = dict(ds_index, split="test")
+        try:
+            load_and_resolve_blind_reading(m_dir_1, ds_fake_test, single_reader=True)
+        except ValueError as exc:
+            assert "Val40" in str(exc) or "test" in str(exc)
+        else:
+            raise AssertionError("single_reader không bị chặn trên split='test'")
+
+        # Legacy key thiếu pred_sha256 vẫn đọc được kèm cảnh báo
+        legacy_dir = tmp_path / "metrics_legacy"
+        legacy_dir.mkdir(parents=True, exist_ok=True)
+        (legacy_dir / "blind_reading_sheet.csv").write_text(
+            (m_dir_1 / "blind_reading_sheet.csv").read_text(encoding="utf-8"), encoding="utf-8"
+        )
+        (legacy_dir / "adjudication_log.csv").write_text(
+            (m_dir_1 / "adjudication_log.csv").read_text(encoding="utf-8"), encoding="utf-8"
+        )
+        legacy_key = {bid: {k: v for k, v in meta.items() if k != "pred_sha256"} for bid, meta in key_map.items()}
+        (legacy_dir / "blind_reading_key.json").write_text(json.dumps(legacy_key, ensure_ascii=False), encoding="utf-8")
+        res_legacy = load_and_resolve_blind_reading(
+            legacy_dir,
+            ds_index,
+            require_complete=True,
+            expected_eval_id="test_d03",
+            expected_pred_sha256_by_method_sample=expected_shas,
+        )
+        assert res_legacy["stats"]["pred_sha256_missing_legacy_count"] == 6
+
+        # Stale adjudication_log (không khớp reader_1_text hiện tại) phải bị từ chối
+        _write_csv(
+            m_dir_1 / "adjudication_log.csv",
+            ADJUDICATION_LOG_COLUMNS,
+            [
+                {
+                    "blind_id": disagree_bid,
+                    "sample_id": "VAL-001_v0",
+                    "method": "U",
+                    "reader_1_text": "cảnh",
+                    "reader_2_text": "cảnh",
+                    "final_text": "cảnh",
+                    "adjudicator": "Sơn",
+                    "reason": "Cũ",
+                }
+            ],
+        )
+        try:
+            load_and_resolve_blind_reading(m_dir_1, ds_index, require_complete=True)
+        except ValueError as exc:
+            assert "không khớp" in str(exc)
+        else:
+            raise AssertionError("adjudication_log lệch với sheet nhưng không bị chặn")
+
+        # Khôi phục adjudication_log đúng để chạy tiếp test moiré
+        _write_csv(
+            m_dir_1 / "adjudication_log.csv",
+            ADJUDICATION_LOG_COLUMNS,
+            [
+                {
+                    "blind_id": disagree_bid,
+                    "sample_id": "VAL-001_v0",
+                    "method": "U",
+                    "reader_1_text": "canh",
+                    "reader_2_text": "cảnh",
+                    "final_text": "cảnh",
+                    "adjudicator": "Sơn",
+                    "reason": "Dấu hỏi nhìn rõ ở bản phóng 3x",
+                }
+            ],
+        )
         assert res_read["resolved_by_method_sample"][("U", "VAL-001_v0")]["is_correct"] == 1
         assert res_read["resolved_by_method_sample"][("G", "VAL-001_v0")]["is_correct"] == 1
         assert res_read["resolved_by_method_sample"][("G", "VAL-001_v1")]["is_correct"] == 1
@@ -928,6 +1210,10 @@ def run_self_test() -> None:
         )
         assert exp_m["total_items"] == 4
         m_key = json.loads((m_dir_1 / "blind_moire_key.json").read_text(encoding="utf-8"))
+        # Cân bằng chính xác 50/50 Trái-Phải trên n=4
+        g_left_cnt = sum(1 for v in m_key.values() if v["left_method"] == "G")
+        assert g_left_cnt == 2
+        assert all("left_pred_sha256" in v and "right_pred_sha256" in v for v in m_key.values())
         m_rows = _read_csv(m_dir_1 / "blind_moire_sheet.csv")
         for idx_r, r in enumerate(m_rows):
             meta = m_key[r["moire_blind_id"]]

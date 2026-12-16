@@ -52,11 +52,17 @@ from .io_contract import (
     validate_predictions_dir,
 )
 from .metrics import (
+    RQ3_EXTENDED_SUBGROUP_FIELDS,
+    _parse_optional_binary,
+    aggregate_common_support_metrics,
     aggregate_method_metrics,
     attach_u_transitions,
     build_per_pair_rows,
     build_summary_table_rows,
+    classify_bg_theme,
+    classify_footprint_min_bin,
     compute_common_support,
+    compute_pair_common_support,
     compute_paired_bootstrap_ci,
     compute_pixel_metrics,
     compute_subgroup_summary,
@@ -224,12 +230,14 @@ def _validate_method_predictions(
     )
 
     pred_path_by_sid = {str(r["sample_id"]): str(r["pred_path"]) for r in rows}
+    pred_sha256_by_sid = {str(r["sample_id"]): str(r["pred_sha256"]) for r in rows}
     run_ids = sorted({str(r["run_id"]) for r in rows if r.get("run_id")})
     ckpt_shas = sorted({str(r["checkpoint_sha256"]) for r in rows if r.get("checkpoint_sha256")})
 
     return {
         "validation": val_res,
         "pred_path_by_sid": pred_path_by_sid,
+        "pred_sha256_by_sid": pred_sha256_by_sid,
         "manifest_eval_id": val_res["eval_id"],
         "manifest_sample_count": len(rows),
         "validated_full_split": subset_arg is None,
@@ -276,7 +284,7 @@ def _compute_rq1_c_minus_b(
     pair_by_method_pid: dict[tuple[str, str], dict[str, Any]] = {}
     for pr in per_pair_rows:
         m = str(pr["method"])
-        if m in ("B", "C") and bool(pr["pair_reading_eligible"]) and pr["pair_correct"] in (0, 1):
+        if m in ("B", "C") and bool(pr["pair_reading_eligible"]) and _parse_optional_binary(pr.get("pair_correct")) in (0, 1):
             pair_by_method_pid[(m, str(pr["pair_id"]))] = pr
 
     common_pids = sorted(
@@ -440,6 +448,8 @@ def run_evaluation(
     subset_sample_ids: Iterable[str] | None = None,
     blind_dir: Path | str | None = None,
     adjudication_log: Path | str | None = None,
+    single_reader: bool = False,
+    strict_common_support: bool = False,
     require_complete_blind: bool = True,
     render_figures: bool = False,
     skip_audit: bool = False,
@@ -453,6 +463,11 @@ def run_evaluation(
 
     ds_root = Path(dataset_root).resolve()
     ds_index = load_manifest(ds_root, check_exists=True, load_native_meta=True)
+    if single_reader and ds_index.get("split") != "val":
+        raise ValueError(
+            "Chế độ --single-reader chỉ được phép dùng trên tập val (Val40); "
+            "tập test bắt buộc 2 người đọc độc lập và người thứ 3 phân xử."
+        )
     selected_pair_ids, selected_sample_ids, is_subset = _resolve_target_subset(
         ds_index,
         subset_pair_ids=subset_pair_ids,
@@ -498,11 +513,20 @@ def run_evaluation(
     blind_moire_summary: dict[str, Any] | None = None
     if blind_dir is not None:
         b_dir = Path(blind_dir).resolve()
+        expected_pred_sha: dict[tuple[str, str], str] = {}
+        selected_sid_set = set(selected_sample_ids)
+        for m, info in pred_validations.items():
+            for sid, sha in info["pred_sha256_by_sid"].items():
+                if sid in selected_sid_set:
+                    expected_pred_sha[(m, sid)] = sha
         blind_pack = load_and_resolve_blind_reading(
             metrics_dir=b_dir,
             ds_index=ds_index,
             adjudication_path=adjudication_log,
+            single_reader=single_reader,
             require_complete=require_complete_blind,
+            expected_eval_id=eval_id,
+            expected_pred_sha256_by_method_sample=expected_pred_sha,
         )
         blind_resolved = blind_pack["resolved_by_method_sample"]
         blind_reading_stats = blind_pack["stats"]
@@ -577,8 +601,25 @@ def run_evaluation(
     common_support = {
         "pixel": compute_common_support(per_sample_rows, methods=method_list, criterion="pixel"),
         "reading": compute_common_support(per_sample_rows, methods=method_list, criterion="reading"),
+        "pair": compute_pair_common_support(per_pair_rows, methods=method_list),
         "harm": compute_common_support(per_sample_rows, methods=method_list, criterion="harm"),
     }
+    if blind_dir is not None:
+        common_support_all_equal = all(
+            bool(common_support[k]["all_equal"]) for k in ("pixel", "reading", "pair", "harm")
+        )
+    else:
+        common_support_all_equal = bool(common_support["pixel"]["all_equal"])
+
+    if strict_common_support and not common_support_all_equal:
+        mismatch_details = {
+            k: common_support[k]["per_method_counts"]
+            for k in (("pixel", "reading", "pair", "harm") if blind_dir is not None else ("pixel",))
+            if not common_support[k]["all_equal"]
+        }
+        raise ValueError(
+            f"Vi phạm Common Support giữa các phương pháp (--strict-common-support): {mismatch_details}"
+        )
 
     method_summaries = aggregate_method_metrics(
         per_sample_rows=per_sample_rows,
@@ -588,8 +629,48 @@ def run_evaluation(
     summary_table_rows = build_summary_table_rows(method_summaries)
     rq1_delta = _compute_rq1_c_minus_b(per_sample_rows, per_pair_rows)
     rq2_summary = _build_rq2_summary(method_summaries, blind_moire_summary)
-    rq3_subgroups = compute_subgroup_summary(per_sample_rows, per_pair_rows=per_pair_rows)
-    val40_ranking = rank_methods_val40(method_summaries) if ds_index["split"] == "val" else None
+
+    sample_meta_by_sid: dict[str, dict[str, Any]] = {}
+    for sid in selected_sample_ids:
+        s = samples_by_id[sid]
+        sample_meta_by_sid[sid] = {
+            "font": s.get("font") or "",
+            "font_px": "" if s.get("font_px") is None else s.get("font_px"),
+            "style_id": s.get("style_id") or "",
+            "bg_theme": classify_bg_theme(s.get("style_id")),
+            "footprint_min_bin": classify_footprint_min_bin(s.get("footprint_px")),
+        }
+
+    rq3_subgroups = compute_subgroup_summary(
+        per_sample_rows,
+        per_pair_rows=per_pair_rows,
+        subgroup_fields=RQ3_EXTENDED_SUBGROUP_FIELDS,
+        sample_meta_by_sid=sample_meta_by_sid,
+    )
+    val40_ranking = rank_methods_val40(method_summaries) if (ds_index["split"] == "val" and common_support_all_equal) else None
+
+    cs_table_path = metrics_dir / "summary_table_common_support.csv"
+    if not common_support_all_equal:
+        common_support_methods = aggregate_common_support_metrics(
+            per_sample_rows=per_sample_rows,
+            per_pair_rows=per_pair_rows,
+            methods=method_list,
+        )
+        _write_csv(cs_table_path, SUMMARY_TABLE_COLUMNS, build_summary_table_rows(common_support_methods))
+        diff_criteria = [
+            k
+            for k in (("pixel", "reading", "pair", "harm") if blind_dir is not None else ("pixel",))
+            if not common_support[k]["all_equal"]
+        ]
+        common_support_warning = (
+            f"Các phương pháp chưa cùng mẫu số ở tiêu chí {diff_criteria}; "
+            "val40_ranking bị khóa và đã xuất bảng tập giao chung tại summary_table_common_support.csv."
+        )
+    else:
+        common_support_methods = None
+        common_support_warning = None
+        if cs_table_path.is_file():
+            cs_table_path.unlink()
 
     # 6. Xuất toàn bộ file metrics chuẩn EVAL_PROTOCOL_V1
     _write_csv(metrics_dir / "per_sample_metrics.csv", PER_SAMPLE_METRICS_COLUMNS, per_sample_rows)
@@ -605,6 +686,9 @@ def run_evaluation(
         "selected_sample_count": len(selected_sample_ids),
         "methods": method_summaries,
         "common_support": common_support,
+        "common_support_all_equal": common_support_all_equal,
+        "common_support_warning": common_support_warning,
+        "common_support_methods": common_support_methods,
         "rq1_delta_c_minus_b": rq1_delta,
         "rq2_summary": rq2_summary,
         "rq3_subgroups": rq3_subgroups,
@@ -632,6 +716,8 @@ def run_evaluation(
             "predictions_eval_id": predictions_eval_id,
             "blind_dir": str(Path(blind_dir).resolve()) if blind_dir is not None else None,
             "adjudication_log": str(Path(adjudication_log).resolve()) if adjudication_log is not None else None,
+            "single_reader": bool(single_reader),
+            "strict_common_support": bool(strict_common_support),
             "methods": method_list,
             "is_subset": is_subset,
             "selected_pair_ids": selected_pair_ids,
@@ -639,24 +725,30 @@ def run_evaluation(
         },
         "dataset_audit": audit_report,
         "prediction_validation": {
-            m: {k: v for k, v in info.items() if k != "pred_path_by_sid"}
+            m: {k: v for k, v in info.items() if k not in ("pred_path_by_sid", "pred_sha256_by_sid")}
             for m, info in pred_validations.items()
         },
         "pixel_skip_reasons": skip_reasons_count,
         "common_support": common_support,
+        "common_support_all_equal": common_support_all_equal,
     }
     (metrics_dir / "eval_run_log.json").write_text(
         json.dumps(run_log_payload, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
         encoding="utf-8",
     )
 
-    # 7. Tự hậu kiểm toàn bộ file xuất ra bằng io_contract
+    # 7. Tự hậu kiểm toàn bộ file xuất ra bằng io_contract (cho phép phiếu vân moiré chưa điền đủ khi đang tổng hợp đọc ký hiệu)
     require_filled_blind = (
         blind_dir is not None
         and Path(blind_dir).resolve() == metrics_dir.resolve()
         and require_complete_blind
     )
-    validated_files = validate_metrics_dir(metrics_dir, require_filled_blind=require_filled_blind)
+    validated_files = validate_metrics_dir(
+        metrics_dir,
+        require_filled_reading=require_filled_blind,
+        require_filled_moire=False,
+        single_reader_val=single_reader,
+    )
 
     # 8. Dựng ảnh ghép cặp đối chiếu mắt thường (nếu bật --render-figures)
     rendered_figures: list[str] = []
@@ -793,8 +885,22 @@ def _make_synthetic_dataset_for_self_test(ds_root: Path) -> dict[str, Any]:
             nm_obj = {
                 "render": {"info": {"scene": {"font": "sans", "font_px": 24, "style_id": "light_paper"}}},
                 "alignments": [
-                    {"id": f"AL0_{idx:03d}", "meta": {"marker_ids": [0, 1, 2, 3], "reprojection_fit_mean": 0.42}},
-                    {"id": f"AL1_{idx:03d}", "meta": {"marker_ids": [0, 1, 2, 3], "reprojection_fit_mean": 0.48}},
+                    {
+                        "id": f"AL0_{idx:03d}",
+                        "meta": {
+                            "marker_ids": [0, 1, 2, 3],
+                            "reprojection_fit_mean": 0.42,
+                            "local": {"footprint": {"footprint_px": [18.0, 12.0]}},
+                        },
+                    },
+                    {
+                        "id": f"AL1_{idx:03d}",
+                        "meta": {
+                            "marker_ids": [0, 1, 2, 3],
+                            "reprojection_fit_mean": 0.48,
+                            "local": {"footprint": {"footprint_px": [24.0, 20.0]}},
+                        },
+                    },
                 ],
             }
             (pdir / "meta.json").write_text(json.dumps(nm_obj), encoding="utf-8")
@@ -1086,6 +1192,136 @@ def run_self_test() -> None:
         else:
             raise AssertionError("Tập con thiếu biến thể nhưng không báo lỗi")
 
+        # Kiểm tra 9 trục RQ3 trong summary_metrics.json trong khi giữ nguyên 23 cột per_sample_metrics.csv
+        summary_json = json.loads((metrics_dir / "summary_metrics.json").read_text(encoding="utf-8"))
+        assert set(summary_json["rq3_subgroups"].keys()) == set(RQ3_EXTENDED_SUBGROUP_FIELDS)
+        assert summary_json["common_support_all_equal"] is True
+        with (metrics_dir / "per_sample_metrics.csv").open("r", encoding="utf-8-sig", newline="") as f:
+            ps_cols = csv.DictReader(f).fieldnames
+        assert tuple(ps_cols) == PER_SAMPLE_METRICS_COLUMNS
+
+        # Kịch bản D05: xuất kèm phiếu chấm vân moiré chưa điền choice vẫn phải evaluate thành công
+        from .blind_eval import export_blind_moire_pack
+
+        export_blind_moire_pack(
+            ds_index=ds_index,
+            pred_dirs_by_method={m: pred_root / m for m in ("U", "G", "Med")},
+            method_pairs=[("Med", "G")],
+            metrics_dir=metrics_dir,
+            eval_id=eval_id,
+            subset_sample_ids=eval_res["method_summaries"]["U"] and [
+                f"{pid}_{v}" for pid in pilot_pairs for v in ("v0", "v1")
+            ],
+            seed=42,
+        )
+        eval_with_unfilled_moire = run_evaluation(
+            dataset_root=ds_root,
+            eval_id=eval_id,
+            output_root=out_root,
+            predictions_root=pred_root,
+            predictions_eval_id=eval_id,
+            methods=("U", "G", "Med"),
+            subset_pair_ids=pilot_pairs,
+            blind_dir=metrics_dir,
+            require_complete_blind=True,
+            render_figures=False,
+        )
+        assert eval_with_unfilled_moire["audit_passed"] is True
+
+        # Kịch bản lệch N_read (Med thiếu VAL-001_v0 trong phiếu đọc) -> khóa val40_ranking & xuất bảng Common Support
+        partial_sheet = [
+            r
+            for r in sheet_rows
+            if not (
+                key_map[r["blind_id"]]["method"] == "Med"
+                and key_map[r["blind_id"]]["sample_id"] == "VAL-001_v0"
+            )
+        ]
+        partial_key = {r["blind_id"]: key_map[r["blind_id"]] for r in partial_sheet}
+        partial_blind_dir = tmp_path / "partial_blind"
+        partial_blind_dir.mkdir(parents=True, exist_ok=True)
+        _write_csv(
+            partial_blind_dir / "blind_reading_sheet.csv",
+            ("blind_id", "crop_image_path", "reader_1_text", "reader_2_text", "notes"),
+            partial_sheet,
+        )
+        (partial_blind_dir / "blind_reading_key.json").write_text(
+            json.dumps(partial_key, ensure_ascii=False), encoding="utf-8"
+        )
+        partial_res = run_evaluation(
+            dataset_root=ds_root,
+            eval_id="val40_partial_cs",
+            output_root=out_root,
+            predictions_root=pred_root,
+            predictions_eval_id=eval_id,
+            methods=("U", "G", "Med"),
+            subset_pair_ids=pilot_pairs,
+            blind_dir=partial_blind_dir,
+            adjudication_log=metrics_dir / "adjudication_log.csv",
+            require_complete_blind=True,
+        )
+        partial_sum = json.loads(
+            (Path(partial_res["metrics_dir"]) / "summary_metrics.json").read_text(encoding="utf-8")
+        )
+        assert partial_sum["common_support_all_equal"] is False
+        assert partial_sum["val40_ranking"] is None
+        assert (Path(partial_res["metrics_dir"]) / "summary_table_common_support.csv").is_file()
+        assert partial_sum["common_support_methods"]["U"]["n_read"] == 4
+
+        try:
+            run_evaluation(
+                dataset_root=ds_root,
+                eval_id="val40_partial_cs_strict",
+                output_root=out_root,
+                predictions_root=pred_root,
+                predictions_eval_id=eval_id,
+                methods=("U", "G", "Med"),
+                subset_pair_ids=pilot_pairs,
+                blind_dir=partial_blind_dir,
+                adjudication_log=metrics_dir / "adjudication_log.csv",
+                strict_common_support=True,
+                require_complete_blind=True,
+            )
+        except ValueError as exc:
+            assert "Common Support" in str(exc)
+        else:
+            raise AssertionError("strict_common_support=True nhưng không chặn khi lệch N_read")
+
+        # Kiểm tra single_reader=True hợp lệ trên Val và bị chặn trên Test
+        sr_dir = tmp_path / "single_reader_val"
+        sr_dir.mkdir(parents=True, exist_ok=True)
+        sr_rows = [
+            {
+                "blind_id": r["blind_id"],
+                "crop_image_path": r["crop_image_path"],
+                "reader_1_text": r["reader_1_text"],
+                "reader_2_text": "",
+                "notes": "",
+            }
+            for r in sheet_rows
+        ]
+        _write_csv(
+            sr_dir / "blind_reading_sheet.csv",
+            ("blind_id", "crop_image_path", "reader_1_text", "reader_2_text", "notes"),
+            sr_rows,
+        )
+        (sr_dir / "blind_reading_key.json").write_text(json.dumps(key_map, ensure_ascii=False), encoding="utf-8")
+        sr_res = run_evaluation(
+            dataset_root=ds_root,
+            eval_id="val40_sr_test",
+            output_root=out_root,
+            predictions_root=pred_root,
+            predictions_eval_id=eval_id,
+            methods=("U", "G", "Med"),
+            subset_pair_ids=pilot_pairs,
+            blind_dir=sr_dir,
+            adjudication_log=metrics_dir / "adjudication_log.csv",
+            single_reader=True,
+            require_complete_blind=True,
+        )
+        sr_sum = json.loads((Path(sr_res["metrics_dir"]) / "summary_metrics.json").read_text(encoding="utf-8"))
+        assert sr_sum["blind_reading_stats"]["reading_protocol"] == "single_reader_val_self_check"
+
     print("PASS kiểm thử đầu-cuối evaluator (audit, V khuyết biên, +inf, tách 4 mẫu số, chấm mù + phân xử, figures)")
 
 
@@ -1112,8 +1348,15 @@ def _merge_config_with_args(args: argparse.Namespace) -> dict[str, Any]:
     predictions_root = args.predictions_root or cfg.get("predictions_root")
     predictions_eval_id = args.predictions_eval_id or cfg.get("predictions_eval_id")
     methods = args.methods if args.methods is not None else cfg.get("methods")
-    subset_pairs = args.subset_pairs if args.subset_pairs is not None else cfg.get("subset_pairs")
-    subset_samples = args.subset_samples if args.subset_samples is not None else cfg.get("subset_samples")
+    if args.subset_samples is not None:
+        subset_pairs = None
+        subset_samples = args.subset_samples
+    elif args.subset_pairs is not None:
+        subset_pairs = args.subset_pairs
+        subset_samples = None
+    else:
+        subset_pairs = cfg.get("subset_pairs")
+        subset_samples = cfg.get("subset_samples")
 
     box_wh = tuple(args.box_wh) if args.box_wh is not None else tuple(blind_cfg.get("box_wh", DEFAULT_CONTEXT_BOX_WH))
     zoom_scale = args.zoom_scale if args.zoom_scale is not None else int(blind_cfg.get("zoom_scale", DEFAULT_ZOOM_SCALE))
@@ -1173,6 +1416,16 @@ def main() -> None:
     _add_shared_eval_args(p_eval)
     p_eval.add_argument("--blind-dir", type=Path, default=None, help="Thư mục chứa blind_reading_sheet.csv đã điền")
     p_eval.add_argument("--adjudication-log", type=Path, default=None, help="Đường dẫn tới adjudication_log.csv (nếu tách riêng)")
+    p_eval.add_argument(
+        "--single-reader",
+        action="store_true",
+        help="Chế độ 1 người đọc tự kiểm (chỉ cho phép trên Val40; bị chặn trên Test100)",
+    )
+    p_eval.add_argument(
+        "--strict-common-support",
+        action="store_true",
+        help="Dừng lỗi nếu các phương pháp có mẫu số N_pixel/N_read/N_pair/N_harm khác nhau",
+    )
     p_eval.add_argument("--allow-incomplete-blind", action="store_true", help="Cho phép bỏ qua dòng chưa điền trong phiếu chấm mù")
     p_eval.add_argument("--render-figures", action="store_true", help="Xuất ảnh phóng to ghép cặp v0/v1 vào thư mục figures/")
     p_eval.add_argument("--skip-audit", action="store_true", help="Bỏ qua bước kiểm định toàn vẹn mask/clean khi đã chạy trước đó")
@@ -1205,6 +1458,8 @@ def main() -> None:
             subset_sample_ids=merged["subset_samples"],
             blind_dir=args.blind_dir,
             adjudication_log=args.adjudication_log,
+            single_reader=args.single_reader,
+            strict_common_support=args.strict_common_support,
             require_complete_blind=not args.allow_incomplete_blind,
             render_figures=merged["render_figures"],
             skip_audit=args.skip_audit,

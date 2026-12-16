@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giải mã Kiến trúc Bộ Đánh giá CS406 (src/evaluation/)</title>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --content: #f1f5f9;
+      --card: #ffffff;
+      --sidebar: #f8fafc;
+      --border: #cbd5e1;
+      --card-border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --placeholder: #94a3b8;
+      --code-foreground: #0f766e;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #0f172a;
+      --accent: #dbeafe;
+      --link: #1d4ed8;
+      --success: #16a34a;
+      --warning: #d97706;
+      --error: #dc2626;
+      --chart-1: #2563eb;
+      --chart-2: #0d9488;
+      --chart-3: #9333ea;
+      --chart-4: #ea580c;
+    }
+    [data-theme="dark"] {
+      --background: #0b1120;
+      --content: #111827;
+      --card: #1e293b;
+      --sidebar: #0f172a;
+      --border: #334155;
+      --card-border: #273449;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --code-foreground: #5eead4;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --secondary: #334155;
+      --secondary-foreground: #f1f5f9;
+      --accent: #1e3a8a;
+      --link: #60a5fa;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --chart-1: #60a5fa;
+      --chart-2: #2dd4bf;
+      --chart-3: #c084fc;
+      --chart-4: #fb923c;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 14px; line-height: 1.5; background: var(--background); color: var(--foreground); }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    pre { margin: 0; white-space: pre-wrap; word-break: break-word; }
+    button, input { font: inherit; color: inherit; }
+    .hidden { display: none !important; }
+    .block { display: block; }
+    .flex { display: flex; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .items-start { align-items: flex-start; }
+    .items-center { align-items: center; }
+    .items-stretch { align-items: stretch; }
+    .justify-between { justify-content: space-between; }
+    .flex-wrap { flex-wrap: wrap; }
+    .shrink-0 { flex-shrink: 0; }
+    .min-w-0 { min-width: 0; }
+    .w-full { width: 100%; }
+    .w-20 { width: 5rem; }
+    .max-w-full { max-width: 100%; }
+    .max-w-7xl { max-width: 80rem; }
+    .h-auto { height: auto; }
+    .max-h-\[560px\] { max-height: 560px; }
+    .overflow-x-auto { overflow-x: auto; }
+    .overflow-y-auto { overflow-y: auto; }
+    .whitespace-nowrap { white-space: nowrap; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .break-all { word-break: break-all; }
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .m-0 { margin: 0; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .p-0 { padding: 0; }
+    .p-2\.5 { padding: 0.625rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-4 { padding: 1rem; }
+    .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .pt-1 { padding-top: 0.25rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pb-3 { padding-bottom: 0.75rem; }
+    .pr-1 { padding-right: 0.25rem; }
+    .gap-1 { gap: 0.25rem; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .space-y-1 > * + * { margin-top: 0.25rem; }
+    .space-y-1\.5 > * + * { margin-top: 0.375rem; }
+    .space-y-2 > * + * { margin-top: 0.5rem; }
+    .space-y-3 > * + * { margin-top: 0.75rem; }
+    .space-y-4 > * + * { margin-top: 1rem; }
+    .rounded { border-radius: 0.25rem; }
+    .rounded-md { border-radius: 0.375rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-full { border-radius: 9999px; }
+    .border { border: 1px solid var(--border); }
+    .border-dashed { border-style: dashed; }
+    .border-t { border-top: 1px solid var(--card-border); }
+    .border-b { border-bottom: 1px solid var(--card-border); }
+    .border-y { border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border); }
+    .border-collapse { border-collapse: collapse; }
+    .divide-y > * + * { border-top: 1px solid var(--card-border); }
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .text-xs { font-size: 12px; line-height: 1.4; }
+    .text-sm { font-size: 14px; }
+    .text-base { font-size: 16px; }
+    .text-lg { font-size: 18px; }
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .uppercase { text-transform: uppercase; }
+    .tracking-tight { letter-spacing: -0.015em; }
+    .tracking-wide { letter-spacing: 0.04em; }
+    .leading-snug { line-height: 1.375; }
+    .leading-relaxed { line-height: 1.625; }
+    .cursor-pointer { cursor: pointer; }
+    .transition { transition: all 0.15s ease; }
+    .bg-\[var\(--background\)\] { background-color: var(--background); }
+    .bg-\[var\(--content\)\] { background-color: var(--content); }
+    .bg-\[var\(--card\)\] { background-color: var(--card); }
+    .bg-\[var\(--primary\)\] { background-color: var(--primary); }
+    .bg-\[var\(--accent\)\] { background-color: var(--accent); }
+    .bg-\[var\(--success\)\] { background-color: var(--success); }
+    .bg-\[var\(--error\)\] { background-color: var(--error); }
+    .text-\[var\(--foreground\)\] { color: var(--foreground); }
+    .text-\[var\(--muted-foreground\)\] { color: var(--muted-foreground); }
+    .text-\[var\(--primary\)\] { color: var(--primary); }
+    .text-\[var\(--primary-foreground\)\] { color: var(--primary-foreground); }
+    .text-\[var\(--code-foreground\)\] { color: var(--code-foreground); }
+    .text-\[var\(--link\)\] { color: var(--link); }
+    .text-\[var\(--success\)\] { color: var(--success); }
+    .text-\[var\(--warning\)\] { color: var(--warning); }
+    .text-\[var\(--error\)\] { color: var(--error); }
+    .text-\[var\(--chart-1\)\] { color: var(--chart-1); }
+    .text-\[var\(--chart-2\)\] { color: var(--chart-2); }
+    .text-\[var\(--chart-3\)\] { color: var(--chart-3); }
+    .text-\[var\(--chart-4\)\] { color: var(--chart-4); }
+    .border-\[var\(--border\)\] { border-color: var(--border); }
+    .border-\[var\(--card-border\)\] { border-color: var(--card-border); }
+    .border-\[var\(--primary\)\] { border-color: var(--primary); }
+    .border-\[var\(--warning\)\] { border-color: var(--warning); }
+    .border-\[var\(--error\)\] { border-color: var(--error); }
+    .border-\[var\(--success\)\] { border-color: var(--success); }
+    @media (min-width: 640px) {
+      .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .sm\:p-5 { padding: 1.25rem; }
+      .sm\:text-sm { font-size: 14px; }
+      .sm\:text-base { font-size: 16px; }
+      .sm\:text-lg { font-size: 18px; }
+      .sm\:text-xl { font-size: 20px; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 768px) {
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .md\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .md\:col-span-5 { grid-column: span 5 / span 5; }
+      .md\:col-span-7 { grid-column: span 7 / span 7; }
+    }
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .layer-box.active-layer {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 25%, transparent);
+    }
+    .mod-pill.active-mod {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .mod-pill.related-mod {
+      border-color: var(--chart-2);
+      background-color: color-mix(in srgb, var(--chart-2) 14%, var(--card));
+    }
+    .fn-item.active-fn {
+      border-color: var(--primary);
+      background-color: color-mix(in srgb, var(--primary) 12%, var(--card));
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 py-4 space-y-4 min-w-0">
+
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="space-y-1 min-w-0">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="px-2 py-0.5 rounded-full font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">CS406 · Khử Moiré</span>
+            <span class="px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">Góc nhìn Giảng viên CV</span>
+            <span class="px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">D01 → D04 · Sẵn sàng T05 &amp; D05–D06</span>
+            <button id="offline-theme-btn" class="px-2.5 py-0.5 rounded-full border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] cursor-pointer">Đổi nền Sáng/Tối</button>
+          </div>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight">Giải mã Kiến trúc Bộ Đánh giá <code class="font-mono text-[var(--code-foreground)]">src/evaluation/</code></h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            9 file · ~8.900 dòng code thiết kế theo kiến trúc <strong>4 tầng từ Hiến pháp I/O đến Nhạc trưởng điều phối</strong>. Toàn bộ số liệu minh họa lấy từ <code>Val40_v1</code> (tuyệt đối chưa chạm <code>Test100_v1</code>).
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-2 text-center shrink-0">
+          <div class="px-3 py-2 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="text-base font-bold tabular-nums text-[var(--primary)]">9</div>
+            <div class="text-xs text-[var(--muted-foreground)]">Modules</div>
+          </div>
+          <div class="px-3 py-2 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="text-base font-bold tabular-nums text-[var(--chart-2)]">28</div>
+            <div class="text-xs text-[var(--muted-foreground)]">Hàm cốt lõi</div>
+          </div>
+          <div class="px-3 py-2 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="text-base font-bold tabular-nums text-[var(--success)]">6/6</div>
+            <div class="text-xs text-[var(--muted-foreground)]">Self-tests PASS</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Interactive Tabs -->
+      <nav aria-label="Chế độ học" class="flex items-center gap-2 overflow-x-auto whitespace-nowrap pt-2 border-t border-[var(--card-border)]">
+        <button id="tab-btn-arch" data-tab="arch" aria-selected="true" class="tab-btn px-3 py-1.5 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium transition cursor-pointer">
+          1. Bản đồ 4 Tầng &amp; Mổ xẻ Hàm
+        </button>
+        <button id="tab-btn-trace" data-tab="trace" aria-selected="false" class="tab-btn px-3 py-1.5 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium bg-[var(--content)] text-[var(--foreground)] transition cursor-pointer">
+          2. Theo dấu Luồng Chạy (D02 → D06)
+        </button>
+        <button id="tab-btn-labs" data-tab="labs" aria-selected="false" class="tab-btn px-3 py-1.5 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium bg-[var(--content)] text-[var(--foreground)] transition cursor-pointer">
+          3. Mini-Lab Trực quan (3 Thuật toán Khó)
+        </button>
+        <button id="tab-btn-qa" data-tab="qa" aria-selected="false" class="tab-btn px-3 py-1.5 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium bg-[var(--content)] text-[var(--foreground)] transition cursor-pointer">
+          4. Ôn Phản biện Đồ án (10 Câu)
+        </button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: ARCHITECTURE & FUNCTION EXPLORER -->
+    <section id="panel-arch" class="space-y-4">
+      <!-- 4-Layer Visual Map + Dependency Arrows -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold">Bức tranh 4 Tầng: Tại sao tách thành 9 file mà không viết gộp?</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              Nguyên tắc kỹ thuật phần mềm trong CV: <strong>Tầng trên gọi tầng dưới, tuyệt đối không vòng ngược lại</strong>. Bấm vào bất kỳ file nào để xem nó phục vụ ai và phụ thuộc ai.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 text-xs">
+            <button data-layer-filter="all" class="layer-filter-btn px-2.5 py-1 rounded-md border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">Tất cả</button>
+            <button data-layer-filter="0" class="layer-filter-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] cursor-pointer">Tầng 0</button>
+            <button data-layer-filter="1" class="layer-filter-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] cursor-pointer">Tầng 1</button>
+            <button data-layer-filter="2" class="layer-filter-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] cursor-pointer">Tầng 2</button>
+            <button data-layer-filter="3" class="layer-filter-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] cursor-pointer">Tầng 3</button>
+            <button data-layer-filter="patched" class="layer-filter-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] cursor-pointer">Mới vá gần đây</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-3 items-stretch">
+          <!-- Layer 0 -->
+          <div class="layer-box rounded-xl border border-[var(--card-border)] bg-[var(--content)] p-3 space-y-2" data-layer-card="0">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wide text-[var(--chart-1)]">Tầng 0 · Hiến pháp</span>
+              <span class="text-xs text-[var(--muted-foreground)]">D01</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Định nghĩa luật chơi, chuẩn hóa chuỗi, lượng tử hóa PNG &amp; kiểm tra rò rỉ. Không phụ thuộc module nội bộ nào.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <button data-mod="io_contract.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">io_contract.py</button>
+              <button data-mod="__init__.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">__init__.py</button>
+            </div>
+          </div>
+
+          <!-- Layer 1 -->
+          <div class="layer-box rounded-xl border border-[var(--card-border)] bg-[var(--content)] p-3 space-y-2" data-layer-card="1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wide text-[var(--chart-2)]">Tầng 1 · Dữ liệu &amp; Lọc</span>
+              <span class="text-xs text-[var(--muted-foreground)]">D02–D03</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Đọc manifest của Sơn, kiểm định mặt nạ <code>V/R/M</code>, và chạy 3 mốc kinh điển <code>U, G, Med</code>.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <button data-mod="dataset_adapter.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">dataset_adapter.py</button>
+              <button data-mod="baselines.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">baselines.py</button>
+            </div>
+          </div>
+
+          <!-- Layer 2 -->
+          <div class="layer-box rounded-xl border border-[var(--card-border)] bg-[var(--content)] p-3 space-y-2" data-layer-card="2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wide text-[var(--chart-3)]">Tầng 2 · Động cơ Lõi</span>
+              <span class="text-xs text-[var(--muted-foreground)]">D03–D04</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Tính <code>PSNR/SSIM/CER</code>, 4 mẫu số, Bootstrap CI, xuất/nạp phiếu chấm mù và ghép dải ảnh phóng 3×.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <button data-mod="metrics.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">metrics.py</button>
+              <button data-mod="blind_eval.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">blind_eval.py</button>
+              <button data-mod="visualize.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">visualize.py</button>
+            </div>
+          </div>
+
+          <!-- Layer 3 -->
+          <div class="layer-box rounded-xl border border-[var(--card-border)] bg-[var(--content)] p-3 space-y-2" data-layer-card="3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wide text-[var(--chart-4)]">Tầng 3 · Nhạc trưởng</span>
+              <span class="text-xs text-[var(--muted-foreground)]">D03–D06, T05</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Nối Tầng 0–2 thành pipeline đầu-cuối: <code>evaluator.py</code> chấm tổng thể; <code>val_selection.py</code> quét lọc &amp; chọn checkpoint trên Val40.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <button data-mod="evaluator.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">evaluator.py</button>
+              <button data-mod="val_selection.py" class="mod-pill text-xs px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] font-mono cursor-pointer">val_selection.py</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="mod-relation-banner" class="text-xs px-3 py-2 rounded-lg bg-[var(--content)] border border-[var(--card-border)] flex flex-wrap items-center gap-2">
+          <span class="font-semibold">Đang chọn:</span>
+          <span id="mod-relation-text" class="text-[var(--muted-foreground)]">Tất cả 9 module — bấm vào một file phía trên hoặc chọn hàm bên dưới để xem mạng lưới gọi nhau.</span>
+        </div>
+      </div>
+
+      <!-- Master-Detail Function Explorer -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+        <!-- Left: Search + Function List -->
+        <div class="md:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 space-y-3 min-w-0">
+          <div class="flex items-center gap-2">
+            <input id="fn-search" type="search" placeholder="Tìm tên hàm, file, PSNR, SHA-256, RQ3..." class="w-full px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs sm:text-sm text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+            <button id="fn-reset-btn" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs shrink-0 cursor-pointer">Đặt lại</button>
+          </div>
+          <div id="fn-count-label" class="text-xs text-[var(--muted-foreground)]">Hiển thị 28 hàm cốt lõi</div>
+          <div id="fn-list" class="space-y-1.5 max-h-[560px] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- Right: Lecturer Deep-Dive Card -->
+        <div id="fn-detail" class="md:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4 min-w-0">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: STEP-BY-STEP PIPELINE TRACE -->
+    <section id="panel-trace" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold">Theo dấu Dữ liệu qua 4 Kịch bản Thực tế</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Chọn một kịch bản rồi bấm từng bước để xem file nào bàn giao gì cho file nào.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button data-flow="d02" class="flow-btn px-3 py-1.5 rounded-lg border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium cursor-pointer">D02 · Chạy U/G/Med</button>
+            <button data-flow="d04_locked" class="flow-btn px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-medium cursor-pointer">D03/D04 · Đánh giá Val40</button>
+            <button data-flow="t05" class="flow-btn px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-medium cursor-pointer">D04 Sweep &amp; T05 · Chọn Ckpt</button>
+            <button data-flow="d05" class="flow-btn px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-medium cursor-pointer">D05/D06 · Test100 Chính thức</button>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex flex-wrap items-center justify-between gap-2 py-2 border-y border-[var(--card-border)]">
+          <div class="flex items-center gap-2">
+            <button id="trace-prev" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-medium cursor-pointer">← Bước trước</button>
+            <button id="trace-next" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium cursor-pointer">Bước tiếp →</button>
+            <button id="trace-auto" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-medium cursor-pointer">▶ Tự động chạy</button>
+          </div>
+          <div id="trace-step-counter" class="text-xs font-mono text-[var(--muted-foreground)]">Bước 1 / 5</div>
+        </div>
+
+        <!-- Timeline pills -->
+        <div id="trace-timeline" class="flex flex-wrap gap-2"></div>
+
+        <!-- Step Detail Card -->
+        <div id="trace-card" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: 3 INTERACTIVE MINI-LABS -->
+    <section id="panel-labs" class="hidden space-y-4">
+
+      <!-- Lab 1: ROI Guide Edge Safety -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-start justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase text-[var(--chart-1)]">Lab 1 · Thị giác máy tính &amp; Tọa độ ảnh</span>
+            <h3 class="text-sm sm:text-base font-bold">Vì sao khung định vị cam sát biên có thể che mất dấu, và bản vá sửa thế nào?</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              Trong <code>blind_eval.py:make_target_context_crop()</code>, ta phóng to vùng <code>224×112</code> lên 3× thành <code>672×336</code> rồi vẽ khung cam (rộng <code>2 px</code>, cách lề <code>6 px</code>) bên ngoài <code>R</code>. Kéo hộp <code>R</code> sát vào mép trái/trên để thấy bẫy ở code cũ!
+            </p>
+          </div>
+          <div class="flex items-center gap-2 text-xs">
+            <button id="lab1-mode-new" class="px-3 py-1.5 rounded-lg border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer">Code mới (Vẽ từng cạnh an toàn)</button>
+            <button id="lab1-mode-old" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium cursor-pointer">Code cũ (max(0, zx0 - 6))</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-7 overflow-x-auto">
+            <canvas id="lab1-canvas" width="448" height="224" class="rounded-lg border border-[var(--border)] max-w-full h-auto block"></canvas>
+            <div class="text-xs text-[var(--muted-foreground)] mt-1">Tỷ lệ hiển thị 2× trên khung ngữ cảnh 224×112 (ảnh thật xuất 3× = 672×336 px).</div>
+          </div>
+          <div class="md:col-span-5 space-y-3 text-xs">
+            <label class="block space-y-1">
+              <span class="flex justify-between"><span>Vị trí ngang ROI trong khung (<code>zx0/scale</code>)</span><strong id="lab1-x-val" class="font-mono">0 px</strong></span>
+              <input id="lab1-x" type="range" min="0" max="150" value="0" class="w-full accent-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1">
+              <span class="flex justify-between"><span>Vị trí dọc ROI trong khung (<code>zy0/scale</code>)</span><strong id="lab1-y-val" class="font-mono">1 px</strong></span>
+              <input id="lab1-y" type="range" min="0" max="70" value="1" class="w-full accent-[var(--primary)]" />
+            </label>
+            <div id="lab1-status" class="p-3 rounded-lg border space-y-1"></div>
+            <div class="flex flex-wrap gap-1.5">
+              <button id="lab1-preset-corner" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--content)] cursor-pointer">Thử ca sát góc (0, 0)</button>
+              <button id="lab1-preset-center" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--content)] cursor-pointer">Thử ca giữa khung (VAL-001)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 2: Min-Separation Shuffle & 50/50 Moire Balance -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-start justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase text-[var(--chart-2)]">Lab 2 · Chống thiên lệch Tâm lý học nhận thức</span>
+            <h3 class="text-sm sm:text-base font-bold">Xáo trộn tách liền kề (<code>shuffle_with_min_separation</code>) &amp; Cân bằng 50/50 Trái–Phải</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              Nếu dùng <code>rng.shuffle()</code> thuần trên 6 cặp × 2 biến thể × 3 phương pháp (36 crop), người chấm rất dễ gặp <code>VAL-002_v0</code> ngay sau <code>VAL-002_v1</code> và nhớ đáp án. Hãy thử đổi Seed và so sánh!
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <label class="flex items-center gap-1.5">
+              <span>Seed:</span>
+              <input id="lab2-seed" type="number" value="42" min="1" max="9999" class="w-20 px-2 py-1 rounded border border-[var(--border)] bg-[var(--content)] font-mono" />
+            </label>
+            <button id="lab2-run-btn" class="px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer">Chạy so sánh</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2">
+            <div class="flex items-center justify-between">
+              <strong>Cách cũ: <code>rng.shuffle()</code> thuần</strong>
+              <span id="lab2-old-stat" class="px-2 py-0.5 rounded font-mono"></span>
+            </div>
+            <div id="lab2-old-seq" class="flex flex-wrap gap-1"></div>
+            <div id="lab2-old-moire" class="pt-2 border-t border-[var(--card-border)] text-[var(--muted-foreground)]"></div>
+          </div>
+
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2">
+            <div class="flex items-center justify-between">
+              <strong>Cách mới: <code>shuffle_with_min_separation()</code></strong>
+              <span id="lab2-new-stat" class="px-2 py-0.5 rounded font-mono"></span>
+            </div>
+            <div id="lab2-new-seq" class="flex flex-wrap gap-1"></div>
+            <div id="lab2-new-moire" class="pt-2 border-t border-[var(--card-border)] text-[var(--muted-foreground)]"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 3: 4 Denominators & Common Support -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-start justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase text-[var(--chart-3)]">Lab 3 · Thống kê Thực nghiệm &amp; Nguyên tắc Vàng</span>
+            <h3 class="text-sm sm:text-base font-bold">Máy tính 4 Mẫu số (<code>N_pixel, N_read, N_pair, N_harm</code>) &amp; Common Support</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              Bấm thử thay đổi cờ QC hoặc kết quả đọc <code>U / B / C</code> trên 4 cặp giả lập, rồi bật chế độ <strong>"Giả lập G chỉ chấm tập con 4/8 ảnh (kịch bản D05)"</strong> để xem <code>evaluator.py</code> phản ứng ra sao.
+            </p>
+          </div>
+          <label class="flex items-center gap-2 text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] cursor-pointer">
+            <input id="lab3-partial-g" type="checkbox" class="accent-[var(--primary)]" />
+            <span>Giả lập <strong>G</strong> chỉ chấm tập con (bỏ <code>P3, P4</code>)</span>
+          </label>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs border-collapse">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                <th class="py-1.5 px-2">Sample ID</th>
+                <th class="py-1.5 px-2">pixel_elig</th>
+                <th class="py-1.5 px-2">read_elig</th>
+                <th class="py-1.5 px-2">U đúng?</th>
+                <th class="py-1.5 px-2">B đúng?</th>
+                <th class="py-1.5 px-2">C đúng?</th>
+                <th class="py-1.5 px-2">Chuyển trạng thái (U → C)</th>
+              </tr>
+            </thead>
+            <tbody id="lab3-tbody" class="divide-y divide-[var(--card-border)]"></tbody>
+          </table>
+        </div>
+
+        <div id="lab3-cs-banner" class="p-3 rounded-lg border text-xs"></div>
+        <div id="lab3-summary" class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: DEFENSE Q&A FLASHCARDS -->
+    <section id="panel-qa" class="hidden space-y-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold">10 Câu hỏi Phản biện Đồ án thường gặp (Kèm Bằng chứng trong Code)</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Hãy tự nhẩm trả lời trước rồi bấm mở đáp án chuẩn kỹ sư Computer Vision. Bạn có thể bấm nút nhảy thẳng sang hàm minh chứng ở Tab 1.</p>
+        </div>
+        <button id="qa-toggle-all" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-medium cursor-pointer">Mở / Đóng tất cả</button>
+      </div>
+      <div id="qa-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </section>
+
+  </div>
+
+  <script>
+    // ==================== DATASET: 9 MODULES & 28 CORE FUNCTIONS ====================
+    const MODULES = [
+      { id: "io_contract.py", layer: 0, lines: 1525, role: "Hiến pháp & Hợp đồng I/O (D01)", calls: [], calledBy: ["__init__.py", "dataset_adapter.py", "baselines.py", "metrics.py", "blind_eval.py", "visualize.py", "evaluator.py", "val_selection.py"] },
+      { id: "__init__.py", layer: 0, lines: 262, role: "Cổng xuất gói lười PEP 562", calls: ["io_contract.py"], calledBy: ["Người dùng / Script ngoài"] },
+      { id: "dataset_adapter.py", layer: 1, lines: 399, role: "Nạp manifest, cắt crop & Kiểm định V/R/M", calls: ["io_contract.py"], calledBy: ["baselines.py", "evaluator.py", "val_selection.py"] },
+      { id: "baselines.py", layer: 1, lines: 335, role: "Tạo ảnh đối chứng U, Gaussian, Median (D02)", calls: ["io_contract.py", "dataset_adapter.py"], calledBy: ["val_selection.py"] },
+      { id: "metrics.py", layer: 2, lines: 1395, role: "Động cơ tính PSNR/SSIM/CER, 4 mẫu số, Bootstrap & RQ3", calls: ["io_contract.py"], calledBy: ["evaluator.py", "val_selection.py"] },
+      { id: "blind_eval.py", layer: 2, lines: 1245, role: "Cắt crop 3x, khung cam ngoài R, chấm mù & chấm vân", calls: ["io_contract.py"], calledBy: ["visualize.py", "evaluator.py", "val_selection.py"] },
+      { id: "visualize.py", layer: 2, lines: 445, role: "Chồng lớp R/M/V & dựng dải ảnh so sánh v0/v1", calls: ["io_contract.py", "blind_eval.py"], calledBy: ["evaluator.py", "val_selection.py"] },
+      { id: "evaluator.py", layer: 3, lines: 1513, role: "Nhạc trưởng chạy đánh giá đầu-cuối (D03/D04/D05/D06)", calls: ["io_contract.py", "dataset_adapter.py", "metrics.py", "blind_eval.py", "visualize.py"], calledBy: ["val_selection.py"] },
+      { id: "val_selection.py", layer: 3, lines: 1895, role: "Quét lưới bộ lọc (D04) & chọn checkpoint Thắng (T05) trên Val40", calls: ["io_contract.py", "dataset_adapter.py", "baselines.py", "metrics.py", "blind_eval.py", "visualize.py", "evaluator.py"], calledBy: ["CLI D04 / T05"] }
+    ];
+
+    const FUNCTIONS = [
+      // TẦNG 0: io_contract.py & __init__.py
+      {
+        id: "make_sample_id",
+        name: "make_sample_id",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L216-220",
+        patched: false,
+        metaphor: "Giống như cấp 'Số căn cước' duy nhất cho mỗi bức ảnh: vì manifest gốc tách đôi pair_id và variant, hàm này ghép thành khóa chuẩn VAL-001_v0 để mọi bảng điểm và tên file PNG khớp nhau tuyệt đối.",
+        callers: ["load_dataset_index", "load_manifest", "audit_dataset_integrity", "save_prediction_png"],
+        callees: ["require"],
+        io: "Input: pair_id='VAL-001', variant='v0' → Output: 'VAL-001_v0'. Nếu variant khác v0/v1 sẽ ném ContractError ngay.",
+        code: `def make_sample_id(pair_id: str, variant: str) -> str:
+    require(_is_nonempty_str(pair_id), f"Invalid pair_id: {pair_id!r}")
+    require(variant in VALID_VARIANTS, f"Invalid variant {variant!r}")
+    return f"{pair_id}_{variant}"`,
+        pitfall: "Nếu mỗi người tự ghép chuỗi f'{pair_id}-{variant}' hay quên kiểm tra v0/v1, bảng per_sample_metrics.csv và tên file PNG của Thắng/Tân sẽ lệch nhau và rớt khi ghép cặp."
+      },
+      {
+        id: "quantize_rgb_float_to_uint8",
+        name: "quantize_rgb_float_to_uint8 / save_prediction_png",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L267-292",
+        patched: false,
+        metaphor: "Như 'khuôn đúc chuẩn': dù mô hình ESDNet hay Gaussian xuất ra số thực [−0.03, 1.04], tất cả đều bị chặn về [0, 1], làm tròn np.rint về uint8 lưu PNG rồi khi chấm mới chia 255.0 — không ai được chấm ăn gian trên float32 trước nén!",
+        callers: ["apply_median", "run_baseline_method", "_load_prediction_uint8_and_sha", "_to_rgb_uint8"],
+        callees: ["require", "sha256_file"],
+        io: "Input: float32 (384,384,3) (vd [-0.5, 0.5, 1.5]) → Clip [0,1] → uint8 (0, 128, 255) → lưu PNG & trả SHA-256.",
+        code: `clipped = np.clip(img_float, 0.0, 1.0)
+return np.rint(clipped * 255.0).astype(np.uint8)`,
+        pitfall: "Nếu một phương pháp tính PSNR trên float32 trong RAM còn phương pháp khác tính từ PNG uint8 trên ổ đĩa, sai số lượng tử ±0.5/255 sẽ làm lệch PSNR không công bằng."
+      },
+      {
+        id: "normalize_answer",
+        name: "normalize_answer / is_answer_correct",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L312-332",
+        patched: false,
+        metaphor: "Giống 'thư ký phiên âm công bằng': người gõ Unicode dựng sẵn (NFC) và người gõ tổ hợp (NFD), hoặc người gõ '<=' thay vì '≤', đều được quy về 1 dạng chuẩn duy nhất — nhưng tuyệt đối KHÔNG gộp dấu tiếng Việt hay gộp '<' với '≤'.",
+        callers: ["load_and_resolve_blind_reading", "load_and_resolve_candidate_blind_reading"],
+        callees: ["require"],
+        io: "('ca\\u0309nh', 'vi_tone') → 'cảnh' (Đúng); ('<=', 'compare') → '≤' (Đúng); ('\\u2212', 'operator') → '-' (Đúng); ('không đọc được', *) → False.",
+        code: `norm = unicodedata.normalize("NFC", text).strip()
+if norm.casefold() == UNREADABLE_LABEL:
+    return UNREADABLE_LABEL
+if group == "operator": norm = norm.replace("\\u2212", "-")
+elif group == "compare": norm = norm.replace("<=", "\\u2264").replace(">=", "\\u2265")`,
+        pitfall: "Nếu quên chuẩn hóa NFC hoặc quên '<=' -> '≤', người đọc gõ đúng ký hiệu bằng bàn phím thường vẫn bị máy chấm thành SAI oan."
+      },
+      {
+        id: "load_dataset_index",
+        name: "load_dataset_index",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L393-500",
+        patched: false,
+        metaphor: "Nhân viên hải quan ở cổng vào: chỉ đọc manifest.jsonl ở thư mục gốc (cấm tiệt nhãn 'pilot' trong native/), kiểm đếm đúng 40 cặp/80 ảnh (Val40) hoặc 100 cặp/200 ảnh (Test100) và đóng gói chỉ mục cặp-mẫu.",
+        callers: ["load_manifest", "validate_predictions_dir"],
+        callees: ["_read_jsonl", "_validate_crop_xyxy", "make_sample_id"],
+        io: "Input: 'data/val/Val40_v1' → Output: dict gồm split='val', pair_count=40, sample_count=80, pairs_by_id, samples_by_id.",
+        code: `expected_pairs, expected_samples = EXPECTED_SPLIT_COUNTS[split]
+require(len(rows) == expected_pairs, f"Expected {expected_pairs} pairs...")
+require(split != "pilot", "Root manifest split must not be 'pilot'")`,
+        pitfall: "Nếu không chặn split='pilot' hoặc không ép đủ 2 biến thể (v0, v1) ngay từ cổng vào, pipeline có thể chạy thiếu mẫu mà vẫn báo thành công."
+      },
+      {
+        id: "validate_predictions_dir",
+        name: "validate_predictions_dir",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L618-664",
+        patched: false,
+        metaphor: "Cổng kiểm tra hàng hóa bàn giao từ Thắng (P/A/B/C) hoặc Tân (U/G/Med): soi từng dòng prediction_manifest.jsonl, bắt buộc có checkpoint_sha256 với mô hình học sâu, kiểm kích thước 384×384 RGB và đối chiếu SHA-256 từng file PNG.",
+        callers: ["run_baseline_method", "_validate_method_predictions", "_validate_candidate_prediction_dir"],
+        callees: ["load_dataset_index", "validate_prediction_record", "load_prediction_png_float"],
+        io: "Input: predictions/G/ + data/val/Val40_v1 → Output: {'eval_id': 'val40_d04_locked', 'split': 'val', 'method': 'G', 'sample_count': 80}.",
+        code: `actual_sha = sha256_file(png_path)
+require(actual_sha == record["pred_sha256"], f"pred_sha256 mismatch...")
+if check_image_content: load_prediction_png_float(png_path)`,
+        pitfall: "Nếu bỏ qua kiểm tra SHA-256 hoặc chế độ màu RGB, một file ảnh bị hỏng, ghi nhầm kích thước hoặc lén thay đổi sau khi xuất manifest sẽ làm sai toàn bộ bảng điểm."
+      },
+      {
+        id: "validate_blind_reading_sheet",
+        name: "validate_blind_reading_sheet / validate_blind_reading_key",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L756-805",
+        patched: true,
+        metaphor: "Người gác cổng chống rò rỉ cho phiếu chấm mù: cấm tuyệt đối các cột lộ danh tính (method, pair_id, gt_target) và đường dẫn lộ tên phương pháp; nay hỗ trợ thêm single_reader_val=True cho Val40 và kiểm định định dạng 64-hex của pred_sha256.",
+        callers: ["export_blind_reading_pack", "load_and_resolve_blind_reading", "export_candidate_blind_pack", "validate_metrics_dir"],
+        callees: ["validate_csv_schema", "_check_blind_path_no_leak", "is_sha256_hex"],
+        io: "Kiểm tra blind_reading_sheet.csv (không lộ danh tính) & blind_reading_key.json (hỗ trợ cả key cũ D03 lẫn key mới có pred_sha256).",
+        code: `if require_filled:
+    if single_reader_val:
+        require(_is_nonempty_str(row["reader_1_text"]), ...)
+    else:
+        require(_is_nonempty_str(row["reader_1_text"]) and _is_nonempty_str(row["reader_2_text"]), ...)`,
+        pitfall: "Trước bản vá, validator luôn đòi đủ 2 cột reader_1 và reader_2, buộc D04 phải copy giả reader_1 sang reader_2 — làm sai lệch ý nghĩa thống kê bất đồng."
+      },
+      {
+        id: "validate_adjudication_log",
+        name: "validate_adjudication_log",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L852-862",
+        patched: true,
+        metaphor: "Biên bản trọng tài: khi 2 người đọc bất đồng ở Test100, người thứ 3 phân xử bắt buộc phải ký tên (adjudicator) và ghi rõ lý do (reason), không được để trống.",
+        callers: ["load_and_resolve_blind_reading", "validate_metrics_dir"],
+        callees: ["validate_csv_schema", "_is_nonempty_str"],
+        io: "Input: adjudication_log.csv → Ném ContractError nếu thiếu sample_id, final_text, adjudicator hoặc reason.",
+        code: `require(_is_nonempty_str(row["sample_id"]), ...)
+require(_is_nonempty_str(row["adjudicator"]), ...)
+require(_is_nonempty_str(row["reason"]), ...)`,
+        pitfall: "Nếu không bắt buộc ghi người phân xử và lý do, việc xử lý bất đồng trên Test100 sẽ mất tính minh bạch khoa học khi bảo vệ."
+      },
+      {
+        id: "validate_metrics_dir",
+        name: "validate_metrics_dir",
+        file: "io_contract.py",
+        layer: 0,
+        lines: "L865-918",
+        patched: true,
+        metaphor: "Tổng kiểm toán cuối dây chuyền: rà soát toàn bộ 9 tệp có mặt trong metrics/. Đã được vá để tách riêng cờ điền phiếu đọc chữ và phiếu chấm vân moiré, đồng thời khóa cứng không cho bật single_reader_val trên Test100.",
+        callers: ["run_evaluation", "summarize_blind_moire", "CLI --validate-metrics"],
+        callees: ["validate_per_sample_metrics", "validate_blind_reading_sheet", "validate_blind_moire_sheet"],
+        io: "Input: metrics_dir, require_filled_reading=True, require_filled_moire=False, single_reader_val=True (chỉ Val) → Output: dict số dòng đã kiểm.",
+        code: `if single_reader_val:
+    require(len(splits_checked) > 0 and splits_checked == {"val"},
+            "single_reader_val is only allowed on split='val'")`,
+        pitfall: "Lỗi cũ: bật require_filled_blind=True là ép cả blind_moire_sheet.csv phải điền đủ, khiến D05 chắc chắn bị crash nếu bạn chấm đọc chữ xong trước chấm vân."
+      },
+      {
+        id: "__getattr__",
+        name: "__getattr__ (Lazy Exports)",
+        file: "__init__.py",
+        layer: 0,
+        lines: "L135-142",
+        patched: false,
+        metaphor: "Quầy lễ tân thông minh: chỉ nạp trước io_contract nhẹ, còn các module nặng (cv2, skimage, PIL) thì khi nào có người gọi tên mới nạp (PEP 562) để lệnh CLI chạy nhanh và sạch.",
+        callers: ["Mọi import from src.evaluation import ..."],
+        callees: ["importlib.import_module"],
+        io: "from src.evaluation import compute_pixel_metrics → tự nạp .metrics và lưu cache vào globals().",
+        code: `module_name = _LAZY_EXPORTS.get(name)
+mod = importlib.import_module(module_name, __name__)
+val = getattr(mod, name)`,
+        pitfall: "Nếu thêm hàm công khai mới vào metrics.py hay blind_eval.py mà quên khai báo vào _LAZY_EXPORTS, người khác import từ src.evaluation sẽ gặp AttributeError."
+      },
+
+      // TẦNG 1: dataset_adapter.py & baselines.py
+      {
+        id: "load_manifest",
+        name: "load_manifest (+ _as_dict)",
+        file: "dataset_adapter.py",
+        layer: 1,
+        lines: "L8-90",
+        patched: true,
+        metaphor: "Người thủ thư ghép hồ sơ: lấy bộ khung từ io_contract.load_dataset_index, rồi đi đọc thêm từng file native/metadata/*.json để gom đủ marker_count, reprojection_fit_mean, footprint_px, font, font_px và style_id cho RQ3.",
+        callers: ["run_from_config", "run_evaluation", "run_baseline_sweep", "export_candidate_blind_pack", "rank_val40_candidates"],
+        callees: ["load_dataset_index", "checked_relative_path", "_as_dict"],
+        io: "Input: 'data/val/Val40_v1' → Output: ds_index với 34 trường metadata đầy đủ trên cả 80/80 ảnh Val40 (font, font_px, style_id, footprint_px...).",
+        code: `scene = _as_dict(_as_dict(_as_dict(nm.get("render")).get("info")).get("scene"))
+al_meta = _as_dict(_as_dict(alignments_by_id.get(v["alignment_id"])).get("meta"))
+footprint_px = _as_dict(_as_dict(al_meta.get("local")).get("footprint")).get("footprint_px")`,
+        pitfall: "Trước bản vá, nếu trong JSON có khóa 'local': null, .get('local', {}).get(...) trả về None thay vì {} và làm sập pipeline bằng AttributeError."
+      },
+      {
+        id: "load_sample_tensors",
+        name: "load_sample_tensors",
+        file: "dataset_adapter.py",
+        layer: 1,
+        lines: "L144-159",
+        patched: false,
+        metaphor: "Thợ cắt ảnh chính xác: đọc ảnh gốc 1280×720, cắt đúng tọa độ crop_xyxy thành 384×384 (RGB float32 [0,1] cho camera/clean; bool 0/255 cho mặt nạ R, M, V) để mọi mô hình nhìn thấy cùng một vùng ảnh.",
+        callers: ["run_baseline_method", "audit_dataset_integrity", "run_evaluation", "run_baseline_sweep", "rank_val40_candidates"],
+        callees: ["load_rgb_crop", "load_mask_crop", "crop_array"],
+        io: "Input: sample_record (VAL-001_v0, crop=[124,32,508,416]) → Output: {'camera': (384,384,3), 'clean': ..., 'R': bool, 'M': bool, 'V': bool}.",
+        code: `tensors["camera"] = load_rgb_crop(sample_record["camera_path"], crop_xyxy)
+if load_clean: tensors["clean"] = load_rgb_crop(sample_record["clean_path"], crop_xyxy)
+if load_mask: tensors["R"], tensors["M"], tensors["V"] = ...`,
+        pitfall: "Nếu load_mask_crop không chặn chặt giá trị mask chỉ gồm {0, 255}, ảnh mặt nạ bị nén mất dữ liệu hoặc xám mờ sẽ làm sai tập pixel V và M."
+      },
+      {
+        id: "audit_dataset_integrity",
+        name: "audit_dataset_integrity",
+        file: "dataset_adapter.py",
+        layer: 1,
+        lines: "L161-371",
+        patched: true,
+        metaphor: "Thanh tra chất lượng trước giờ G: kiểm tra 10 hạng mục từ đồng bộ v0/v1, R⊆V, M⊆R, (clean_v0 != clean_v1) == M, đối chiếu QC_*.csv, và bản vá mới kiểm thêm R.png phải khớp từng pixel với hộp roi_xyxy_in_crop.",
+        callers: ["run_evaluation", "run_baseline_sweep", "rank_val40_candidates"],
+        callees: ["load_sample_tensors", "make_sample_id"],
+        io: "Chạy trên Val40 (40 cặp / 80 ảnh) → PASS (0 lỗi, 0 cảnh báo, 80/80 R khớp roi_xyxy_in_crop, V=100%, qc_csv_mismatches=0).",
+        code: `rx0, ry0, rx1, ry1 = [int(v) for v in sample["roi_xyxy_in_crop"]]
+expected_r = np.zeros_like(R)
+expected_r[ry0:ry1, rx0:rx1] = True
+if not np.array_equal(R, expected_r): errors.append(...)`,
+        pitfall: "Nếu mặt nạ R.png và tọa độ roi_xyxy_in_crop trong manifest bị lệch nhau dù chỉ vài pixel, phần chấm mù (dùng tọa độ) và loss ROI khi train (dùng mask R.png) sẽ đánh giá hai vùng khác nhau!"
+      },
+      {
+        id: "apply_baseline",
+        name: "apply_u / apply_gaussian / apply_median",
+        file: "baselines.py",
+        layer: 1,
+        lines: "L23-66",
+        patched: false,
+        metaphor: "Ba bộ đối chứng kinh điển của Thị giác máy tính: U giữ nguyên ảnh thật làm mốc; G làm mờ tuyến tính đối xứng (BORDER_REFLECT_101); Med lọc trung vị phi tuyến từng kênh RGB trên uint8.",
+        callers: ["apply_baseline", "run_baseline_method"],
+        callees: ["quantize_rgb_float_to_uint8"],
+        io: "Input: 384×384 float32 [0,1] → G*(k=3, σ=0.7) hoặc Med*(k=3) → Output: float32 [0,1] sẵn sàng lưu PNG.",
+        code: `image_filtered = cv2.GaussianBlur(
+    img_clean, (ksize, ksize), sigmaX=float(sigma), sigmaY=float(sigma),
+    borderType=cv2.BORDER_REFLECT_101)
+img_u8 = quantize_rgb_float_to_uint8(img_rgb)
+return cv2.medianBlur(img_u8, ksize).astype(np.float32) / 255.0`,
+        pitfall: "cv2.medianBlur với ksize=5 làm xóa sạch nét mảnh 1-2 px (như dấu '=' thành '-') — đây là bằng chứng thực nghiệm của D04 (Med_k5 HarmRate=17.50%)."
+      },
+      {
+        id: "run_baseline_method",
+        name: "run_baseline_method",
+        file: "baselines.py",
+        layer: 1,
+        lines: "L115-202",
+        patched: true,
+        metaphor: "Dây chuyền đóng gói một phương pháp nền: làm nóng (warmup=2), đo median thời gian chạy từng ảnh, dọn PNG thừa cũ trước khi xuất 80 ảnh PNG + prediction_manifest.jsonl và tự kiểm qua io_contract.",
+        callers: ["run_from_config", "run_baseline_sweep"],
+        callees: ["load_sample_tensors", "apply_baseline", "save_prediction_png", "build_prediction_record", "validate_predictions_dir"],
+        io: "Tạo runs/eval/val/val40_d04_locked/predictions/G/ (80 PNG + manifest; G_k3_s0.7 median_filter_ms ≈ 2.18 ms).",
+        code: `for stale_png in pred_path.glob("*.png"):
+    if stale_png.is_file(): stale_png.unlink()
+pred_sha = save_prediction_png(out_img, pred_path / png_name)`,
+        pitfall: "Trước bản vá, nếu chạy đè một tập con vào thư mục cũ có sẵn 80 ảnh, ảnh thừa vẫn nằm lại trên ổ đĩa gây rác."
+      },
+
+      // TẦNG 2: metrics.py, blind_eval.py, visualize.py
+      {
+        id: "classify_rq3_helpers",
+        name: "classify_footprint_min_bin / classify_bg_theme",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L40-66",
+        patched: true,
+        metaphor: "Thước phân nhóm vật lý cố định cho RQ3: đổi cặp kích thước [w, h] liên tục của ký hiệu trên ảnh camera thành 3 nhóm rõ nghĩa (<15px, 15-25px, >=25px) và phân biệt nền tối (dark*) vs nền sáng.",
+        callers: ["run_evaluation"],
+        callees: [],
+        io: "footprint_px=[11.47, 2.87] → '<15px'; [66.42, 21.70] → '15-25px'; style_id='dark_navy' → 'dark'.",
+        code: `min_side = min(w, h)
+if min_side < RQ3_FOOTPRINT_MIN_BINS_PX[0]: return "<15px"
+if min_side < RQ3_FOOTPRINT_MIN_BINS_PX[1]: return "15-25px"
+return ">=25px"`,
+        pitfall: "Nếu chia nhóm theo phân vị (quantile) của Test100 thay vì chốt ngưỡng vật lý từ Val40, tiêu chí phân nhóm sẽ bị phụ thuộc phân bố tập Test."
+      },
+      {
+        id: "compute_masked_mse_psnr",
+        name: "compute_masked_mse_psnr",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L153-195",
+        patched: false,
+        metaphor: "Thước đo sai số pixel có đeo kính lọc V: chỉ tính MSE bằng float64 trên các pixel hợp lệ V==True sau homography, bỏ qua hoàn toàn viền đen do warp, và bắt riêng trường hợp MSE==0 trả về +inf.",
+        callers: ["compute_pixel_metrics"],
+        callees: ["_validate_rgb_crop", "_validate_valid_mask"],
+        io: "VAL-001_v0 [U]: MSE=0.019469 → PSNR=17.1065 dB (khớp kiểm tay sai số < 1e-12).",
+        code: `diff = pred_clipped[valid_mask].astype(np.float64) - clean_rgb[valid_mask].astype(np.float64)
+mse = float(np.mean(diff * diff))
+if mse == 0.0: return {"mse": 0.0, "psnr": math.inf, "psnr_is_inf": True}`,
+        pitfall: "Nếu tính MSE trên cả vùng viền đen V==False hoặc không chuyển float64 khi tính trung bình bình phương trên 147.456×3 giá trị, độ chính xác sẽ bị sai lệch."
+      },
+      {
+        id: "find_largest_valid_rect",
+        name: "find_largest_valid_rect / compute_ssim_on_valid",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L198-349",
+        patched: false,
+        metaphor: "Bài toán hình học tìm 'tấm thảm chữ nhật lớn nhất' toàn True trong mặt nạ V mà vẫn phủ trọn vùng mục tiêu R — vì SSIM trượt cửa sổ 7×7 nên cần ảnh chữ nhật, không thể truyền mảng rời rạc như PSNR.",
+        callers: ["compute_pixel_metrics"],
+        callees: ["skimage.metrics.structural_similarity"],
+        io: "Nếu V toàn True → (0,0,384,384); nếu V cắt vào R → trả None (loại khỏi N_pixel); VAL-001_v0 [U] → SSIM=0.686519.",
+        code: `if not bool(valid_mask[ry0:ry1, rx0:rx1].all()):
+    return None  # V cắt vào ROI R -> không đủ điều kiện tính SSIM
+score = float(skimage_ssim(clean_sub, pred_sub, **SSIM_PARAMS))`,
+        pitfall: "Nếu lấy bounding box bao V hoặc lấp số 0 vào góc khuyết V để tính SSIM, biên giả 0 sẽ làm tụt điểm SSIM một cách giả tạo."
+      },
+      {
+        id: "compute_pixel_metrics",
+        name: "compute_pixel_metrics",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L352-429",
+        patched: false,
+        metaphor: "Bộ gác điều kiện đồng bộ pixel: đảm bảo PSNR và SSIM chỉ được tính khi ảnh đủ cả 3 điều kiện (pixel_eligible=True, V khác rỗng, và có HCN hợp lệ chứa trọn R) — tránh tình trạng PSNR tính trên 80 ảnh còn SSIM chỉ 78 ảnh.",
+        callers: ["run_evaluation", "run_baseline_sweep", "rank_val40_candidates"],
+        callees: ["compute_ssim_on_valid", "compute_masked_mse_psnr"],
+        io: "Trả về {'pixel_computed': True, 'valid_px_count': 147456, 'mse': ..., 'psnr': ..., 'ssim': ...}.",
+        code: `ssim_res = compute_ssim_on_valid(...)
+if ssim_res["ssim"] is None:
+    return {"pixel_computed": False, "skip_reason": "no_valid_ssim_rect"}
+psnr_res = compute_masked_mse_psnr(...)`,
+        pitfall: "Nếu không kiểm tra ssim_res trước khi trả về kết quả PSNR, mẫu bị khuyết R sẽ có PSNR nhưng thiếu SSIM, phá vỡ mẫu số chung N_pixel."
+      },
+      {
+        id: "attach_u_transitions",
+        name: "attach_u_transitions / build_per_pair_rows",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L527-606",
+        patched: false,
+        metaphor: "Bảng soi đối chiếu từ gốc U và ghép đôi vợ-chồng v0/v1: hàm đầu gắn nhãn 2×2 (Đúng→Đúng, Đúng→Sai là Harm, Sai→Đúng là Fix, Sai→Sai) so với U; hàm sau ép mọi pair_id phải đủ cả v0 lẫn v1 mới tính PairAcc.",
+        callers: ["run_evaluation", "run_baseline_sweep", "rank_val40_candidates"],
+        callees: ["classify_transition"],
+        io: "240 dòng per_sample_metrics → 120 dòng per_pair_metrics (40 cặp × 3 phương pháp).",
+        code: `pair_read_elig = _to_bool(s0["reading_eligible"]) and _to_bool(s1["reading_eligible"])
+pair_ok = int(v0_ok == 1 and v1_ok == 1) if (pair_read_elig and ...) else ""`,
+        pitfall: "Một phương pháp có thể đọc đúng 50% theo từng ảnh nhưng PairAcc = 0% nếu mỗi cặp chỉ đúng v0 mà sai v1."
+      },
+      {
+        id: "aggregate_common_support_metrics",
+        name: "compute_common_support / aggregate_common_support_metrics",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L627-806",
+        patched: true,
+        metaphor: "Nguyên tắc 'chạy cùng đường đua': lấy tập giao sample_id/pair_id hợp lệ của tất cả phương pháp đang so sánh. Nếu ở D05, U/B/C chấm 200 ảnh còn G chỉ chấm tập con 80 ảnh, hàm mới tính thêm bảng trên đúng 80 ảnh giao chung đó.",
+        callers: ["_compute_rq1_c_minus_b", "_check_all_support_equal", "run_evaluation"],
+        callees: ["compute_common_support", "compute_pair_common_support"],
+        io: "Trả về all_equal=True/False và từ điển tổng hợp phương pháp chỉ trên giao chung cho summary_table_common_support.csv.",
+        code: `cs_read = set(compute_common_support(per_sample_rows, methods=method_list, criterion="reading")["common_sample_ids"])
+if sid in cs_read:
+    n_read += 1; acc_target_num += is_ok`,
+        pitfall: "So sánh Acc của C (trên 200 ảnh) với G (trên 80 ảnh dễ) là lỗi mẫu số không tương đương mà hội đồng phản biện bắt rất gắt."
+      },
+      {
+        id: "aggregate_method_metrics",
+        name: "aggregate_method_metrics",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L809-921",
+        patched: false,
+        metaphor: "Kế toán tách 4 quỹ riêng biệt: N_pixel (PSNR/SSIM, tách riêng psnr_inf_count), N_read (Acc target), N_pair (PairAcc) và N_harm (HarmRate chỉ tính trên tập con ảnh vốn đọc đúng ở U, ghi 'N/A' nếu N_harm=0).",
+        callers: ["run_evaluation", "run_baseline_sweep", "rank_val40_candidates", "compute_subgroup_summary"],
+        callees: ["build_per_pair_rows", "classify_transition"],
+        io: "Val40 locked [G*]: N_pixel=80 (16.6496 dB, 0.7224), N_read=80 (100%), N_pair=40 (100%), N_harm=80 (0.00%).",
+        code: `if u_ok == 1:
+    n_harm += 1
+    if is_ok == 0: harm_num += 1
+harm_rate_pct = float(100.0 * harm_num / n_harm) if n_harm > 0 else ("N/A" if n_read > 0 else None)`,
+        pitfall: "Sai lầm phổ biến nhất là lấy tổng toàn bộ ảnh N_read làm mẫu số cho HarmRate — làm tỷ lệ phá hủy ký hiệu bị pha loãng giả tạo."
+      },
+      {
+        id: "compute_paired_bootstrap_ci",
+        name: "compute_paired_bootstrap_ci",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L974-1022",
+        patched: false,
+        metaphor: "Thí nghiệm thống kê 10.000 lần cho RQ1: mỗi lần bốc ngẫu nhiên có hoàn lại N họ nội dung (source_family_id), giữ nguyên cả cụm v0/v1 và cả hai mô hình B, C đi cùng nhau để ra khoảng tin cậy 95% của chênh lệch C − B.",
+        callers: ["_compute_rq1_c_minus_b"],
+        callees: ["_extract_family_arrays"],
+        io: "Input: family_C, family_B, resamples=10000, seed=42 → Output: {'delta_point': ..., 'ci_low': ..., 'ci_high': ...} (đơn vị: điểm phần trăm).",
+        code: `idx = rng.integers(0, n_families, size=(cur_b, n_families))
+ra_boot = num_a[idx].sum(axis=1) / den_a[idx].sum(axis=1)
+rb_boot = num_b[idx].sum(axis=1) / den_b[idx].sum(axis=1)
+ci_low, ci_high = np.quantile(deltas, [alpha, 1.0 - alpha])`,
+        pitfall: "Nếu bootstrap theo từng ảnh rời rạc thay vì gom cụm theo source_family_id, ta đã giả định sai rằng v0 và v1 của cùng một câu văn là độc lập nhau."
+      },
+      {
+        id: "rank_methods_val40",
+        name: "rank_methods_val40",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L1025-1069",
+        patched: true,
+        metaphor: "Bảng xếp hạng 6 tầng ưu tiên đã khóa cho Val40: (1) Acc target → (2) PSNR trên V → (2b) psnr_inf_count → (3) PairAcc → (4) HarmRate thấp → (5) SSIM → (6) candidate_id tất định.",
+        callers: ["run_evaluation", "run_baseline_sweep", "rank_val40_candidates"],
+        callees: [],
+        io: "D04 shortlist: G_k3_s0.7 (#1, 16.6496 dB) thắng G_k5_s1.5 (#4, 16.4170 dB); Med_k3 (#2, 100%) thắng áp đảo Med_k5 (#5, 82.50%).",
+        code: `return (-acc, -psnr_score, -psnr_inf_cnt, -pair_acc, harm_score, -ssim_score, method)`,
+        pitfall: "Nếu chỉ xếp theo PSNR/SSIM mà không đặt Acc target lên tầng 1, một bộ lọc làm mờ sạch vân nhưng xóa mất dấu thanh (như Med_k5) vẫn có thể lọt top."
+      },
+      {
+        id: "compute_subgroup_summary",
+        name: "compute_subgroup_summary",
+        file: "metrics.py",
+        layer: 2,
+        lines: "L1072-1127",
+        patched: true,
+        metaphor: "Kính lúp phân tách RQ3: tách bảng tổng hợp theo từng trục metadata. Đã được nâng cấp nhận thêm sample_meta_by_sid để gom đủ 9 trục (gồm font, font_px, style_id, bg_theme, footprint_min_bin) mà không làm phình bảng CSV chuẩn.",
+        callers: ["run_evaluation", "run_baseline_sweep"],
+        callees: ["aggregate_method_metrics", "build_per_pair_rows"],
+        io: "Val40 locked → 9 trục RQ3 đầy đủ trong summary_metrics.json (vd operator đạt U=16.11 dB; nền dark đạt 17.11 dB vs light 16.26 dB).",
+        code: `if field in row: raw_val = row.get(field)
+elif sample_meta_by_sid is not None:
+    raw_val = sample_meta_by_sid.get(str(row["sample_id"]), {}).get(field)`,
+        pitfall: "Với trục có thể khác nhau giữa v0 và v1 (như footprint_min_bin của 'canh' vs 'cảnh'), chỉ những cặp mà cả 2 biến thể cùng rơi vào 1 bin mới được giữ để tính PairAcc của bin đó."
+      },
+      {
+        id: "make_target_context_crop",
+        name: "compute_context_box_xyxy / make_target_context_crop",
+        file: "blind_eval.py",
+        layer: 2,
+        lines: "L176-280",
+        patched: true,
+        metaphor: "Ống kính phóng đại 3× quanh R giữ nguyên pixel góc (NEAREST) để không làm mờ giả vân moiré. Bản vá mới tự đo khoảng trống ngoài R ở 4 phía trước khi vẽ khung cam — cạnh nào sát mép thì bỏ qua chứ tuyệt đối không vẽ đè lên chữ.",
+        callers: ["export_blind_reading_pack", "export_blind_moire_pack", "compose_comparison_strip_image", "export_candidate_blind_pack"],
+        callees: ["compute_context_box_xyxy"],
+        io: "Crop 384×384 → khung 224×112 quanh R → zoom 3× = 672×336 px + assert 0 pixel trong R bị sửa.",
+        code: `if pad_t >= guide_width: guided[y_out0 : y_out0 + guide_width, x_out0:x_out1] = guide_color
+...
+if not np.array_equal(guided[zy0:zy1, zx0:zx1], zoomed[zy0:zy1, zx0:zx1]):
+    raise RuntimeError("Khung định vị cam đã xâm phạm vào vùng pixel bên trong ROI R")`,
+        pitfall: "Dùng nội suy Bilinear/Bicubic khi phóng 3× sẽ làm mượt vân moiré và đánh lừa mắt người chấm. Dùng max(0, zx0-6) kiểu cũ sẽ vẽ đè lên chữ nếu ROI sát mép."
+      },
+      {
+        id: "shuffle_with_min_separation",
+        name: "shuffle_with_min_separation",
+        file: "blind_eval.py",
+        layer: 2,
+        lines: "L283-331",
+        patched: true,
+        metaphor: "Người tráo bài khéo tay: vẫn tráo ngẫu nhiên theo seed=42, nhưng luôn bốc từ cặp pair_id khác với lá bài vừa ra (và ưu tiên nhóm còn nhiều bài nhất nếu sắp quá nửa) để không bao giờ để v0 và v1 của cùng 1 câu đứng sát nhau.",
+        callers: ["export_blind_reading_pack", "export_candidate_blind_pack"],
+        callees: ["random.Random"],
+        io: "36 mục (6 cặp × 2 biến thể × 3 phương pháp) → 0 lần 2 mục cùng pair_id đứng liền nhau.",
+        code: `eligible = [pid for pid in non_empty if pid != last_pid] or non_empty
+max_sz = max(len(by_pair[pid]) for pid in eligible)
+pool = [pid for pid in eligible if len(by_pair[pid]) == max_sz] if max_sz * 2 > remaining else eligible`,
+        pitfall: "Nếu chỉ lọc != last_pid mà không ưu tiên nhóm lớn nhất khi max_sz*2 > remaining, các lá bài cùng 1 cặp sẽ bị dồn hết về cuối và va chạm hàng loạt."
+      },
+      {
+        id: "export_blind_reading_pack",
+        name: "export_blind_reading_pack",
+        file: "blind_eval.py",
+        layer: 2,
+        lines: "L334-452",
+        patched: true,
+        metaphor: "Trạm niêm phong phiếu chấm đọc: chỉ lấy mẫu reading_eligible=True, tách độc lập v0/v1, xóa tên phương pháp thay bằng mã BL-0001.., và ghi kèm pred_sha256 của ảnh gốc vào blind_reading_key.json để khóa khớp vĩnh viễn.",
+        callers: ["run_export_blind"],
+        callees: ["_resolve_sample_ids", "shuffle_with_min_separation", "_load_prediction_uint8_and_sha", "make_target_context_crop", "validate_blind_reading_sheet"],
+        io: "Xuất crops/BL-*.png + blind_reading_sheet.csv (không có method/gt) + blind_reading_key.json (có pred_sha256).",
+        code: `img_u8, pred_sha = _load_prediction_uint8_and_sha(resolved_dirs[method], sid, pred_path_maps[method])
+key_rec = {field: key_entry[field] for field in BLIND_READING_KEY_FIELDS}
+key_rec["pred_sha256"] = pred_sha`,
+        pitfall: "Quên dọn file BL-*.png cũ trước khi xuất đợt mới hoặc để lọt tên thư mục method vào cột crop_image_path sẽ làm lộ đáp án cho người chấm."
+      },
+      {
+        id: "load_and_resolve_blind_reading",
+        name: "load_and_resolve_blind_reading",
+        file: "blind_eval.py",
+        layer: 2,
+        lines: "L455-695",
+        patched: true,
+        metaphor: "Bộ giải mã & đối soát phiếu chấm: mở khóa key, kiểm khớp pred_sha256 từng ảnh (chặn ghép nhầm phiếu cũ), chuẩn hóa đáp án 2 người đọc rồi mới kiểm bất đồng, đối chiếu adjudication_log khớp từng câu trả lời và chấm đúng/sai.",
+        callers: ["run_evaluation"],
+        callees: ["validate_blind_reading_sheet", "validate_blind_reading_key", "validate_adjudication_log", "normalize_answer", "is_answer_correct"],
+        io: "Val40 locked (240 mục, single_reader=True) → reading_protocol='single_reader_val_self_check', pred_sha256_verified_count=240.",
+        code: `if key_sha != expected_sha:
+    raise ValueError(f"Lệch pred_sha256 cho ({method}, {sid})...")
+if adj_r1_norm != r1_norm or adj_r2_norm != r2_norm:
+    raise ValueError(f"Dòng phân xử {bid} không khớp phiếu chấm hiện tại")`,
+        pitfall: "Nếu không kiểm khớp pred_sha256 và nội dung adjudication_log, ta có thể sửa ảnh checkpoint hoặc sửa sheet mà vẫn lặng lẽ dùng kết quả phân xử/chấm cũ."
+      },
+      {
+        id: "export_blind_moire_pack",
+        name: "export_blind_moire_pack / summarize_blind_moire",
+        file: "blind_eval.py",
+        layer: 2,
+        lines: "L698-902",
+        patched: true,
+        metaphor: "Bài thi so sánh mù từng đôi Trái–Phải cho vân moiré (tách riêng khỏi chấm đọc): bản vá đảm bảo mỗi cặp phương pháp (vd C vs B) xuất hiện bên Trái và bên Phải đúng 50/50 thay vì tung đồng xu hên xui, và lưu SHA-256 cả hai bên.",
+        callers: ["run_export_blind", "run_evaluation"],
+        callees: ["_load_prediction_uint8_and_sha", "make_target_context_crop", "validate_blind_moire_sheet"],
+        io: "Xuất moire_crops/MB-*_{L,R}.png + blind_moire_sheet.csv → tổng hợp tỷ lệ a_cleaner / b_cleaner / tie.",
+        code: `flags = [True] * (n_samples // 2) + [False] * (n_samples - n_samples // 2)
+if n_samples % 2 == 1 and rng.random() < 0.5: flags[-1] = True
+rng.shuffle(flags)`,
+        pitfall: "Trên tập con 20-40 mẫu, tung đồng xu rng.random() < 0.5 dễ bị lệch 65/35, tạo thiên lệch vị trí (left-side bias) cho người chấm."
+      },
+      {
+        id: "visualize_module",
+        name: "build_rm_overlay / render_pair_comparison_figure",
+        file: "visualize.py",
+        layer: 2,
+        lines: "L79-114, L321-363",
+        patched: false,
+        metaphor: "Phóng viên ảnh hiện trường: vẽ lớp phủ R (xanh), M (đỏ), ~V (tím) lên Clean, rồi ghép thành hàng ảnh phóng 3× đồng bộ v0 ở trên — v1 ở dưới kèm nhãn PSNR/SSIM và [ĐÚNG]/[SAI] để soi lỗi bằng mắt.",
+        callers: ["run_evaluation", "run_baseline_sweep"],
+        callees: ["compute_context_box_xyxy", "make_target_context_crop", "quantize_rgb_float_to_uint8"],
+        io: "Xuất 40 ảnh đối chứng tại runs/eval/val/val40_d04_locked/figures/VAL-*_compare.png.",
+        code: `_blend_mask(canvas, ~v_bool, (220, 40, 180), alpha=0.45)
+_blend_mask(canvas, r_bool, (0, 170, 255), alpha=0.16)
+_blend_mask(canvas, m_bool, (255, 45, 45), alpha=0.60)`,
+        pitfall: "Nếu không có dải ảnh v0/v1 đặt cạnh nhau, ta không thể phân biệt lỗi làm mất dấu (như 'cảnh → canh') với lỗi căn chỉnh hình học hay vân moiré nền."
+      },
+
+      // TẦNG 3: evaluator.py & val_selection.py
+      {
+        id: "_validate_method_predictions",
+        name: "_validate_method_predictions",
+        file: "evaluator.py",
+        layer: 3,
+        lines: "L207-246",
+        patched: true,
+        metaphor: "Cổng soi hàng hóa cấp Nhạc trưởng: gọi io_contract.validate_predictions_dir rồi trích thêm bản đồ pred_sha256_by_sid truyền cho load_and_resolve_blind_reading kiểm khớp bit-for-bit.",
+        callers: ["run_export_blind", "run_evaluation"],
+        callees: ["validate_predictions_dir"],
+        io: "Trả về pred_path_by_sid + pred_sha256_by_sid + run_ids + checkpoint_sha256s.",
+        code: `pred_path_by_sid = {str(r["sample_id"]): str(r["pred_path"]) for r in rows}
+pred_sha256_by_sid = {str(r["sample_id"]): str(r["pred_sha256"]) for r in rows}`,
+        pitfall: "Nếu không thu thập pred_sha256_by_sid tại đây, evaluator sẽ mù tịt trước việc phiếu blind có khớp ảnh PNG đang chấm hay không."
+      },
+      {
+        id: "_compute_rq1_c_minus_b",
+        name: "_compute_rq1_c_minus_b",
+        file: "evaluator.py",
+        layer: 3,
+        lines: "L249-321",
+        patched: true,
+        metaphor: "Hàm trả lời câu hỏi nghiên cứu trung tâm RQ1: gom tỷ lệ đọc đúng của C và B trên tập giao chung theo từng source_family_id, rồi gọi Paired Bootstrap 10.000 lần cho cả Acc target lẫn PairAcc.",
+        callers: ["run_evaluation"],
+        callees: ["compute_common_support", "compute_paired_bootstrap_ci", "_parse_optional_binary"],
+        io: "Trên Val40 (chỉ có U/G/Med) trả available=False; sang D06 (có B và C) trả delta_point + CI 95%.",
+        code: `if m in ("B", "C") and bool(pr["pair_reading_eligible"]) and _parse_optional_binary(pr.get("pair_correct")) in (0, 1):
+    pair_by_method_pid[(m, str(pr["pair_id"]))] = pr`,
+        pitfall: "Nếu chưa sửa _parse_optional_binary mà đọc lại từ chuỗi CSV '1'/'0', phép so sánh raw in (0, 1) sẽ bỏ sót hết các cặp!"
+      },
+      {
+        id: "run_evaluation",
+        name: "run_evaluation",
+        file: "evaluator.py",
+        layer: 3,
+        lines: "L440-801",
+        patched: true,
+        metaphor: "Nhạc trưởng tổng thể của D03, D04 và D05–D06: kiểm định dataset → kiểm predictions → nạp & kiểm SHA blind → tính PSNR/SSIM → kiểm Common Support (khóa ranking nếu lệch & xuất summary_table_common_support.csv) → tính 9 trục RQ3 → hậu kiểm → vẽ figures.",
+        callers: ["CLI evaluator.py evaluate"],
+        callees: ["load_manifest", "audit_dataset_integrity", "_validate_method_predictions", "load_and_resolve_blind_reading", "compute_pixel_metrics", "aggregate_common_support_metrics", "compute_subgroup_summary", "validate_metrics_dir", "render_pair_comparison_figure"],
+        io: "Val40 locked → 240 dòng per_sample, 120 cặp, 9 trục RQ3, 40 figures, elapsed ≈ 20.7s.",
+        code: `if not common_support_all_equal:
+    common_support_methods = aggregate_common_support_metrics(...)
+    _write_csv(cs_table_path, SUMMARY_TABLE_COLUMNS, build_summary_table_rows(common_support_methods))
+validated_files = validate_metrics_dir(metrics_dir, require_filled_reading=require_filled_blind,
+    require_filled_moire=False, single_reader_val=single_reader)`,
+        pitfall: "Trước bản vá: evaluator làm rớt 5 trường RQ3, không kiểm SHA-256 phiếu blind, không xuất bảng Common Support riêng khi lệch mẫu số, và bắt lỗi oan nếu chưa chấm xong phiếu vân moiré."
+      },
+      {
+        id: "run_baseline_sweep",
+        name: "run_baseline_sweep (_require_val_split)",
+        file: "val_selection.py",
+        layer: 3,
+        lines: "L227-233, L398-662",
+        patched: false,
+        metaphor: "Phòng thí nghiệm sàng lọc trên Val40: khóa cứng không cho chạy trên Test100 (_require_val_split), quét 14 cấu hình lọc (1 U + 10 G + 3 Med), xuất bảng PSNR/SSIM và hình tradeoff để chọn top 5 ứng viên vào vòng chấm mù.",
+        callers: ["CLI val_selection.py sweep-baselines"],
+        callees: ["load_manifest", "_require_val_split", "audit_dataset_integrity", "run_baseline_method", "compute_pixel_metrics", "render_pair_comparison_figure"],
+        io: "configs/eval/d04_filter_sweep_val40.json → chọn ra shortlist 5 ứng viên (U_identity, G_k3_s0.7, G_k5_s1.5, Med_k3, Med_k5).",
+        code: `if ds_index.get("split") != "val":
+    raise ValueError("Chỉ được phép chạy trên tập 'val' (Val40); tuyệt đối không mở Test100!")`,
+        pitfall: "Gắn nhãn 'pixel_only_screening_not_final' trong JSON để nhắc tuyệt đối không dùng bảng quét PSNR này làm kết luận cuối cùng thay cho chấm đọc mù."
+      },
+      {
+        id: "export_candidate_blind_pack",
+        name: "export_candidate_blind_pack",
+        file: "val_selection.py",
+        layer: 3,
+        lines: "L690-872",
+        patched: true,
+        metaphor: "Trạm phát đề thi mù cho nhiều checkpoint (kể cả trùng tên method như A_step1600 vs A_step3200): tái sử dụng kết quả chấm U đã khóa (kiểm khớp SHA-256!), xáo trộn tách liền kề và xuất crop có khung cam.",
+        callers: ["CLI val_selection.py export-candidate-blind"],
+        callees: ["_require_val_split", "_validate_candidate_prediction_dir", "load_and_resolve_candidate_blind_reading", "shuffle_with_min_separation", "make_target_context_crop"],
+        io: "D04 shortlist = 400 crop; T05 (với reuse_u_blind_dir) = bỏ qua 80 ảnh U, chỉ cần chấm các checkpoint P/A/B/C!",
+        code: `items = shuffle_with_min_separation(raw_items, pair_id_of=pair_id_of, seed=seed)
+key_rec["pred_sha256"] = info["pred_sha256_by_sid"][sid]`,
+        pitfall: "Nếu không hỗ trợ phân biệt theo candidate_id mà chỉ dùng method như blind_eval.py, ta không thể chấm chung nhiều checkpoint của cùng một phương pháp A hoặc C."
+      },
+      {
+        id: "rank_val40_candidates",
+        name: "rank_val40_candidates",
+        file: "val_selection.py",
+        layer: 3,
+        lines: "L1145-1434",
+        patched: true,
+        metaphor: "Ban giám khảo chọn nhà vô địch T05 & D04: nạp phiếu đọc (hỗ trợ --single-reader trên Val40), kiểm khớp SHA-256 kể cả lúc reuse U, bắt buộc Common Support 100% (chặn cứng nếu lệch), xếp hạng tổng thể & theo từng nhóm phương pháp.",
+        callers: ["CLI val_selection.py rank-candidates"],
+        callees: ["_require_val_split", "load_and_resolve_candidate_blind_reading", "_check_all_support_equal", "rank_methods_val40", "_explain_tie_breaker"],
+        io: "D04 shortlist → G_k3_s0.7 thắng G#1 (PSNR 16.6496 > 16.4170), Med_k3 thắng Med#1 (Acc 100% > Med_k5 82.50% & HarmRate 17.50%).",
+        code: `common_support = _check_all_support_equal(per_sample_rows, per_pair_rows, cand_ids, has_blind=has_blind)
+ranked_by_method[m] = enriched_list  # Xuất winner A*, B*, C* riêng cho T05`,
+        pitfall: "Sẵn sàng cho T05: khi Thắng chạy xong các checkpoint A/B/C, chỉ cần điền đường dẫn vào configs/eval/t05_checkpoint_selection_template.json là chọn ra ngay A*, B*, C*."
+      }
+    ];
+
+    // ==================== DATASET: 4 PIPELINE FLOWS (TAB 2) ====================
+    const FLOWS = {
+      d02: {
+        title: "D02 — Sinh 3 bộ dự đoán đối chứng U, G, Med",
+        steps: [
+          {
+            fnId: "load_manifest",
+            title: "Bước 1: Đọc cấu hình & lập chỉ mục Val40",
+            file: "baselines.py → dataset_adapter.py → io_contract.py",
+            input: "configs/eval/baselines_val40_locked.json + data/val/Val40_v1/manifest.jsonl",
+            process: "run_from_config() gọi load_manifest() kiểm đếm đủ 40 cặp / 80 ảnh, chặn nhãn 'pilot', và nạp đường dẫn ảnh camera 1280×720 cùng crop_xyxy.",
+            output: "ds_index (80 sample_id chuẩn VAL-001_v0 .. VAL-040_v1)",
+            note: "Tất cả 3 phương pháp U, G, Med bắt buộc đọc từ cùng một ds_index và cắt đúng 1 khung crop 384×384 để loại sai lệch đầu vào."
+          },
+          {
+            fnId: "load_sample_tensors",
+            title: "Bước 2: Cắt ảnh đầu vào 384×384 & Warm-up",
+            file: "baselines.py → dataset_adapter.py",
+            input: "Ảnh camera 1280×720 RGB + crop_xyxy (vd [124, 32, 508, 416])",
+            process: "load_sample_tensors(load_clean=False, load_mask=False) cắt thành mảng float32 [0.0, 1.0]. Chạy warmup=2 lượt trên mẫu đầu tiên để ổn định bộ nhớ đệm trước khi bấm giờ.",
+            output: "Tensor camera (384, 384, 3) float32",
+            note: "Đo thời gian median_inference_ms tách riêng thời gian lọc khỏi thời gian đọc/ghi đĩa (median_total_ms)."
+          },
+          {
+            fnId: "apply_baseline",
+            title: "Bước 3: Áp dụng phép lọc (U / G* / Med*)",
+            file: "baselines.py → io_contract.py",
+            input: "Tensor camera + tham số đã chốt (G: k=3, σ=0.7; Med: k=3)",
+            process: "apply_u() kiểm tra hữu hạn; apply_gaussian() lọc đối xứng BORDER_REFLECT_101; apply_median() lượng tử hóa về uint8 rồi lọc trung vị từng kênh RGB.",
+            output: "Ảnh kết quả out_img (384, 384, 3) float32 [0, 1]",
+            note: "Phải lượng tử hóa uint8 trước khi gọi cv2.medianBlur vì OpenCV chỉ hỗ trợ median 2D đúng chuẩn trên uint8 cho mọi kích thước kernel (k=3, 5, 7)."
+          },
+          {
+            fnId: "run_baseline_method",
+            title: "Bước 4: Lượng tử hóa PNG uint8, băm SHA-256 & Hậu kiểm",
+            file: "baselines.py → io_contract.py",
+            input: "out_img + thư mục đích predictions/<method>/",
+            process: "Dọn *.png cũ thừa, gọi save_prediction_png() (clip + np.rint * 255) lưu PNG, ghi 80 dòng prediction_manifest.jsonl rồi gọi validate_predictions_dir() kiểm tra lại toàn bộ.",
+            output: "predictions/{U,G,Med}/*.png + prediction_manifest.jsonl (PASS SHA-256 80/80)",
+            note: "Bước hậu kiểm tự động ngay cuối hàm đảm bảo sản phẩm Tân xuất ra tuân thủ đúng 100% hợp đồng giống hệt sản phẩm Thắng bàn giao."
+          }
+        ]
+      },
+      d04_locked: {
+        title: "D03 & D04 Locked — Đánh giá toàn diện Val40_v1",
+        steps: [
+          {
+            fnId: "audit_dataset_integrity",
+            title: "Bước 1: Kiểm định toàn vẹn dữ liệu & đối chiếu QC",
+            file: "evaluator.py → dataset_adapter.py",
+            input: "data/val/Val40_v1 (manifest.jsonl, QC_VAL40.csv, R/M/V, clean)",
+            process: "Kiểm tra 10 điều kiện: đủ v0/v1, R⊆V, M⊆R, mặt nạ R.png == roi_xyxy_in_crop, (clean_v0 != clean_v1) == M, khớp QC_VAL40.csv.",
+            output: "audit_report: PASS (40 cặp / 80 ảnh, V=100%, 0 sai lệch)",
+            note: "Nếu dữ liệu nền bị lỗi tọa độ, mọi con số PSNR/SSIM phía sau đều vô nghĩa — nên audit chạy đầu tiên và chặn cứng nếu có lỗi."
+          },
+          {
+            fnId: "_validate_method_predictions",
+            title: "Bước 2: Soi thư mục dự đoán & thu thập SHA-256",
+            file: "evaluator.py → io_contract.py",
+            input: "runs/eval/val/val40_d04_locked/predictions/{U,G,Med}/",
+            process: "Kiểm tra đủ 80 ảnh RGB 384×384 cho từng phương pháp, khớp eval_id và SHA-256, đồng thời trích pred_sha256_by_sid giữ trong bộ nhớ.",
+            output: "pred_validations (240 ảnh hợp lệ + bản đồ SHA-256)",
+            note: "Đây là chìa khóa cho bước tiếp theo: kiểm chứng phiếu chấm mù thực sự được xuất từ chính các file PNG này."
+          },
+          {
+            fnId: "load_and_resolve_blind_reading",
+            title: "Bước 3: Nạp phiếu chấm mù (--single-reader trên Val40)",
+            file: "evaluator.py → blind_eval.py → io_contract.py",
+            input: "runs/eval/val/val40_d04_locked/metrics/blind_reading_{sheet.csv,key.json}",
+            process: "Xác nhận split=='val', kiểm khớp 240/240 pred_sha256, chuẩn hóa NFC/<=/>=/− và chấm đúng/sai cho U, G*, Med*.",
+            output: "reading_protocol='single_reader_val_self_check', Acc=100%, HarmRate=0% (240/240)",
+            note: "Nếu thử truyền --single-reader trên split='test', cả evaluator.py và io_contract.py sẽ lập tức ném lỗi từ chối."
+          },
+          {
+            fnId: "compute_pixel_metrics",
+            title: "Bước 4: Nạp lại PNG uint8, tính PSNR trên V & SSIM trên HCN hợp lệ",
+            file: "evaluator.py → metrics.py",
+            input: "PNG dự đoán chia 255.0 về float32 + clean + mặt nạ V + roi_xyxy_in_crop",
+            process: "Tính MSE/PSNR bằng float64 trên V==True; tìm HCN hợp lệ lớn nhất chứa R để tính SSIM (win_size=7, data_range=1.0).",
+            output: "U: 16.5136 dB / 0.7105 · G*: 16.6496 dB / 0.7224 · Med*: 16.5997 dB / 0.7259",
+            note: "Kiểm tra lại độ lệch với script tính tay độc lập < 1e-12."
+          },
+          {
+            fnId: "run_evaluation",
+            title: "Bước 5: Tổng hợp 4 mẫu số, 9 trục RQ3, hậu kiểm & vẽ 40 cặp ảnh",
+            file: "evaluator.py → metrics.py → visualize.py → io_contract.py",
+            input: "240 dòng per_sample_rows + 9 trường metadata từ manifest",
+            process: "Kiểm tra Common Support (all_equal=True), xuất CSV/JSON (đủ 9 trục RQ3: group, subtype, batch, marker, font, font_px, style_id, bg_theme, footprint_min_bin), hậu kiểm và dựng 40 ảnh VAL-*_compare.png.",
+            output: "summary_table.csv, summary_metrics.json, eval_run_log.json, 40 ảnh figures/",
+            note: "Bảng chuẩn nền Val40 đã khóa sạch sẽ, sẵn sàng làm điểm tựa so sánh khi Thắng có A/B/C."
+          }
+        ]
+      },
+      t05: {
+        title: "D04 Sweep & T05 — Quét lọc & Chọn Checkpoint Thắng trên Val40",
+        steps: [
+          {
+            fnId: "run_baseline_sweep",
+            title: "Bước 1: Quét lưới nhanh 14 cấu hình lọc (Pixel Screening)",
+            file: "val_selection.py → baselines.py → metrics.py",
+            input: "configs/eval/d04_filter_sweep_val40.json (1 U + 10 G + 3 Med)",
+            process: "Khóa chỉ chạy trên Val40, sinh 14×80 = 1.120 ảnh, tính PSNR/SSIM trên đủ 80 ảnh. Phát hiện đỉnh nằm ở k=3 (G_k3_s0.7 = 16.6496 dB, Med_k3 = 16.5997 dB) rồi tụt mạnh ở k=5, k=7.",
+            output: "sweep_pixel_summary.csv + 8 ảnh tradeoff",
+            note: "Bước này chỉ để sàng lọc rút gọn xuống 5 ứng viên shortlist (hoặc ở T05 là các checkpoint ứng viên của Thắng)."
+          },
+          {
+            fnId: "export_candidate_blind_pack",
+            title: "Bước 2: Xuất gói chấm mù chung (Tái sử dụng U, tách liền kề)",
+            file: "val_selection.py → blind_eval.py",
+            input: "configs/eval/t05_checkpoint_selection_template.json + --reuse-u-blind-dir val40_d04_locked/metrics",
+            process: "Kiểm khớp SHA-256 của U trong val40_d04_locked để không phải đọc lại 80 ảnh U. Chỉ xuất các checkpoint (P, A*, B*, C*), xáo trộn tách liền kề, vẽ khung cam pad=6px và lưu pred_sha256.",
+            output: "crops/BL-*.png + blind_reading_sheet.csv + candidate_blind_key.json",
+            note: "Nhờ reuse_u_blind_dir, ở T05 bạn tiết kiệm được 80 lượt đọc mắt thường cho U mà vẫn tính được HarmRate chính xác."
+          },
+          {
+            fnId: "rank_val40_candidates",
+            title: "Bước 3: Chấm, ép Common Support & chọn nhà vô địch A*, B*, C*",
+            file: "val_selection.py → metrics.py",
+            input: "blind_reading_sheet.csv đã điền (--single-reader --group-by-method)",
+            process: "Kiểm tra Common Support 100% (chặn cứng nếu ứng viên nào thiếu mẫu), xếp hạng chung và xếp riêng từng họ method theo đúng 6 tầng ưu tiên.",
+            output: "val_selection_table.csv + val_selection_report.json (winners_by_method)",
+            note: "Trên D04 shortlist: chính bước này đã bắt sống Med_k5 có SSIM cao hơn U (0.7125 > 0.7105) nhưng làm sai 14/80 ký hiệu (HarmRate=17.50%)."
+          }
+        ]
+      },
+      d05: {
+        title: "D05 & D06 — Luồng Đánh giá Chính thức Test100 (Sắp tới)",
+        steps: [
+          {
+            fnId: "run_baseline_method",
+            title: "Bước 1: Sinh U, G*, Med* trên Test100 bằng tham số đã khóa",
+            file: "baselines.py → io_contract.py",
+            input: "configs/eval/baselines_test100_locked.json (G: k=3, σ=0.7; Med: k=3)",
+            process: "Chạy đúng 1 lần trên Test100_v1 (200 ảnh) cùng bộ predictions P/A*/B*/C* do Thắng bàn giao ở T07. Không chỉnh ngược tham số!",
+            output: "runs/eval/test/<eval_id>/predictions/{U,G,Med,P,A,B,C}/",
+            note: "Lúc này chạy hết bằng cấu hình đã khóa từ Val40 (D04 & T05)."
+          },
+          {
+            fnId: "export_blind_reading_pack",
+            title: "Bước 2: Xuất gói chấm mù đọc chữ & chấm vân moiré 50/50",
+            file: "evaluator.py → blind_eval.py",
+            input: "predictions/{U,B,C}/ (200 ảnh) + --moire-pairs C:B C:U",
+            process: "Xuất 600 crop đọc chữ (tách liền kề cùng pair_id) và gói chấm vân cặp Trái–Phải cân bằng chính xác 50/50.",
+            output: "blind_reading_sheet.csv + blind_moire_sheet.csv + các file key tách riêng",
+            note: "Hai người đọc độc lập chấm vào 2 cột reader_1_text và reader_2_text; cấm dùng --single-reader."
+          },
+          {
+            fnId: "load_and_resolve_blind_reading",
+            title: "Bước 3: Phát hiện bất đồng & Người thứ 3 phân xử",
+            file: "blind_eval.py → io_contract.py",
+            input: "blind_reading_sheet.csv sau khi 2 người chấm xong 100%",
+            process: "Chuẩn hóa rồi so sánh 2 cột; nếu có bất đồng sẽ dừng và xuất adjudication_pending.csv để thành viên thứ 3 phân xử vào adjudication_log.csv (đủ adjudicator & reason).",
+            output: "Dữ liệu đọc sạch + thống kê tỷ lệ bất đồng + pred_sha256 verified",
+            note: "Cơ chế mới đảm bảo không chấp nhận phiếu phân xử cũ nếu sheet bị sửa."
+          },
+          {
+            fnId: "_compute_rq1_c_minus_b",
+            title: "Bước 4: Tổng hợp RQ1 (Bootstrap CI), RQ2 (HarmRate + Vân) & RQ3 (9 trục)",
+            file: "evaluator.py → metrics.py",
+            input: "Toàn bộ predictions + phiếu đọc + phiếu vân đã điền",
+            process: "Tính Paired Bootstrap 10.000 lần theo source_family_id cho C − B; tính HarmRate & bảng 2×2; phân tách 9 trục RQ3 (gồm đợt B04 dùng 3 marker vs B01–B03 dùng 4 marker); tự động xuất thêm bảng Common Support nếu có phương pháp chấm tập con.",
+            output: "Bộ bảng & JSON hoàn chỉnh cho Báo cáo D06 & Bảo vệ!",
+            note: "Nếu chấm đọc xong trước chấm vân, bạn vẫn chạy evaluator.py được ngay nhờ cờ require_filled_moire=False đã vá."
+          }
+        ]
+      }
+    };
+
+    // ==================== DATASET: 10 DEFENSE FLASHCARDS (TAB 4) ====================
+    const QA_CARDS = [
+      {
+        tag: "CV & Metric",
+        q: "1. Tại sao Med_k5 có SSIM = 0.7125 cao hơn ảnh gốc U (0.7105) nhưng vẫn bị loại thẳng ở D04?",
+        a: "Vì SSIM đo độ mịn và tương đồng cấu trúc toàn ảnh trên vùng nền rộng — bộ lọc trung vị 5×5 làm mượt vân moiré trên nền giấy nên đẩy SSIM tăng nhẹ. Nhưng trong 25 pixel của cửa sổ 5×5, các nét ký hiệu mảnh 1–2 px (dấu '=', dấu hỏi, dấu chấm thập phân) chiếm dưới 50% diện tích nên bị thay bằng giá trị nền. Kết quả chấm mù phơi bày Med_k5 phá hủy 14/80 ký hiệu (HarmRate = 17.50%, Acc tụt còn 82.50%), và quy tắc xếp hạng đặt Acc target lên ưu tiên #1.",
+        fnId: "rank_methods_val40"
+      },
+      {
+        tag: "Công bằng Số học",
+        q: "2. Tại sao mọi phương pháp phải lượng tử hóa về PNG uint8 rồi nạp lại chia 255.0 mới tính PSNR/SSIM?",
+        a: "Các bộ lọc và mô hình mạng nơ-ron tính toán trên miền float32 (có thể vượt ngoài [0, 1]), nhưng ảnh giao nộp thực tế là PNG uint8. Nếu một phương pháp đo trên RAM (float32) còn phương pháp khác đo trên file PNG đã lưu, sai số lượng tử hóa ±0.5/255 sẽ làm kết quả không tái lập và thiếu công bằng. Việc ép mọi phương pháp đi qua cùng một khuôn save_prediction_png() → load_prediction_png_float() đảm bảo tái lập 100%.",
+        fnId: "quantize_rgb_float_to_uint8"
+      },
+      {
+        tag: "Hiện tượng ảnh",
+        q: "3. Tại sao PSNR trên Val40 chỉ quanh 16–17 dB dù mắt người đọc đúng 100% ở U?",
+        a: "Ảnh chụp lại màn hình bằng camera thật có độ lệch độ sáng, cân bằng trắng toàn cục (nền sáng hơi ngả xám-xanh, nền tối có quầng sáng) và vân moiré chéo. Trên Val40, mẫu VAL-028_v1 có sai số khớp hình học cực tốt (0.341 px) nhưng PSNR vẫn chỉ 14.36 dB — chứng minh PSNR thấp là do lệch sắc độ/ánh sáng và moiré chứ không phải lệch homography, đồng thời khẳng định vì sao không thể chỉ dùng PSNR để đánh giá bảo toàn ký hiệu.",
+        fnId: "compute_masked_mse_psnr"
+      },
+      {
+        tag: "Thống kê RQ1",
+        q: "4. Tại sao Paired Bootstrap CI 95% phải lấy mẫu lại theo source_family_id chứ không lấy mẫu theo từng ảnh?",
+        a: "Hai biến thể v0 ('canh') và v1 ('cảnh') của cùng một cặp sinh ra từ cùng một bối cảnh/họ nội dung (source_family_id), nên chúng có tương quan thống kê với nhau. Nếu bootstrap theo từng ảnh đơn lẻ sẽ vi phạm giả định độc lập (i.i.d.) và làm hẹp khoảng tin cậy một cách giả tạo. Gom cụm theo source_family_id và giữ nguyên cặp phương pháp B, C đi cùng nhau mới phản ánh đúng biến thiên thực tế.",
+        fnId: "compute_paired_bootstrap_ci"
+      },
+      {
+        tag: "Chống rò rỉ",
+        q: "5. Khung định vị màu cam (draw_roi_guide=True) quanh R có làm rò rỉ thông tin giữa v0/v1 hay giữa các phương pháp không?",
+        a: "Hoàn toàn không. Thứ nhất, tọa độ ROI R là cố định giống hệt nhau cho cả hai biến thể v0/v1 và mọi phương pháp (U, G, Med, P, A, B, C), nên người chấm không thể đoán được biến thể hay tên phương pháp từ khung cam. Thứ hai, khung cam được vẽ hoàn toàn bên ngoài hộp R (cách R pad=6 px, bản vá mới chỉ vẽ cạnh nào đủ khoảng trống ngoài R và assert 0 pixel bên trong R bị thay đổi). Việc vẽ khung này đã loại bỏ 12/400 lỗi gõ nhầm toán tử bên cạnh ở vòng đọc 1 của D04.",
+        fnId: "make_target_context_crop"
+      },
+      {
+        tag: "Toàn vẹn Dữ liệu",
+        q: "6. Làm sao chứng minh phiếu chấm mù không bị ghép nhầm vào một checkpoint/ảnh dự đoán cũ?",
+        a: "Khi xuất phiếu chấm mù, export_blind_reading_pack() và export_candidate_blind_pack() lưu mã băm SHA-256 (pred_sha256) của chính tệp PNG dự đoán vào file key. Khi nạp phiếu chấm lại để tính điểm (kể cả khi reuse U từ val40_d04_locked), bộ chấm đối chiếu từng SHA-256 với prediction_manifest.jsonl hiện tại — lệch dù chỉ 1 bit cũng bị chặn đứng ngay lập tức.",
+        fnId: "load_and_resolve_blind_reading"
+      },
+      {
+        tag: "Mẫu số HarmRate",
+        q: "7. Tại sao N_harm bắt buộc lấy từ kết quả chấm mù của U, chứ không lấy từ cột readability='clear' trong QC_VAL40.csv?",
+        a: "Người thu ảnh khi gán nhãn readability='clear' trong QC biết ngữ cảnh nội dung nguồn. Ngược lại, trong thí nghiệm chấm mù, người đọc chỉ nhìn crop phóng đại không biết đáp án trước. Do đó, dùng c_{i,U} từ chính quy trình chấm mù của U làm mẫu số N_harm mới đảm bảo so sánh nhất quán 'trước xử lý đọc đúng → sau xử lý có bị phá hủy hay không'.",
+        fnId: "aggregate_method_metrics"
+      },
+      {
+        tag: "Phân nhóm RQ3",
+        q: "8. Tại sao khi phân nhóm RQ3 theo footprint_px lại chốt ngưỡng cố định <15 / 15–25 / ≥25 px từ Val40?",
+        a: "Theo nguyên tắc chống rò rỉ, mọi ngưỡng chia nhóm phải được chốt trước khi mở Test100. Trên Val40, cạnh ngắn nhất của ký hiệu nhỏ nhất (nhóm operator như '-', '=') nằm ở 2.8–14.4 px (<15px), nhóm vừa nằm ở 15–25px, và nhóm lớn >=25px. Việc dùng ngưỡng vật lý cố định theo pixel camera giúp so sánh nhất quán giữa Val40 và Test100.",
+        fnId: "classify_rq3_helpers"
+      },
+      {
+        tag: "Công bằng Tập con",
+        q: "9. Khi D05 chấm U/B/C trên đủ 200 ảnh Test100 còn G/Med chấm tập con, làm sao đảm bảo không gian lận mẫu số?",
+        a: "Trong evaluator.py, hệ thống luôn tính Common Support trên 4 tiêu chí (pixel, reading, pair, harm). Nếu phát hiện các phương pháp có mẫu số khác nhau (common_support_all_equal == False), evaluator.py tự động khóa không cho xếp hạng tổng thể và xuất thêm file summary_table_common_support.csv chỉ tính trên tập giao chung để báo cáo song song theo đúng EVAL_PROTOCOL_V1.",
+        fnId: "aggregate_common_support_metrics"
+      },
+      {
+        tag: "Quy trình Đọc",
+        q: "10. Tại sao Val40 được dùng --single-reader còn Test100 bị khóa cứng bắt buộc 2 người đọc + người 3 phân xử?",
+        a: "Val40 là tập phát triển để chọn tham số lọc và checkpoint ứng viên nên cho phép chế độ tự kiểm 1 người đọc (single_reader_val_self_check) để tiết kiệm nhân lực, nhưng phải ghi rõ trạng thái này trong báo cáo thay vì nhân bản giả cột thứ 2. Sang Test100 dùng để công bố kết quả RQ1–RQ3, cả io_contract.py, evaluator.py và val_selection.py đều chặn cứng --single-reader nếu split != 'val' nhằm đảm bảo tính khách quan.",
+        fnId: "validate_metrics_dir"
+      }
+    ];
+
+    // ==================== RENDER TAB 1: ARCHITECTURE & FUNCTIONS ====================
+    let activeModFilter = null;
+    let activeLayerFilter = "all";
+    let activeFnId = FUNCTIONS[0].id;
+
+    function getModule(modId) {
+      return MODULES.find(m => m.id === modId);
+    }
+
+    function updateLayerHighlights() {
+      const mod = activeModFilter ? getModule(activeModFilter) : null;
+      document.querySelectorAll(".mod-pill").forEach(btn => {
+        const id = btn.dataset.mod;
+        btn.classList.remove("active-mod", "related-mod");
+        if (mod) {
+          if (id === mod.id) btn.classList.add("active-mod");
+          else if (mod.calls.includes(id) || mod.calledBy.includes(id)) btn.classList.add("related-mod");
+        }
+      });
+      const banner = document.getElementById("mod-relation-text");
+      if (!mod) {
+        banner.innerHTML = "Tất cả 9 module — bấm vào một file phía trên hoặc chọn hàm bên dưới để xem mạng lưới gọi nhau.";
+      } else {
+        const callsTxt = mod.calls.length ? mod.calls.map(c => `<code class="font-mono">${c}</code>`).join(", ") : "Không gọi module nội bộ nào (Tầng đáy)";
+        const byTxt = mod.calledBy.map(c => `<code class="font-mono">${c}</code>`).join(", ");
+        banner.innerHTML = `<strong>${mod.id}</strong> (${mod.role}) · <span class="text-[var(--chart-2)]">Gọi tới:</span> ${callsTxt} · <span class="text-[var(--chart-4)]">Được gọi bởi:</span> ${byTxt}`;
+      }
+    }
+
+    function renderFnList() {
+      const q = document.getElementById("fn-search").value.trim().toLowerCase();
+      const filtered = FUNCTIONS.filter(fn => {
+        if (activeModFilter && fn.file !== activeModFilter) return false;
+        if (activeLayerFilter === "patched" && !fn.patched) return false;
+        if (["0", "1", "2", "3"].includes(activeLayerFilter) && String(fn.layer) !== activeLayerFilter) return false;
+        if (!q) return true;
+        const hay = `${fn.name} ${fn.file} ${fn.metaphor} ${fn.io} ${fn.pitfall}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      document.getElementById("fn-count-label").textContent = `Hiển thị ${filtered.length} / ${FUNCTIONS.length} hàm cốt lõi`;
+      const container = document.getElementById("fn-list");
+      if (!filtered.length) {
+        container.innerHTML = `<div class="p-4 text-xs text-[var(--muted-foreground)] text-center border border-dashed border-[var(--border)] rounded-lg">Không tìm thấy hàm nào khớp từ khóa.</div>`;
+        return;
+      }
+
+      if (!filtered.some(f => f.id === activeFnId)) {
+        activeFnId = filtered[0].id;
+      }
+
+      container.innerHTML = filtered.map(fn => {
+        const isActive = fn.id === activeFnId;
+        const patchBadge = fn.patched ? `<span class="px-1.5 py-0.5 rounded text-xs bg-[var(--accent)] text-[var(--foreground)]">Mới vá</span>` : "";
+        return `
+          <button data-fn-id="${fn.id}" class="fn-item w-full text-left p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)] transition cursor-pointer ${isActive ? 'active-fn' : ''}">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono text-xs font-bold truncate">${fn.name}</span>
+              ${patchBadge}
+            </div>
+            <div class="flex items-center justify-between gap-2 mt-1 text-xs text-[var(--muted-foreground)]">
+              <span class="font-mono">${fn.file}:${fn.lines}</span>
+              <span>Tầng ${fn.layer}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".fn-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeFnId = btn.dataset.fnId;
+          renderFnList();
+          renderFnDetail();
+        });
+      });
+
+      renderFnDetail();
+    }
+
+    function makeFnChip(label) {
+      const target = FUNCTIONS.find(f => f.id === label || f.name.includes(label));
+      if (target) {
+        return `<button data-jump-fn="${target.id}" class="jump-fn-chip px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--content)] font-mono text-xs text-[var(--link)] hover:border-[var(--primary)] cursor-pointer">${label}</button>`;
+      }
+      return `<span class="px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--content)] font-mono text-xs text-[var(--muted-foreground)]">${label}</span>`;
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function renderFnDetail() {
+      const fn = FUNCTIONS.find(f => f.id === activeFnId) || FUNCTIONS[0];
+      const mod = getModule(fn.file);
+      const patchPill = fn.patched
+        ? `<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--success)] text-[var(--primary-foreground)]">Đã gia cố trong đợt vá</span>`
+        : `<span class="px-2 py-0.5 rounded-full text-xs border border-[var(--border)] text-[var(--muted-foreground)]">Thiết kế gốc ổn định</span>`;
+
+      document.getElementById("fn-detail").innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2 pb-3 border-b border-[var(--card-border)]">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">
+                <span class="font-mono font-semibold text-[var(--primary)]">${fn.file}</span>
+                <span>·</span>
+                <span class="font-mono">${fn.lines}</span>
+                <span>·</span>
+                <span>Tầng ${fn.layer} (${mod ? mod.role : ''})</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold font-mono mt-1 break-all">${escapeHtml(fn.name)}</h3>
+            </div>
+            ${patchPill}
+          </div>
+
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+            <div class="text-xs font-bold uppercase tracking-wide text-[var(--primary)]">Ẩn dụ giảng viên &amp; Vai trò cốt lõi</div>
+            <p class="text-xs sm:text-sm leading-relaxed">${escapeHtml(fn.metaphor)}</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="p-3 rounded-lg border border-[var(--card-border)] space-y-1.5">
+              <div class="text-xs font-bold text-[var(--muted-foreground)]">Ai gọi hàm này? (Callers)</div>
+              <div class="flex flex-wrap gap-1.5">${fn.callers.map(makeFnChip).join("")}</div>
+            </div>
+            <div class="p-3 rounded-lg border border-[var(--card-border)] space-y-1.5">
+              <div class="text-xs font-bold text-[var(--muted-foreground)]">Nó nhờ ai hỗ trợ? (Callees)</div>
+              <div class="flex flex-wrap gap-1.5">${fn.callees.length ? fn.callees.map(makeFnChip).join("") : '<span class="text-xs text-[var(--muted-foreground)]">Hàm lá (xử lý trực tiếp bằng NumPy/OpenCV/Python)</span>'}</div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-lg border border-[var(--card-border)] space-y-1">
+            <div class="text-xs font-bold uppercase tracking-wide text-[var(--chart-2)]">Đầu vào → Xử lý → Đầu ra (Số thật Val40)</div>
+            <p class="text-xs sm:text-sm leading-relaxed">${escapeHtml(fn.io)}</p>
+          </div>
+
+          <div class="space-y-1.5">
+            <div class="text-xs font-bold text-[var(--muted-foreground)]">Đoạn code xương sống</div>
+            <pre class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] font-mono text-xs text-[var(--code-foreground)] overflow-x-auto leading-relaxed">${escapeHtml(fn.code)}</pre>
+          </div>
+
+          <div class="p-3 rounded-lg border border-[var(--warning)] bg-[var(--content)] space-y-1">
+            <div class="text-xs font-bold text-[var(--warning)]">Bẫy hay gặp nếu thiếu hoặc viết ẩu</div>
+            <p class="text-xs sm:text-sm leading-relaxed">${escapeHtml(fn.pitfall)}</p>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll(".jump-fn-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          jumpToFunction(chip.dataset.jumpFn);
+        });
+      });
+    }
+
+    function jumpToFunction(fnId) {
+      activeModFilter = null;
+      activeLayerFilter = "all";
+      document.getElementById("fn-search").value = "";
+      document.querySelectorAll(".layer-filter-btn").forEach(b => {
+        const active = b.dataset.layerFilter === "all";
+        b.className = `layer-filter-btn px-2.5 py-1 rounded-md border text-xs cursor-pointer ${active ? 'border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)]' : 'border-[var(--border)] bg-[var(--content)]'}`;
+      });
+      activeFnId = fnId;
+      switchTab("arch");
+      updateLayerHighlights();
+      renderFnList();
+    }
+
+    document.querySelectorAll(".mod-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const modId = btn.dataset.mod;
+        activeModFilter = (activeModFilter === modId) ? null : modId;
+        updateLayerHighlights();
+        renderFnList();
+      });
+    });
+
+    document.querySelectorAll(".layer-filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeLayerFilter = btn.dataset.layerFilter;
+        activeModFilter = null;
+        document.querySelectorAll(".layer-filter-btn").forEach(b => {
+          const active = b === btn;
+          b.className = `layer-filter-btn px-2.5 py-1 rounded-md border text-xs cursor-pointer ${active ? 'border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)]' : 'border-[var(--border)] bg-[var(--content)]'}`;
+        });
+        updateLayerHighlights();
+        renderFnList();
+      });
+    });
+
+    document.getElementById("fn-search").addEventListener("input", renderFnList);
+    document.getElementById("fn-reset-btn").addEventListener("click", () => {
+      activeModFilter = null;
+      activeLayerFilter = "all";
+      document.getElementById("fn-search").value = "";
+      document.querySelectorAll(".layer-filter-btn").forEach(b => {
+        const active = b.dataset.layerFilter === "all";
+        b.className = `layer-filter-btn px-2.5 py-1 rounded-md border text-xs cursor-pointer ${active ? 'border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)]' : 'border-[var(--border)] bg-[var(--content)]'}`;
+      });
+      updateLayerHighlights();
+      renderFnList();
+    });
+
+    // ==================== TAB 2: PIPELINE TRACE SIMULATOR ====================
+    let currentFlowKey = "d02";
+    let currentStepIdx = 0;
+    let autoTimer = null;
+
+    function renderTrace() {
+      const flow = FLOWS[currentFlowKey];
+      const steps = flow.steps;
+      if (currentStepIdx >= steps.length) currentStepIdx = 0;
+      const step = steps[currentStepIdx];
+
+      document.getElementById("trace-step-counter").textContent = `Bước ${currentStepIdx + 1} / ${steps.length}`;
+      document.getElementById("trace-timeline").innerHTML = steps.map((s, idx) => {
+        const active = idx === currentStepIdx;
+        return `<button data-step="${idx}" class="trace-pill px-2.5 py-1 rounded-md border text-xs cursor-pointer ${active ? 'border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold' : 'border-[var(--border)] bg-[var(--content)]'}">${idx + 1}. ${s.title.replace(/^Bước \d+:\s*/, '')}</button>`;
+      }).join("");
+
+      document.querySelectorAll(".trace-pill").forEach(p => {
+        p.addEventListener("click", () => {
+          stopAuto();
+          currentStepIdx = Number(p.dataset.step);
+          renderTrace();
+        });
+      });
+
+      document.getElementById("trace-card").innerHTML = `
+        <div class="p-4 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-mono text-[var(--chart-2)]">${escapeHtml(step.file)}</div>
+              <h3 class="text-base font-bold mt-0.5">${escapeHtml(step.title)}</h3>
+            </div>
+            <button data-jump="${step.fnId}" class="trace-jump px-3 py-1.5 rounded-lg border border-[var(--primary)] text-[var(--primary)] text-xs font-medium cursor-pointer">Xem chi tiết hàm ở Tab 1 →</button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1">
+              <div class="font-bold text-[var(--muted-foreground)] uppercase">1. Đầu vào</div>
+              <p class="leading-relaxed">${escapeHtml(step.input)}</p>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1">
+              <div class="font-bold text-[var(--primary)] uppercase">2. Xử lý bên trong</div>
+              <p class="leading-relaxed">${escapeHtml(step.process)}</p>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1">
+              <div class="font-bold text-[var(--success)] uppercase">3. Sản phẩm bàn giao</div>
+              <p class="leading-relaxed">${escapeHtml(step.output)}</p>
+            </div>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--card)] text-xs">
+            <strong class="text-[var(--primary)]">Góc nhìn giảng viên:</strong> ${escapeHtml(step.note)}
+          </div>
+        </div>
+      `;
+
+      document.querySelector(".trace-jump").addEventListener("click", (e) => {
+        stopAuto();
+        jumpToFunction(e.target.dataset.jump);
+      });
+    }
+
+    function stopAuto() {
+      if (autoTimer) {
+        clearInterval(autoTimer);
+        autoTimer = null;
+        document.getElementById("trace-auto").textContent = "▶ Tự động chạy";
+      }
+    }
+
+    document.querySelectorAll(".flow-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        stopAuto();
+        currentFlowKey = btn.dataset.flow;
+        currentStepIdx = 0;
+        document.querySelectorAll(".flow-btn").forEach(b => {
+          const active = b === btn;
+          b.className = `flow-btn px-3 py-1.5 rounded-lg border text-xs font-medium cursor-pointer ${active ? 'border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)]' : 'border-[var(--border)] bg-[var(--content)]'}`;
+        });
+        renderTrace();
+      });
+    });
+
+    document.getElementById("trace-prev").addEventListener("click", () => {
+      stopAuto();
+      const len = FLOWS[currentFlowKey].steps.length;
+      currentStepIdx = (currentStepIdx - 1 + len) % len;
+      renderTrace();
+    });
+    document.getElementById("trace-next").addEventListener("click", () => {
+      stopAuto();
+      const len = FLOWS[currentFlowKey].steps.length;
+      currentStepIdx = (currentStepIdx + 1) % len;
+      renderTrace();
+    });
+    document.getElementById("trace-auto").addEventListener("click", () => {
+      if (autoTimer) { stopAuto(); return; }
+      document.getElementById("trace-auto").textContent = "⏸ Tạm dừng";
+      autoTimer = setInterval(() => {
+        const len = FLOWS[currentFlowKey].steps.length;
+        currentStepIdx = (currentStepIdx + 1) % len;
+        renderTrace();
+      }, 2600);
+    });
+
+    // ==================== TAB 3: LAB 1 — ROI GUIDE EDGE SAFETY ====================
+    let lab1Mode = "new";
+    function drawLab1() {
+      const canvas = document.getElementById("lab1-canvas");
+      const ctx = canvas.getContext("2d");
+      const cs = getComputedStyle(document.documentElement);
+      const bgCol = cs.getPropertyValue("--content").trim() || "#f5f5f5";
+      const fgCol = cs.getPropertyValue("--foreground").trim() || "#111111";
+      const mutCol = cs.getPropertyValue("--muted-foreground").trim() || "#666666";
+      const errCol = cs.getPropertyValue("--error").trim() || "#dc2626";
+      const okCol = cs.getPropertyValue("--success").trim() || "#16a34a";
+
+      const bw = 224, bh = 112;
+      const rw = 52, rh = 28;
+      const rx0 = Number(document.getElementById("lab1-x").value);
+      const ry0 = Number(document.getElementById("lab1-y").value);
+      const rx1 = rx0 + rw, ry1 = ry0 + rh;
+      document.getElementById("lab1-x-val").textContent = `${rx0} px (zx0=${rx0 * 3})`;
+      document.getElementById("lab1-y-val").textContent = `${ry0} px (zy0=${ry0 * 3})`;
+
+      const scaleDraw = 2; // 448x224 canvas represents 224x112 box
+      ctx.fillStyle = bgCol;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Subtle simulated moire stripes
+      ctx.strokeStyle = mutCol;
+      ctx.globalAlpha = 0.14;
+      ctx.lineWidth = 1;
+      for (let i = -200; i < 650; i += 14) {
+        ctx.beginPath();
+        ctx.moveTo(i, 0);
+        ctx.lineTo(i + 120, canvas.height);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1.0;
+
+      // ROI R fill
+      ctx.fillStyle = okCol;
+      ctx.globalAlpha = 0.15;
+      ctx.fillRect(rx0 * scaleDraw, ry0 * scaleDraw, rw * scaleDraw, rh * scaleDraw);
+      ctx.globalAlpha = 1.0;
+      ctx.strokeStyle = okCol;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(rx0 * scaleDraw + 0.5, ry0 * scaleDraw + 0.5, rw * scaleDraw - 1, rh * scaleDraw - 1);
+
+      // Target text inside R
+      ctx.fillStyle = fgCol;
+      ctx.font = "bold 22px sans-serif";
+      ctx.textBaseline = "middle";
+      ctx.fillText("cảnh", (rx0 + 6) * scaleDraw, (ry0 + rh / 2) * scaleDraw);
+
+      // Simulate guide in real 3x zoom coordinates (672x336) then map to 2x canvas
+      const zw = bw * 3, zh = bh * 3;
+      const zx0 = rx0 * 3, zy0 = ry0 * 3, zx1 = rx1 * 3, zy1 = ry1 * 3;
+      const pad = 6, gw = 2;
+      const orange = "#ff5000";
+      let occludedPx = 0;
+      let drawnSides = [];
+
+      if (lab1Mode === "old") {
+        const gx0 = Math.max(0, zx0 - pad);
+        const gy0 = Math.max(0, zy0 - pad);
+        const gx1 = Math.min(zw - 1, zx1 - 1 + pad);
+        const gy1 = Math.min(zh - 1, zy1 - 1 + pad);
+        ctx.strokeStyle = orange;
+        ctx.lineWidth = (gw * scaleDraw) / 3;
+        // Draw full rectangle
+        const cx = (gx0 / 3) * scaleDraw, cy = (gy0 / 3) * scaleDraw;
+        const cw = ((gx1 - gx0 + 1) / 3) * scaleDraw, ch = ((gy1 - gy0 + 1) / 3) * scaleDraw;
+        ctx.strokeRect(cx, cy, cw, ch);
+        // Count real overlap with R [zx0, zx1) x [zy0, zy1)
+        const leftBarOverlap = Math.max(0, Math.min(gx0 + gw, zx1) - Math.max(gx0, zx0)) * (zy1 - zy0);
+        const topBarOverlap = Math.max(0, Math.min(gy0 + gw, zy1) - Math.max(gy0, zy0)) * (zx1 - zx0);
+        occludedPx = leftBarOverlap + topBarOverlap;
+        drawnSides = ["Trên", "Dưới", "Trái", "Phải (vẽ cưỡng bức)"];
+      } else {
+        const padL = Math.min(pad, zx0), padT = Math.min(pad, zy0);
+        const padR = Math.min(pad, zw - zx1), padB = Math.min(pad, zh - zy1);
+        const xo0 = zx0 - padL, xo1 = zx1 + padR, yo0 = zy0 - padT, yo1 = zy1 + padB;
+        ctx.fillStyle = orange;
+        const s = scaleDraw / 3;
+        if (padT >= gw) { ctx.fillRect(xo0 * s, yo0 * s, (xo1 - xo0) * s, gw * s); drawnSides.push("Trên"); }
+        if (padB >= gw) { ctx.fillRect(xo0 * s, (yo1 - gw) * s, (xo1 - xo0) * s, gw * s); drawnSides.push("Dưới"); }
+        if (padL >= gw) { ctx.fillRect(xo0 * s, yo0 * s, gw * s, (yo1 - yo0) * s); drawnSides.push("Trái"); }
+        if (padR >= gw) { ctx.fillRect((xo1 - gw) * s, yo0 * s, gw * s, (yo1 - yo0) * s); drawnSides.push("Phải"); }
+      }
+
+      const st = document.getElementById("lab1-status");
+      const isBad = occludedPx > 0;
+      st.style.borderColor = isBad ? errCol : okCol;
+      st.innerHTML = `
+        <div class="font-bold ${isBad ? 'text-[var(--error)]' : 'text-[var(--success)]'}">
+          ${isBad ? `CẢNH BÁO: Đè mất ${occludedPx} pixel bên trong ROI R!` : 'AN TOÀN: 0 pixel trong R bị che khuất (Assert PASS)'}
+        </div>
+        <div class="text-[var(--muted-foreground)]">Lề trái = ${zx0} px · Lề trên = ${zy0} px (cần ≥ 2 px mới vẽ cạnh)</div>
+        <div>Các cạnh được vẽ: <strong>${drawnSides.join(", ")}</strong></div>
+      `;
+    }
+
+    document.getElementById("lab1-mode-new").addEventListener("click", () => {
+      lab1Mode = "new";
+      document.getElementById("lab1-mode-new").className = "px-3 py-1.5 rounded-lg border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer";
+      document.getElementById("lab1-mode-old").className = "px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium cursor-pointer";
+      drawLab1();
+    });
+    document.getElementById("lab1-mode-old").addEventListener("click", () => {
+      lab1Mode = "old";
+      document.getElementById("lab1-mode-old").className = "px-3 py-1.5 rounded-lg border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer";
+      document.getElementById("lab1-mode-new").className = "px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium cursor-pointer";
+      drawLab1();
+    });
+    document.getElementById("lab1-x").addEventListener("input", drawLab1);
+    document.getElementById("lab1-y").addEventListener("input", drawLab1);
+    document.getElementById("lab1-preset-corner").addEventListener("click", () => {
+      document.getElementById("lab1-x").value = 0;
+      document.getElementById("lab1-y").value = 0;
+      drawLab1();
+    });
+    document.getElementById("lab1-preset-center").addEventListener("click", () => {
+      document.getElementById("lab1-x").value = 86;
+      document.getElementById("lab1-y").value = 42;
+      drawLab1();
+    });
+    window.addEventListener("themechange", drawLab1);
+
+    // ==================== TAB 3: LAB 2 — MIN-SEPARATION SHUFFLE ====================
+    function mulberry32(a) {
+      return function() {
+        let t = a += 0x6D2B79F5;
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function runLab2() {
+      const seed = Number(document.getElementById("lab2-seed").value) || 42;
+      const pairs = ["P1", "P2", "P3", "P4", "P5", "P6"];
+      const methods = ["U", "G", "M"];
+      const items = [];
+      pairs.forEach(p => ["v0", "v1"].forEach(v => methods.forEach(m => items.push({ sid: `${p}_${v}`, pid: p, m }))));
+
+      // Old Fisher-Yates shuffle
+      const rng1 = mulberry32(seed);
+      const oldArr = items.map(x => ({ ...x }));
+      for (let i = oldArr.length - 1; i > 0; i--) {
+        const j = Math.floor(rng1() * (i + 1));
+        [oldArr[i], oldArr[j]] = [oldArr[j], oldArr[i]];
+      }
+
+      // New shuffle_with_min_separation
+      const rng2 = mulberry32(seed);
+      const byPair = {};
+      pairs.forEach(p => byPair[p] = []);
+      items.forEach(x => byPair[x.pid].push({ ...x }));
+      pairs.forEach(p => {
+        const b = byPair[p];
+        for (let i = b.length - 1; i > 0; i--) {
+          const j = Math.floor(rng2() * (i + 1));
+          [b[i], b[j]] = [b[j], b[i]];
+        }
+      });
+      const newArr = [];
+      let rem = items.length, lastPid = null, lastSid = null;
+      while (rem > 0) {
+        const nonEmpty = pairs.filter(p => byPair[p].length > 0);
+        let elig = nonEmpty.filter(p => p !== lastPid);
+        if (!elig.length) elig = nonEmpty;
+        const maxSz = Math.max(...elig.map(p => byPair[p].length));
+        const pool = (maxSz * 2 > rem) ? elig.filter(p => byPair[p].length === maxSz) : elig;
+        const chosen = pool[Math.floor(rng2() * pool.length)];
+        const bucket = byPair[chosen];
+        let pickIdx = bucket.length - 1;
+        for (let i = bucket.length - 1; i >= 0; i--) {
+          if (bucket[i].sid !== lastSid) { pickIdx = i; break; }
+        }
+        const picked = bucket.splice(pickIdx, 1)[0];
+        newArr.push(picked);
+        lastPid = chosen;
+        lastSid = picked.sid;
+        rem--;
+      }
+
+      function renderSeq(arr, seqEl, statEl) {
+        let col = 0;
+        seqEl.innerHTML = arr.map((it, i) => {
+          const hit = (i > 0 && arr[i - 1].pid === it.pid) || (i < arr.length - 1 && arr[i + 1].pid === it.pid);
+          if (i > 0 && arr[i - 1].pid === it.pid) col++;
+          return `<span class="px-1.5 py-0.5 rounded font-mono text-xs border ${hit ? 'border-[var(--error)] bg-[var(--error)] text-[var(--primary-foreground)] font-bold' : 'border-[var(--card-border)] bg-[var(--card)]'}">${it.pid}·${it.m}</span>`;
+        }).join("");
+        statEl.textContent = `${col} va chạm liền kề`;
+        statEl.className = `px-2 py-0.5 rounded font-mono text-xs ${col > 0 ? 'bg-[var(--error)] text-[var(--primary-foreground)]' : 'bg-[var(--success)] text-[var(--primary-foreground)]'}`;
+      }
+
+      renderSeq(oldArr, document.getElementById("lab2-old-seq"), document.getElementById("lab2-old-stat"));
+      renderSeq(newArr, document.getElementById("lab2-new-seq"), document.getElementById("lab2-new-stat"));
+
+      // Moire 50/50 comparison on 20 samples
+      const rngM = mulberry32(seed + 7);
+      let leftOld = 0;
+      for (let i = 0; i < 20; i++) if (rngM() < 0.5) leftOld++;
+      document.getElementById("lab2-old-moire").innerHTML = `Chấm vân Moiré (20 mẫu C vs B): tung đồng xu ra <strong>${leftOld} Trái / ${20 - leftOld} Phải</strong> (${leftOld === 10 ? 'tình cờ cân' : 'lệch vị trí!'}).`;
+      document.getElementById("lab2-new-moire").innerHTML = `Chấm vân Moiré (20 mẫu C vs B): khóa cân bằng chính xác <strong>10 Trái / 10 Phải (50/50)</strong> cho mọi seed.`;
+    }
+    document.getElementById("lab2-run-btn").addEventListener("click", runLab2);
+
+    // ==================== TAB 3: LAB 3 — 4 DENOMINATORS & COMMON SUPPORT ====================
+    const lab3Data = [
+      { sid: "VAL-001_v0", pid: "VAL-001", pix: true, read: true, u: true, b: true, c: true },
+      { sid: "VAL-001_v1", pid: "VAL-001", pix: true, read: true, u: false, b: false, c: true },
+      { sid: "VAL-002_v0", pid: "VAL-002", pix: false, read: true, u: true, b: true, c: true },
+      { sid: "VAL-002_v1", pid: "VAL-002", pix: true, read: true, u: true, b: true, c: false },
+      { sid: "VAL-003_v0", pid: "VAL-003", pix: true, read: false, u: true, b: true, c: true },
+      { sid: "VAL-003_v1", pid: "VAL-003", pix: true, read: true, u: false, b: true, c: true },
+      { sid: "VAL-004_v0", pid: "VAL-004", pix: true, read: true, u: true, b: false, c: true },
+      { sid: "VAL-004_v1", pid: "VAL-004", pix: true, read: true, u: true, b: true, c: true }
+    ];
+
+    function renderLab3() {
+      const partialG = document.getElementById("lab3-partial-g").checked;
+      const tbody = document.getElementById("lab3-tbody");
+      tbody.innerHTML = lab3Data.map((r, idx) => {
+        let trans = "— (không đọc)";
+        if (r.read) {
+          if (r.u && r.c) trans = "Đúng → Đúng";
+          else if (r.u && !r.c) trans = "Đúng → Sai (Harm!)";
+          else if (!r.u && r.c) trans = "Sai → Đúng (Fix)";
+          else trans = "Sai → Sai";
+        }
+        return `
+          <tr>
+            <td class="py-1.5 px-2 font-mono font-semibold">${r.sid}</td>
+            <td class="py-1.5 px-2"><input type="checkbox" data-i="${idx}" data-k="pix" ${r.pix ? 'checked' : ''} class="l3-cb accent-[var(--primary)]"/></td>
+            <td class="py-1.5 px-2"><input type="checkbox" data-i="${idx}" data-k="read" ${r.read ? 'checked' : ''} class="l3-cb accent-[var(--primary)]"/></td>
+            <td class="py-1.5 px-2"><input type="checkbox" data-i="${idx}" data-k="u" ${r.u ? 'checked' : ''} class="l3-cb accent-[var(--primary)]"/></td>
+            <td class="py-1.5 px-2"><input type="checkbox" data-i="${idx}" data-k="b" ${r.b ? 'checked' : ''} class="l3-cb accent-[var(--primary)]"/></td>
+            <td class="py-1.5 px-2"><input type="checkbox" data-i="${idx}" data-k="c" ${r.c ? 'checked' : ''} class="l3-cb accent-[var(--primary)]"/></td>
+            <td class="py-1.5 px-2 font-medium ${trans.includes('Harm') ? 'text-[var(--error)]' : (trans.includes('Fix') ? 'text-[var(--success)]' : '')}">${trans}</td>
+          </tr>
+        `;
+      }).join("");
+
+      document.querySelectorAll(".l3-cb").forEach(cb => {
+        cb.addEventListener("change", () => {
+          lab3Data[Number(cb.dataset.i)][cb.dataset.k] = cb.checked;
+          renderLab3();
+        });
+      });
+
+      function calcStats(key, subsetOnly) {
+        const rows = subsetOnly ? lab3Data.slice(0, 4) : lab3Data;
+        const nPix = rows.filter(r => r.pix).length;
+        const readRows = rows.filter(r => r.read);
+        const nRead = readRows.length;
+        const accNum = readRows.filter(r => r[key]).length;
+        const harmRows = readRows.filter(r => r.u);
+        const nHarm = harmRows.length;
+        const harmNum = harmRows.filter(r => !r[key]).length;
+
+        const pairIds = ["VAL-001", "VAL-002", "VAL-003", "VAL-004"];
+        let nPair = 0, pairNum = 0;
+        pairIds.forEach(pid => {
+          const pair = rows.filter(r => r.pid === pid);
+          if (pair.length === 2 && pair[0].read && pair[1].read) {
+            nPair++;
+            if (pair[0][key] && pair[1][key]) pairNum++;
+          }
+        });
+        return {
+          nPix, nRead, accNum,
+          accPct: nRead ? (100 * accNum / nRead).toFixed(1) + "%" : "N/A",
+          nPair, pairNum,
+          pairPct: nPair ? (100 * pairNum / nPair).toFixed(1) + "%" : "N/A",
+          nHarm, harmNum,
+          harmPct: nHarm ? (100 * harmNum / nHarm).toFixed(1) + "%" : "N/A"
+        };
+      }
+
+      const csBanner = document.getElementById("lab3-cs-banner");
+      if (partialG) {
+        csBanner.className = "p-3 rounded-lg border border-[var(--warning)] bg-[var(--content)] text-xs";
+        const csRead = lab3Data.slice(0, 4).filter(r => r.read).length;
+        csBanner.innerHTML = `<strong class="text-[var(--warning)]">Phát hiện lệch mẫu số (common_support_all_equal = False)!</strong> U/B/C chấm trên ${lab3Data.filter(r => r.read).length} ảnh đọc được, nhưng G chỉ chấm trên ${csRead} ảnh. <code>evaluator.py</code> tự động khóa <code>val40_ranking = null</code> và xuất thêm <code>summary_table_common_support.csv</code> chỉ tính trên đúng ${csRead} ảnh giao chung.`;
+      } else {
+        csBanner.className = "p-3 rounded-lg border border-[var(--success)] bg-[var(--content)] text-xs";
+        csBanner.innerHTML = `<strong class="text-[var(--success)]">Common Support ĐỒNG NHẤT (all_equal = True):</strong> Mọi phương pháp đang đứng trên đúng cùng một tập mẫu số — hợp lệ để xếp hạng và so sánh trực tiếp.`;
+      }
+
+      const cards = [
+        { label: "U (Ảnh gốc)", s: calcStats("u", false) },
+        { label: partialG ? "G (Tập con 4 ảnh)" : "B (Baseline ROI)", s: calcStats("b", partialG) },
+        { label: "C (ROI + Sai khác cặp)", s: calcStats("c", false) }
+      ];
+      document.getElementById("lab3-summary").innerHTML = cards.map(c => `
+        <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+          <div class="font-bold">${c.label}</div>
+          <div><code>N_pixel</code> = <strong>${c.s.nPix}</strong> · <code>N_read</code> = <strong>${c.s.nRead}</strong> · <code>N_pair</code> = <strong>${c.s.nPair}</strong> · <code>N_harm</code> = <strong>${c.s.nHarm}</strong></div>
+          <div>Acc = <strong>${c.s.accPct}</strong> (${c.s.accNum}/${c.s.nRead}) · PairAcc = <strong>${c.s.pairPct}</strong> (${c.s.pairNum}/${c.s.nPair}) · HarmRate = <strong class="${c.s.harmNum > 0 ? 'text-[var(--error)]' : ''}">${c.s.harmPct}</strong> (${c.s.harmNum}/${c.s.nHarm})</div>
+        </div>
+      `).join("");
+    }
+    document.getElementById("lab3-partial-g").addEventListener("change", renderLab3);
+
+    // ==================== TAB 4: DEFENSE FLASHCARDS ====================
+    let allQaOpen = false;
+    function renderQa() {
+      const container = document.getElementById("qa-list");
+      container.innerHTML = QA_CARDS.map((c, idx) => `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2 py-0.5 rounded-full text-xs border border-[var(--border)] text-[var(--primary)] font-medium">${c.tag}</span>
+            <button data-jump="${c.fnId}" class="qa-jump text-xs font-mono text-[var(--link)] hover:underline cursor-pointer">Xem hàm minh chứng →</button>
+          </div>
+          <button data-qa="${idx}" class="qa-toggle w-full text-left font-bold text-sm leading-snug cursor-pointer flex items-start justify-between gap-2">
+            <span>${escapeHtml(c.q)}</span>
+            <span class="qa-icon text-xs text-[var(--muted-foreground)] shrink-0">${allQaOpen ? '▲' : '▼'}</span>
+          </button>
+          <div id="qa-ans-${idx}" class="${allQaOpen ? '' : 'hidden'} pt-2 border-t border-[var(--card-border)] text-xs sm:text-sm leading-relaxed text-[var(--muted-foreground)]">
+            ${escapeHtml(c.a)}
+          </div>
+        </div>
+      `).join("");
+
+      document.querySelectorAll(".qa-toggle").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = btn.dataset.qa;
+          const ans = document.getElementById(`qa-ans-${idx}`);
+          const icon = btn.querySelector(".qa-icon");
+          ans.classList.toggle("hidden");
+          icon.textContent = ans.classList.contains("hidden") ? "▼" : "▲";
+        });
+      });
+
+      document.querySelectorAll(".qa-jump").forEach(btn => {
+        btn.addEventListener("click", () => jumpToFunction(btn.dataset.jump));
+      });
+    }
+
+    document.getElementById("qa-toggle-all").addEventListener("click", () => {
+      allQaOpen = !allQaOpen;
+      renderQa();
+    });
+
+    // ==================== TAB SWITCHING ====================
+    function switchTab(tabKey) {
+      ["arch", "trace", "labs", "qa"].forEach(k => {
+        const panel = document.getElementById(`panel-${k}`);
+        const btn = document.getElementById(`tab-btn-${k}`);
+        const active = k === tabKey;
+        panel.classList.toggle("hidden", !active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+        if (!active) {
+          btn.classList.add("bg-[var(--content)]", "text-[var(--foreground)]");
+        } else {
+          btn.classList.remove("bg-[var(--content)]", "text-[var(--foreground)]");
+        }
+      });
+      if (tabKey === "labs") drawLab1();
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    // Init
+    updateLayerHighlights();
+    renderFnList();
+    renderTrace();
+    drawLab1();
+    runLab2();
+    renderLab3();
+    renderQa();
+
+    const themeBtn = document.getElementById("offline-theme-btn");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", cur);
+        drawLab1();
+      });
+    }
+  </script>
+</body>
+</html>
